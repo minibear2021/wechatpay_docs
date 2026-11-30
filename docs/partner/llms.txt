@@ -1,4 +1,4 @@
->更新时间：2026.11.27
+>更新时间：2026.11.30
 
 # 微信支付合作伙伴平台文档中心
 
@@ -1037,6 +1037,8 @@
 - [提交申请单](https://pay.weixin.qq.com/doc/v3/partner/4012713017.md)
 - [通过业务申请编号查询申请状态](https://pay.weixin.qq.com/doc/v3/partner/4012691376.md)
 - [通过申请单ID查询申请状态](https://pay.weixin.qq.com/doc/v3/partner/4012691469.md)
+- [撤销申请单-使用业务申请编号](https://pay.weixin.qq.com/doc/v3/partner/4015616721.md)
+- [撤销申请单-使用申请单号](https://pay.weixin.qq.com/doc/v3/partner/4015616720.md)
 - [修改结算账户](https://pay.weixin.qq.com/doc/v3/partner/4012761138.md)
 - [查询结算账户](https://pay.weixin.qq.com/doc/v3/partner/4012761142.md)
 - [查询结算账户修改申请状态](https://pay.weixin.qq.com/doc/v3/partner/4012761169.md)

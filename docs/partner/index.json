@@ -1,5 +1,5 @@
 {
-  "totalNodes": 928,
+  "totalNodes": 930,
   "docType": "partner",
   "docTypeName": "合作伙伴",
   "nodes": [
@@ -4984,14 +4984,14 @@
       "docId": "4012471330",
       "title": "修改商户违规通知回调地址",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012471330.md",
-      "updateTime": "1756373239",
+      "updateTime": "1796007055",
       "fullPath": "商户平台处置通知（下线中） > API列表 > 商户违规通知回调"
     },
     {
       "docId": "4012471333",
       "title": "创建商户违规通知回调地址",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012471333.md",
-      "updateTime": "1756373232",
+      "updateTime": "1796007056",
       "fullPath": "商户平台处置通知（下线中） > API列表 > 商户违规通知回调"
     },
     {
@@ -5174,6 +5174,20 @@
       "title": "通过申请单ID查询申请状态",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012691469.md",
       "updateTime": "1732774947",
+      "fullPath": "平台收付通-电商交易解决方案 > 商户进件 > API列表"
+    },
+    {
+      "docId": "4015616721",
+      "title": "撤销申请单-使用业务申请编号",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4015616721.md",
+      "updateTime": "1796026353",
+      "fullPath": "平台收付通-电商交易解决方案 > 商户进件 > API列表"
+    },
+    {
+      "docId": "4015616720",
+      "title": "撤销申请单-使用申请单号",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4015616720.md",
+      "updateTime": "1796026353",
       "fullPath": "平台收付通-电商交易解决方案 > 商户进件 > API列表"
     },
     {
