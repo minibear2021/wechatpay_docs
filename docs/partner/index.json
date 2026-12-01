@@ -180,9 +180,9 @@
     },
     {
       "docId": "4061594127",
-      "title": "开发接入检查用例",
+      "title": "开发集成接入用例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4061594127.md",
-      "updateTime": "1795002256",
+      "updateTime": "1796114837",
       "fullPath": "JSAPI支付 > 附录"
     },
     {
@@ -327,9 +327,9 @@
     },
     {
       "docId": "4061593819",
-      "title": "开发接入检查用例",
+      "title": "开发集成接入用例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4061593819.md",
-      "updateTime": "1795002177",
+      "updateTime": "1796114837",
       "fullPath": "APP支付 > 附录"
     },
     {
@@ -488,9 +488,9 @@
     },
     {
       "docId": "4061594125",
-      "title": "开发接入检查用例",
+      "title": "开发集成接入用例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4061594125.md",
-      "updateTime": "1795002247",
+      "updateTime": "1796114837",
       "fullPath": "H5支付 > 附录"
     },
     {
@@ -628,9 +628,9 @@
     },
     {
       "docId": "4061594129",
-      "title": "开发接入检查用例",
+      "title": "开发集成接入用例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4061594129.md",
-      "updateTime": "1795002261",
+      "updateTime": "1796114837",
       "fullPath": "Native支付 > 附录"
     },
     {
@@ -768,9 +768,9 @@
     },
     {
       "docId": "4061594135",
-      "title": "开发接入检查用例",
+      "title": "开发集成接入用例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4061594135.md",
-      "updateTime": "1795002283",
+      "updateTime": "1796114837",
       "fullPath": "小程序支付 > 附录"
     },
     {
@@ -901,9 +901,9 @@
     },
     {
       "docId": "4061594126",
-      "title": "开发接入检查用例",
+      "title": "开发集成接入用例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4061594126.md",
-      "updateTime": "1794973035",
+      "updateTime": "1796114837",
       "fullPath": "JSAPI合单支付 > 附录"
     },
     {
@@ -1020,9 +1020,9 @@
     },
     {
       "docId": "4061594122",
-      "title": "开发接入检查用例",
+      "title": "开发集成接入用例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4061594122.md",
-      "updateTime": "1794973085",
+      "updateTime": "1796114837",
       "fullPath": "APP合单支付 > 附录"
     },
     {
@@ -1132,9 +1132,9 @@
     },
     {
       "docId": "4061594124",
-      "title": "开发接入检查用例",
+      "title": "开发集成接入用例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4061594124.md",
-      "updateTime": "1794973127",
+      "updateTime": "1796114837",
       "fullPath": "H5合单支付 > 附录"
     },
     {
@@ -1244,9 +1244,9 @@
     },
     {
       "docId": "4061594128",
-      "title": "开发接入检查用例",
+      "title": "开发集成接入用例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4061594128.md",
-      "updateTime": "1794972977",
+      "updateTime": "1796114837",
       "fullPath": "Native合单支付 > 附录"
     },
     {
@@ -1363,9 +1363,9 @@
     },
     {
       "docId": "4061594134",
-      "title": "开发接入检查用例",
+      "title": "开发集成接入用例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4061594134.md",
-      "updateTime": "1794972622",
+      "updateTime": "1796114837",
       "fullPath": "小程序合单支付 > 附录"
     },
     {
@@ -1489,9 +1489,9 @@
     },
     {
       "docId": "4061594132",
-      "title": "开发接入检查用例",
+      "title": "开发集成接入用例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4061594132.md",
-      "updateTime": "1795002274",
+      "updateTime": "1796114837",
       "fullPath": "医保支付（服务商模式） > 附录"
     },
     {
@@ -1615,9 +1615,9 @@
     },
     {
       "docId": "4061594133",
-      "title": "开发接入检查用例",
+      "title": "开发集成接入用例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4061594133.md",
-      "updateTime": "1795002278",
+      "updateTime": "1796114837",
       "fullPath": "医保支付（间连模式） > 附录"
     },
     {
@@ -1755,9 +1755,9 @@
     },
     {
       "docId": "4061594136",
-      "title": "开发接入检查用例",
+      "title": "开发集成接入用例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4061594136.md",
-      "updateTime": "1795002287",
+      "updateTime": "1796114837",
       "fullPath": "订单退款 > 附录"
     },
     {
@@ -1846,9 +1846,9 @@
     },
     {
       "docId": "4061594130",
-      "title": "开发接入检查用例",
+      "title": "开发集成接入用例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4061594130.md",
-      "updateTime": "1795002264",
+      "updateTime": "1796114837",
       "fullPath": "下载账单 > 附录"
     },
     {
@@ -1979,9 +1979,9 @@
     },
     {
       "docId": "4061594131",
-      "title": "开发接入检查用例",
+      "title": "开发集成接入用例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4061594131.md",
-      "updateTime": "1794972720",
+      "updateTime": "1796114837",
       "fullPath": "分账 > 附录"
     },
     {
@@ -2322,9 +2322,9 @@
     },
     {
       "docId": "4061594137",
-      "title": "开发接入检查用例",
+      "title": "开发集成接入用例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4061594137.md",
-      "updateTime": "1795002291",
+      "updateTime": "1796114837",
       "fullPath": "微信支付分 > 附录"
     },
     {
@@ -2518,9 +2518,9 @@
     },
     {
       "docId": "4061594138",
-      "title": "开发接入检查用例",
+      "title": "开发集成接入用例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4061594138.md",
-      "updateTime": "1794972431",
+      "updateTime": "1796114837",
       "fullPath": "微信支付分停车服务 > 附录"
     },
     {
@@ -2945,9 +2945,9 @@
     },
     {
       "docId": "4061594141",
-      "title": "开发接入检查用例",
+      "title": "开发集成接入用例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4061594141.md",
-      "updateTime": "1794972369",
+      "updateTime": "1796114837",
       "fullPath": "智慧商圈 > 附录"
     },
     {
@@ -4893,7 +4893,7 @@
       "docId": "4012803072",
       "title": "查询子商户管控情况",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012803072.md",
-      "updateTime": "1795157962",
+      "updateTime": "1796030872",
       "fullPath": "商户被管控能力及原因查询 > API列表"
     },
     {
@@ -5710,9 +5710,9 @@
     },
     {
       "docId": "4061594120",
-      "title": "开发接入检查用例",
+      "title": "开发集成接入用例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4061594120.md",
-      "updateTime": "1794973227",
+      "updateTime": "1796114837",
       "fullPath": "平台收付通-电商交易解决方案 > 交易退款 > 附录"
     },
     {
@@ -5885,9 +5885,9 @@
     },
     {
       "docId": "4061594121",
-      "title": "开发接入检查用例",
+      "title": "开发集成接入用例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4061594121.md",
-      "updateTime": "1794973208",
+      "updateTime": "1796114837",
       "fullPath": "平台收付通-电商交易解决方案 > 账单下载 > 附录"
     },
     {
