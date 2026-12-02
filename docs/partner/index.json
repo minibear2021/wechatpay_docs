@@ -3661,7 +3661,7 @@
       "docId": "4016434365",
       "title": "向用户预发放商品券",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4016434365.md",
-      "updateTime": "1762485800",
+      "updateTime": "1796197771",
       "fullPath": "商品券（单券） > API列表 > 商品券发放 > 小程序发券组件"
     },
     {
@@ -3983,7 +3983,7 @@
       "docId": "4016280670",
       "title": "向用户预发放商品券批次组",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4016280670.md",
-      "updateTime": "1765873519",
+      "updateTime": "1796197773",
       "fullPath": "商品券（多次优惠） > API列表 > 商品券发放 > 小程序发券组件"
     },
     {
