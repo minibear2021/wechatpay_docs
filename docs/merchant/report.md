@@ -1,7 +1,7 @@
 # 微信支付文档更新报告 - 直连商户
 
 **文档类型**: 直连商户 (merchant)
-**生成时间**: 20261201_164542
+**生成时间**: 20261205_083321
 **文档总数**: 577
 **数据来源**: https://pay.weixin.qq.com/doc/v3/merchant/llms.txt
 
@@ -9,8 +9,8 @@
 
 - 新增: 0 个页面
 - 删除: 0 个页面
-- 修改: 18 个页面
-- 成功拉取: 18 个页面
+- 修改: 1 个页面
+- 成功拉取: 1 个页面
 - 拉取失败: 0 个页面
 - llms.txt 变更: 是
 
@@ -20,596 +20,80 @@
 --- llms_old.txt
 +++ llms.txt
 @@ -1,4 +1,4 @@
-->更新时间：2026.11.27
-+>更新时间：2026.12.01
+->更新时间：2026.12.01
++>更新时间：2026.12.04
  
  # 微信支付商户平台文档中心
- 
-@@ -50,7 +50,7 @@
- - [配置JSAPI支付授权目录](https://pay.weixin.qq.com/doc/v3/merchant/4013287088.md)
- - [申请JSAPI支付权限指引](https://pay.weixin.qq.com/doc/v3/merchant/4012791854.md)
- - [各主体可申请的基础支付权限列表](https://pay.weixin.qq.com/doc/v3/merchant/4015420731.md)
--- [开发接入检查用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594148.md)
-+- [开发集成接入用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594148.md)
- ## APP支付
- > APP 支付为商户提供移动端 APP 内的微信支付能力，用户在商户 APP 中唤起微信完成支付后返回该应用，适用于电商、游戏、生活服务等各类独立 APP 的支付场景。
- 
-@@ -78,7 +78,7 @@
- - [OpenSDK接入指南](https://pay.weixin.qq.com/doc/v3/merchant/4013289321.md)
- - [管理商户号绑定的APPID账号](https://pay.weixin.qq.com/doc/v3/merchant/4013289251.md)
- - [各主体可申请的基础支付权限列表](https://pay.weixin.qq.com/doc/v3/merchant/4015477838.md)
--- [开发接入检查用例](https://pay.weixin.qq.com/doc/v3/merchant/4061593820.md)
-+- [开发集成接入用例](https://pay.weixin.qq.com/doc/v3/merchant/4061593820.md)
- ## H5支付
- > H5 支付为商户提供在手机浏览器网页（非微信客户端内部浏览器）中使用微信支付收款的能力，用户在浏览器发起支付时会跳转到微信内，支付后可返回浏览器中商户的H5页面。
- 
-@@ -108,7 +108,7 @@
- - [各主体可申请的基础支付权限列表](https://pay.weixin.qq.com/doc/v3/merchant/4015616699.md)
- - [申请H5支付权限指引](https://pay.weixin.qq.com/doc/v3/merchant/4012791841.md)
- - [获取用户ip指引](https://pay.weixin.qq.com/doc/v3/merchant/4018677409.md)
--- [开发接入检查用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594146.md)
-+- [开发集成接入用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594146.md)
- ## Native支付
- > Native 支付，商户通过接口生成支付二维码，用户使用微信扫码即可完成付款，适用于门店、线下商超、自助设备等线下场景，接入简单、稳定高效，是线下商户主流收款方式之一。
- 
-@@ -135,7 +135,7 @@
- - [管理商户号绑定的APPID账号](https://pay.weixin.qq.com/doc/v3/merchant/4013287246.md)
- - [各主体可申请的基础支付权限列表](https://pay.weixin.qq.com/doc/v3/merchant/4015616698.md)
- - [申请Native支付权限指引](https://pay.weixin.qq.com/doc/v3/merchant/4012791875.md)
--- [开发接入检查用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594150.md)
-+- [开发集成接入用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594150.md)
- ## 小程序支付
- > 小程序支付提供了让用户在微信小程序内进行支付的能力，小程序内调起支付无需跳转页面，支付体验流畅，适用于小程序电商、餐饮、本地生活等场景，提升转化与复购。
- 
-@@ -162,7 +162,7 @@
- - [管理商户号绑定的APPID账号](https://pay.weixin.qq.com/doc/v3/merchant/4013287504.md)
- - [申请JSAPI支付权限指引(小程序支付场景)](https://pay.weixin.qq.com/doc/v3/merchant/4012791895.md)
- - [各主体可申请的基础支付权限列表](https://pay.weixin.qq.com/doc/v3/merchant/4015459054.md)
--- [开发接入检查用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594155.md)
-+- [开发集成接入用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594155.md)
- ## JSAPI合单支付
- > JSAPI合单支付，提供商户在微信客户端内部浏览器网页中实现将多个商户的订单（普通商户模式只支持2-10笔订单，单笔收款请使用JSAPI支付）整合为一个订单进行收款的能力。
- 
-@@ -186,7 +186,7 @@
- - [下载账单](https://pay.weixin.qq.com/doc/v3/merchant/4013421294.md)
- ### 附录
- - [管理商户号绑定的APPID账号](https://pay.weixin.qq.com/doc/v3/merchant/4013426141.md)
--- [开发接入检查用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594147.md)
-+- [开发集成接入用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594147.md)
- ## APP合单支付
- > APP合单支付，提供商户在自己的APP中实现将多个商户的订单（普通商户模式只支持2-10笔订单，单笔收款请使用APP支付）整合为一个订单进行收款的能力。
- 
-@@ -209,7 +209,7 @@
- - [申请资金账单](https://pay.weixin.qq.com/doc/v3/merchant/4012556748.md)
- - [下载账单](https://pay.weixin.qq.com/doc/v3/merchant/4012085923.md)
- ### 附录
--- [开发接入检查用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594142.md)
-+- [开发集成接入用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594142.md)
- ## H5合单支付
- > H5合单支付，提供商户在手机浏览器网页（非微信客户端内部浏览器）中实现将多个商户的订单（普通商户模式只支持2-10笔订单，单笔收款请使用H5支付）整合为一个订单进行收款的能力。
- 
-@@ -232,7 +232,7 @@
- - [申请资金账单](https://pay.weixin.qq.com/doc/v3/merchant/4013421185.md)
- - [下载账单](https://pay.weixin.qq.com/doc/v3/merchant/4013421189.md)
- ### 附录
--- [开发接入检查用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594145.md)
-+- [开发集成接入用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594145.md)
- ## Native合单支付
- > Native合单支付，提供商户在PC端网页浏览器中实现将多个商户的订单（普通商户模式只支持2-10笔订单，单笔收款请使用Native支付）整合为一个订单进行收款的能力。
- 
-@@ -254,7 +254,7 @@
- - [申请资金账单](https://pay.weixin.qq.com/doc/v3/merchant/4013421365.md)
- - [下载账单](https://pay.weixin.qq.com/doc/v3/merchant/4013421368.md)
- ### 附录
--- [开发接入检查用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594149.md)
-+- [开发集成接入用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594149.md)
- ## 小程序合单支付
- > 小程序合单支付，提供商户在微信小程序中实现将多个商户的订单（普通商户模式只支持2-10笔订单，单笔收款请使用小程序支付）整合为一个订单进行收款的能力。
- 
-@@ -277,7 +277,7 @@
- - [申请资金账单](https://pay.weixin.qq.com/doc/v3/merchant/4013421456.md)
- - [下载账单](https://pay.weixin.qq.com/doc/v3/merchant/4013421461.md)
- ### 附录
--- [开发接入检查用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594154.md)
-+- [开发集成接入用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594154.md)
- ## AI支付
- - [产品介绍](https://pay.weixin.qq.com/doc/v3/merchant/4035576700.md)
- - [开发接入准备](https://pay.weixin.qq.com/doc/v3/merchant/4035576711.md)
-@@ -310,7 +310,7 @@
- - [接入医保亲情付指引](https://pay.weixin.qq.com/doc/v3/merchant/4016975471.md)
- - [UI规范与页面说明](https://pay.weixin.qq.com/doc/v3/merchant/4021595091.md)
- - [测试及环境切换](https://pay.weixin.qq.com/doc/v3/merchant/4021773498.md)
--- [开发接入检查用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594153.md)
-+- [开发集成接入用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594153.md)
- ## 医保一码付
- - [产品介绍](https://pay.weixin.qq.com/doc/v3/merchant/4026275563.md)
- - [开发接入准备](https://pay.weixin.qq.com/doc/v3/merchant/4026276029.md)
-@@ -335,7 +335,7 @@
- - [退款结果通知](https://pay.weixin.qq.com/doc/v3/merchant/4013071196.md)
- ### 附录
- - [微信支付退款最佳实践](https://pay.weixin.qq.com/doc/v3/merchant/4014959631.md)
--- [开发接入检查用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594156.md)
-+- [开发集成接入用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594156.md)
- ## 下载账单
- > 下载账单提供交易、资金、退款、分账等多维度对账文件，支持按时间筛选获取明细，用于财务核对、结算审计与数据归档，帮助商户清晰管理资金流水，提升账务处理效率与透明度。
- 
-@@ -352,7 +352,7 @@
- - [交易账单详细说明](https://pay.weixin.qq.com/doc/v3/merchant/4013071246.md)
- - [资金账单详细说明](https://pay.weixin.qq.com/doc/v3/merchant/4013071249.md)
- - [下载账单操作指引](https://pay.weixin.qq.com/doc/v3/merchant/4013071252.md)
--- [开发接入检查用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594151.md)
-+- [开发集成接入用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594151.md)
- ## 分账
- > 分账是商户用于交易资金分配的工具，支持将资金分给合作伙伴、员工、用户等分润方。资金先冻结，可实时或延时分账，单笔最多分 50 次、每次可分 50 方，支持商户或个人账户接收，需设置最大分账比例，全程免手续费。
- 
-@@ -473,7 +473,7 @@
- - [支付分权限申请邮件模板](https://pay.weixin.qq.com/doc/v3/merchant/4012587233.md)
- - [测试微信号配置指引](https://pay.weixin.qq.com/doc/v3/merchant/4012587248.md)
- - [微信支付分权限类问题排查指南](https://pay.weixin.qq.com/doc/v3/merchant/4018398339.md)
--- [开发接入检查用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594157.md)
-+- [开发集成接入用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594157.md)
- #### post_payments(后付费项目)字段传参说明
- - [二轮电动车充电桩](https://pay.weixin.qq.com/doc/v3/merchant/4012587259.md)
- - [充电宝](https://pay.weixin.qq.com/doc/v3/merchant/4012587281.md)
-@@ -511,7 +511,7 @@
- - [退款结果通知](https://pay.weixin.qq.com/doc/v3/merchant/4012083103.md)
- - [查询单笔退款（通过商户退款单号）](https://pay.weixin.qq.com/doc/v3/merchant/4012557161.md)
- ### 附录
--- [开发接入检查用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594158.md)
-+- [开发集成接入用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594158.md)
- ## 现金红包（V2）
- > 现金红包是微信支付提供的营销工具，商户可以通过公众号或者服务通知向用户发放现金红包。用户领取红包后，资金到达用户微信支付零钱账户；若用户未领取， 资金将会在24小时后退回商户的微信支付账户中。适用于拉新、促活、福利发放等场景。
- 
-@@ -604,7 +604,7 @@
- - [商圈会员待积分状态查询](https://pay.weixin.qq.com/doc/v3/merchant/4012534994.md)
- - [商圈会员停车状态同步](https://pay.weixin.qq.com/doc/v3/merchant/4012535502.md)
- ### 附录
--- [开发接入检查用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594159.md)
-+- [开发集成接入用例](https://pay.weixin.qq.com/doc/v3/merchant/4061594159.md)
- ## 支付即服务
- > 用户完成微信支付后，自动展示服务入口，快速连接售后、客服等场景。缩短服务路径，提升用户体验与服务效率，降低商户客服成本，适用于零售、餐饮、生活服务等多行业售后链路。
  
 ```
 
 ## 修改页面
 
-### 开发集成接入用例
-- ID: `4061594148`
-- 路径: JSAPI支付 > 附录
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4061594148.md
-- 更新时间变更: 2026-11-18 11:45:13 -> 2026-12-01 08:47:17
-- 本地文件: `pages/4061594148.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.11.18
-+>更新时间：2026.12.01
- 
- ```
- [
-```
-
-### 开发集成接入用例
-- ID: `4061593820`
-- 路径: APP支付 > 附录
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4061593820.md
-- 更新时间变更: 2026-11-18 11:45:00 -> 2026-12-01 08:47:17
-- 本地文件: `pages/4061593820.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.11.18
-+>更新时间：2026.12.01
- 
- ```
- [
-```
-
-### 开发集成接入用例
-- ID: `4061594146`
-- 路径: H5支付 > 附录
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4061594146.md
-- 更新时间变更: 2026-11-18 11:45:06 -> 2026-12-01 08:47:17
-- 本地文件: `pages/4061594146.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.11.18
-+>更新时间：2026.12.01
- 
- ```
- [
-```
-
-### 开发集成接入用例
-- ID: `4061594150`
-- 路径: Native支付 > 附录
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4061594150.md
-- 更新时间变更: 2026-11-18 11:45:18 -> 2026-12-01 08:47:17
-- 本地文件: `pages/4061594150.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.11.18
-+>更新时间：2026.12.01
- 
- ```
- [
-```
-
-### 开发集成接入用例
-- ID: `4061594155`
-- 路径: 小程序支付 > 附录
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4061594155.md
-- 更新时间变更: 2026-11-18 11:45:34 -> 2026-12-01 08:47:17
-- 本地文件: `pages/4061594155.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.11.18
-+>更新时间：2026.12.01
- 
- ```
- [
-```
-
-### 开发集成接入用例
-- ID: `4061594147`
-- 路径: JSAPI合单支付 > 附录
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4061594147.md
-- 更新时间变更: 2026-11-18 11:45:10 -> 2026-12-01 08:47:17
-- 本地文件: `pages/4061594147.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.11.18
-+>更新时间：2026.12.01
- 
- ```
- [
-```
-
-### 开发集成接入用例
-- ID: `4061594142`
-- 路径: APP合单支付 > 附录
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4061594142.md
-- 更新时间变更: 2026-11-18 03:39:52 -> 2026-12-01 08:47:17
-- 本地文件: `pages/4061594142.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.11.18
-+>更新时间：2026.12.01
- 
- ```
- [
-```
-
-### 开发集成接入用例
-- ID: `4061594145`
-- 路径: H5合单支付 > 附录
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4061594145.md
-- 更新时间变更: 2026-11-18 03:25:50 -> 2026-12-01 08:47:17
-- 本地文件: `pages/4061594145.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.11.18
-+>更新时间：2026.12.01
- 
- ```
- [
-```
-
-### 开发集成接入用例
-- ID: `4061594149`
-- 路径: Native合单支付 > 附录
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4061594149.md
-- 更新时间变更: 2026-11-18 03:23:10 -> 2026-12-01 08:47:17
-- 本地文件: `pages/4061594149.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.11.18
-+>更新时间：2026.12.01
- 
- ```
- [
-```
-
-### 开发集成接入用例
-- ID: `4061594154`
-- 路径: 小程序合单支付 > 附录
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4061594154.md
-- 更新时间变更: 2026-11-18 03:15:16 -> 2026-12-01 08:47:17
-- 本地文件: `pages/4061594154.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.11.18
-+>更新时间：2026.12.01
- 
- ```
- [
-```
-
-### 开发集成接入用例
-- ID: `4061594153`
-- 路径: 医保支付 > 附录
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4061594153.md
-- 更新时间变更: 2026-11-18 11:45:29 -> 2026-12-01 08:47:17
-- 本地文件: `pages/4061594153.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.11.18
-+>更新时间：2026.12.01
- 
- ```
- [
-```
-
-### 开发集成接入用例
-- ID: `4061594156`
-- 路径: 订单退款 > 附录
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4061594156.md
-- 更新时间变更: 2026-11-18 03:10:54 -> 2026-12-01 08:47:17
-- 本地文件: `pages/4061594156.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.11.18
-+>更新时间：2026.12.01
- 
- ```
- [
-```
-
-### 开发集成接入用例
-- ID: `4061594151`
-- 路径: 下载账单 > 附录
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4061594151.md
-- 更新时间变更: 2026-11-18 11:45:22 -> 2026-12-01 08:47:17
-- 本地文件: `pages/4061594151.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.11.18
-+>更新时间：2026.12.01
- 
- ```
- [
-```
-
-### 查询退款
-- ID: `4012587973`
-- 路径: 微信支付分 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4012587973.md
-- 更新时间变更: 2024-12-05 03:55:51 -> 2026-12-01 08:01:53
-- 本地文件: `pages/4012587973.md`
+### 管理经营场景
+- ID: `4017312501`
+- 路径: Optional > 开发须知 > 开发参数申请和配置
+- URL: https://pay.weixin.qq.com/doc/v3/merchant/4017312501.md
+- 更新时间变更: 2026-02-05 08:34:20 -> 2026-12-03 07:50:13
+- 本地文件: `pages/4017312501.md`
 
 ```diff
 --- old.md
 +++ new.md
 @@ -1,3 +1,5 @@
-+>更新时间：2026.12.01
++>更新时间：2026.12.03
 +
- 提交退款申请后，通过调用该接口查询退款状态。退款有一定延时，建议查询退款状态在提交退款申请后1分钟发起，一般来说零钱支付的退款5分钟内到账，银行卡支付的退款1-3个工作日到账。
+ 通过经营场景管理功能，商户可以查看和更新在入驻、巡检等渠道提交的经营场景信息。
  
+ 经营场景可用于开通收付款功能，平台也将定期对场景真实性进行检查。
+@@ -12,10 +14,14 @@
  
-@@ -35,7 +37,7 @@
- | transaction_id | string(32) | true | 【微信支付订单号】微信支付分扣款单的唯一标识，非0元结单且支付分渠道扣款成功后[支付成功回调](https://pay.weixin.qq.com/doc/v3/merchant/4012587960.md)和[查询支付分订单](https://pay.weixin.qq.com/doc/v3/merchant/4012587902.md)返回的收款信息明细collection.details中包含该字段。 |
- | out_trade_no | string(32) | true | 【商户订单号】支付分轮询扣款时生成的商户订单号。 |
- | channel | string | true | 【退款渠道】本单资金实际的退款渠道<br>可选取值：<br><ul><li>ORIGINAL: 原路退款</li><li>BALANCE: 退回到余额</li><li>OTHER\_BALANCE: 原账户异常退到其他余额账户</li><li>OTHER\_BANKCARD: 原银行卡异常退到其他银行卡</li></ul> |
--| user_received_account | string(64) | true | 【退款入账账户】退款单入账方。<br>取值有以下几种情况:<br>退回银行卡：{银行名称}{卡类型}{卡尾号}<br>退回支付用户零钱：支付用户零钱<br>退还商户：商户基本账户商户结算银行账户<br>退回支付用户零钱通：支付用户零钱通<br>退回支付用户银行电子账户：支付用户银行电子账户<br>退回支付用户零花钱：支付用户零花钱<br>退回用户经营账户：用户经营账户<br>退回支付用户来华零钱包：支付用户来华零钱包<br>退回企业支付商户：企业支付商户<br>退回支付用户小金罐：支付用户小金罐<br>退回支付用户分付：支付用户分付<br>退回微银通：{银行名称}微银通 |
-+| user_received_account | string(64) | true | 【退款入账账户】退款单入账方。<br>取值有以下几种情况:<br>退回银行卡：{银行名称}{卡类型}<br>退回支付用户零钱：支付用户零钱<br>退还商户：商户基本账户商户结算银行账户<br>退回支付用户零钱通：支付用户零钱通<br>退回支付用户银行电子账户：支付用户银行电子账户<br>退回支付用户零花钱：支付用户零花钱<br>退回用户经营账户：用户经营账户<br>退回支付用户来华零钱包：支付用户来华零钱包<br>退回企业支付商户：企业支付商户<br>退回支付用户小金罐：支付用户小金罐<br>退回支付用户分付：支付用户分付<br>退回微银通：{银行名称}微银通 |
- | success_time | string(64) | false | 【退款成功时间】退款成功时间，退款状态status为SUCCESS（退款成功）时，返回该字段。遵循rfc3339标准格式，格式为YYYY-MM-DDTHH:mm:ss+TIMEZONE，YYYY-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日13点29分35秒。 |
- | create_time | string(64) | true | 【退款创建时间】退款受理时间，遵循rfc3339标准格式，格式为YYYY-MM-DDTHH:mm:ss+TIMEZONE，YYYY-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日13点29分35秒。 |
- | status | string | true | 【退款状态】退款单状态。<br>可选取值：<br><ul><li>SUCCESS: 退款成功</li><li>CLOSED: 退款关闭</li><li>PROCESSING: 退款处理中</li><li>ABNORMAL: 退款异常，需商户平台手动处理，参考[交易退款方法介绍](https://kf.qq.com/faq/140225MveaUz150107mAVz6F.html)</li></ul> |
-@@ -60,11 +62,12 @@
- | promotion_detail.amount | integer | true | 【优惠券面额】代金券优惠的金额 |
- | promotion_detail.refund_amount | integer | true | 【优惠退款金额】优惠退款金额<=退款金额，退款金额-代金券或立减优惠退款金额为用户支付的现金，说明详见代金券或立减优惠，单位为分 |
- | promotion_detail.goods_detail | array[object] | false | 【商品列表】优惠商品发生退款时返回商品信息 |
--| promotion_detail.wechatpay_goods_id | string(32) | false | 【微信侧商品编码】微信支付定义的统一商品编号（没有可不传） |
--| promotion_detail.goods_name | string(256) | false | 【商品名称】商品的实际名称 |
--| promotion_detail.unit_price | integer | true | 【商品单价】商品单价金额，单位为分 |
--| promotion_detail.refund_amount | integer | true | 【商品退款金额】商品退款金额，单位为分 |
--| promotion_detail.refund_quantity | integer | true | 【商品退货数量】对应商品的退货数量 |
-+| promotion_detail.goods_detail.merchant_goods_id | string(32) | true | 【商户侧商品编码】商品编码，由半角的大小写字母、数字、中划线、下划线中的一种或几种组成。 |
-+| promotion_detail.goods_detail.wechatpay_goods_id | string(32) | false | 【微信侧商品编码】微信支付定义的统一商品编号（没有可不传） |
-+| promotion_detail.goods_detail.goods_name | string(256) | false | 【商品名称】商品的实际名称 |
-+| promotion_detail.goods_detail.unit_price | integer | true | 【商品单价】商品单价金额，单位为分 |
-+| promotion_detail.goods_detail.refund_amount | integer | true | 【商品退款金额】商品退款金额，单位为分 |
-+| promotion_detail.goods_detail.refund_quantity | integer | true | 【商品退货数量】对应商品的退货数量 |
- ## 错误码
+ 商户可通过以下路径登录[商户平台](https://pay.weixin.qq.com/)操作绑定：【账户中心->经营场景管理->添加场景】，在添加经营场景页面填写AppID后提交授权绑定申请；
  
- ### 公共错误码
-@@ -103,7 +106,7 @@
-   "transaction_id" : "1217752501201407033233368018",
-   "out_trade_no" : "1217752501201407033233368018",
-   "channel" : "ORIGINAL",
--  "user_received_account" : "招商银行信用卡0403",
-+  "user_received_account" : "招商银行信用卡",
-   "success_time" : "2020-12-01T16:18:12+08:00",
-   "create_time" : "2020-12-01T16:18:12+08:00",
-   "status" : "SUCCESS",
-```
-
-### 开发集成接入用例
-- ID: `4061594157`
-- 路径: 微信支付分 > 附录
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4061594157.md
-- 更新时间变更: 2026-11-18 11:45:41 -> 2026-12-01 08:47:17
-- 本地文件: `pages/4061594157.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.11.18
-+>更新时间：2026.12.01
+-|  | 步骤一：超级管理员登录【[商户平台](https://pay.weixin.qq.com/)->账户中心->经营场景管理->添加场景】进入新增经营场景页面，填写AppID，阅读并勾选《微信支付商户号与APPID授权协议》，点击“提交” | 步骤二：主体不一致时，小程序管理员登录[公众平台](https://mp.weixin.qq.com/)，点击“微信支付-商户号管理”，待关联商户号，点击确认 | 步骤三：勾选《微信支付联合营运承诺函》和《微信支付商户号与APPID授权协议》，点击“授权”，确认与商户号建立授权绑定关系 | 步骤四：成功添加经营场景后，根据小程序的状态不同，场景状态可能会被限额，详情可参照 1.2 |
+-| --- | --- | --- | --- | --- |
+-| 若AppID账号主体与商户号主体一致 | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/22f1c3cd86d4d0c231a81c3305277210.png) | - | - | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/0a98fe4f3231ec57091c9b3aea877470.png) |
+-| 若AppID账号主体与商户号主体不一致 | 主体不一致时需额外填写AppID的认证主体名称并签署《联合营运承诺函》，点击”提交“<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/8762e18f71688ea07c2a84b4f255d1b0.png)<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/fca2ec020095d9addb5d85a01e8b3b2f.jpeg) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/74e9793ae655f8c246c0ea2b18f31ca1.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/9d53c0ef1c8db5954e8de20ba6dfebae.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/0a98fe4f3231ec57091c9b3aea877470.png) |
++|     |     |     |
++| --- | --- | --- |
++| 若AppID账号主体与商户号主体一致 | 步骤一：超级管理员登录【[商户平台](https://pay.weixin.qq.com/)->账户中心->经营场景管理->添加场景】进入新增经营场景页面，填写AppID，阅读并勾选《微信支付商户号与APPID授权协议》，点击“提交” | 步骤二：成功添加经营场景后，根据小程序的状态不同，场景状态可能会被限额，详情可参照 1.2 |
++| 若AppID账号主体与商户号主体一致 | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/22f1c3cd86d4d0c231a81c3305277210.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/0a98fe4f3231ec57091c9b3aea877470.png) |
++| 若AppID账号主体与商户号主体不一致 | 步骤一：超级管理员登录【[商户平台](https://pay.weixin.qq.com/)->账户中心->经营场景管理->添加场景】进入新增经营场景页面，填写AppID以及AppID认证主体名称，阅读并勾选《微信支付商户号与APPID授权协议》签署《联合营运承诺函》，点击“提交” | 步骤二：主体不一致时，小程序管理员登录[公众平台](https://mp.weixin.qq.com/)，点击“微信支付-商户号管理”，待关联商户号，点击确认 |
++| 若AppID账号主体与商户号主体不一致 | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/8762e18f71688ea07c2a84b4f255d1b0.png)<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/fca2ec020095d9addb5d85a01e8b3b2f.jpeg) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/74e9793ae655f8c246c0ea2b18f31ca1.png) |
++| 若AppID账号主体与商户号主体不一致 | 步骤三：小程序管理员勾选《微信支付联合营运承诺函》和《微信支付商户号与APPID授权协议》，点击“授权”，确认与商户号建立授权绑定关系 | 步骤四：成功添加经营场景后，根据小程序的状态不同，场景状态可能会被限额，详情可参照 1.2 |
++| 若AppID账号主体与商户号主体不一致 | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/9d53c0ef1c8db5954e8de20ba6dfebae.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/0a98fe4f3231ec57091c9b3aea877470.png) |
  
- ```
- [
-```
-
-### 开发集成接入用例
-- ID: `4061594158`
-- 路径: 微信支付分停车服务 > 附录
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4061594158.md
-- 更新时间变更: 2026-11-18 02:48:43 -> 2026-12-01 08:47:17
-- 本地文件: `pages/4061594158.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.11.18
-+>更新时间：2026.12.01
+ ### 1.2、查看小程序经营场景状态
  
- ```
- [
-```
-
-### 商圈会员场内支付结果通知
-- ID: `4012285856`
-- 路径: 智慧商圈 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4012285856.md
-- 更新时间变更: 2025-02-19 03:56:03 -> 2026-12-01 03:38:04
-- 本地文件: `pages/4012285856.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,3 +1,5 @@
-+>更新时间：2026.12.01
-+
- ## 一、回调描述
+@@ -45,10 +51,16 @@
  
- 已授权“商圈会员积分服务”的用户在商圈内门店使用微信支付消费后，微信会把相关消费情况通知给商圈商户。
-@@ -44,7 +46,7 @@
- | --- |  --- | --- | --- |
- | id | string(36) | true | 通知的唯一ID。 |
- | create_time | string(16) | true | 遵循[rfc3339](https://datatracker.ietf.org/doc/html/rfc3339)标准格式，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss.表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示北京时间2015年05月20日13点29分35秒。 |
--| event_type | string(32) | true | 通知的类型， 会员积分服务授权通知的类型为：MALL\_AUTH.ACTIVATE\_CARD |
-+| event_type | string(32) | true | 通知的类型， 会员积分服务授权通知的类型为：MALL\_TRANSACTION.SUCCESS |
- | resource_type | string(32) | true | 通知的资源数据类型。支付成功通知为encrypt-resource。 |
- | resource | object | true | 通知资源数据<br>json格式，见示例 |
- | resource.algorithm | string(32) | true | 对支付结果数据进行加密的加密算法，目前只支持AEAD\_AES\_256\_GCM。 |
-@@ -75,7 +77,7 @@
+ 根据移动应用App的开发阶段、使用场景不同，在步骤一中需提交的资料不同，详情可参照 2.2申请材料补充说明
  
- ### 2、回调验签与应答
+-|  | 步骤一：超级管理员登录【[商户平台](https://pay.weixin.qq.com/)->账户中心->经营场景管理->添加场景】进入新增经营场景页面，填写AppID，阅读并勾选《微信支付商户号与APPID授权协议》，点击“提交” | 步骤二：提交后，平台将对相关资料进行审核，审核完成后将会通过站内信通知进展 | 步骤三：主体不一致时，APP管理员登录[开放平台](https://open.weixin.qq.com/)，点击“移动应用-详情-能力专区-微信支付-详情”，在“待关联商户号”部分，确认授权绑定的商户号 | 步骤四：成功添加经营场景后，根据App的类型不同，场景状态可能会被限额 |
+-| --- | --- | --- | --- | --- |
+-| 若AppID账号主体与商户号主体一致 | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/c3c63cc475d8867a4438c43627d3f303.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/d44fd21c9076e317e6dc56ab047054df.png) | - | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/0a98fe4f3231ec57091c9b3aea877470.png) |
+-| 若AppID账号主体与商户号主体不一致 | 主体不一致时需额外填写AppID的认证主体名称并签署《联合营运承诺函》，点击”提交“<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/7cbf1fc3b201029ffbc3754dfa167163.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/d44fd21c9076e317e6dc56ab047054df.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/fa506215b54c0e7340492d54c8748d0b.png)<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/d62161e76fda31bfd7c55a3ef9e31a23.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/0a98fe4f3231ec57091c9b3aea877470.png) |
++|     |     |     |
++| --- | --- | --- |
++| 若AppID账号主体与商户号主体一致 | 步骤一：超级管理员登录【[商户平台](https://pay.weixin.qq.com/)->账户中心->经营场景管理->添加场景】进入新增经营场景页面，填写AppID，阅读并勾选《微信支付商户号与APPID授权协议》，点击“提交” | 步骤二：提交后，平台将对相关资料进行审核，审核完成后将会通过站内信通知进展 |
++| 若AppID账号主体与商户号主体一致 | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/c3c63cc475d8867a4438c43627d3f303.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/d44fd21c9076e317e6dc56ab047054df.png) |
++| 若AppID账号主体与商户号主体一致 | 步骤三：成功添加经营场景后，根据App的类型不同，场景状态可能会被限额 |  |
++| 若AppID账号主体与商户号主体一致 | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/0a98fe4f3231ec57091c9b3aea877470.png) |  |
++| 若AppID账号主体与商户号主体不一致 | 步骤一：超级管理员登录【[商户平台](https://pay.weixin.qq.com/)->账户中心->经营场景管理->添加场景】进入新增经营场景页面，填写AppID以及AppID认证主体名称，阅读并勾选《微信支付商户号与APPID授权协议》签署《联合营运承诺函》，点击“提交” | 步骤二：提交后，平台将对相关资料进行审核，审核完成后将会通过站内信通知进展 |
++| 若AppID账号主体与商户号主体不一致 | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/7cbf1fc3b201029ffbc3754dfa167163.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/d44fd21c9076e317e6dc56ab047054df.png) |
++| 若AppID账号主体与商户号主体不一致 | 步骤三：主体不一致时，APP管理员登录[开放平台](https://open.weixin.qq.com/)，点击“移动应用-详情-能力专区-微信支付-详情”，在“待关联商户号”部分，确认授权绑定的商户号 | 步骤四：成功添加经营场景后，根据App的类型不同，场景状态可能会被限额 |
++| 若AppID账号主体与商户号主体不一致 | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/fa506215b54c0e7340492d54c8748d0b.png)<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/d62161e76fda31bfd7c55a3ef9e31a23.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/0a98fe4f3231ec57091c9b3aea877470.png) |
  
--商户接收到回调通知报文后，需在5秒内完成对报文的验签，并应答回调通知。
-+商户接收到回调通知报文后，需在2秒内完成对报文的验签，并应答回调通知。
+ ### 2.2、申请材料补充说明
  
- #### 2.1、对回调通知进行验签
+@@ -74,7 +86,7 @@
  
-@@ -110,16 +112,16 @@
+ 邮件格式：
  
- 1. 接收到通知后，立即进行验签，商户验签后，根据验签结果对回调进行应答：
+-- 邮件地址：wxpay\_pv\_admin@tencent.com
++- 邮件地址：wxpay_pv_admin@tencent.com
  
--   验签通过：商户需告知微信支付接收回调成功，HTTP应答状态码需返回200或204，无需返回应答报文。
--
--   验签不通过：商户需告知微信支付接收回调失败，HTTP应答状态码需返回5XX或4XX，同时需返回应答报文：。
-+   验签通过：商户需告知微信支付接收回调成功，HTTP应答状态码需返回200或204，同时需返回应答报文。
-+
-+   验签不通过：商户需告知微信支付接收回调失败，HTTP应答状态码需返回5XX或4XX，同时需返回应答报文。
+ - 邮件标题：【商户号】添加内部使用 App 经营场景+【日期】
  
- 2. 应答后再处理后面的业务逻辑（如更新订单状态），推荐异步处理，避免因业务处理耗时过长导致对回调通知应答超时；
- 
- 
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| code | string(32) | false | 【返回状态码】错误码，FAIL为回调接收失败。 |
-+| code | string(32) | false | 【返回状态码】错误码，FAIL为回调接收失败，SUCCESS为回调接收成功，注意大写。 |
- | message | string(256) | false | 【返回信息】返回信息，回调接收失败原因。 |
- 
- 应答成功示例
-@@ -127,7 +129,10 @@
- > 200或204
- 
- ```
--"无应答包体"
-+{
-+    "code": "SUCCESS",
-+    "message": "成功"
-+}
- ```
- 
- 应答失败示例
-@@ -149,7 +154,7 @@
- 
- 若商户应答回调接收成功，微信支付将不再重复发送该回调通知。若因网络或其他原因，商户收到了重复的回调通知，请做好重入设计并持续应答200
- 
--若商户应答回调接收失败，或超时(5s)未应答时，微信支付会按照（15s/15s/30s/3m/10m/20m/30m/30m/30m/60m/3h/3h/3h/6h/6h）的频次重复发送回调通知，直至微信支付接收到商户应答成功，或达到最大发送次数（15次）
-+若商户应答回调接收失败（HTTP应答状态码返回5XX或4XX），或超时未应答时，微信支付重复发送回调通知，直至微信支付接收到商户应答成功，或达到最大发送次数（5次）
- 
- ### 3、对回调通知内容进行解密
- 
-@@ -185,6 +190,7 @@
- | amount | int | true | 用户实际消费金额，单位（分） |
- | transaction_id | string(32) | true | 微信支付订单号 |
- | commit_tag | string(32) | false | 手动提交积分标记，自动提交时无该字段，用于区分用户手动申请后推送的积分数据 |
-+| code | string(32) | false | 用户在商圈会员卡card\_id下的唯一标志，用户领取会员卡后获得的code |
- 
- 对resource中ciphertext对象进行解密后，得到的资源对象示例
- 
-@@ -198,6 +204,7 @@
-     "openid": "oUpF8uMuAJ2pxb1Q9zNjWUHsd",
-     "amount": 200,
-     "time_end": "2020-05-20T13:29:35+08:00",
--    "transaction_id" : "1234567890"
--}
--```
-+    "transaction_id" : "1234567890",
-+    "code": "478515832665"
-+}
-+```
-```
-
-### 开发集成接入用例
-- ID: `4061594159`
-- 路径: 智慧商圈 > 附录
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4061594159.md
-- 更新时间变更: 2026-11-18 02:48:19 -> 2026-12-01 08:47:17
-- 本地文件: `pages/4061594159.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.11.18
-+>更新时间：2026.12.01
- 
- ```
- [
 ```
 
 ## 附录：所有页面清单
@@ -1121,7 +605,7 @@
 | 500 | [开发必要参数说明](pages/4013070756.md) | `4013070756` | 2026-10-13 03:44:45 | Optional > 开发须知 > 开发参数申请和配置 |
 | 501 | [mchid与appid申请](pages/4012071573.md) | `4012071573` | 2025-10-28 02:58:17 | Optional > 开发须知 > 开发参数申请和配置 |
 | 502 | [管理商户号绑定的APPID账号](pages/4016328613.md) | `4016328613` | 2025-10-28 02:58:17 | Optional > 开发须知 > 开发参数申请和配置 |
-| 503 | [管理经营场景](pages/4017312501.md) | `4017312501` | 2026-02-05 08:34:20 | Optional > 开发须知 > 开发参数申请和配置 |
+| 503 | [管理经营场景](pages/4017312501.md) | `4017312501` | 2026-12-03 07:50:13 | Optional > 开发须知 > 开发参数申请和配置 |
 | 504 | [配置APIv3密钥](pages/4012072195.md) | `4012072195` | 2025-10-28 02:58:17 | Optional > 开发须知 > 开发参数申请和配置 |
 | 505 | [配置技术负责人账号指引](pages/4015423618.md) | `4015423618` | 2025-08-07 07:33:12 | Optional > 开发须知 > 开发参数申请和配置 |
 | 506 | [员工权限管理](pages/4013071427.md) | `4013071427` | 2025-09-19 01:36:09 | Optional > 开发须知 > 开发参数申请和配置 |
