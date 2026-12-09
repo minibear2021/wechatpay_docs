@@ -1,7 +1,7 @@
 # 微信支付文档更新报告 - 合作伙伴
 
 **文档类型**: 合作伙伴 (partner)
-**生成时间**: 20261208_112434
+**生成时间**: 20261209_120558
 **文档总数**: 930
 **数据来源**: https://pay.weixin.qq.com/doc/v3/partner/llms.txt
 
@@ -9,8 +9,8 @@
 
 - 新增: 0 个页面
 - 删除: 0 个页面
-- 修改: 0 个页面
-- 成功拉取: 0 个页面
+- 修改: 5 个页面
+- 成功拉取: 5 个页面
 - 拉取失败: 0 个页面
 - llms.txt 变更: 是
 
@@ -20,10 +20,514 @@
 --- llms_old.txt
 +++ llms.txt
 @@ -1,4 +1,4 @@
-->更新时间：2026.12.04
-+>更新时间：2026.12.08
+->更新时间：2026.12.08
++>更新时间：2026.12.09
  
  # 微信支付合作伙伴平台文档中心
+ 
+```
+
+## 修改页面
+
+### 创建电子发票卡券模板
+- ID: `4015792562`
+- 路径: 微信电子发票 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4015792562.md
+- 更新时间变更: 2025-12-03 02:09:53 -> 2026-12-07 06:26:29
+- 本地文件: `pages/4015792562.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2025.12.03
++>更新时间：2026.12.07
+ 
+ 为商户创建电子发票的卡券模板，该卡券模板在开具的电子发票插入微信用户卡包时使用。调用该接口将覆盖商户之前配置的电子发票卡券模板。
+ 
+@@ -32,7 +32,7 @@
+ | card_appid | string(32) | true | 【插卡服务号AppID】 插卡服务号AppID。AppID需要与服务商或子商户商户号绑定，具体请参考 [服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
+ | card_template_information | object | true | 【卡券模板信息】 卡券模板信息 |
+ | card_template_information.payee_name | string(32) | false | 【收款方名称】 收款方名称。显示在电子发票卡券信息中，若不传则默认取商户名称 |
+-| card_template_information.logo_url | string(1024) | true | 【卡券logo地址】 卡券logo地址。使用插卡服务号身份调用 [【上传永久素材】](https://developers.weixin.qq.com/doc/service/api/material/permanent/api_addmaterial.html) 接口上传logo图片，得到的图片素材url地址 |
++| card_template_information.logo_url | string(1024) | false | 【卡券logo地址】 卡券logo地址。使用插卡服务号身份调用 [【上传永久素材】](https://developers.weixin.qq.com/doc/service/api/material/permanent/api_addmaterial.html) 接口上传logo图片，得到的图片素材url地址<br>如果参数为空，默认使用 【 [微信电子发票默认LOGO](https://gtimg.wechatpay.cn/resource/xres/img/202312/598d88ba4eea29499948f3368b3ba511_131x131.png)】 |
+ | card_template_information.custom_cell | object | false | 【卡券自定义cell位配置】 卡券自定义cell位配置。需要在卡券详情中增加 |
+ | card_template_information.custom_cell.words | string(5) | true | 【cell位文字】 展示在卡券详情页自定义cell位上的文字 |
+ | card_template_information.custom_cell.description | string(6) | true | 【cell位描述】 展示在卡券详情页自定义cell位右侧的描述 |
+@@ -46,21 +46,22 @@
+ | 参数名 | 类型 | 必填 | 描述 |
+ | --- |  --- | --- | --- |
+ | card_appid | string(32) | true | 【插卡服务号AppID】 卡券模板所属的服务号AppID |
+-| card_id | string(32) | true | 【卡券模板ID】 卡券模板ID |
++| card_id | string(32) | true | 【普通发票卡券模板ID】 普通发票卡券模板ID |
++| special_fapiao_card_id | string(32) | true | 【专用发票卡券模板ID】 专用发票卡券模板ID |
+ ## 错误码
+ 
+ 以下是本接口返回的错误码列表。详细错误码规则，请参考[微信支付接口规则-错误码和错误提示](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md#%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E9%94%99%E8%AF%AF%E6%8F%90%E7%A4%BA)
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+-| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
+-| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
+-| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
+-| 400 | APPID\_MCHID\_NOT\_MATCH | appid与mchid不匹配 | 请检查公众号appid是否已被服务商或子商户绑定 |
+-| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 请使用正确的参数重新调用 |
+-| 403 | NO\_AUTH | 商户无权限 | 请检查是否已经开通电子发票产品相关功能权限，并检查子商户是否接受了服务商的邀请 |
+-| 429 | FREQUENCY\_LIMITED | 频率超限 | 请降低请求接口频率 |
++| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
++| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
++| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
++| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
++| 400 | APPID_MCHID_NOT_MATCH | appid与mchid不匹配 | 请检查公众号appid是否已被服务商或子商户绑定 |
++| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 请使用正确的参数重新调用 |
++| 403 | NO_AUTH | 商户无权限 | 请检查是否已经开通电子发票产品相关功能权限，并检查子商户是否接受了服务商的邀请 |
++| 429 | FREQUENCY_LIMITED | 频率超限 | 请降低请求接口频率 |
+ 
+ 请求示例
+ 
+@@ -76,7 +77,8 @@
+ ```
+ {
+   "card_appid" : "wxb1170446a4c0a5a2",
+-  "card_id" : "p4gLgvn_cxVCQez17kaBJnZHPcXs"
++  "card_id" : "p4gLgvn_cxVCQez17kaBJnZHPcXs",
++  "special_fapiao_card_id" : "p4gLgvn_cxVCQez17kaBJnZHPcXs"
+ }
+ 
+ ```
+```
+
+### 开具通用行业电子发票
+- ID: `4015792574`
+- 路径: 微信电子发票 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4015792574.md
+- 更新时间变更: 2026-11-05 12:26:57 -> 2026-12-02 07:06:06
+- 本地文件: `pages/4015792574.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,8 +1,10 @@
+->更新时间：2026.11.05
++>更新时间：2026.12.02
+ 
+ 商户完成收款后，调用本接口开具通用行业电子发票并插入微信用户的卡包。请求的交易信息必须真实存在。
+ 
+-注意：本接口成功返回仅代表开票请求已被受理，当开票完成时，微信支付会根据商户配置的回调地址进行回调通知，商户也可以通过【查询电子发票】接口获取开票结果及开票信息。蓝字发票开具失败时，可以通过更换fapiao\_information.fapiao\_id，重新填写发票信息进行重试。每个申请单可至多重试4次。
++注意：本接口成功返回仅代表开票请求已被受理，当开票完成时，微信支付会根据商户配置的回调地址进行回调通知，商户也可以通过【查询电子发票】接口获取开票结果及开票信息。蓝字发票开具失败时，可以通过更换fapiao_information.fapiao_id，重新填写发票信息进行重试。每个申请单可至多重试4次。
++
++换开发票场景下，需要更换用户填写的抬头信息时，可以通过更换fapiao_apply_id进行换开。
+ 
+ 
+ 
+@@ -46,7 +48,7 @@
+ | buyer_information.fapiao_bill_type | string | false | 【开具的发票类型】 用户选择提交开具发票的类型<br>可选取值<br><ul><li>`COMM_FAPIAO`:  增值税普通发票</li><li>`VAT_FAPIAO`:  增值税专用发票</li></ul> |
+ | buyer_information.user_apply_message | string(100) | false | 【留言信息】 用户申请开票时提交的留言信息 |
+ | fapiao_information | object | true | 【需要开具的数电发票信息】 需要开具的通用行业数电发票信息 |
+-| fapiao_information.fapiao_id | string(32) | true | 【商户发票单号】 商户发票单号，唯一标识一张要开具的发票。只能是字母、数字、中划线-、下划线\_、竖线&#124;、星号\*这些英文半角字符，且该单号在每个商户下必须唯一<br>当申请单下发票状态status为‘ISSUE\_FAILED’-发票开具已失败/‘REVERSED’-发票已冲红时，可以更换fapiao\_id重新开票。1个fapiao\_apply\_id下最多支持5个fapiao\_id |
++| fapiao_information.fapiao_id | string(32) | true | 【商户发票单号】 商户发票单号，唯一标识一张要开具的发票。只能是字母、数字、中划线-、下划线_、竖线&#124;、星号*这些英文半角字符，且该单号在每个商户下必须唯一<br>当申请单下发票状态status为‘ISSUE_FAILED’-发票开具已失败/‘REVERSED’-发票已冲红时，可以更换fapiao_id重新开票。1个fapiao_apply_id下最多支持5个fapiao_id |
+ | fapiao_information.total_amount | integer | true | 【总价税合计】 总价税合计，所有发票行单行金额合计的累加，展示在发票的价税合计处，单位：分 注意：所有发票的总价税合计之和不能超过交易的总金额 |
+ | fapiao_information.items | array[object] | true | 【发票行信息】 发票行信息 |
+ | fapiao_information.items.tax_code | string(32) | true | 【税局侧规定的货物或应税劳务、服务税收分类编码】 税局侧规定的货物或应税劳务、服务税收分类编码。可自行指定符合税务部门规定的货物或应税劳务、服务编码 |
+@@ -57,11 +59,11 @@
+ | fapiao_information.items.total_amount | integer | true | 【单行金额合计】 单行金额和税费的和，折扣行的金额为负数，非折扣行的金额为正数，单位:分 |
+ | fapiao_information.items.tax_rate | integer | true | 【税率】 税率，单位为万分之一，如1300代表13%。<br>现在支持的税率为0、1%、1.5%、3%、5%、6%、9%、10%、11%、13%、16%、17% |
+ | fapiao_information.items.discount | boolean | true | 【是否折扣行】 指定该发票行是否折扣行，折扣行必须是被折扣行的下一行 |
+-| fapiao_information.items.preferential_policy_code | integer | false | 【优惠政策标识】 优惠政策标识。1:简易征收; 2:稀土产品; 3:免税; 4:不征税; 5:先征后退; 6:100%先征后退; 7:50%先征后退; 8:按3%简易征收; 9:按5%简易征收; 10:按5%简易征收减按1.5%计征; 11:即征即退30%; 12:即征即退50%; 13:即征即退70%; 14:即征即退100%; 15:超税负3%即征即退; 16:超税负8%即征即退; 17:超税负12%即征即退; 18:超税负6%即征即退 |
++| fapiao_information.items.preferential_policy_code | integer | false | 【优惠政策标识】 优惠政策标识。1:简易征收; 2:稀土产品; 3:免税; 4:不征税; 5:先征后退; 6:100%先征后退; 7:50%先征后退; 8:按3%简易征收; 9:按5%简易征收; 10:按5%简易征收减按1.5%计征; 11:即征即退30%; 12:即征即退50%; 13:即征即退70%; 14:即征即退100%; 15:超税负3%即征即退; 16:超税负8%即征即退; 17:超税负12%即征即退; 18:超税负6%即征即退; 19:按2%简易征收; 20:按3%简易征收减按1.5%计征 |
+ | fapiao_information.export_business_policy_code | integer | false | 【出口业务适用政策代码】 1:退税政策; 2:免税政策; 3:征税政策 |
+ | fapiao_information.vat_refund_levy_code | integer | false | 【增值税即征即退代码】 1:软件产品; 2:资源综合利用产品; 3:管道运输服务; 4:有形动产融资租赁服务; 5:有形动产融资性售后回租服务; 6:新型墙体材料; 7:风力发电产品; 8:光伏发电产品; 9:动漫软件产品; 10:飞机维修劳务; 11:黄金; 12:铂金 |
+ | fapiao_information.billing_person_id | string(64) | true | 【开票人ID】 税局乐企系统登记的开票人ID |
+-| fapiao_information.billing_person | string(64) | false | 【开票人名称】 税局乐企系统登记的开票人名称的脱敏格式，格式为：除最后一个字外其它字用\*填充的姓名+空格+身份证后四位 |
++| fapiao_information.billing_person | string(64) | false | 【开票人名称】 税局乐企系统登记的开票人名称的脱敏格式，格式为：除最后一个字外其它字用*填充的姓名+空格+身份证后四位 |
+ | fapiao_information.fapiao_bill_type | string | true | 【发票类型】 商户提交申请开票的发票类型<br>可选取值<br><ul><li>`COMM_FAPIAO`:  增值税普通发票</li><li>`VAT_FAPIAO`:  增值税专用发票</li></ul> |
+ | fapiao_information.transaction_information | array[object] | true | 【交易信息】 发票对应的交易信息，最大支持传入10条交易信息 |
+ | fapiao_information.transaction_information.pay_channel | string | true | 【支付渠道】 发票对应交易所属的交易渠道<br>可选取值<br><ul><li>`WECHAT_PAY`:  微信支付</li></ul> |
+@@ -69,6 +71,7 @@
+ | fapiao_information.transaction_information.out_trade_no | string(64) | false | 【支付商户订单号】 发票对应交易的商户订单号，商户系统内部订单号。微信支付交易渠道时，支付订单号、支付商户订单号必须传递其中一个参数 |
+ | fapiao_information.transaction_information.amount | integer | true | 【交易金额】 发票对应交易信息的下单金额，单位：分 |
+ | fapiao_information.remark | string(255) | false | 【发票备注】 发票备注 |
++| fapiao_information.subtract_tax_levy_code | string | false | 【减按征税类型代码】 减按征税类型代码<br>可选取值<br><ul><li>`SELL_USED_FIXED_ASSETS`:  销售自己使用过的固定资产</li><li>`OLD_GOODS_SELL`:  旧货经营企业销售旧货</li><li>`PRIOR_3_PERCENT_INVOICE_CORRECTION`:  前期已开具3%征收率的发票，发生销售折让、中止或者退回等情形需要开具3%征收率的红字发票，或者开票有误需要重新开具3%征收率的发票</li><li>`WAIVE_1_PERCENT_REDUCED_RATE`:  因为实际经营业务需要，放弃享受减按1%征收率征收增值税政策</li></ul> |
+ ## 应答参数
+ 
+ 无应答包体
+@@ -78,26 +81,26 @@
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+-| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
+-| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
+-| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
+-| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 请使用正确的参数重新调用 |
+-| 400 | RESOURCE\_ALREADY\_EXISTS | 发票申请单已存在 | 请稍后调用【查询电子发票】接口获取开票结果 |
+-| 400 | INVALID\_REQUEST | 当前发票开具中，不可申请重开发票 | 请在调用【查询电子发票】接口获取发票状态 |
+-| 400 | INVALID\_REQUEST | 当前发票冲红中，不可申请重开发票 | 请在调用【查询电子发票】接口获取发票状态 |
+-| 400 | INVALID\_REQUEST | 申请开票次数，超过最大限制 | 请在调用【查询电子发票】接口获取当前发票已冲红后，换发票申请单号重试开票 |
+-| 400 | INVALID\_REQUEST | 开票请求已被受理，请调用【查询电子发票】接口获取开票结果 | 开票请求已被受理，请调用【查询电子发票】接口获取开票结果 |
+-| 400 | INVALID\_REQUEST | 交易单已申请开票，两次申请的交易金额不相同 | 修改交易单金额重试 |
+-| 400 | INVALID\_REQUEST | 交易可剩余开票金额不足 | 修改交易订单或者开票金额重试 |
+-| 403 | NO\_AUTH | 商户乐企不动产租赁发票能力未授权 | 确认商户是否发起不动产租赁发票能力邀请授权，以及电子税局确认操作。确认无误，请稍后重试 |
+-| 403 | NO\_AUTH | 商户无权限 | 请检查是否已经开通电子发票产品相关功能权限 |
+-| 403 | RULE\_LIMIT | 商户尚未配置电子发票卡券模板信息 | 请先调用【创建电子发票卡券模板】接口成功后再重新调用 |
+-| 403 | RULE\_LIMIT | 商户不可对该货物或应税劳务、服务编码开具发票 | 请检查参数中的货物或应税劳务、服务编码是否在【获取商品和服务税收分类对照表】接口返回的数据中 |
+-| 403 | RULE\_LIMIT | 商户提交的购买方信息与用户填写的发票抬头不一致 | 请检查参数中的购买方信息与【获取用户填写抬头信息】接口返回的发票抬头信息是否一致 |
+-| 403 | RULE\_LIMIT | 微信支付订单所属商户与当前商户不一致（仅微信支付场景） | 请检查微信支付订单号是否属于子商户 |
+-| 404 | RESOURCE\_NOT\_EXISTS | 用户尚未完成发票抬头填写（仅非微信支付场景） | 请在调用【获取用户填写抬头信息】接口成功后再以相同发票申请单号重新调用 |
+-| 429 | FREQUENCY\_LIMITED | 频率超限 | 请降低请求接口频率 |
++| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
++| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
++| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
++| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
++| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 请使用正确的参数重新调用 |
++| 400 | RESOURCE_ALREADY_EXISTS | 发票申请单已存在 | 请稍后调用【查询电子发票】接口获取开票结果 |
++| 400 | INVALID_REQUEST | 当前发票开具中，不可申请重开发票 | 请在调用【查询电子发票】接口获取发票状态 |
++| 400 | INVALID_REQUEST | 当前发票冲红中，不可申请重开发票 | 请在调用【查询电子发票】接口获取发票状态 |
++| 400 | INVALID_REQUEST | 申请开票次数，超过最大限制 | 请在调用【查询电子发票】接口获取当前发票已冲红后，换发票申请单号重试开票 |
++| 400 | INVALID_REQUEST | 开票请求已被受理，请调用【查询电子发票】接口获取开票结果 | 开票请求已被受理，请调用【查询电子发票】接口获取开票结果 |
++| 400 | INVALID_REQUEST | 交易单已申请开票，两次申请的交易金额不相同 | 修改交易单金额重试 |
++| 400 | INVALID_REQUEST | 交易可剩余开票金额不足 | 修改交易订单或者开票金额重试 |
++| 403 | NO_AUTH | 商户乐企不动产租赁发票能力未授权 | 确认商户是否发起不动产租赁发票能力邀请授权，以及电子税局确认操作。确认无误，请稍后重试 |
++| 403 | NO_AUTH | 商户无权限 | 请检查是否已经开通电子发票产品相关功能权限 |
++| 403 | RULE_LIMIT | 商户尚未配置电子发票卡券模板信息 | 请先调用【创建电子发票卡券模板】接口成功后再重新调用 |
++| 403 | RULE_LIMIT | 商户不可对该货物或应税劳务、服务编码开具发票 | 请检查参数中的货物或应税劳务、服务编码是否在【获取商品和服务税收分类对照表】接口返回的数据中 |
++| 403 | RULE_LIMIT | 商户提交的购买方信息与用户填写的发票抬头不一致 | 请检查参数中的购买方信息与【获取用户填写抬头信息】接口返回的发票抬头信息是否一致 |
++| 403 | RULE_LIMIT | 微信支付订单所属商户与当前商户不一致（仅微信支付场景） | 请检查微信支付订单号是否属于子商户 |
++| 404 | RESOURCE_NOT_EXISTS | 用户尚未完成发票抬头填写（仅非微信支付场景） | 请在调用【获取用户填写抬头信息】接口成功后再以相同发票申请单号重新调用 |
++| 429 | FREQUENCY_LIMITED | 频率超限，相同交易单号，一分钟内只能请求一次 | 请降低请求接口频率 |
+ 
+ 请求示例
+ 
+```
+
+### 开具不动产租赁行业电子发票
+- ID: `4015941740`
+- 路径: 微信电子发票 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4015941740.md
+- 更新时间变更: 2026-11-05 12:26:56 -> 2026-12-02 07:06:04
+- 本地文件: `pages/4015941740.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,8 +1,10 @@
+->更新时间：2026.11.05
++>更新时间：2026.12.02
+ 
+ 商户完成收款后，调用本接口开具不动产租赁行业电子发票并插入微信用户的卡包。请求的交易信息必须真实存在。
+ 
+-注意：本接口成功返回仅代表开票请求已被受理，当开票完成时，微信支付会根据商户配置的回调地址进行回调通知，商户也可以通过[【查询电子发票】](https://pay.weixin.qq.com/doc/v3/partner/4015792567.md)接口获取开票结果及开票信息。蓝字发票开具失败时，可以通过更换fapiao\_information.fapiao\_id，重新填写发票信息进行重试。每个申请单可至多重试4次。
++注意：本接口成功返回仅代表开票请求已被受理，当开票完成时，微信支付会根据商户配置的回调地址进行回调通知，商户也可以通过[【查询电子发票】](https://pay.weixin.qq.com/doc/v3/partner/4015792567.md)接口获取开票结果及开票信息。蓝字发票开具失败时，可以通过更换fapiao_information.fapiao_id，重新填写发票信息进行重试。每个申请单可至多重试4次。
++
++换开发票场景下，需要更换用户填写的抬头信息时，可以通过更换fapiao_apply_id进行换开。
+ 
+ 
+ 
+@@ -46,7 +48,7 @@
+ | buyer_information.fapiao_bill_type | string | false | 【开具的发票类型】 用户选择提交开具发票的类型<br>可选取值<br><ul><li>`COMM_FAPIAO`:  增值税普通发票</li><li>`VAT_FAPIAO`:  增值税专用发票</li></ul> |
+ | buyer_information.user_apply_message | string(100) | false | 【留言信息】 用户申请开票时提交的留言信息 |
+ | fapiao_information | object | true | 【需要开具的数电发票信息】 需要开具的不动产租赁特定行业数电发票信息 |
+-| fapiao_information.fapiao_id | string(32) | true | 【商户发票单号】 商户发票单号，唯一标识一张要开具的发票。只能是字母、数字、中划线-、下划线\_、竖线&#124;、星号\*这些英文半角字符，且该单号在每个商户下必须唯一<br>当申请单下发票状态status为‘ISSUE\_FAILED’-发票开具已失败/‘REVERSED’-发票已冲红时，可以更换fapiao\_id重新开票。1个fapiao\_apply\_id下最多支持5个fapiao\_id |
++| fapiao_information.fapiao_id | string(32) | true | 【商户发票单号】 商户发票单号，唯一标识一张要开具的发票。只能是字母、数字、中划线-、下划线_、竖线&#124;、星号*这些英文半角字符，且该单号在每个商户下必须唯一<br>当申请单下发票状态status为‘ISSUE_FAILED’-发票开具已失败/‘REVERSED’-发票已冲红时，可以更换fapiao_id重新开票。1个fapiao_apply_id下最多支持5个fapiao_id |
+ | fapiao_information.total_amount | integer | true | 【总价税合计】 总价税合计，所有发票行单行金额合计的累加，展示在发票的价税合计处，单位：分 注意：所有发票的总价税合计之和不能超过交易的总金额 |
+ | fapiao_information.items | array[object] | true | 【发票行信息】 发票行信息 |
+ | fapiao_information.items.tax_code | string(32) | true | 【税局侧规定的货物或应税劳务、服务税收分类编码】 税局侧规定的货物或应税劳务、服务税收分类编码。可自行指定符合税务部门规定的货物或应税劳务、服务编码；当税收分类编码为3040502020102000000 个人出租住房时，销售方（纳税人）必须为个体工商户或自然人。个体工商户指的是税局【登记注册类型】为个体工商户。因乐企当前预检不支持个人或者个人工商户接入，暂时不支持个人出租房业务 |
+@@ -57,7 +59,7 @@
+ | fapiao_information.items.total_amount | integer | true | 【单行金额合计】 单行金额和税费的和，折扣行的金额为负数，非折扣行的金额为正数，单位:分 |
+ | fapiao_information.items.tax_rate | integer | true | 【税率】 税率，单位为万分之一，如1300代表13%。<br>现在支持的税率为0、1%、1.5%、3%、5%、6%、9%、10%、11%、13%、16%、17% |
+ | fapiao_information.items.discount | boolean | true | 【是否折扣行】 指定该发票行是否折扣行，折扣行必须是被折扣行的下一行 |
+-| fapiao_information.items.preferential_policy_code | integer | false | 【优惠政策标识】 优惠政策标识。1:简易征收; 2:稀土产品; 3:免税; 4:不征税; 5:先征后退; 6:100%先征后退; 7:50%先征后退; 8:按3%简易征收; 9:按5%简易征收; 10:按5%简易征收减按1.5%计征; 11:即征即退30%; 12:即征即退50%; 13:即征即退70%; 14:即征即退100%; 15:超税负3%即征即退; 16:超税负8%即征即退; 17:超税负12%即征即退; 18:超税负6%即征即退 |
++| fapiao_information.items.preferential_policy_code | integer | false | 【优惠政策标识】 优惠政策标识。1:简易征收; 2:稀土产品; 3:免税; 4:不征税; 5:先征后退; 6:100%先征后退; 7:50%先征后退; 8:按3%简易征收; 9:按5%简易征收; 10:按5%简易征收减按1.5%计征; 11:即征即退30%; 12:即征即退50%; 13:即征即退70%; 14:即征即退100%; 15:超税负3%即征即退; 16:超税负8%即征即退; 17:超税负12%即征即退; 18:超税负6%即征即退; 19:按2%简易征收; 20:按3%简易征收减按1.5%计征 |
+ | fapiao_information.items.real_estate_leasing_information | object | false | 【不动产租赁特定行业额外信息】 不动产租赁特定行业额外信息 |
+ | fapiao_information.items.real_estate_leasing_information.province | string(20) | true | 【不动产坐落省份】 不动产坐落省份必须以省、自治区、特别行政区、北京市、天津市、上海市、重庆市任意一个关键词结尾。涉及多笔不动产租赁订单时，该字段值必须相同 |
+ | fapiao_information.items.real_estate_leasing_information.city | string(20) | false | 【不动产坐落城市】 不动产坐落城市。必须以市、盟、自治州、地区、区任意一个关键词结尾。不动产坐落地址（省）”为香港特别行政区、澳门特别行政区、台湾省时，“不动产坐落地址（市）”可为空，其他情况必填。当“不动产坐落地址（省）”填写重庆市、海南省时，“不动产坐落地址（市）”可以“县”结尾 |
+@@ -66,11 +68,11 @@
+ | fapiao_information.items.real_estate_leasing_information.lease_period_end | string(32) | true | 【租赁期止】 租赁期起，遵循 [RFC3339](https://tools.ietf.org/html/rfc3339) 标准格式：yyyy-MM-DDTHH:mm:ss+TIMEZONE |
+ | fapiao_information.items.real_estate_leasing_information.cross_city_flag | boolean | true | 【跨地（市）标志】 销售方营业执照注册地址与不动产地址中地市一致时，为false，不一致时，为true |
+ | fapiao_information.items.real_estate_leasing_information.certificate_no | string | false | 【产权证书/不动产权证号】 有"产权证书/不动产权证号"时，则填入详细证号。 无"产权证书/不动产权证号"时，则不填。<br>注意：该字段为密文字段，需要使用微信支付公钥加密（推荐），参考[获取微信支付公钥ID说明](https://pay.weixin.qq.com/doc/v3/merchant/4013038816.md#Q:-%E5%A6%82%E4%BD%95%E8%8E%B7%E5%8F%96%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E5%85%AC%E9%92%A5ID?)以及[微信支付公钥加密敏感信息指引](https://pay.weixin.qq.com/doc/v3/merchant/4013053257.md)；也可以使用微信支付平台证书公钥加密，参考[获取平台证书序列号](https://pay.weixin.qq.com/doc/v3/merchant/4013053294.md)、[平台证书加密敏感信息指引](https://pay.weixin.qq.com/doc/v3/merchant/4013053264.md) |
+-| fapiao_information.items.real_estate_leasing_information.plate_no | array[string] | false | 【车牌号】 发票行信息tax\_code为"3040502020200000000"时，此处必填，否则为空。最多填入3个车牌号 |
++| fapiao_information.items.real_estate_leasing_information.plate_no | array[string] | false | 【车牌号】 发票行信息tax_code为"3040502020200000000"时，此处必填，否则为空。最多填入3个车牌号 |
+ | fapiao_information.export_business_policy_code | integer | false | 【出口业务适用政策代码】 1:退税政策; 2:免税政策; 3:征税政策 |
+ | fapiao_information.vat_refund_levy_code | integer | false | 【增值税即征即退代码】 1:软件产品; 2:资源综合利用产品; 3:管道运输服务; 4:有形动产融资租赁服务; 5:有形动产融资性售后回租服务; 6:新型墙体材料; 7:风力发电产品; 8:光伏发电产品; 9:动漫软件产品; 10:飞机维修劳务; 11:黄金; 12:铂金 |
+ | fapiao_information.billing_person_id | string(64) | true | 【开票人ID】 税局乐企系统登记的开票人ID |
+-| fapiao_information.billing_person | string(64) | false | 【开票人名称】 税局乐企系统登记的脱敏后开票人名称，格式为：除最后一个字外其它字用\*填充的姓名+空格+身份证后四位 |
++| fapiao_information.billing_person | string(64) | false | 【开票人名称】 税局乐企系统登记的脱敏后开票人名称，格式为：除最后一个字外其它字用*填充的姓名+空格+身份证后四位 |
+ | fapiao_information.fapiao_bill_type | string | true | 【发票类型】 商户提交申请开票的发票类型<br>可选取值<br><ul><li>`COMM_FAPIAO`:  增值税普通发票</li><li>`VAT_FAPIAO`:  增值税专用发票</li></ul> |
+ | fapiao_information.transaction_information | array[object] | true | 【交易信息】 发票对应的交易信息，最大支持传入10条交易信息 |
+ | fapiao_information.transaction_information.pay_channel | string | true | 【支付渠道】 发票对应交易所属的交易渠道<br>可选取值<br><ul><li>`WECHAT_PAY`:  微信支付</li></ul> |
+@@ -78,6 +80,7 @@
+ | fapiao_information.transaction_information.out_trade_no | string(64) | false | 【支付商户订单号】 发票对应交易的商户订单号，商户系统内部订单号。微信支付交易渠道时，支付订单号、支付商户订单号必须传递其中一个参数 |
+ | fapiao_information.transaction_information.amount | integer | true | 【交易金额】 发票对应交易信息的下单金额，单位：分 |
+ | fapiao_information.remark | string(255) | false | 【发票备注】 发票备注 |
++| fapiao_information.subtract_tax_levy_code | string | false | 【减按征税代码类型】 减按征税代码类型<br>可选取值<br><ul><li>`PERSONAL_HOUSE_RENTAL`:  个人出租住房</li><li>`HOUSE_RENTAL`:  住房租赁</li><li>`PRIOR_3_PERCENT_INVOICE_CORRECTION`:  前期已开具3%征收率的发票，发生销售折让、中止或者退回等情形需要开具3%征收率的红字发票，或者开票有误需要重新开具3%征收率的发票</li><li>`WAIVE_1_PERCENT_REDUCED_RATE`:  因为实际经营业务需要，放弃享受减按1%征收率征收增值税政策</li></ul> |
+ ## 应答参数
+ 
+ 无应答包体
+@@ -87,27 +90,27 @@
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+-| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
+-| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
+-| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
+-| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 请使用正确的参数重新调用 |
+-| 400 | RESOURCE\_ALREADY\_EXISTS | 发票申请单已存在 | 请稍后调用【查询电子发票】接口获取开票结果 |
+-| 400 | INVALID\_REQUEST | 交易单已申请开票，两次申请的交易金额不相同 | 修改交易单金额重试 |
+-| 400 | INVALID\_REQUEST | 当前发票开具中，不可申请重开发票 | 请在调用【查询电子发票】接口获取发票状态 |
+-| 400 | INVALID\_REQUEST | 当前发票冲红中，不可申请重开发票 | 请在调用【查询电子发票】接口获取发票状态 |
+-| 400 | INVALID\_REQUEST | 申请开票次数，超过最大限制 | 请在调用【查询电子发票】接口获取当前发票已冲红后，换发票申请单号重试开票 |
+-| 400 | INVALID\_REQUEST | 开票请求已被受理，请调用【查询电子发票】接口获取开票结果 | 开票请求已被受理，请调用【查询电子发票】接口获取开票结果 |
+-| 400 | INVALID\_REQUEST | 交易单已申请开票，两次申请的交易金额不相同 | 修改交易单金额重试 |
+-| 400 | INVALID\_REQUEST | 交易可剩余开票金额不足 | 修改交易订单或者开票金额重试 |
+-| 403 | NO\_AUTH | 商户乐企不动产租赁发票能力未授权 | 确认商户是否发起不动产租赁发票能力邀请授权，以及电子税局确认操作。确认无误，请稍后重试 |
+-| 403 | NO\_AUTH | 商户无权限 | 请检查是否已经开通电子发票产品相关功能权限，并检查子商户是否接受了服务商的邀请 |
+-| 403 | RULE\_LIMIT | 商户尚未配置电子发票卡券模板信息 | 请先调用【创建电子发票卡券模板】接口成功后再重新调用 |
+-| 403 | RULE\_LIMIT | 商户不可对该货物或应税劳务、服务编码开具发票 | 请检查参数中的货物或应税劳务、服务编码是否在【获取商品和服务税收分类对照表】接口返回的数据中 |
+-| 403 | RULE\_LIMIT | 商户提交的购买方信息与用户填写的发票抬头不一致 | 请检查参数中的购买方信息与【获取用户填写抬头信息】接口返回的发票抬头信息是否一致 |
+-| 403 | RULE\_LIMIT | 微信支付订单所属商户与当前商户不一致（仅微信支付场景） | 请检查微信支付订单号是否属于子商户 |
+-| 404 | RESOURCE\_NOT\_EXISTS | 用户尚未完成发票抬头填写（仅非微信支付场景） | 请在调用【获取用户填写抬头信息】接口成功后再以相同发票申请单号重新调用 |
+-| 429 | FREQUENCY\_LIMITED | 频率超限 | 请降低请求接口频率 |
++| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
++| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
++| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
++| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
++| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 请使用正确的参数重新调用 |
++| 400 | RESOURCE_ALREADY_EXISTS | 发票申请单已存在 | 请稍后调用【查询电子发票】接口获取开票结果 |
++| 400 | INVALID_REQUEST | 交易单已申请开票，两次申请的交易金额不相同 | 修改交易单金额重试 |
++| 400 | INVALID_REQUEST | 当前发票开具中，不可申请重开发票 | 请在调用【查询电子发票】接口获取发票状态 |
++| 400 | INVALID_REQUEST | 当前发票冲红中，不可申请重开发票 | 请在调用【查询电子发票】接口获取发票状态 |
++| 400 | INVALID_REQUEST | 申请开票次数，超过最大限制 | 请在调用【查询电子发票】接口获取当前发票已冲红后，换发票申请单号重试开票 |
++| 400 | INVALID_REQUEST | 开票请求已被受理，请调用【查询电子发票】接口获取开票结果 | 开票请求已被受理，请调用【查询电子发票】接口获取开票结果 |
++| 400 | INVALID_REQUEST | 交易单已申请开票，两次申请的交易金额不相同 | 修改交易单金额重试 |
++| 400 | INVALID_REQUEST | 交易可剩余开票金额不足 | 修改交易订单或者开票金额重试 |
++| 403 | NO_AUTH | 商户乐企不动产租赁发票能力未授权 | 确认商户是否发起不动产租赁发票能力邀请授权，以及电子税局确认操作。确认无误，请稍后重试 |
++| 403 | NO_AUTH | 商户无权限 | 请检查是否已经开通电子发票产品相关功能权限，并检查子商户是否接受了服务商的邀请 |
++| 403 | RULE_LIMIT | 商户尚未配置电子发票卡券模板信息 | 请先调用【创建电子发票卡券模板】接口成功后再重新调用 |
++| 403 | RULE_LIMIT | 商户不可对该货物或应税劳务、服务编码开具发票 | 请检查参数中的货物或应税劳务、服务编码是否在【获取商品和服务税收分类对照表】接口返回的数据中 |
++| 403 | RULE_LIMIT | 商户提交的购买方信息与用户填写的发票抬头不一致 | 请检查参数中的购买方信息与【获取用户填写抬头信息】接口返回的发票抬头信息是否一致 |
++| 403 | RULE_LIMIT | 微信支付订单所属商户与当前商户不一致（仅微信支付场景） | 请检查微信支付订单号是否属于子商户 |
++| 404 | RESOURCE_NOT_EXISTS | 用户尚未完成发票抬头填写（仅非微信支付场景） | 请在调用【获取用户填写抬头信息】接口成功后再以相同发票申请单号重新调用 |
++| 429 | FREQUENCY_LIMITED | 频率超限，相同交易单号，一分钟内只能请求一次 | 请降低请求接口频率 |
+ 
+ 请求示例
+ 
+```
+
+### 开具成品油行业电子发票
+- ID: `4016760559`
+- 路径: 微信电子发票 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4016760559.md
+- 更新时间变更: 2026-11-05 12:26:57 -> 2026-12-02 07:06:06
+- 本地文件: `pages/4016760559.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,6 +1,10 @@
+->更新时间：2026.11.05
++>更新时间：2026.12.02
+ 
+-商户完成收款后，调用本接口开具成品油行业电子发票并插入微信用户的卡包。请求的交易信息必须真实存在。  注意：本接口成功返回仅代表开票请求已被受理，当开票完成时，微信支付会根据商户配置的回调地址进行回调通知，商户也可以通过【查询电子发票】接口获取开票结果及开票信息。蓝字发票开具失败时，可以通过更换fapiao\_information.fapiao\_id，重新填写发票信息进行重试。每个申请单可至多重试4次。
++商户完成收款后，调用本接口开具成品油行业电子发票并插入微信用户的卡包。请求的交易信息必须真实存在。 注意：本接口成功返回仅代表开票请求已被受理，当开票完成时，微信支付会根据商户配置的回调地址进行回调通知，商户也可以通过【查询电子发票】接口获取开票结果及开票信息。
++
++蓝字发票开具失败时，可以通过更换fapiao_information.fapiao_id，重新填写发票信息进行重试。每个申请单可至多重试4次。
++
++换开发票场景下，需要更换用户填写的抬头信息时，可以通过更换fapiao_apply_id进行换开。
+ 
+ 
+ 
+@@ -44,7 +48,7 @@
+ | buyer_information.fapiao_bill_type | string | false | 【开具的发票类型】 用户选择提交开具发票的类型<br>可选取值<br><ul><li>`COMM_FAPIAO`:  增值税普通发票</li><li>`VAT_FAPIAO`:  增值税专用发票</li></ul> |
+ | buyer_information.user_apply_message | string(100) | false | 【留言信息】 用户申请开票时提交的留言信息 |
+ | fapiao_information | object | true | 【需要开具的数电发票信息】 需要开具的成品油行业数电发票信息 |
+-| fapiao_information.fapiao_id | string(32) | true | 【商户发票单号】 商户发票单号，唯一标识一张要开具的发票。只能是字母、数字、中划线-、下划线\_、竖线&#124;、星号\*这些英文半角字符，且该单号在每个商户下必须唯一<br>当申请单下发票状态status为‘ISSUE\_FAILED’-发票开具已失败/‘REVERSED’-发票已冲红时，可以更换fapiao\_id重新开票。1个fapiao\_apply\_id下最多支持5个fapiao\_id |
++| fapiao_information.fapiao_id | string(32) | true | 【商户发票单号】 商户发票单号，唯一标识一张要开具的发票。只能是字母、数字、中划线-、下划线_、竖线&#124;、星号*这些英文半角字符，且该单号在每个商户下必须唯一<br>当申请单下发票状态status为‘ISSUE_FAILED’-发票开具已失败/‘REVERSED’-发票已冲红时，可以更换fapiao_id重新开票。1个fapiao_apply_id下最多支持5个fapiao_id |
+ | fapiao_information.total_amount | integer | true | 【总价税合计】 总价税合计，所有发票行单行金额合计的累加，展示在发票的价税合计处，单位：分 注意：所有发票的总价税合计之和不能超过交易的总金额 |
+ | fapiao_information.items | array[object] | true | 【发票行信息】 发票行信息 |
+ | fapiao_information.items.tax_code | string(32) | true | 【税局侧规定的货物或应税劳务、服务税收分类编码】 税局侧规定的货物或应税劳务、服务税收分类编码。可自行指定符合税务部门规定的货物或应税劳务、服务编码。成品油业务仅支持10701010开头的税收分类编码。<br>服务税收分类编码为1070101020100000000航空煤油成品油发票的、1070101040200000000燃料油定点直供发票的、1070101050200000000石脑油定点直供发票的，均须单独开具，不得相互混开或与其他发票混开。 |
+@@ -55,7 +59,7 @@
+ | fapiao_information.items.total_amount | integer | true | 【单行金额合计】 单行金额和税费的和，折扣行的金额为负数，非折扣行的金额为正数，单位:分 |
+ | fapiao_information.items.tax_rate | integer | true | 【税率】 税率，单位为万分之一，如1300代表13%。<br>现在支持的税率为0、1%、1.5%、3%、5%、6%、9%、10%、11%、13%、16%、17% |
+ | fapiao_information.items.discount | boolean | true | 【是否折扣行】 指定该发票行是否折扣行，折扣行必须是被折扣行的下一行 |
+-| fapiao_information.items.preferential_policy_code | integer | false | 【优惠政策标识】 优惠政策标识。1:简易征收; 2:稀土产品; 3:免税; 4:不征税; 5:先征后退; 6:100%先征后退; 7:50%先征后退; 8:按3%简易征收; 9:按5%简易征收; 10:按5%简易征收减按1.5%计征; 11:即征即退30%; 12:即征即退50%; 13:即征即退70%; 14:即征即退100%; 15:超税负3%即征即退; 16:超税负8%即征即退; 17:超税负12%即征即退; 18:超税负6%即征即退 |
++| fapiao_information.items.preferential_policy_code | integer | false | 【优惠政策标识】 优惠政策标识。1:简易征收; 2:稀土产品; 3:免税; 4:不征税; 5:先征后退; 6:100%先征后退; 7:50%先征后退; 8:按3%简易征收; 9:按5%简易征收; 10:按5%简易征收减按1.5%计征; 11:即征即退30%; 12:即征即退50%; 13:即征即退70%; 14:即征即退100%; 15:超税负3%即征即退; 16:超税负8%即征即退; 17:超税负12%即征即退; 18:超税负6%即征即退; 19:按2%简易征收; 20:按3%简易征收减按1.5%计征 |
+ | fapiao_information.items.refined_oil_information | object | false | 【成品油行业额外信息】 当开票商户，经主管税务机关核定行业性质为成品油经销企业时，成品油行业额外信息必填 |
+ | fapiao_information.items.refined_oil_information.station | string(100) | true | 【成品油站点】 成品油交易的站点 |
+ | fapiao_information.items.refined_oil_information.trade_time | string(32) | true | 【交易时间】 完成此次交易时，使用油枪加油的操作时间。遵循 [RFC3339](https://tools.ietf.org/html/rfc3339) 标准格式：yyyy-MM-DDTHH:mm:ss+TIMEZONE |
+@@ -63,7 +67,7 @@
+ | fapiao_information.export_business_policy_code | integer | false | 【出口业务适用政策代码】 1:退税政策; 2:免税政策; 3:征税政策 |
+ | fapiao_information.vat_refund_levy_code | integer | false | 【增值税即征即退代码】 1:软件产品; 2:资源综合利用产品; 3:管道运输服务; 4:有形动产融资租赁服务; 5:有形动产融资性售后回租服务; 6:新型墙体材料; 7:风力发电产品; 8:光伏发电产品; 9:动漫软件产品; 10:飞机维修劳务; 11:黄金; 12:铂金 |
+ | fapiao_information.billing_person_id | string(64) | true | 【开票人ID】 税局乐企系统登记的开票人ID |
+-| fapiao_information.billing_person | string(64) | false | 【开票人名称】 税局乐企系统登记的脱敏后开票人名称，格式为：除最后一个字外其它字用\*填充的姓名+空格+身份证后四位 |
++| fapiao_information.billing_person | string(64) | false | 【开票人名称】 税局乐企系统登记的脱敏后开票人名称，格式为：除最后一个字外其它字用*填充的姓名+空格+身份证后四位 |
+ | fapiao_information.fapiao_bill_type | string | true | 【发票类型】 商户提交申请开票的发票类型<br>可选取值<br><ul><li>`COMM_FAPIAO`:  增值税普通发票</li><li>`VAT_FAPIAO`:  增值税专用发票</li></ul> |
+ | fapiao_information.transaction_information | array[object] | true | 【交易信息】 发票对应的交易信息，最大支持传入10条交易信息 |
+ | fapiao_information.transaction_information.pay_channel | string | true | 【支付渠道】 发票对应交易所属的交易渠道<br>可选取值<br><ul><li>`WECHAT_PAY`:  微信支付</li></ul> |
+@@ -71,6 +75,7 @@
+ | fapiao_information.transaction_information.out_trade_no | string(64) | false | 【支付商户订单号】 发票对应交易的商户订单号，商户系统内部订单号。微信支付交易渠道时，支付订单号、支付商户订单号必须传递其中一个参数 |
+ | fapiao_information.transaction_information.amount | integer | true | 【交易金额】 发票对应交易信息的下单金额，单位：分 |
+ | fapiao_information.remark | string(255) | false | 【发票备注】 发票备注 |
++| fapiao_information.subtract_tax_levy_code | string | false | 【减按征税类型代码】 减按征税类型代码<br>可选取值<br><ul><li>`PRIOR_3_PERCENT_INVOICE_CORRECTION`:  前期已开具3%征收率的发票，发生销售折让、中止或者退回等情形需要开具3%征收率的红字发票，或者开票有误需要重新开具3%征收率的发票</li><li>`WAIVE_1_PERCENT_REDUCED_RATE`:  因为实际经营业务需要，放弃享受减按1%征收率征收增值税政策</li></ul> |
+ ## 应答参数
+ 
+ 无应答包体
+@@ -80,27 +85,27 @@
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+-| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
+-| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
+-| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
+-| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 请使用正确的参数重新调用 |
+-| 400 | RESOURCE\_ALREADY\_EXISTS | 发票申请单已存在 | 请稍后调用【查询电子发票】接口获取开票结果 |
+-| 400 | INVALID\_REQUEST | 交易单已申请开票，两次申请的交易金额不相同 | 修改交易单金额重试 |
+-| 400 | INVALID\_REQUEST | 当前发票开具中，不可申请重开发票 | 请在调用【查询电子发票】接口获取发票状态 |
+-| 400 | INVALID\_REQUEST | 当前发票冲红中，不可申请重开发票 | 请在调用【查询电子发票】接口获取发票状态 |
+-| 400 | INVALID\_REQUEST | 申请开票次数，超过最大限制 | 请在调用【查询电子发票】接口获取当前发票已冲红后，换发票申请单号重试开票 |
+-| 400 | INVALID\_REQUEST | 开票请求已被受理，请调用【查询电子发票】接口获取开票结果 | 开票请求已被受理，请调用【查询电子发票】接口获取开票结果 |
+-| 400 | INVALID\_REQUEST | 交易单已申请开票，两次申请的交易金额不相同 | 修改交易单金额重试 |
+-| 400 | INVALID\_REQUEST | 交易可剩余开票金额不足 | 修改交易订单或者开票金额重试 |
+-| 403 | NO\_AUTH | 商户乐企成品油发票能力未授权 | 确认商户是否发起成品油发票能力邀请授权，以及电子税局确认操作。确认无误，请稍后重试 |
+-| 403 | NO\_AUTH | 商户无权限 | 请检查是否已经开通电子发票产品相关功能权限，并检查子商户是否接受了服务商的邀请 |
+-| 403 | RULE\_LIMIT | 商户尚未配置电子发票卡券模板信息 | 请先调用【创建电子发票卡券模板】接口成功后再重新调用 |
+-| 403 | RULE\_LIMIT | 商户不可对该货物或应税劳务、服务编码开具发票 | 请检查参数中的货物或应税劳务、服务编码是否在【获取商品和服务税收分类对照表】接口返回的数据中 |
+-| 403 | RULE\_LIMIT | 商户提交的购买方信息与用户填写的发票抬头不一致 | 请检查参数中的购买方信息与【获取用户填写抬头信息】接口返回的发票抬头信息是否一致 |
+-| 403 | RULE\_LIMIT | 微信支付订单所属商户与当前商户不一致（仅微信支付场景） | 请检查微信支付订单号是否属于子商户 |
+-| 404 | RESOURCE\_NOT\_EXISTS | 用户尚未完成发票抬头填写（仅非微信支付场景） | 请在调用【获取用户填写抬头信息】接口成功后再以相同发票申请单号重新调用 |
+-| 429 | FREQUENCY\_LIMITED | 频率超限 | 请降低请求接口频率 |
++| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
++| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
++| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
++| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
++| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 请使用正确的参数重新调用 |
++| 400 | RESOURCE_ALREADY_EXISTS | 发票申请单已存在 | 请稍后调用【查询电子发票】接口获取开票结果 |
++| 400 | INVALID_REQUEST | 交易单已申请开票，两次申请的交易金额不相同 | 修改交易单金额重试 |
++| 400 | INVALID_REQUEST | 当前发票开具中，不可申请重开发票 | 请在调用【查询电子发票】接口获取发票状态 |
++| 400 | INVALID_REQUEST | 当前发票冲红中，不可申请重开发票 | 请在调用【查询电子发票】接口获取发票状态 |
++| 400 | INVALID_REQUEST | 申请开票次数，超过最大限制 | 请在调用【查询电子发票】接口获取当前发票已冲红后，换发票申请单号重试开票 |
++| 400 | INVALID_REQUEST | 开票请求已被受理，请调用【查询电子发票】接口获取开票结果 | 开票请求已被受理，请调用【查询电子发票】接口获取开票结果 |
++| 400 | INVALID_REQUEST | 交易单已申请开票，两次申请的交易金额不相同 | 修改交易单金额重试 |
++| 400 | INVALID_REQUEST | 交易可剩余开票金额不足 | 修改交易订单或者开票金额重试 |
++| 403 | NO_AUTH | 商户乐企成品油发票能力未授权 | 确认商户是否发起成品油发票能力邀请授权，以及电子税局确认操作。确认无误，请稍后重试 |
++| 403 | NO_AUTH | 商户无权限 | 请检查是否已经开通电子发票产品相关功能权限，并检查子商户是否接受了服务商的邀请 |
++| 403 | RULE_LIMIT | 商户尚未配置电子发票卡券模板信息 | 请先调用【创建电子发票卡券模板】接口成功后再重新调用 |
++| 403 | RULE_LIMIT | 商户不可对该货物或应税劳务、服务编码开具发票 | 请检查参数中的货物或应税劳务、服务编码是否在【获取商品和服务税收分类对照表】接口返回的数据中 |
++| 403 | RULE_LIMIT | 商户提交的购买方信息与用户填写的发票抬头不一致 | 请检查参数中的购买方信息与【获取用户填写抬头信息】接口返回的发票抬头信息是否一致 |
++| 403 | RULE_LIMIT | 微信支付订单所属商户与当前商户不一致（仅微信支付场景） | 请检查微信支付订单号是否属于子商户 |
++| 404 | RESOURCE_NOT_EXISTS | 用户尚未完成发票抬头填写（仅非微信支付场景） | 请在调用【获取用户填写抬头信息】接口成功后再以相同发票申请单号重新调用 |
++| 429 | FREQUENCY_LIMITED | 频率超限，相同交易单号，一分钟内只能请求一次 | 请降低请求接口频率 |
+ 
+ 请求示例
+ 
+```
+
+### 开具旅客运输行业电子发票
+- ID: `4025863376`
+- 路径: 微信电子发票 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4025863376.md
+- 更新时间变更: 2026-11-05 12:26:58 -> 2026-12-02 07:06:07
+- 本地文件: `pages/4025863376.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,8 +1,10 @@
+->更新时间：2026.11.05
++>更新时间：2026.12.02
+ 
+ 商户完成收款后，调用本接口开具旅客运输行业电子发票并插入微信用户的卡包。请求的交易信息必须真实存在。
+ 
+-注意：本接口成功返回仅代表开票请求已被受理，当开票完成时，微信支付会根据商户配置的回调地址进行回调通知，商户也可以通过【查询电子发票】接口获取开票结果及开票信息。蓝字发票开具失败时，可以通过更换fapiao\_information.fapiao\_id，重新填写发票信息进行重试。每个申请单可至多重试4次。
++注意：本接口成功返回仅代表开票请求已被受理，当开票完成时，微信支付会根据商户配置的回调地址进行回调通知，商户也可以通过【查询电子发票】接口获取开票结果及开票信息。蓝字发票开具失败时，可以通过更换fapiao_information.fapiao_id，重新填写发票信息进行重试。每个申请单可至多重试4次。
++
++换开发票场景下，需要更换用户填写的抬头信息时，可以通过更换fapiao_apply_id进行换开。
+ 
+ 
+ 
+@@ -46,7 +48,7 @@
+ | buyer_information.fapiao_bill_type | string | false | 【开具的发票类型】 用户选择提交开具发票的类型<br>可选取值<br><ul><li>`COMM_FAPIAO`:  增值税普通发票</li><li>`VAT_FAPIAO`:  增值税专用发票</li></ul> |
+ | buyer_information.user_apply_message | string(100) | false | 【留言信息】 用户申请开票时提交的留言信息 |
+ | fapiao_information | object | true | 【需要开具的数电发票信息】 需要开具的旅客运输行业数电发票信息 |
+-| fapiao_information.fapiao_id | string(32) | true | 【商户发票单号】 商户发票单号，唯一标识一张要开具的发票。只能是字母、数字、中划线-、下划线\_、竖线&#124;、星号\*这些英文半角字符，且该单号在每个商户下必须唯一<br>当申请单下发票状态status为‘ISSUE\_FAILED’-发票开具已失败/‘REVERSED’-发票已冲红时，可以更换fapiao\_id重新开票。1个fapiao\_apply\_id下最多支持5个fapiao\_id |
++| fapiao_information.fapiao_id | string(32) | true | 【商户发票单号】 商户发票单号，唯一标识一张要开具的发票。只能是字母、数字、中划线-、下划线_、竖线&#124;、星号*这些英文半角字符，且该单号在每个商户下必须唯一<br>当申请单下发票状态status为‘ISSUE_FAILED’-发票开具已失败/‘REVERSED’-发票已冲红时，可以更换fapiao_id重新开票。1个fapiao_apply_id下最多支持5个fapiao_id |
+ | fapiao_information.total_amount | integer | true | 【总价税合计】 总价税合计，所有发票行单行金额合计的累加，展示在发票的价税合计处，单位：分 注意：所有发票的总价税合计之和不能超过交易的总金额 |
+ | fapiao_information.items | array[object] | true | 【发票行信息】 发票行信息 |
+ | fapiao_information.items.tax_code | string(19) | true | 【税局侧规定的货物或应税劳务、服务税收分类编码】 税局侧规定的货物或应税劳务、服务税收分类编码。可自行指定符合税务部门规定的货物或应税劳务、服务编码。旅客运输业务仅支持301开头的税收分类编码 |
+@@ -57,7 +59,7 @@
+ | fapiao_information.items.total_amount | integer | true | 【单行金额合计】 单行金额和税费的和，折扣行的金额为负数，非折扣行的金额为正数，单位:分 |
+ | fapiao_information.items.tax_rate | integer | true | 【税率】 税率，单位为万分之一，如1300代表13%。<br>现在支持的税率为0、1%、1.5%、3%、5%、6%、9%、10%、11%、13%、16%、17% |
+ | fapiao_information.items.discount | boolean | true | 【是否折扣行】 指定该发票行是否折扣行，折扣行必须是被折扣行的下一行 |
+-| fapiao_information.items.preferential_policy_code | integer | false | 【优惠政策标识】 优惠政策标识。1:简易征收; 2:稀土产品; 3:免税; 4:不征税; 5:先征后退; 6:100%先征后退; 7:50%先征后退; 8:按3%简易征收; 9:按5%简易征收; 10:按5%简易征收减按1.5%计征; 11:即征即退30%; 12:即征即退50%; 13:即征即退70%; 14:即征即退100%; 15:超税负3%即征即退; 16:超税负8%即征即退; 17:超税负12%即征即退; 18:超税负6%即征即退 |
++| fapiao_information.items.preferential_policy_code | integer | false | 【优惠政策标识】 优惠政策标识。1:简易征收; 2:稀土产品; 3:免税; 4:不征税; 5:先征后退; 6:100%先征后退; 7:50%先征后退; 8:按3%简易征收; 9:按5%简易征收; 10:按5%简易征收减按1.5%计征; 11:即征即退30%; 12:即征即退50%; 13:即征即退70%; 14:即征即退100%; 15:超税负3%即征即退; 16:超税负8%即征即退; 17:超税负12%即征即退; 18:超税负6%即征即退; 19:按2%简易征收; 20:按3%简易征收减按1.5%计征 |
+ | fapiao_information.items.passenger_information | object | false | 【出行人额外信息】 出行人额外信息 |
+ | fapiao_information.items.passenger_information.name | string(20) | true | 【出行人名称】 出行人姓名 |
+ | fapiao_information.items.passenger_information.certificate_type | string | true | 【出行人证件类型】 出行人使用的证件类型<br>可选取值<br><ul><li>`IDENTITY_CARD`:  居民身份证</li><li>`PASSPORT`:  护照</li><li>`HONG_KONG_PERMIT`:  中国香港居民-来往内地通行证</li><li>`MACAO_PERMIT`:  中国澳门居民-来往内地通行证</li><li>`TAIWAN_PERMIT`:  中国台湾居民-来往大陆通行证</li><li>`FOREIGNER_RESIDENCE_PERMIT`:  外国人居留证</li><li>`HONG_KONG_RESIDENT_CARD`:  香港居民证</li><li>`MACAO_RESIDENT_CARD`:  澳门居民证</li><li>`TAIWAN_RESIDENT_CARD`:  台湾居民证</li><li>`MILITARY_OFFICER_CARD`:  军官证</li><li>`ARMED_POLICE_OFFICER_CARD`:  武警警官证</li><li>`SOLDIER_CARD`:  士兵证</li><li>`HOMECOMING_CERT`:  港澳同胞回乡证</li><li>`TAIWAN_COMPATRIOT_CERT`:  台胞证</li></ul> |
+@@ -70,7 +72,7 @@
+ | fapiao_information.export_business_policy_code | integer | false | 【出口业务适用政策代码】 1:退税政策; 2:免税政策; 3:征税政策 |
+ | fapiao_information.vat_refund_levy_code | integer | false | 【增值税即征即退代码】 1:软件产品; 2:资源综合利用产品; 3:管道运输服务; 4:有形动产融资租赁服务; 5:有形动产融资性售后回租服务; 6:新型墙体材料; 7:风力发电产品; 8:光伏发电产品; 9:动漫软件产品; 10:飞机维修劳务; 11:黄金; 12:铂金 |
+ | fapiao_information.billing_person_id | string(64) | true | 【开票人ID】 税局乐企系统登记的开票人ID |
+-| fapiao_information.billing_person | string(64) | false | 【开票人名称】 税局乐企系统登记的脱敏后开票人名称，格式为：除最后一个字外其它字用\*填充的姓名+空格+身份证后四位 |
++| fapiao_information.billing_person | string(64) | false | 【开票人名称】 税局乐企系统登记的脱敏后开票人名称，格式为：除最后一个字外其它字用*填充的姓名+空格+身份证后四位 |
+ | fapiao_information.fapiao_bill_type | string | true | 【发票类型】 商户提交申请开票的发票类型<br>可选取值<br><ul><li>`COMM_FAPIAO`:  增值税普通发票</li><li>`VAT_FAPIAO`:  增值税专用发票</li></ul> |
+ | fapiao_information.transaction_information | array[object] | true | 【交易信息】 发票对应的交易信息，最大支持传入10条交易信息 |
+ | fapiao_information.transaction_information.pay_channel | string | true | 【支付渠道】 发票对应交易所属的交易渠道<br>可选取值<br><ul><li>`WECHAT_PAY`:  微信支付</li></ul> |
+@@ -78,6 +80,7 @@
+ | fapiao_information.transaction_information.out_trade_no | string(64) | false | 【支付商户订单号】 发票对应交易的商户订单号，商户系统内部订单号。微信支付交易渠道时，支付订单号、支付商户订单号必须传递其中一个参数 |
+ | fapiao_information.transaction_information.amount | integer | true | 【交易金额】 发票对应交易信息的下单金额，单位：分 |
+ | fapiao_information.remark | string(255) | false | 【发票备注】 发票备注 |
++| fapiao_information.subtract_tax_levy_code | string | false | 【减按征税类型代码】 减按征税类型代码<br>可选取值<br><ul><li>`PRIOR_3_PERCENT_INVOICE_CORRECTION`:  前期已开具3%征收率的发票，发生销售折让、中止或者退回等情形需要开具3%征收率的红字发票，或者开票有误需要重新开具3%征收率的发票</li><li>`WAIVE_1_PERCENT_REDUCED_RATE`:  因为实际经营业务需要，放弃享受减按1%征收率征收增值税政策</li></ul> |
+ ## 应答参数
+ 
+ 无应答包体
+@@ -87,26 +90,26 @@
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+-| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
+-| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
+-| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
+-| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 请使用正确的参数重新调用 |
+-| 400 | RESOURCE\_ALREADY\_EXISTS | 发票申请单已存在 | 请稍后调用【查询电子发票】接口获取开票结果 |
+-| 400 | INVALID\_REQUEST | 当前发票开具中，不可申请重开发票 | 请在调用【查询电子发票】接口获取发票状态 |
+-| 400 | INVALID\_REQUEST | 当前发票冲红中，不可申请重开发票 | 请在调用【查询电子发票】接口获取发票状态 |
+-| 400 | INVALID\_REQUEST | 申请开票次数，超过最大限制 | 请在调用【查询电子发票】接口获取当前发票已冲红后，换发票申请单号重试开票 |
+-| 400 | INVALID\_REQUEST | 开票请求已被受理，请调用【查询电子发票】接口获取开票结果 | 开票请求已被受理，请调用【查询电子发票】接口获取开票结果 |
+-| 400 | INVALID\_REQUEST | 交易单已申请开票，两次申请的交易金额不相同 | 修改交易单金额重试 |
+-| 400 | INVALID\_REQUEST | 交易可剩余开票金额不足 | 修改交易订单或者开票金额重试 |
+-| 403 | NO\_AUTH | 商户乐企不动产租赁发票能力未授权 | 确认商户是否发起不动产租赁发票能力邀请授权，以及电子税局确认操作。确认无误，请稍后重试 |
+-| 403 | NO\_AUTH | 商户无权限 | 请检查是否已经开通电子发票产品相关功能权限 |
+-| 403 | RULE\_LIMIT | 商户尚未配置电子发票卡券模板信息 | 请先调用【创建电子发票卡券模板】接口成功后再重新调用 |
+-| 403 | RULE\_LIMIT | 商户不可对该货物或应税劳务、服务编码开具发票 | 请检查参数中的货物或应税劳务、服务编码是否在【获取商品和服务税收分类对照表】接口返回的数据中 |
+-| 403 | RULE\_LIMIT | 商户提交的购买方信息与用户填写的发票抬头不一致 | 请检查参数中的购买方信息与【获取用户填写抬头信息】接口返回的发票抬头信息是否一致 |
+-| 403 | RULE\_LIMIT | 微信支付订单所属商户与当前商户不一致（仅微信支付场景） | 请检查微信支付订单号是否属于子商户 |
+-| 404 | RESOURCE\_NOT\_EXISTS | 用户尚未完成发票抬头填写（仅非微信支付场景） | 请在调用【获取用户填写抬头信息】接口成功后再以相同发票申请单号重新调用 |
+-| 429 | FREQUENCY\_LIMITED | 频率超限 | 请降低请求接口频率 |
++| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
++| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
++| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
++| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
++| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 请使用正确的参数重新调用 |
++| 400 | RESOURCE_ALREADY_EXISTS | 发票申请单已存在 | 请稍后调用【查询电子发票】接口获取开票结果 |
++| 400 | INVALID_REQUEST | 当前发票开具中，不可申请重开发票 | 请在调用【查询电子发票】接口获取发票状态 |
++| 400 | INVALID_REQUEST | 当前发票冲红中，不可申请重开发票 | 请在调用【查询电子发票】接口获取发票状态 |
++| 400 | INVALID_REQUEST | 申请开票次数，超过最大限制 | 请在调用【查询电子发票】接口获取当前发票已冲红后，换发票申请单号重试开票 |
++| 400 | INVALID_REQUEST | 开票请求已被受理，请调用【查询电子发票】接口获取开票结果 | 开票请求已被受理，请调用【查询电子发票】接口获取开票结果 |
++| 400 | INVALID_REQUEST | 交易单已申请开票，两次申请的交易金额不相同 | 修改交易单金额重试 |
++| 400 | INVALID_REQUEST | 交易可剩余开票金额不足 | 修改交易订单或者开票金额重试 |
++| 403 | NO_AUTH | 商户乐企不动产租赁发票能力未授权 | 确认商户是否发起不动产租赁发票能力邀请授权，以及电子税局确认操作。确认无误，请稍后重试 |
++| 403 | NO_AUTH | 商户无权限 | 请检查是否已经开通电子发票产品相关功能权限 |
++| 403 | RULE_LIMIT | 商户尚未配置电子发票卡券模板信息 | 请先调用【创建电子发票卡券模板】接口成功后再重新调用 |
++| 403 | RULE_LIMIT | 商户不可对该货物或应税劳务、服务编码开具发票 | 请检查参数中的货物或应税劳务、服务编码是否在【获取商品和服务税收分类对照表】接口返回的数据中 |
++| 403 | RULE_LIMIT | 商户提交的购买方信息与用户填写的发票抬头不一致 | 请检查参数中的购买方信息与【获取用户填写抬头信息】接口返回的发票抬头信息是否一致 |
++| 403 | RULE_LIMIT | 微信支付订单所属商户与当前商户不一致（仅微信支付场景） | 请检查微信支付订单号是否属于子商户 |
++| 404 | RESOURCE_NOT_EXISTS | 用户尚未完成发票抬头填写（仅非微信支付场景） | 请在调用【获取用户填写抬头信息】接口成功后再以相同发票申请单号重新调用 |
++| 429 | FREQUENCY_LIMITED | 频率超限，相同交易单号，一分钟内只能请求一次 | 请降低请求接口频率 |
+ 
+ 请求示例
  
 ```
 
@@ -687,14 +1191,14 @@
 | 651 | [获取开通服务商电子发票能力邀请链接](pages/4015941495.md) | `4015941495` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
 | 652 | [获取邀请开通的商户信息](pages/4015941524.md) | `4015941524` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
 | 653 | [检查子商户开票功能状态](pages/4015792561.md) | `4015792561` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 654 | [创建电子发票卡券模板](pages/4015792562.md) | `4015792562` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 654 | [创建电子发票卡券模板](pages/4015792562.md) | `4015792562` | 2026-12-07 06:26:29 | 微信电子发票 > API列表 |
 | 655 | [配置开发选项](pages/4015792563.md) | `4015792563` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
 | 656 | [获取用户抬头填写链接](pages/4015770776.md) | `4015770776` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
 | 657 | [获取用户填写抬头信息](pages/4015784260.md) | `4015784260` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 658 | [开具通用行业电子发票](pages/4015792574.md) | `4015792574` | 2026-11-05 12:26:57 | 微信电子发票 > API列表 |
-| 659 | [开具不动产租赁行业电子发票](pages/4015941740.md) | `4015941740` | 2026-11-05 12:26:56 | 微信电子发票 > API列表 |
-| 660 | [开具成品油行业电子发票](pages/4016760559.md) | `4016760559` | 2026-11-05 12:26:57 | 微信电子发票 > API列表 |
-| 661 | [开具旅客运输行业电子发票](pages/4025863376.md) | `4025863376` | 2026-11-05 12:26:58 | 微信电子发票 > API列表 |
+| 658 | [开具通用行业电子发票](pages/4015792574.md) | `4015792574` | 2026-12-02 07:06:06 | 微信电子发票 > API列表 |
+| 659 | [开具不动产租赁行业电子发票](pages/4015941740.md) | `4015941740` | 2026-12-02 07:06:04 | 微信电子发票 > API列表 |
+| 660 | [开具成品油行业电子发票](pages/4016760559.md) | `4016760559` | 2026-12-02 07:06:06 | 微信电子发票 > API列表 |
+| 661 | [开具旅客运输行业电子发票](pages/4025863376.md) | `4025863376` | 2026-12-02 07:06:07 | 微信电子发票 > API列表 |
 | 662 | [冲红电子发票](pages/4015792575.md) | `4015792575` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
 | 663 | [查询电子发票](pages/4015792567.md) | `4015792567` | 2026-11-05 12:26:55 | 微信电子发票 > API列表 |
 | 664 | [获取发票下载信息](pages/4015792576.md) | `4015792576` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |

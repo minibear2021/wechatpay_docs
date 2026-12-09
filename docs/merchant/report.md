@@ -1,7 +1,7 @@
 # 微信支付文档更新报告 - 直连商户
 
 **文档类型**: 直连商户 (merchant)
-**生成时间**: 20261205_083321
+**生成时间**: 20261209_120553
 **文档总数**: 577
 **数据来源**: https://pay.weixin.qq.com/doc/v3/merchant/llms.txt
 
@@ -9,8 +9,8 @@
 
 - 新增: 0 个页面
 - 删除: 0 个页面
-- 修改: 1 个页面
-- 成功拉取: 1 个页面
+- 修改: 0 个页面
+- 成功拉取: 0 个页面
 - 拉取失败: 0 个页面
 - llms.txt 变更: 是
 
@@ -20,79 +20,10 @@
 --- llms_old.txt
 +++ llms.txt
 @@ -1,4 +1,4 @@
-->更新时间：2026.12.01
-+>更新时间：2026.12.04
+->更新时间：2026.12.04
++>更新时间：2026.12.09
  
  # 微信支付商户平台文档中心
- 
-```
-
-## 修改页面
-
-### 管理经营场景
-- ID: `4017312501`
-- 路径: Optional > 开发须知 > 开发参数申请和配置
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4017312501.md
-- 更新时间变更: 2026-02-05 08:34:20 -> 2026-12-03 07:50:13
-- 本地文件: `pages/4017312501.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,3 +1,5 @@
-+>更新时间：2026.12.03
-+
- 通过经营场景管理功能，商户可以查看和更新在入驻、巡检等渠道提交的经营场景信息。
- 
- 经营场景可用于开通收付款功能，平台也将定期对场景真实性进行检查。
-@@ -12,10 +14,14 @@
- 
- 商户可通过以下路径登录[商户平台](https://pay.weixin.qq.com/)操作绑定：【账户中心->经营场景管理->添加场景】，在添加经营场景页面填写AppID后提交授权绑定申请；
- 
--|  | 步骤一：超级管理员登录【[商户平台](https://pay.weixin.qq.com/)->账户中心->经营场景管理->添加场景】进入新增经营场景页面，填写AppID，阅读并勾选《微信支付商户号与APPID授权协议》，点击“提交” | 步骤二：主体不一致时，小程序管理员登录[公众平台](https://mp.weixin.qq.com/)，点击“微信支付-商户号管理”，待关联商户号，点击确认 | 步骤三：勾选《微信支付联合营运承诺函》和《微信支付商户号与APPID授权协议》，点击“授权”，确认与商户号建立授权绑定关系 | 步骤四：成功添加经营场景后，根据小程序的状态不同，场景状态可能会被限额，详情可参照 1.2 |
--| --- | --- | --- | --- | --- |
--| 若AppID账号主体与商户号主体一致 | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/22f1c3cd86d4d0c231a81c3305277210.png) | - | - | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/0a98fe4f3231ec57091c9b3aea877470.png) |
--| 若AppID账号主体与商户号主体不一致 | 主体不一致时需额外填写AppID的认证主体名称并签署《联合营运承诺函》，点击”提交“<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/8762e18f71688ea07c2a84b4f255d1b0.png)<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/fca2ec020095d9addb5d85a01e8b3b2f.jpeg) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/74e9793ae655f8c246c0ea2b18f31ca1.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/9d53c0ef1c8db5954e8de20ba6dfebae.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/0a98fe4f3231ec57091c9b3aea877470.png) |
-+|     |     |     |
-+| --- | --- | --- |
-+| 若AppID账号主体与商户号主体一致 | 步骤一：超级管理员登录【[商户平台](https://pay.weixin.qq.com/)->账户中心->经营场景管理->添加场景】进入新增经营场景页面，填写AppID，阅读并勾选《微信支付商户号与APPID授权协议》，点击“提交” | 步骤二：成功添加经营场景后，根据小程序的状态不同，场景状态可能会被限额，详情可参照 1.2 |
-+| 若AppID账号主体与商户号主体一致 | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/22f1c3cd86d4d0c231a81c3305277210.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/0a98fe4f3231ec57091c9b3aea877470.png) |
-+| 若AppID账号主体与商户号主体不一致 | 步骤一：超级管理员登录【[商户平台](https://pay.weixin.qq.com/)->账户中心->经营场景管理->添加场景】进入新增经营场景页面，填写AppID以及AppID认证主体名称，阅读并勾选《微信支付商户号与APPID授权协议》签署《联合营运承诺函》，点击“提交” | 步骤二：主体不一致时，小程序管理员登录[公众平台](https://mp.weixin.qq.com/)，点击“微信支付-商户号管理”，待关联商户号，点击确认 |
-+| 若AppID账号主体与商户号主体不一致 | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/8762e18f71688ea07c2a84b4f255d1b0.png)<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/fca2ec020095d9addb5d85a01e8b3b2f.jpeg) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/74e9793ae655f8c246c0ea2b18f31ca1.png) |
-+| 若AppID账号主体与商户号主体不一致 | 步骤三：小程序管理员勾选《微信支付联合营运承诺函》和《微信支付商户号与APPID授权协议》，点击“授权”，确认与商户号建立授权绑定关系 | 步骤四：成功添加经营场景后，根据小程序的状态不同，场景状态可能会被限额，详情可参照 1.2 |
-+| 若AppID账号主体与商户号主体不一致 | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/9d53c0ef1c8db5954e8de20ba6dfebae.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/0a98fe4f3231ec57091c9b3aea877470.png) |
- 
- ### 1.2、查看小程序经营场景状态
- 
-@@ -45,10 +51,16 @@
- 
- 根据移动应用App的开发阶段、使用场景不同，在步骤一中需提交的资料不同，详情可参照 2.2申请材料补充说明
- 
--|  | 步骤一：超级管理员登录【[商户平台](https://pay.weixin.qq.com/)->账户中心->经营场景管理->添加场景】进入新增经营场景页面，填写AppID，阅读并勾选《微信支付商户号与APPID授权协议》，点击“提交” | 步骤二：提交后，平台将对相关资料进行审核，审核完成后将会通过站内信通知进展 | 步骤三：主体不一致时，APP管理员登录[开放平台](https://open.weixin.qq.com/)，点击“移动应用-详情-能力专区-微信支付-详情”，在“待关联商户号”部分，确认授权绑定的商户号 | 步骤四：成功添加经营场景后，根据App的类型不同，场景状态可能会被限额 |
--| --- | --- | --- | --- | --- |
--| 若AppID账号主体与商户号主体一致 | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/c3c63cc475d8867a4438c43627d3f303.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/d44fd21c9076e317e6dc56ab047054df.png) | - | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/0a98fe4f3231ec57091c9b3aea877470.png) |
--| 若AppID账号主体与商户号主体不一致 | 主体不一致时需额外填写AppID的认证主体名称并签署《联合营运承诺函》，点击”提交“<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/7cbf1fc3b201029ffbc3754dfa167163.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/d44fd21c9076e317e6dc56ab047054df.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/fa506215b54c0e7340492d54c8748d0b.png)<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/d62161e76fda31bfd7c55a3ef9e31a23.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/0a98fe4f3231ec57091c9b3aea877470.png) |
-+|     |     |     |
-+| --- | --- | --- |
-+| 若AppID账号主体与商户号主体一致 | 步骤一：超级管理员登录【[商户平台](https://pay.weixin.qq.com/)->账户中心->经营场景管理->添加场景】进入新增经营场景页面，填写AppID，阅读并勾选《微信支付商户号与APPID授权协议》，点击“提交” | 步骤二：提交后，平台将对相关资料进行审核，审核完成后将会通过站内信通知进展 |
-+| 若AppID账号主体与商户号主体一致 | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/c3c63cc475d8867a4438c43627d3f303.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/d44fd21c9076e317e6dc56ab047054df.png) |
-+| 若AppID账号主体与商户号主体一致 | 步骤三：成功添加经营场景后，根据App的类型不同，场景状态可能会被限额 |  |
-+| 若AppID账号主体与商户号主体一致 | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/0a98fe4f3231ec57091c9b3aea877470.png) |  |
-+| 若AppID账号主体与商户号主体不一致 | 步骤一：超级管理员登录【[商户平台](https://pay.weixin.qq.com/)->账户中心->经营场景管理->添加场景】进入新增经营场景页面，填写AppID以及AppID认证主体名称，阅读并勾选《微信支付商户号与APPID授权协议》签署《联合营运承诺函》，点击“提交” | 步骤二：提交后，平台将对相关资料进行审核，审核完成后将会通过站内信通知进展 |
-+| 若AppID账号主体与商户号主体不一致 | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/7cbf1fc3b201029ffbc3754dfa167163.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/d44fd21c9076e317e6dc56ab047054df.png) |
-+| 若AppID账号主体与商户号主体不一致 | 步骤三：主体不一致时，APP管理员登录[开放平台](https://open.weixin.qq.com/)，点击“移动应用-详情-能力专区-微信支付-详情”，在“待关联商户号”部分，确认授权绑定的商户号 | 步骤四：成功添加经营场景后，根据App的类型不同，场景状态可能会被限额 |
-+| 若AppID账号主体与商户号主体不一致 | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/fa506215b54c0e7340492d54c8748d0b.png)<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/d62161e76fda31bfd7c55a3ef9e31a23.png) | ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/0a98fe4f3231ec57091c9b3aea877470.png) |
- 
- ### 2.2、申请材料补充说明
- 
-@@ -74,7 +86,7 @@
- 
- 邮件格式：
- 
--- 邮件地址：wxpay\_pv\_admin@tencent.com
-+- 邮件地址：wxpay_pv_admin@tencent.com
- 
- - 邮件标题：【商户号】添加内部使用 App 经营场景+【日期】
  
 ```
 
