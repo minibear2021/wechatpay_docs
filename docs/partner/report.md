@@ -1,7 +1,7 @@
 # 微信支付文档更新报告 - 合作伙伴
 
 **文档类型**: 合作伙伴 (partner)
-**生成时间**: 20261210_145346
+**生成时间**: 20261211_155409
 **文档总数**: 930
 **数据来源**: https://pay.weixin.qq.com/doc/v3/partner/llms.txt
 
@@ -9,8 +9,8 @@
 
 - 新增: 0 个页面
 - 删除: 0 个页面
-- 修改: 1 个页面
-- 成功拉取: 1 个页面
+- 修改: 5 个页面
+- 成功拉取: 5 个页面
 - 拉取失败: 0 个页面
 - llms.txt 变更: 是
 
@@ -20,8 +20,8 @@
 --- llms_old.txt
 +++ llms.txt
 @@ -1,4 +1,4 @@
-->更新时间：2026.12.09
-+>更新时间：2026.12.10
+->更新时间：2026.12.10
++>更新时间：2026.12.11
  
  # 微信支付合作伙伴平台文档中心
  
@@ -29,72 +29,78 @@
 
 ## 修改页面
 
-### 提交申请单
-- ID: `4014090649`
-- 路径: 平台收付通-电商交易解决方案 > 修改主体信息 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4014090649.md
-- 更新时间变更: 2025-03-31 06:45:54 -> 2026-12-10 06:48:05
-- 本地文件: `pages/4014090649.md`
+### 创建投放计划
+- ID: `4016184554`
+- 路径: 摇一摇有优惠 > API列表 > 投放计划
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4016184554.md
+- 更新时间变更: 2025-12-31 07:07:29 -> 2026-12-11 07:35:13
+- 本地文件: `pages/4016184554.md`
 
 ```diff
 --- old.md
 +++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2025.03.31
-+>更新时间：2026.12.10
+@@ -1,6 +1,6 @@
+->更新时间：2025.12.31
++>更新时间：2026.12.11
  
- 服务商使用该接口提交商家主体资料变更申请，帮助商家修改主体资料。
+-创建投放计划
++创建投放计划。部分字段创建后不可修改，具体支持修改的字段及限制请参考[更新投放计划](https://pay.weixin.qq.com/doc/v3/partner/4016184594.md)接口文档。
  
-@@ -27,7 +27,7 @@
- ### Body 参数
+ 
+ 
+@@ -29,19 +29,20 @@
  | 参数名 | 类型 | 必填 | 描述 |
  | --- |  --- | --- | --- |
--| merchant_code | string(32) | true | 【商户号】 1\. 请填写本服务商负责进件的特约商户/二级商户号。<br><ol><li>微信支付分配的特约商户的唯一标识。</li></ol> |
-+| merchant_code | string(32) | true | 【商户号】 1. 请填写本服务商负责进件的特约商户/二级商户号。<br><ol><li>微信支付分配的特约商户的唯一标识。</li></ol> |
- | out_request_no | string(64) | true | 【业务申请编号】 1、服务商自定义的商户唯一编号。<br>2、每个编号对应一个申请单。<br>3、若申请单被驳回，可填写相同的“业务申请编号”，即可覆盖修改原申请单信息 。<br>4、一个商户，同一时间只能存在一笔流程中的申请单，若申请单被驳回，请使用原单进行重试。 |
- | alter_scope | string | false | 【主体资料变更范围】 选定本次主体资料变更申请涉及的资料范围。<br>1、 只有该选定范围内的资料会在本次申请中被接收、审核以及在审核通过后进行变更<br>2、 没有选定时，默认本次申请为变更所有主体资料<br>可选取值<br><ul><li>`ALTER_SCOPE_FULL`:  修改全部主体资料</li><li>`ALTER_SCOPE_BUSINESS_CERT`:  仅修改经营证件资料</li><li>`ALTER_SCOPE_UBO`:  仅修改受益人资料</li></ul> |
- | organization_type | string | false | 【主体类型】 主体资料变更范围未指定仅受益所有人资料时必填，主体类型需与营业执照/登记证书上一致，可参考选择 [主体指引](https://kf.qq.com/faq/180910IBZVnQ180910naQ77b.html)<br>可选取值<br><ul><li>`SUBJECT_TYPE_ENTERPRISE`:  企业，营业执照上的主体类型一般为有限公司、有限责任公司</li><li>`SUBJECT_TYPE_INSTITUTIONS_CLONED`:  事业单位，包括国内各类事业单位，如：医疗、教育、学校等单位</li><li>`SUBJECT_TYPE_INDIVIDUAL`:  个体工商户，营业执照上的主体类型一般为个体户、个体工商户、个体经营</li><li>`SUBJECT_TYPE_OTHERS`:  社会组织，包括社会团体、民办非企业、基金会、基层群众性自治组织、农村集体经济组织等组织</li><li>`SUBJECT_TYPE_GOVERNMENT`:  政府机关，包括各级、各类政府机关，如机关党委、税务、民政、人社、工商、商务、市监等</li><li>`SUBJECT_TYPE_MICRO`:  小微商户或个人卖家，无营业执照、免办理工商注册登记的实体商户</li></ul> |
-@@ -37,11 +37,11 @@
- | business_license_info.license_copy | string(256) | true | 【营业执照照片】 请填写通过 [《图片上传API》](https://pay.weixin.qq.com/doc/v3/partner/4012760432.md) 预先上传图片生成好的MediaID。 |
- | business_license_info.merchant_name | string(128) | true | 【商户名称】 1、长度为2-128个字符<br>2、前后不能有空格、制表符、换行符<br>3、不能仅含数字、特殊字符<br>4、仅能填写数字、英文字母、汉字及特殊字符<br>5、仅支持utf-8格式<br>6、个体户证件为以下情况时，按照个体户XXX命名（XXX是营业执照经营人姓名）：营业执照登记名称为空、仅含数字、仅含特殊字符、“无”、“无字号”<br>7、个体户不能使用“企业”“公司”或“农民专业合作社”结尾 |
- | business_license_info.legal_person | string(100) | true | 【法人姓名】 请填写营业执照的经营者/法定代表人姓名：<br>1、长度为2-100个字符<br>2、前后不能有空格、制表符、换行符<br>3、不能仅含特殊字符<br>4、仅能填写数字、英文字母、汉字及特殊字符 |
--| business_license_info.company_address | string(512) | false | 【注册地址】 建议填写营业执照的注册地址，若该字段未填写，系统将会查询国家工商信息填入。需注意若工商信息查询不到，则会被审核驳回。<br>1、长度为4-512个字符<br>2、前后不能有空格、制表符、换行符<br>3、不能仅含数字、特殊字符<br>4、仅能填写数字、英文字母、汉字及特殊字符<br>5、仅支持utf-8格式 |
-+| business_license_info.company_address | string(512) | false | 【注册地址】 建议填写营业执照的注册地址，若该字段未填写，系统将会查询国家工商信息填入。需注意若工商信息查询不到，则会被审核驳回。<br>1、长度为1-512个字符<br>2、前后不能有空格、制表符、换行符<br>3、不能仅含数字、特殊字符<br>4、仅能填写数字、英文字母、汉字及特殊字符<br>5、仅支持utf-8格式 |
- | business_license_info.license_period_begin | string(128) | false | 【有效期开始时间】 建议填写营业执照的有效期限开始时间，若该字段未填写，系统将会查询国家工商信息填入。需注意若工商信息查询不到，则会被审核驳回。<br>1、日期格式应满足合法的yyyy-MM-DD格式<br>2、开始时间不能小于1900-01-01<br>3、开始时间不能大于等于当前日期 |
- | business_license_info.license_period_end | string(128) | false | 【有效期结束时间】 建议填写营业执照的有效期限结束时间，若该字段未填写，系统将会查询国家工商信息填入。需注意若工商信息查询不到，则会被审核驳回。<br>1、日期格式应满足合法的yyyy-MM-DD格式或长期<br>2、结束时间需大于开始时间 |
- | certificate_info | object | false | 【登记证书信息】 主体资料变更范围未指定仅受益所有人资料，且主体为政府机关/事业单位/社会组织时必填，登记证书信息必填。 |
--| certificate_info.cert_type | string | true | 【证书类型】 1、主体为“政府机关/事业单位/社会组织”时，请上传登记证书类型。<br>2、主体为“个体工商户/企业”时，不填。<br>当主体为事业单位时，选择此枚举值：<br>CERTIFICATE\_TYPE\_2388：事业单位法人证书<br>当主体为政府机关，选择此枚举值：<br>CERTIFICATE\_TYPE\_2389：统一社会信用代码证书<br>当主体为社会组织，选择以下枚举值之一：<br>CERTIFICATE\_TYPE\_2389：统一社会信用代码证书<br>CERTIFICATE\_TYPE\_2394：社会团体法人登记证书<br>CERTIFICATE\_TYPE\_2395：民办非企业单位登记证书<br>CERTIFICATE\_TYPE\_2396：基金会法人登记证书<br>CERTIFICATE\_TYPE\_2397：慈善组织公开募捐资格证书( 已废弃)<br>CERTIFICATE\_TYPE\_2398：农民专业合作社法人营业执照(已废弃)<br>CERTIFICATE\_TYPE\_2520：执业许可证/执业证<br>CERTIFICATE\_TYPE\_2521：基层群众性自治组织特别法人统一社会信用代码证<br>CERTIFICATE\_TYPE\_2522：农村集体经济组织登记证<br>CERTIFICATE\_TYPE\_2399：宗教活动场所登记证<br>CERTIFICATE\_TYPE\_2400：政府部门下发的其他有效证明文件 |
-+| certificate_info.cert_type | string | true | 【证书类型】 1、主体为“政府机关/事业单位/社会组织”时，请上传登记证书类型。<br>2、主体为“个体工商户/企业”时，不填。<br>当主体为事业单位时，选择此枚举值：<br>CERTIFICATE_TYPE_2388：事业单位法人证书<br>当主体为政府机关，选择此枚举值：<br>CERTIFICATE_TYPE_2389：统一社会信用代码证书<br>当主体为社会组织，选择以下枚举值之一：<br>CERTIFICATE_TYPE_2389：统一社会信用代码证书<br>CERTIFICATE_TYPE_2394：社会团体法人登记证书<br>CERTIFICATE_TYPE_2395：民办非企业单位登记证书<br>CERTIFICATE_TYPE_2396：基金会法人登记证书<br>CERTIFICATE_TYPE_2397：慈善组织公开募捐资格证书( 已废弃)<br>CERTIFICATE_TYPE_2398：农民专业合作社法人营业执照(已废弃)<br>CERTIFICATE_TYPE_2520：执业许可证/执业证<br>CERTIFICATE_TYPE_2521：基层群众性自治组织特别法人统一社会信用代码证<br>CERTIFICATE_TYPE_2522：农村集体经济组织登记证<br>CERTIFICATE_TYPE_2399：宗教活动场所登记证<br>CERTIFICATE_TYPE_2400：政府部门下发的其他有效证明文件 |
- | certificate_info.cert_number | string(32) | true | 【证书编号】 请输入与所选证书类型相匹配且符合国家标准规范的证书号，其中除政府证明文件外，需满足18位阿拉伯数字或大写英文字母（不得包含英文字母I/O/Z/S/V）。 |
- | certificate_info.cert_copy | string(256) | true | 【证书照片】 请填写通过 [《图片上传API》](https://pay.weixin.qq.com/doc/v3/partner/4012760432.md) 预先上传图片生成好的MediaID。 |
- | certificate_info.merchant_name | string(128) | true | 【商户名称】 请填写登记证书上的商户名称<br>1、长度为2-128个字符<br>2、前后不能有空格、制表符、换行符<br>3、不能仅含数字、特殊字符<br>4、仅能填写数字、英文字母、汉字及特殊字符<br>5、仅支持utf-8格式 |
-@@ -50,7 +50,7 @@
- | certificate_info.cert_period_begin | string(128) | true | 【有效期开始时间】 1、日期格式应满足合法的yyyy-MM-DD格式<br>2、开始时间不能小于1900-01-01<br>3、开始时间不能大于等于当前日期 |
- | certificate_info.cert_period_end | string(128) | true | 【有效期结束时间】 1、日期格式应满足合法的yyyy-MM-DD格式或长期<br>2、结束时间需大于开始时间 |
- | finance_institution_info | object | false | 【金融机构许可证】 主体资料变更范围未指定仅受益所有人资料，且当主体是金融机构时，必填 |
--| finance_institution_info.finance_type | string | true | 【金融机构类型】 请根据申请主体的实际情况填写，可参考选择 [金融机构指引](https://kf.qq.com/faq/220215IrMRZ3220215n6buiU.html)<br>可选取值<br><ul><li>`FINANCE_TYPE_BANK_AGENT`:  银行业，适用于商业银行、政策性银行、农村合作银行、村镇银行、开发性金融机构等；</li><li>`FINANCE_TYPE_PAYMENT_AGENT`:  支付机构，适用于非银行类支付机构；</li><li>`FINANCE_TYPE_INSURANCE`:  保险业，适用于保险、保险中介、保险代理、保险经纪等保险类业务；</li><li>`FINANCE_TYPE_TRADE_AND_SETTLE`:  交易及结算类金融机构，适用于交易所、登记结算类机构、银行卡清算机构、资金清算中心等；</li><li>`FINANCE_TYPE_OTHER`:  其他金融机构，适用于财务公司、信托公司、金融资产管理公司、金融租赁公司、汽车金融公司、贷款公司、货币经纪公司、消费金融公司、证券业、金融控股公司、股票、期货、货币兑换、小额贷款公司、金融资产管理、担保公司、商业保理公司、典当行、融资租赁公司、财经咨询等其他金融业务。</li></ul> |
-+| finance_institution_info.finance_type | string | true | 【金融机构类型】 请根据申请主体的实际情况填写，可参考选择 [金融机构指引](https://kf.qq.com/faq/220215IrMRZ3220215n6buiU.html)<br>可选取值<br><ul><li>`FINANCE_TYPE_BANK_AGENT`:  银行业，适用于商业银行、政策性银行、农村合作银行、村镇银行、开发性金融机构等；</li><li>`FINANCE_TYPE_PAYMENT_AGENT`:  支付机构，适用于非银行类支付机构；</li><li>`FINANCE_TYPE_INSURANCE`:  保险业，适用于保险、保险中介、保险代理、保险经纪等保险类业务；</li><li>`FINANCE_TYPE_TRADE_AND_SETTLE`:  交易及结算类金融机构，适用于交易所、登记结算类机构、银行卡清算机构、资金清算中心等；</li><li>`FINANCE_TYPE_SMALL_LOAN`:  适用于取得小额贷款业务经营资质、不吸收公众存款、主要经营小额贷款业务的地方金融组织；</li><li>`FINANCE_TYPE_OTHER`:  其他金融机构，适用于财务公司、信托公司、金融资产管理公司、金融租赁公司、汽车金融公司、贷款公司、货币经纪公司、消费金融公司、证券业、金融控股公司、股票、期货、货币兑换、金融资产管理、担保公司、商业保理公司、典当行、融资租赁公司、财经咨询等其他金融业务。</li></ul> |
- | finance_institution_info.finance_license_pics | array[string] | true | 【金融机构许可证图片】 1、根据所属金融机构类型的许可证要求提供，详情查看 [金融机构指引](https://kf.qq.com/faq/220215IrMRZ3220215n6buiU.html)。<br>2、请提供为“申请商家主体”所属的许可证，可授权使用总公司/分公司的特殊资质。<br>3、最多可上传5张照片，请填写通过 [《图片上传API》](https://pay.weixin.qq.com/doc/v3/partner/4012760432.md) 预先上传图片生成好的MediaID。 |
- | legal_person_info | object | false | 【法人身份信息】 主体资料变更范围未指定仅受益所有人资料时必填，法人身份信息 |
- | legal_person_info.id_holder_type | string | true | 【证件持有人类型】<br>1. 主体类型为政府机关/事业单位时：<br>（1）若上传的是法人证件，则上传：经营者/法人<br>（2）若因特殊情况，无法提供法人证件时，可上传：经办人。 （经办人：经商户授权办理微信支付业务的人员，授权范围包括但不限于签约，入驻过程需完成账户验证）。<br>2.主体类型为企业/个体户/社会组织/小微时，只能上传：经营者/法人证件持有人类型<br>可选取值<br><ul><li>`LEGAL`:  经营者/法人，证件持有人类型-法人</li><li>`SUPER`:  经办人，证件持有人类型-经办人</li></ul> |
-@@ -74,11 +74,11 @@
- | ubo_info_list.card_period_begin | string(128) | true | 【证件有效期开始时间】 1、日期格式应满足合法的yyyy-MM-DD格式<br>2、开始时间不能小于1900-01-01<br>3、开始时间不能大于等于当前日期 |
- | ubo_info_list.card_period_end | string(128) | true | 【证件有效期结束时间】 1、日期格式应满足合法的yyyy-MM-DD格式或长期<br>2、结束时间需大于开始时间 |
- | addition | object | false | 【补充材料列表】 根据实际审核情况，额外要求商家提供指定的补充资料。 |
--| addition.bank_openaccount_license | array[string] | false | 【银行开户许可证】 1\. 请根据申请主体的实际情况填写，可参考 [补充材料指引](https://kf.qq.com/faq/220708EVFNri220708JBjeqq.html)。<br>2. 最多可上传5张照片，请填写通过 [《图片上传API》](https://pay.weixin.qq.com/doc/v3/partner/4012760432.md) 预先上传图片生成好的MediaID。 |
--| addition.openaccount_approval | array[string] | false | 【开户核准通知书】 1\. 请根据申请主体的实际情况填写，可参考 [补充材料指引](https://kf.qq.com/faq/220708EVFNri220708JBjeqq.html)。<br>2. 最多可上传5张照片，请填写通过 [《图片上传API》](https://pay.weixin.qq.com/doc/v3/partner/4012760432.md) 预先上传图片生成好的MediaID。 |
--| addition.legal_other_prove | array[string] | false | 【法人身份辅助证明】 1\. 请根据申请主体的实际情况填写，可参考 [补充材料指引](https://kf.qq.com/faq/220708EVFNri220708JBjeqq.html)。<br>2. 最多可上传5张照片，请填写通过 [《图片上传API》](https://pay.weixin.qq.com/doc/v3/partner/4012760432.md) 预先上传图片生成好的MediaID。 |
--| addition.agency_prove | array[string] | false | 【发证机关证明】 1\. 请根据申请主体的实际情况填写，可参考 [补充材料指引](https://kf.qq.com/faq/220708EVFNri220708JBjeqq.html)。<br>2. 最多可上传5张照片，请填写通过 [《图片上传API》](https://pay.weixin.qq.com/doc/v3/partner/4012760432.md) 预先上传图片生成好的MediaID。 |
--| addition.ubo_prove | array[string] | false | 【受益所有人补充材料】 1、仅提交受益所有人证件信息无法充分核实受益所有人情况时需额外提交补充证件材料<br>2、最多可上传5张照片/文件，请填写通过 [图片上传\_商户进件&#124;微信支付合作伙伴文档中心](https://pay.weixin.qq.com/doc/v3/partner/4012760432.md) 预先上传图片生成好的MediaID。 |
-+| addition.bank_openaccount_license | array[string] | false | 【银行开户许可证】 1. 请根据申请主体的实际情况填写，可参考 [补充材料指引](https://kf.qq.com/faq/220708EVFNri220708JBjeqq.html)。<br>2. 最多可上传5张照片，请填写通过 [《图片上传API》](https://pay.weixin.qq.com/doc/v3/partner/4012760432.md) 预先上传图片生成好的MediaID。 |
-+| addition.openaccount_approval | array[string] | false | 【开户核准通知书】 1. 请根据申请主体的实际情况填写，可参考 [补充材料指引](https://kf.qq.com/faq/220708EVFNri220708JBjeqq.html)。<br>2. 最多可上传5张照片，请填写通过 [《图片上传API》](https://pay.weixin.qq.com/doc/v3/partner/4012760432.md) 预先上传图片生成好的MediaID。 |
-+| addition.legal_other_prove | array[string] | false | 【法人身份辅助证明】 1. 请根据申请主体的实际情况填写，可参考 [补充材料指引](https://kf.qq.com/faq/220708EVFNri220708JBjeqq.html)。<br>2. 最多可上传5张照片，请填写通过 [《图片上传API》](https://pay.weixin.qq.com/doc/v3/partner/4012760432.md) 预先上传图片生成好的MediaID。 |
-+| addition.agency_prove | array[string] | false | 【发证机关证明】 1. 请根据申请主体的实际情况填写，可参考 [补充材料指引](https://kf.qq.com/faq/220708EVFNri220708JBjeqq.html)。<br>2. 最多可上传5张照片，请填写通过 [《图片上传API》](https://pay.weixin.qq.com/doc/v3/partner/4012760432.md) 预先上传图片生成好的MediaID。 |
-+| addition.ubo_prove | array[string] | false | 【受益所有人补充材料】 1、仅提交受益所有人证件信息无法充分核实受益所有人情况时需额外提交补充证件材料<br>2、最多可上传5张照片/文件，请填写通过 [图片上传_商户进件&#124;微信支付合作伙伴文档中心](https://pay.weixin.qq.com/doc/v3/partner/4012760432.md) 预先上传图片生成好的MediaID。 |
+ | out_request_no | string(40) | true | 【创建请求单号】 创建投放计划的请求流水号，品牌侧需保持唯一性，可使用 数字、大小写字母、下划线 `_`、短横线 `-` 组成，长度在6-40个字符之间 |
+-| brand_id | string | true | 【创建投放计划的品牌ID】 创建投放计划的品牌ID，可登录 [合作伙伴平台](https://pay.weixin.qq.com/index.php/partner/public/home) ，在“品牌经营中心-合作品牌管理”页面查看已授权的brand\_id |
++| brand_id | string | true | 【创建投放计划的品牌ID】 创建投放计划的品牌ID，可登录 [合作伙伴平台](https://pay.weixin.qq.com/index.php/partner/public/home) ，在“品牌经营中心-合作品牌管理”页面查看已授权的brand_id |
+ | product_coupon_id | string | true | 【商品券ID】 投放的商品券ID，通过请求创建商品券接口获得，具体可查看 [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) |
+-| stock_id | string | false | 【批次ID】 投放的商品券批次ID，通过请求创建商品券接口获得，具体可查看 [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) ，当且仅当 usage\_mode 为 SINGLE 时必传，其他模式不应填写。 |
+-| reuse_coupon_config | boolean | true | 【是否复用商品券和批次信息】 是：表示从商品券和批次获取信息自动填充plan\_name、total\_count、user\_limit、daily\_limit、delivery\_start\_time、delivery\_end\_time。当投放计划在投放中状态时，若商品券批次的库存发生变化，投放计划会自动更新最新库存。<br>注：<br>plan\_name默认取投放商品券的name字段；<br>total\_count默认取投放批次的max\_count字段；<br>user\_limit默认取投放批次的max\_count\_per\_user字段；<br>daily\_limit默认取投放批次的max\_count\_per\_day字段；<br>delivery\_start\_time默认取商品券的available\_begin\_time字段；<br>delivery\_end\_time默认取批次的 available\_end\_time 字段并-1，若批次配置有 wait\_days\_after\_receive和available\_days信息，则delivery\_end\_time默认取值为 available\_end\_time - wait\_days\_after\_receive - available\_days -1。<br>否：表示自定义传入plan\_name、total\_count、user\_limit、daily\_limit、delivery\_start\_time、delivery\_end\_time，其中plan\_name、total\_count、delivery\_start\_time、delivery\_end\_time、user\_limit、daily\_limit必填 |
+-| plan_name | string(36) | false | 【投放计划名称】 投放计划名称，该名称会用于C端展示，场景说明详见产品介绍，建议与商品券名称保持一致，12个中文字符以内。 |
+-| total_count | integer | false | 【投放总库存数量】 用于约定投放计划的总投放库存额度，创建投放计划的券可用库存需在 10000 以上。当 reuse\_coupon\_config 为 false 时必填。 |
+-| user_limit | integer | false | 【单用户限领】 约定了投放计划单用户维度的限领数量； 非必填，如创建时未填写，表示投放计划层不限制，且后续修改不支持修改。 |
+-| daily_limit | integer | false | 【单日限领】 约定了投放计划单日维度的限领；非必填，如创建时未填写，则修改时不支持填写。 |
+-| delivery_start_time | string | false | 【投放开始时间】 投放生效的开始时间，遵循 [rfc3339](https://datatracker.ietf.org/doc/html/rfc3339) 标准格式，格式为YYYY-MM-DDTHH:mm:ss+TIMEZONE，YYYY-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。如未填写表示生效时间将以批次生效时间为准，且后续修改不支持设置开始时间。注：活动开始时间需晚于当前时间，且需晚于券批次的开始时间。 |
+-| delivery_end_time | string | false | 【投放结束时间】 投放生效的结束时间，遵循 [rfc3339](https://datatracker.ietf.org/doc/html/rfc3339) 标准格式，格式为YYYY-MM-DDTHH:mm:ss+TIMEZONE，YYYY-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。如未填写表示生效时间将以批次结束时间为准，且后续修改不支持设置结束时间。<br>注：商品券会随批次结束时间到期而直接失效，因此投放活动的结束时间需早于批次时间，保证用户不会在活动期间领取到一张立即过期的券。<br>情况1: 若商品券配置了wait\_days\_after\_receive（领券后需等待N天生效）和available\_days（券生效后N天内可用），则活动结束时间最长可配置为【available\_end\_time（批次结束时间）- wait\_days\_after\_receive（领券后需等待N天生效）- available\_days（券生效后N天内可用） -1 】。<br>情况2: 若商品券没有配置了wait\_days\_after\_receive（领券后需等待N天生效）和available\_days（券生效后N天内可用），则活动结束时间最长可配置为【available\_end\_time（批次结束时间） -1】。 |
+-| recommend_word | string(27) | false | 【营销标签】 用于在优惠左上角展示的运营推荐语信息。自定义文案，不超过9个中文字符或18个英文字符 |
++| stock_id | string | false | 【批次ID】 投放的商品券批次ID，通过请求创建商品券接口获得，具体可查看 [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) ，当且仅当 usage_mode 为 SINGLE 时必传，其他模式不应填写。 |
++| reuse_coupon_config | boolean | true | 【是否复用商品券和批次信息】 `true`：表示从商品券和批次获取信息自动填充plan_name、total_count、user_limit、daily_limit、delivery_start_time、delivery_end_time。当投放计划在投放中状态时，若商品券批次的库存发生变化，投放计划会自动更新最新库存。<br>注：<br>plan_name默认取投放商品券的name字段；<br>total_count默认取投放批次的max_count字段；<br>user_limit默认取投放批次的max_count_per_user字段；<br>daily_limit默认取投放批次的max_count_per_day字段；<br>delivery_start_time默认取商品券的available_begin_time字段；<br>delivery_end_time默认取批次的 available_end_time 字段并-1，若批次配置有 wait_days_after_receive和available_days信息，则delivery_end_time默认取值为 available_end_time - wait_days_after_receive - available_days -1。<br>`false`：表示自定义传入plan_name、total_count、user_limit、daily_limit、delivery_start_time、delivery_end_time，其中plan_name、total_count、delivery_start_time、delivery_end_time、user_limit、daily_limit必填。 |
++| plan_name | string(36) | false | 【投放计划名称】 投放计划名称。用于商户识别与管理该投放计划，在查询投放计划列表接口返回的 plan_name 中展示；若使用品牌经营中心，在投放计划详情的「投放计划名称」中展示。建议与商品券名称保持一致，12个中文字符以内。 |
++| total_count | integer | false | 【投放总库存数量】 用于约定投放计划的总投放库存额度，创建投放计划的券可用库存需在 10000 以上。当 reuse_coupon_config 为 false 时必填。 |
++| user_limit | integer | false | 【单用户限领】 约定了投放计划单用户维度的限领数量；非必填，如创建时未填写，表示投放计划层不限制。 |
++| daily_limit | integer | false | 【单日限领】 约定了投放计划单日维度的限领；非必填。 |
++| delivery_start_time | string | false | 【投放开始时间】 投放生效的开始时间，遵循 [rfc3339](https://datatracker.ietf.org/doc/html/rfc3339) 标准格式，格式为YYYY-MM-DDTHH:mm:ss+TIMEZONE，YYYY-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。如未填写表示生效时间将以批次生效时间为准。注：活动开始时间需晚于当前时间，且需晚于券批次的开始时间。 |
++| delivery_end_time | string | false | 【投放结束时间】 投放生效的结束时间，遵循 [rfc3339](https://datatracker.ietf.org/doc/html/rfc3339) 标准格式，格式为YYYY-MM-DDTHH:mm:ss+TIMEZONE，YYYY-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。如未填写表示生效时间将以批次结束时间为准。<br>注：商品券会随批次结束时间到期而直接失效，因此投放活动的结束时间需早于批次时间，保证用户不会在活动期间领取到一张立即过期的券。<br>情况1: 若商品券配置了wait_days_after_receive（领券后需等待N天生效）和available_days（券生效后N天内可用），则活动结束时间最长可配置为【available_end_time（批次结束时间）- wait_days_after_receive（领券后需等待N天生效）- available_days（券生效后N天内可用） -1 】。<br>情况2: 若商品券没有配置了wait_days_after_receive（领券后需等待N天生效）和available_days（券生效后N天内可用），则活动结束时间最长可配置为【available_end_time（批次结束时间） -1】。 |
++| recommend_word | string(27) | false | 【运营推荐语】 用于在优惠左上角展示的运营推荐语信息。自定义文案，不超过9个中文字符或18个英文字符 |
+ | usage_mode | string | false | 【使用模式】 商品券使用模式。多次优惠使用模式时，该字段必填。若未填写，默认为SINGLE<br>可选取值<br><ul><li>`SINGLE`:  单券，即用户只能使用一次，使用后券失效</li><li>`PROGRESSIVE_BUNDLE`:  多次优惠，由一组批次组成，每阶梯次序对应一个批次。用户按顺序使用，每次核销后发放下一张券，直到用完为止</li></ul> |
+-| stock_bundle_id | string | false | 【投放批次组ID】 投放的批次组ID，通过请求创建商品券接口获得，具体可查看 [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) ，当且仅当 usage\_mode 为 PROGRESSIVE\_BUNDLE 时必传，其他模式不应填写。 |
++| stock_bundle_id | string | false | 【投放批次组ID】 投放的批次组ID，通过请求创建商品券接口获得，具体可查看 [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) ，当且仅当 usage_mode 为 PROGRESSIVE_BUNDLE 时必传，其他模式不应填写。 |
++| exclude_expired_coupon_from_limit | boolean | false | 【过期券不占用领取次数】 是否在用户领券后未使用而过期时，回退已计入的单用户领取次数。 `true`：过期（未核销失效）后可再领； `false`：过期仍占次数。已核销无论开关如何仍占次数。不传默认为 `false`。 |
  ## 应答参数
  
  200 OK
-@@ -92,10 +92,10 @@
+@@ -56,24 +57,25 @@
+ | plan.delivery_end_time | string | true | 【投放结束时间】 投放结束时间，遵循 [rfc3339](https://datatracker.ietf.org/doc/html/rfc3339) 标准格式，格式为YYYY-MM-DDTHH:mm:ss+TIMEZONE，YYYY-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | plan.product_coupon_id | string(40) | true | 【商品券ID】 商品券ID，通过请求创建商品券接口获得，具体可查看 [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) |
+ | plan.usage_mode | string | true | 【使用模式】 商品券使用模式<br>可选取值<br><ul><li>`SINGLE`:  单券，即用户只能使用一次，使用后券失效</li><li>`PROGRESSIVE_BUNDLE`:  多次优惠，由一组批次组成，每阶梯次序对应一个批次。用户按顺序使用，每次核销后发放下一张券，直到用完为止</li></ul> |
+-| plan.stock_id | string(40) | false | 【投放批次ID】 投放的商品券批次ID，通过请求创建商品券接口获得，具体可查看 [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) ，当且仅当 usage\_mode 为 SINGLE 时必传。 |
+-| plan.stock_bundle_id | string | false | 【投放批次组ID】 投放的批次组ID，通过请求创建商品券接口获得，具体可查看 [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) ，当且仅当 usage\_mode 为 PROGRESSIVE\_BUNDLE 时必填。 |
+-| plan.recommend_word | string(27) | false | 【营销标签】 用于在优惠左上角展示的运营推荐语信息。自定义文案，不超过9个中文字符或18个英文字符。若创建时未设置则不返回。 |
+-| plan.brand_id | string(32) | true | 【品牌ID】 创建投放计划的品牌ID，可登录 [合作伙伴平台](https://pay.weixin.qq.com/index.php/partner/public/home) ，在“品牌经营中心-合作品牌管理”页面查看已授权的brand\_id信息 |
++| plan.stock_id | string(40) | false | 【投放批次ID】 投放的商品券批次ID，通过请求创建商品券接口获得，具体可查看 [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) ，当且仅当 usage_mode 为 SINGLE 时必传。 |
++| plan.stock_bundle_id | string | false | 【投放批次组ID】 投放的批次组ID，通过请求创建商品券接口获得，具体可查看 [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) ，当且仅当 usage_mode 为 PROGRESSIVE_BUNDLE 时必填。 |
++| plan.recommend_word | string(27) | false | 【运营推荐语】 用于在优惠左上角展示的运营推荐语信息。自定义文案，不超过9个中文字符或18个英文字符。若创建时未设置则不返回。 |
++| plan.brand_id | string(32) | true | 【品牌ID】 创建投放计划的品牌ID，可登录 [合作伙伴平台](https://pay.weixin.qq.com/index.php/partner/public/home) ，在“品牌经营中心-合作品牌管理”页面查看已授权的brand_id信息 |
+ | plan.total_count | integer | true | 【投放总库存数量】 约定了投放计划的总投放库存。 |
+ | plan.user_limit | integer | true | 【单用户限领】 约定了投放计划单用户维度的限领数量； 非必填，如创建时未填写，则修改时不支持填写。 |
+ | plan.daily_limit | integer | true | 【单日限领】 用于约定投放计划单日可领取的最大数量，如创建时未填写，则修改时不支持填写。 |
+-| plan.reuse_coupon_config | boolean | true | 【是否复用商品券和批次信息】 是：表示从商品券和批次获取信息自动填充plan\_name、total\_count、user\_limit、daily\_limit、delivery\_start\_time、delivery\_end\_time。当投放计划在投放中状态时，若商品券批次的库存发生变化，投放计划会自动更新最新库存。<br>注：<br>plan\_name默认取投放商品券的name字段；<br>total\_count默认取投放批次的max\_count字段；<br>user\_limit默认取投放批次的max\_count\_per\_user字段；<br>daily\_limit默认取投放批次的max\_count\_per\_day字段；<br>delivery\_start\_time默认取商品券的available\_begin\_time字段；<br>delivery\_end\_time默认取批次的 available\_end\_time 字段并-1，若批次配置有 wait\_days\_after\_receive和available\_days信息，则delivery\_end\_time默认取值为 available\_end\_time - wait\_days\_after\_receive - available\_days -1。<br>否：表示自定义传入plan\_name、total\_count、user\_limit、daily\_limit、delivery\_start\_time、delivery\_end\_time，其中plan\_name、total\_count、delivery\_start\_time、delivery\_end\_time、user\_limit、daily\_limit必填 |
++| plan.reuse_coupon_config | boolean | true | 【是否复用商品券和批次信息】 `true`：表示从商品券和批次获取信息自动填充plan_name、total_count、user_limit、daily_limit、delivery_start_time、delivery_end_time。当投放计划在投放中状态时，若商品券批次的库存发生变化，投放计划会自动更新最新库存。<br>注：<br>plan_name默认取投放商品券的name字段；<br>total_count默认取投放批次的max_count字段；<br>user_limit默认取投放批次的max_count_per_user字段；<br>daily_limit默认取投放批次的max_count_per_day字段；<br>delivery_start_time默认取商品券的available_begin_time字段；<br>delivery_end_time默认取批次的 available_end_time 字段并-1，若批次配置有 wait_days_after_receive和available_days信息，则delivery_end_time默认取值为 available_end_time - wait_days_after_receive - available_days -1。<br>`false`：表示自定义传入plan_name、total_count、user_limit、daily_limit、delivery_start_time、delivery_end_time，其中plan_name、total_count、delivery_start_time、delivery_end_time、user_limit、daily_limit必填。 |
++| plan.exclude_expired_coupon_from_limit | boolean | false | 【过期券不占用领取次数】 是否在用户领券后未使用而过期时，回退已计入的单用户领取次数。 `true`：过期（未核销失效）后可再领。仅当开关为 `true` 时返回本字段；为 `false` 或未设置时不返回，商户应按未开启（过期仍占次数）处理。已核销无论开关如何仍占次数。 |
+ ## 错误码
+ 
+ 以下是本接口返回的错误码列表。详细错误码规则，请参考[微信支付接口规则-错误码和错误提示](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md#%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E9%94%99%E8%AF%AF%E6%8F%90%E7%A4%BA)
  
  | 状态码 | 错误码 | 描述 | 解决方案 |
  | --- | --- | --- | --- |
@@ -109,6 +115,251 @@
  
  请求示例
  
+@@ -103,7 +105,8 @@
+     "total_count" : 11000,
+     "user_limit" : 5,
+     "daily_limit" : 100,
+-    "reuse_coupon_config" : false
++    "reuse_coupon_config" : false,
++    "exclude_expired_coupon_from_limit" : true
+   }
+ }
+ 
+```
+
+### 分页查询投放计划列表
+- ID: `4016184563`
+- 路径: 摇一摇有优惠 > API列表 > 投放计划
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4016184563.md
+- 更新时间变更: 2025-09-27 11:06:05 -> 2026-12-11 07:35:14
+- 本地文件: `pages/4016184563.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2025.09.27
++>更新时间：2026.12.11
+ 
+ 分页查询投放计划列表
+ 
+@@ -27,7 +27,7 @@
+ ### Path 参数
+ | 参数名 | 类型 | 必填 | 描述 |
+ | --- |  --- | --- | --- |
+-| brand_id | string | true | 【品牌ID】 创建投放计划的品牌ID，可登录 [合作伙伴平台](https://pay.weixin.qq.com/index.php/partner/public/home) ，在“品牌经营中心-合作品牌管理”页面查看已授权的brand\_id |
++| brand_id | string | true | 【品牌ID】 创建投放计划的品牌ID，可登录 [合作伙伴平台](https://pay.weixin.qq.com/index.php/partner/public/home) ，在“品牌经营中心-合作品牌管理”页面查看已授权的brand_id |
+ ### Query 参数
+ | 参数名 | 类型 | 必填 | 描述 |
+ | --- |  --- | --- | --- |
+@@ -51,24 +51,25 @@
+ | plan_list.delivery_end_time | string | true | 【投放结束时间】 投放结束时间，遵循 [rfc3339](https://datatracker.ietf.org/doc/html/rfc3339) 标准格式，格式为YYYY-MM-DDTHH:mm:ss+TIMEZONE，YYYY-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | plan_list.product_coupon_id | string(40) | true | 【商品券ID】 商品券ID，通过请求创建商品券接口获得，具体可查看 [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) |
+ | plan_list.usage_mode | string | true | 【使用模式】 商品券使用模式<br>可选取值<br><ul><li>`SINGLE`:  单券，即用户只能使用一次，使用后券失效</li><li>`PROGRESSIVE_BUNDLE`:  多次优惠，由一组批次组成，每阶梯次序对应一个批次。用户按顺序使用，每次核销后发放下一张券，直到用完为止</li></ul> |
+-| plan_list.stock_id | string(40) | false | 【投放批次ID】 投放的商品券批次ID，通过请求创建商品券接口获得，具体可查看 [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) ，当且仅当 usage\_mode 为 SINGLE 时必传。 |
+-| plan_list.stock_bundle_id | string | false | 【投放批次组ID】 投放的批次组ID，通过请求创建商品券接口获得，具体可查看 [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) ，当且仅当 usage\_mode 为 PROGRESSIVE\_BUNDLE 时必填。 |
+-| plan_list.recommend_word | string(27) | false | 【营销标签】 用于在优惠左上角展示的运营推荐语信息。自定义文案，不超过9个中文字符或18个英文字符。若创建时未设置则不返回。 |
+-| plan_list.brand_id | string(32) | true | 【品牌ID】 创建投放计划的品牌ID，可登录 [合作伙伴平台](https://pay.weixin.qq.com/index.php/partner/public/home) ，在“品牌经营中心-合作品牌管理”页面查看已授权的brand\_id信息 |
++| plan_list.stock_id | string(40) | false | 【投放批次ID】 投放的商品券批次ID，通过请求创建商品券接口获得，具体可查看 [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) ，当且仅当 usage_mode 为 SINGLE 时必传。 |
++| plan_list.stock_bundle_id | string | false | 【投放批次组ID】 投放的批次组ID，通过请求创建商品券接口获得，具体可查看 [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) ，当且仅当 usage_mode 为 PROGRESSIVE_BUNDLE 时必填。 |
++| plan_list.recommend_word | string(27) | false | 【运营推荐语】 用于在优惠左上角展示的运营推荐语信息。自定义文案，不超过9个中文字符或18个英文字符。若创建时未设置则不返回。 |
++| plan_list.brand_id | string(32) | true | 【品牌ID】 创建投放计划的品牌ID，可登录 [合作伙伴平台](https://pay.weixin.qq.com/index.php/partner/public/home) ，在“品牌经营中心-合作品牌管理”页面查看已授权的brand_id信息 |
+ | plan_list.total_count | integer | true | 【投放总库存数量】 约定了投放计划的总投放库存。 |
+ | plan_list.user_limit | integer | true | 【单用户限领】 约定了投放计划单用户维度的限领数量； 非必填，如创建时未填写，则修改时不支持填写。 |
+ | plan_list.daily_limit | integer | true | 【单日限领】 用于约定投放计划单日可领取的最大数量，如创建时未填写，则修改时不支持填写。 |
+-| plan_list.reuse_coupon_config | boolean | true | 【是否复用商品券和批次信息】 是：表示从商品券和批次获取信息自动填充plan\_name、total\_count、user\_limit、daily\_limit、delivery\_start\_time、delivery\_end\_time。当投放计划在投放中状态时，若商品券批次的库存发生变化，投放计划会自动更新最新库存。<br>注：<br>plan\_name默认取投放商品券的name字段；<br>total\_count默认取投放批次的max\_count字段；<br>user\_limit默认取投放批次的max\_count\_per\_user字段；<br>daily\_limit默认取投放批次的max\_count\_per\_day字段；<br>delivery\_start\_time默认取商品券的available\_begin\_time字段；<br>delivery\_end\_time默认取批次的 available\_end\_time 字段并-1，若批次配置有 wait\_days\_after\_receive和available\_days信息，则delivery\_end\_time默认取值为 available\_end\_time - wait\_days\_after\_receive - available\_days -1。<br>否：表示自定义传入plan\_name、total\_count、user\_limit、daily\_limit、delivery\_start\_time、delivery\_end\_time，其中plan\_name、total\_count、delivery\_start\_time、delivery\_end\_time、user\_limit、daily\_limit必填 |
++| plan_list.reuse_coupon_config | boolean | true | 【是否复用商品券和批次信息】 `true`：表示从商品券和批次获取信息自动填充plan_name、total_count、user_limit、daily_limit、delivery_start_time、delivery_end_time。当投放计划在投放中状态时，若商品券批次的库存发生变化，投放计划会自动更新最新库存。<br>注：<br>plan_name默认取投放商品券的name字段；<br>total_count默认取投放批次的max_count字段；<br>user_limit默认取投放批次的max_count_per_user字段；<br>daily_limit默认取投放批次的max_count_per_day字段；<br>delivery_start_time默认取商品券的available_begin_time字段；<br>delivery_end_time默认取批次的 available_end_time 字段并-1，若批次配置有 wait_days_after_receive和available_days信息，则delivery_end_time默认取值为 available_end_time - wait_days_after_receive - available_days -1。<br>`false`：表示自定义传入plan_name、total_count、user_limit、daily_limit、delivery_start_time、delivery_end_time，其中plan_name、total_count、delivery_start_time、delivery_end_time、user_limit、daily_limit必填。 |
++| plan_list.exclude_expired_coupon_from_limit | boolean | false | 【过期券不占用领取次数】 是否在用户领券后未使用而过期时，回退已计入的单用户领取次数。 `true`：过期（未核销失效）后可再领。仅当开关为 `true` 时返回本字段；为 `false` 或未设置时不返回，商户应按未开启（过期仍占次数）处理。已核销无论开关如何仍占次数。 |
+ ## 错误码
+ 
+ 以下是本接口返回的错误码列表。详细错误码规则，请参考[微信支付接口规则-错误码和错误提示](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md#%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E9%94%99%E8%AF%AF%E6%8F%90%E7%A4%BA)
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+-| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
+-| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
+-| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
++| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
++| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
++| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
++| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
+ 
+ 请求示例
+ 
+@@ -100,7 +101,8 @@
+       "total_count" : 11000,
+       "user_limit" : 5,
+       "daily_limit" : 100,
+-      "reuse_coupon_config" : false
++      "reuse_coupon_config" : false,
++      "exclude_expired_coupon_from_limit" : true
+     }
+   ]
+ }
+```
+
+### 更新投放计划
+- ID: `4016184594`
+- 路径: 摇一摇有优惠 > API列表 > 投放计划
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4016184594.md
+- 更新时间变更: 2025-09-27 11:06:26 -> 2026-12-11 07:35:15
+- 本地文件: `pages/4016184594.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,6 +1,8 @@
+->更新时间：2025.09.27
++>更新时间：2026.12.11
+ 
+-更新投放计划
++更新投放计划。仅支持修改本接口 `modify_content` 中包含的字段，按需传入即可。若创建时 `reuse_coupon_config` 为 `true`，不支持修改 `plan_name`、 `delivery_end_time`、 `total_count`、 `user_limit`、 `daily_limit`，仅可修改 `recommend_word`。
++
++审核说明：投放中且审核已通过的计划，仅修改 `delivery_end_time`、 `total_count`、 `user_limit`、 `daily_limit`、 `recommend_word` 可免审直接生效（关联商品券未触发重审时）；修改 `plan_name` 或处于其他状态时需重新审核。
+ 
+ 
+ 
+@@ -33,12 +35,12 @@
+ | 参数名 | 类型 | 必填 | 描述 |
+ | --- |  --- | --- | --- |
+ | modify_content | object | true | 【修改内容】 修改内容，修改哪个字段就填入哪个字段 |
+-| modify_content.plan_name | string(36) | false | 【投放计划名称】 投放计划，用于内部管理，不做C端展示 |
+-| modify_content.delivery_end_time | string | false | 【投放结束时间】 投放结束时间，遵循 [rfc3339](https://datatracker.ietf.org/doc/html/rfc3339) 标准格式，格式为YYYY-MM-DDTHH:mm:ss+TIMEZONE，YYYY-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。注：活动结束时间仅支持延长，不支持减少。商品券会随批次结束时间到期而直接失效，因此投放活动的结束时间需早于批次时间，保证用户不会在活动期间领取到一张立即过期的券。<br>情况1: 若商品券配置了wait\_days\_after\_receive（领券后需等待N天生效）和available\_days（券生效后N天内可用），则活动结束时间最长可配置为【available\_end\_time（批次结束时间）- wait\_days\_after\_receive（领券后需等待N天生效）- available\_days（券生效后N天内可用） -1 】。<br>情况2: 若商品券没有配置了wait\_days\_after\_receive（领券后需等待N天生效）和available\_days（券生效后N天内可用），则活动结束时间最长可配置为【available\_end\_time（批次结束时间） -1】。 |
++| modify_content.plan_name | string(36) | false | 【投放计划名称】 投放计划名称。用于商户识别与管理该投放计划，在查询投放计划列表接口返回的 plan_name 中展示；若使用品牌经营中心，在投放计划详情的「投放计划名称」中展示。通过更新投放计划接口修改后，以上位置将展示新名称。修改本字段需重新审核，审核通过后生效。 |
++| modify_content.delivery_end_time | string | false | 【投放结束时间】 投放结束时间，遵循 [rfc3339](https://datatracker.ietf.org/doc/html/rfc3339) 标准格式，格式为YYYY-MM-DDTHH:mm:ss+TIMEZONE，YYYY-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。创建时未填写则修改时不可补填。注：活动结束时间仅支持延长，不支持减少。商品券会随批次结束时间到期而直接失效，因此投放活动的结束时间需早于批次时间，保证用户不会在活动期间领取到一张立即过期的券。<br>情况1: 若商品券配置了wait_days_after_receive（领券后需等待N天生效）和available_days（券生效后N天内可用），则活动结束时间最长可配置为【available_end_time（批次结束时间）- wait_days_after_receive（领券后需等待N天生效）- available_days（券生效后N天内可用） -1 】。<br>情况2: 若商品券没有配置了wait_days_after_receive（领券后需等待N天生效）和available_days（券生效后N天内可用），则活动结束时间最长可配置为【available_end_time（批次结束时间） -1】。 |
+ | modify_content.total_count | integer | false | 【投放总库存数量】 约定了投放计划的总投放库存，创建投放计划的券可用库存需在 10000 以上。注：修改后活动库存需大于原库存，不支持减少库存。 |
+ | modify_content.user_limit | integer | false | 【单用户限领】 约定了投放计划用户维度的限领；非必填，如创建时未填写，则修改时不支持填写。注：修改后单用户限额需大于原单用户限额，不支持减少限额。 |
+ | modify_content.daily_limit | integer | false | 【单日限领】 约定了投放计划单用户单日维度的限领；非必填，如创建时未填写，则修改时不支持填写。注：修改后活动日限额需大于原限额，不支持减少日限额。 |
+-| modify_content.recommend_word | string(27) | false | 【营销标签】 用于在优惠左上角展示的运营推荐语信息。自定义文案，不超过9个中文字符或18个英文字符 |
++| modify_content.recommend_word | string(27) | false | 【运营推荐语】 用于在优惠左上角展示的运营推荐语信息。自定义文案，不超过9个中文字符或18个英文字符 |
+ | out_request_no | string(40) | true | 【修改请求单号】 修改投放计划的请求流水号，品牌侧需保持唯一性，可使用 数字、大小写字母、下划线 `_`、短横线 `-` 组成，长度在6-40个字符之间 |
+ ## 应答参数
+ 
+@@ -54,24 +56,25 @@
+ | plan.delivery_end_time | string | true | 【投放结束时间】 投放结束时间，遵循 [rfc3339](https://datatracker.ietf.org/doc/html/rfc3339) 标准格式，格式为YYYY-MM-DDTHH:mm:ss+TIMEZONE，YYYY-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | plan.product_coupon_id | string(40) | true | 【商品券ID】 商品券ID，通过请求创建商品券接口获得，具体可查看 [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) |
+ | plan.usage_mode | string | true | 【使用模式】 商品券使用模式<br>可选取值<br><ul><li>`SINGLE`:  单券，即用户只能使用一次，使用后券失效</li><li>`PROGRESSIVE_BUNDLE`:  多次优惠，由一组批次组成，每阶梯次序对应一个批次。用户按顺序使用，每次核销后发放下一张券，直到用完为止</li></ul> |
+-| plan.stock_id | string(40) | false | 【投放批次ID】 投放的商品券批次ID，通过请求创建商品券接口获得，具体可查看 [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) ，当且仅当 usage\_mode 为 SINGLE 时必传。 |
+-| plan.stock_bundle_id | string | false | 【投放批次组ID】 投放的批次组ID，通过请求创建商品券接口获得，具体可查看 [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) ，当且仅当 usage\_mode 为 PROGRESSIVE\_BUNDLE 时必填。 |
+-| plan.recommend_word | string(27) | false | 【营销标签】 用于在优惠左上角展示的运营推荐语信息。自定义文案，不超过9个中文字符或18个英文字符。若创建时未设置则不返回。 |
+-| plan.brand_id | string(32) | true | 【品牌ID】 创建投放计划的品牌ID，可登录 [合作伙伴平台](https://pay.weixin.qq.com/index.php/partner/public/home) ，在“品牌经营中心-合作品牌管理”页面查看已授权的brand\_id信息 |
++| plan.stock_id | string(40) | false | 【投放批次ID】 投放的商品券批次ID，通过请求创建商品券接口获得，具体可查看 [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) ，当且仅当 usage_mode 为 SINGLE 时必传。 |
++| plan.stock_bundle_id | string | false | 【投放批次组ID】 投放的批次组ID，通过请求创建商品券接口获得，具体可查看 [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) ，当且仅当 usage_mode 为 PROGRESSIVE_BUNDLE 时必填。 |
++| plan.recommend_word | string(27) | false | 【运营推荐语】 用于在优惠左上角展示的运营推荐语信息。自定义文案，不超过9个中文字符或18个英文字符。若创建时未设置则不返回。 |
++| plan.brand_id | string(32) | true | 【品牌ID】 创建投放计划的品牌ID，可登录 [合作伙伴平台](https://pay.weixin.qq.com/index.php/partner/public/home) ，在“品牌经营中心-合作品牌管理”页面查看已授权的brand_id信息 |
+ | plan.total_count | integer | true | 【投放总库存数量】 约定了投放计划的总投放库存。 |
+ | plan.user_limit | integer | true | 【单用户限领】 约定了投放计划单用户维度的限领数量； 非必填，如创建时未填写，则修改时不支持填写。 |
+ | plan.daily_limit | integer | true | 【单日限领】 用于约定投放计划单日可领取的最大数量，如创建时未填写，则修改时不支持填写。 |
+-| plan.reuse_coupon_config | boolean | true | 【是否复用商品券和批次信息】 是：表示从商品券和批次获取信息自动填充plan\_name、total\_count、user\_limit、daily\_limit、delivery\_start\_time、delivery\_end\_time。当投放计划在投放中状态时，若商品券批次的库存发生变化，投放计划会自动更新最新库存。<br>注：<br>plan\_name默认取投放商品券的name字段；<br>total\_count默认取投放批次的max\_count字段；<br>user\_limit默认取投放批次的max\_count\_per\_user字段；<br>daily\_limit默认取投放批次的max\_count\_per\_day字段；<br>delivery\_start\_time默认取商品券的available\_begin\_time字段；<br>delivery\_end\_time默认取批次的 available\_end\_time 字段并-1，若批次配置有 wait\_days\_after\_receive和available\_days信息，则delivery\_end\_time默认取值为 available\_end\_time - wait\_days\_after\_receive - available\_days -1。<br>否：表示自定义传入plan\_name、total\_count、user\_limit、daily\_limit、delivery\_start\_time、delivery\_end\_time，其中plan\_name、total\_count、delivery\_start\_time、delivery\_end\_time、user\_limit、daily\_limit必填 |
++| plan.reuse_coupon_config | boolean | true | 【是否复用商品券和批次信息】 `true`：表示从商品券和批次获取信息自动填充plan_name、total_count、user_limit、daily_limit、delivery_start_time、delivery_end_time。当投放计划在投放中状态时，若商品券批次的库存发生变化，投放计划会自动更新最新库存。<br>注：<br>plan_name默认取投放商品券的name字段；<br>total_count默认取投放批次的max_count字段；<br>user_limit默认取投放批次的max_count_per_user字段；<br>daily_limit默认取投放批次的max_count_per_day字段；<br>delivery_start_time默认取商品券的available_begin_time字段；<br>delivery_end_time默认取批次的 available_end_time 字段并-1，若批次配置有 wait_days_after_receive和available_days信息，则delivery_end_time默认取值为 available_end_time - wait_days_after_receive - available_days -1。<br>`false`：表示自定义传入plan_name、total_count、user_limit、daily_limit、delivery_start_time、delivery_end_time，其中plan_name、total_count、delivery_start_time、delivery_end_time、user_limit、daily_limit必填。 |
++| plan.exclude_expired_coupon_from_limit | boolean | false | 【过期券不占用领取次数】 是否在用户领券后未使用而过期时，回退已计入的单用户领取次数。 `true`：过期（未核销失效）后可再领。仅当开关为 `true` 时返回本字段；为 `false` 或未设置时不返回，商户应按未开启（过期仍占次数）处理。已核销无论开关如何仍占次数。 |
+ ## 错误码
+ 
+ 以下是本接口返回的错误码列表。详细错误码规则，请参考[微信支付接口规则-错误码和错误提示](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md#%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E9%94%99%E8%AF%AF%E6%8F%90%E7%A4%BA)
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+-| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
+-| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
+-| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
++| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
++| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
++| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
++| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
+ 
+ 请求示例
+ 
+@@ -101,7 +104,8 @@
+     "total_count" : 11000,
+     "user_limit" : 5,
+     "daily_limit" : 100,
+-    "reuse_coupon_config" : false
++    "reuse_coupon_config" : false,
++    "exclude_expired_coupon_from_limit" : true
+   }
+ }
+ 
+```
+
+### 设置投放计划回调地址
+- ID: `4016184598`
+- 路径: 摇一摇有优惠 > API列表 > 投放计划
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4016184598.md
+- 更新时间变更: 2025-09-27 11:07:12 -> 2026-12-11 07:35:15
+- 本地文件: `pages/4016184598.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,6 +1,6 @@
+->更新时间：2025.09.27
++>更新时间：2026.12.11
+ 
+-投放计划创建后，如果设置了回调地址，当投放计划的状态 plan\_state 或者审批状态 audit\_state 发生变更时，会回调给品牌方。
++投放计划创建后，如果设置了回调地址，当投放计划的状态 plan_state 或者审批状态 audit_state 发生变更时，会回调给服务商。
+ 
+ 
+ 
+@@ -32,24 +32,24 @@
+ ### Body 参数
+ | 参数名 | 类型 | 必填 | 描述 |
+ | --- |  --- | --- | --- |
+-| notify_url | string(256) | true | 【通知回调地址】 通知回调地址，需按照 [notify\_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 |
++| notify_url | string(256) | true | 【通知回调地址】 通知回调地址，需按照 [notify_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 |
+ ## 应答参数
+ 
+ 200 OK
+ 
+ | 参数名 | 类型 | 必填 | 描述 |
+ | --- |  --- | --- | --- |
+-| notify_url | string(256) | true | 【通知回调地址】 通知回调地址，投放计划发生状态变更时通知品牌方的通知地址 |
++| notify_url | string(256) | true | 【通知回调地址】 通知回调地址，投放计划发生状态变更时通知服务商的通知地址 |
+ ## 错误码
+ 
+ 以下是本接口返回的错误码列表。详细错误码规则，请参考[微信支付接口规则-错误码和错误提示](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md#%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E9%94%99%E8%AF%AF%E6%8F%90%E7%A4%BA)
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+-| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
+-| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
+-| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
++| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
++| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
++| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
++| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
+ 
+ 请求示例
+ 
+```
+
+### 提交申请单
+- ID: `4014090649`
+- 路径: 平台收付通-电商交易解决方案 > 修改主体信息 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4014090649.md
+- 更新时间变更: 2026-12-10 06:48:05 -> 2026-12-11 07:57:11
+- 本地文件: `pages/4014090649.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2026.12.10
++>更新时间：2026.12.11
+ 
+ 服务商使用该接口提交商家主体资料变更申请，帮助商家修改主体资料。
+ 
+@@ -46,7 +46,7 @@
+ | certificate_info.cert_copy | string(256) | true | 【证书照片】 请填写通过 [《图片上传API》](https://pay.weixin.qq.com/doc/v3/partner/4012760432.md) 预先上传图片生成好的MediaID。 |
+ | certificate_info.merchant_name | string(128) | true | 【商户名称】 请填写登记证书上的商户名称<br>1、长度为2-128个字符<br>2、前后不能有空格、制表符、换行符<br>3、不能仅含数字、特殊字符<br>4、仅能填写数字、英文字母、汉字及特殊字符<br>5、仅支持utf-8格式 |
+ | certificate_info.legal_person | string(100) | true | 【法人姓名】 请填写登记证书上的法定代表人姓名<br>1、长度为2-100个字符<br>2、前后不能有空格、制表符、换行符<br>3、不能仅含特殊字符<br>4、仅能填写数字、英文字母、汉字及特殊字符 |
+-| certificate_info.company_address | string(512) | true | 【注册地址】 请填写登记证书的注册地址<br>1、长度为4-512个字符<br>2、前后不能有空格、制表符、换行符<br>3、不能仅含数字、特殊字符<br>4、仅能填写数字、英文字母、汉字及特殊字符<br>5、仅支持utf-8格式 |
++| certificate_info.company_address | string(512) | true | 【注册地址】 请填写登记证书的注册地址<br>1、长度为1-512个字符<br>2、前后不能有空格、制表符、换行符<br>3、不能仅含数字、特殊字符<br>4、仅能填写数字、英文字母、汉字及特殊字符<br>5、仅支持utf-8格式 |
+ | certificate_info.cert_period_begin | string(128) | true | 【有效期开始时间】 1、日期格式应满足合法的yyyy-MM-DD格式<br>2、开始时间不能小于1900-01-01<br>3、开始时间不能大于等于当前日期 |
+ | certificate_info.cert_period_end | string(128) | true | 【有效期结束时间】 1、日期格式应满足合法的yyyy-MM-DD格式或长期<br>2、结束时间需大于开始时间 |
+ | finance_institution_info | object | false | 【金融机构许可证】 主体资料变更范围未指定仅受益所有人资料，且当主体是金融机构时，必填 |
 ```
 
 ## 附录：所有页面清单
@@ -609,11 +860,11 @@
 | 489 | [开发接入准备](pages/4016060552.md) | `4016060552` | 2026-10-20 08:46:40 | 摇一摇有优惠 |
 | 490 | [开发指引](pages/4016110225.md) | `4016110225` | 2026-11-24 02:43:08 | 摇一摇有优惠 |
 | 491 | [常见问题](pages/4017418618.md) | `4017418618` | 2026-01-30 07:18:49 | 摇一摇有优惠 |
-| 492 | [创建投放计划](pages/4016184554.md) | `4016184554` | 2025-12-31 07:07:29 | 摇一摇有优惠 > API列表 > 投放计划 |
-| 493 | [分页查询投放计划列表](pages/4016184563.md) | `4016184563` | 2025-09-27 11:06:05 | 摇一摇有优惠 > API列表 > 投放计划 |
-| 494 | [更新投放计划](pages/4016184594.md) | `4016184594` | 2025-09-27 11:06:26 | 摇一摇有优惠 > API列表 > 投放计划 |
+| 492 | [创建投放计划](pages/4016184554.md) | `4016184554` | 2026-12-11 07:35:13 | 摇一摇有优惠 > API列表 > 投放计划 |
+| 493 | [分页查询投放计划列表](pages/4016184563.md) | `4016184563` | 2026-12-11 07:35:14 | 摇一摇有优惠 > API列表 > 投放计划 |
+| 494 | [更新投放计划](pages/4016184594.md) | `4016184594` | 2026-12-11 07:35:15 | 摇一摇有优惠 > API列表 > 投放计划 |
 | 495 | [终止投放计划](pages/4016184572.md) | `4016184572` | 2025-09-27 11:06:52 | 摇一摇有优惠 > API列表 > 投放计划 |
-| 496 | [设置投放计划回调地址](pages/4016184598.md) | `4016184598` | 2025-09-27 11:07:12 | 摇一摇有优惠 > API列表 > 投放计划 |
+| 496 | [设置投放计划回调地址](pages/4016184598.md) | `4016184598` | 2026-12-11 07:35:15 | 摇一摇有优惠 > API列表 > 投放计划 |
 | 497 | [投放计划状态变更通知](pages/4016168699.md) | `4016168699` | 2026-03-23 07:44:52 | 摇一摇有优惠 > API列表 > 投放计划 |
 | 498 | [投放计划功能介绍](pages/4016402231.md) | `4016402231` | 2026-06-10 07:28:14 | 摇一摇有优惠 > 附录 |
 | 499 | [投放计划配置指引](pages/4016111064.md) | `4016111064` | 2026-11-10 07:21:18 | 摇一摇有优惠 > 附录 |
@@ -964,7 +1215,7 @@
 | 844 | [申请资金出境](pages/4012476113.md) | `4012476113` | 2024-11-05 02:22:26 | 平台收付通-电商交易解决方案 > 跨境付款 > API列表 |
 | 845 | [查询出境结果](pages/4012476127.md) | `4012476127` | 2024-11-05 02:23:59 | 平台收付通-电商交易解决方案 > 跨境付款 > API列表 |
 | 846 | [获取购付汇账单文件下载链接](pages/4012476132.md) | `4012476132` | 2024-11-05 02:32:27 | 平台收付通-电商交易解决方案 > 跨境付款 > API列表 |
-| 847 | [提交申请单](pages/4014090649.md) | `4014090649` | 2026-12-10 06:48:05 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
+| 847 | [提交申请单](pages/4014090649.md) | `4014090649` | 2026-12-11 07:57:11 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
 | 848 | [撤销申请单](pages/4014090672.md) | `4014090672` | 2025-03-31 06:45:49 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
 | 849 | [查询申请单状态-使用业务单号](pages/4014090667.md) | `4014090667` | 2025-03-31 06:45:50 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
 | 850 | [查询申请单状态-使用申请单号](pages/4014090655.md) | `4014090655` | 2025-03-31 06:45:51 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
