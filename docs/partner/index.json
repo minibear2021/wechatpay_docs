@@ -4681,9 +4681,9 @@
     },
     {
       "docId": "4015792570",
-      "title": "发票开具成功通知",
+      "title": "发票开具结果通知",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015792570.md",
-      "updateTime": "1764727793",
+      "updateTime": "1797319441",
       "fullPath": "微信电子发票 > API列表"
     },
     {
@@ -4695,9 +4695,9 @@
     },
     {
       "docId": "4015792571",
-      "title": "发票冲红成功通知",
+      "title": "发票冲红结果通知",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015792571.md",
-      "updateTime": "1764727793",
+      "updateTime": "1797319441",
       "fullPath": "微信电子发票 > API列表"
     },
     {
@@ -5831,7 +5831,7 @@
       "docId": "4013049135",
       "title": "商户提现状态变更通知",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013049135.md",
-      "updateTime": "1740390587",
+      "updateTime": "1797319412",
       "fullPath": "平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表"
     },
     {

@@ -1,7 +1,7 @@
 # 微信支付文档更新报告 - 合作伙伴
 
 **文档类型**: 合作伙伴 (partner)
-**生成时间**: 20261214_145825
+**生成时间**: 20261215_195313
 **文档总数**: 930
 **数据来源**: https://pay.weixin.qq.com/doc/v3/partner/llms.txt
 
@@ -9,8 +9,8 @@
 
 - 新增: 0 个页面
 - 删除: 0 个页面
-- 修改: 2 个页面
-- 成功拉取: 2 个页面
+- 修改: 3 个页面
+- 成功拉取: 3 个页面
 - 拉取失败: 0 个页面
 - llms.txt 变更: 是
 
@@ -20,165 +20,211 @@
 --- llms_old.txt
 +++ llms.txt
 @@ -1,4 +1,4 @@
-->更新时间：2026.12.11
-+>更新时间：2026.12.14
+->更新时间：2026.12.14
++>更新时间：2026.12.15
  
  # 微信支付合作伙伴平台文档中心
  
+@@ -922,9 +922,9 @@
+ - [上传电子发票文件](https://pay.weixin.qq.com/doc/v3/partner/4015792580.md)
+ - [将电子发票插入微信用户卡包](https://pay.weixin.qq.com/doc/v3/partner/4015792579.md)
+ - [用户发票抬头填写完成通知](https://pay.weixin.qq.com/doc/v3/partner/4015792559.md)
+-- [发票开具成功通知](https://pay.weixin.qq.com/doc/v3/partner/4015792570.md)
++- [发票开具结果通知](https://pay.weixin.qq.com/doc/v3/partner/4015792570.md)
+ - [发票插入用户卡包成功通知](https://pay.weixin.qq.com/doc/v3/partner/4015792578.md)
+-- [发票冲红成功通知](https://pay.weixin.qq.com/doc/v3/partner/4015792571.md)
++- [发票冲红结果通知](https://pay.weixin.qq.com/doc/v3/partner/4015792571.md)
+ - [发票卡券作废通知](https://pay.weixin.qq.com/doc/v3/partner/4015792560.md)
+ ### 附录
+ - [成品油单位转换公式](https://pay.weixin.qq.com/doc/v3/partner/4016730844.md)
 ```
 
 ## 修改页面
 
-### 提交申请单
-- ID: `4012722388`
-- 路径: 商户开户意愿确认 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4012722388.md
-- 更新时间变更: 2025-01-09 03:10:33 -> 2026-12-14 02:10:11
-- 本地文件: `pages/4012722388.md`
+### 发票开具结果通知
+- ID: `4015792570`
+- 路径: 微信电子发票 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4015792570.md
+- 更新时间变更: 2025-12-03 02:09:53 -> 2026-12-15 07:24:01
+- 本地文件: `pages/4015792570.md`
 
 ```diff
 --- old.md
 +++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2025.01.09
-+>更新时间：2026.12.14
+@@ -1,10 +1,10 @@
+->更新时间：2025.12.03
++>更新时间：2026.12.15
  
- 渠道商可以通过该接口向微信支付提交商户的联系人、主体等信息，根据指引完成商户开户意愿确认。
+ ## 一、回调描述
  
-@@ -58,16 +58,16 @@
- | subject_info.business_licence_info.licence_copy | string(255) | true | 【营业执照照片】 1、照片应正面拍摄、清晰、四角完整、无反光或遮挡；不得翻拍、截图、镜像、PS；<br>2、上传彩色照片、彩色扫描件，复印件需加盖公章鲜章。<br>3、水印仅限于微信支付业务相关。<br>4、指引与示例可参考【[指引文档](https://kf.qq.com/faq/220307J3iYbE220307vmuY3E.html)】<br>5、请填写通过《[图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4012760509.md)》预先上传图片生成好的MediaID |
- | subject_info.business_licence_info.merchant_name | string(128) | true | 【商户名称】 1、长度为2-128个字符<br>2、前后不能有空格、制表符、换行符<br>3、不能仅含数字、特殊字符<br>4、仅能填写数字、英文字母、汉字及特殊字符<br>5、仅支持utf-8格式<br>6、个体户证件为以下情况时，按照个体户XXX命名（XXX是营业执照经营人姓名）：营业执照登记名称为空、仅含数字、仅含特殊字符、“无”、“无字号”<br>7、个体户不能使用“企业”“公司”或“农民专业合作社”结尾 |
- | subject_info.business_licence_info.legal_person | string(100) | true | 【法定代表人姓名】 请填写营业执照的经营者/法定代表人姓名<br>1、长度为2-100个字符<br>2、前后不能有空格、制表符、换行符<br>3、不能仅含特殊字符<br>4、仅能填写数字、英文字母、汉字及特殊字符 |
--| subject_info.business_licence_info.company_address | string(128) | true | 【注册地址】 建议填写营业执照的注册地址<br>1、长度为4-128个字符<br>2、前后不能有空格、制表符、换行符<br>3、不能仅含数字、特殊字符<br>4、仅能填写数字、英文字母、汉字及特殊字符<br>5、仅支持utf-8格式 |
--| subject_info.business_licence_info.licence_valid_date | string(64) | true | 【营业执照有效日期】 1、日期格式应满足合法的YYYY-MM-DD格式，参见示例值<br>2、开始时间不能小于1900-01-01<br>3、若证件有效期为长期，请填写：长期。<br>4、开始时间不能大于等于当前日期，结束时间需大于开始时间。<br>示例值：\[\\"2017-10-28\\",\\"长期\\"\] |
-+| subject_info.business_licence_info.company_address | string | true | 【注册地址】 建议填写营业执照的注册地址<br>1、长度为1-512个字符<br>2、前后不能有空格、制表符、换行符<br>3、不能仅含数字、特殊字符<br>4、仅能填写数字、英文字母、汉字及特殊字符<br>5、仅支持utf-8格式 |
-+| subject_info.business_licence_info.licence_valid_date | string(64) | true | 【营业执照有效日期】 1、日期格式应满足合法的YYYY-MM-DD格式，参见示例值<br>2、开始时间不能小于1900-01-01<br>3、若证件有效期为长期，请填写：长期。<br>4、开始时间不能大于等于当前日期，结束时间需大于开始时间。<br>示例值：[\"2017-10-28\",\"长期\"] |
- | subject_info.certificate_info | object | false | 【登记证书信息】 主体为政府机关/事业单位/社会组织时，必填。 |
- | subject_info.certificate_info.cert_type | string | true | 【证书类型】 登记证书的类型。<br>1、主体为“政府机关/事业单位/社会组织”时，请上传登记证书类型。<br>当主体为事业单位时，选择此枚举值：<br>`CERTIFICATE_TYPE_2388`：事业单位法人证书<br>当主体为政府机关，选择此枚举值：<br>`CERTIFICATE_TYPE_2389`：统一社会信用代码证书<br>当主体为社会组织，选择以下枚举值之一：<br>`CERTIFICATE_TYPE_2389`：统一社会信用代码证书<br>`CERTIFICATE_TYPE_2394`：社会团体法人登记证书<br>`CERTIFICATE_TYPE_2395`：民办非企业单位登记证书<br>`CERTIFICATE_TYPE_2396`：基金会法人登记证书<br>`CERTIFICATE_TYPE_2520`：执业许可证/执业证<br>`CERTIFICATE_TYPE_2521`：基层群众性自治组织特别法人统一社会信用代码证<br>`CERTIFICATE_TYPE_2522`：农村集体经济组织登记证<br>`CERTIFICATE_TYPE_2399`：宗教活动场所登记证<br>`CERTIFICATE_TYPE_2400`：政府部门下发的其他有效证明文件 |
- | subject_info.certificate_info.cert_number | string(50) | true | 【证书编号】 请输入与所选证书类型相匹配且符合国家标准规范的证书号，其中除政府证明文件外，需满足18位阿拉伯数字或大写英文字母（不得包含英文字母I/O/Z/S/V） |
- | subject_info.certificate_info.cert_copy | string(255) | true | 【证书照片】 1、照片应正面拍摄、清晰、四角完整、无反光或遮挡；不得翻拍、截图、镜像、PS；<br>2、上传彩色照片、彩色扫描件，复印件需加盖公章鲜章。<br>3、水印仅限于微信支付业务相关。<br>4、指引与示例可参考【[指引文档](https://kf.qq.com/faq/220307J3iYbE220307vmuY3E.html)】<br>5、请填写通过《 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4012760509.md)》预先上传图片生成好的MediaID |
- | subject_info.certificate_info.merchant_name | string(128) | true | 【商户名称】 请填写登记证书上的商户名称<br>1、长度为2-128个字符<br>2、前后不能有空格、制表符、换行符<br>3、不能仅含数字、特殊字符<br>4、仅能填写数字、英文字母、汉字及特殊字符<br>5、仅支持utf-8格式 |
- | subject_info.certificate_info.legal_person | string(100) | true | 【法定代表人姓名】 请填写登记证书上的法定代表人姓名<br>1、长度为2-100个字符<br>2、前后不能有空格、制表符、换行符<br>3、不能仅含特殊字符<br>4、仅能填写数字、英文字母、汉字及特殊字符 |
--| subject_info.certificate_info.company_address | string(128) | true | 【注册地址】 请填写登记证书的注册地址<br>1、长度为4-128个字符<br>2、前后不能有空格、制表符、换行符<br>3、不能仅含数字、特殊字符<br>4、仅能填写数字、英文字母、汉字及特殊字符<br>5、仅支持utf-8格式 |
--| subject_info.certificate_info.cert_valid_date | string(64) | true | 【证书有效日期】 1、日期格式应满足合法的YYYY-MM-DD格式，参见示例值<br>2、若证件有效期为长期，请填写：长期。<br>3、开始时间不能大于等于当前日期，结束时间需大于开始时间。<br>示例值：\[\\"2017-10-28\\",\\"长期\\"\] |
-+| subject_info.certificate_info.company_address | string | true | 【注册地址】 请填写登记证书的注册地址<br>1、长度为1-512个字符<br>2、前后不能有空格、制表符、换行符<br>3、不能仅含数字、特殊字符<br>4、仅能填写数字、英文字母、汉字及特殊字符<br>5、仅支持utf-8格式 |
-+| subject_info.certificate_info.cert_valid_date | string(64) | true | 【证书有效日期】 1、日期格式应满足合法的YYYY-MM-DD格式，参见示例值<br>2、若证件有效期为长期，请填写：长期。<br>3、开始时间不能大于等于当前日期，结束时间需大于开始时间。<br>示例值：[\"2017-10-28\",\"长期\"] |
- | subject_info.company_prove_copy | string(255) | false | 【单位证明函照片】 1、主体类型为政府机关/事业单位时，单位证明函照片必填。<br>2、单位证明函格式 [参考示例](https://kf.qq.com/faq/200114u2y2yQ200114uEz26z.html)<br>3、请填写通过《 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4012760509.md)》预先上传图片生成好的MediaID |
- | subject_info.assist_prove_info | object | false | 【辅助证明材料信息】 主体类型为小微商户时，辅助证明材料信息必填 |
- | subject_info.assist_prove_info.micro_biz_type | string | true | 【小微经营类型】<br>可选取值<br><ul><li>`MICRO_TYPE_STORE`:  门店场所</li><li>`MICRO_TYPE_MOBILE`:  流动经营/便民服务</li><li>`MICRO_TYPE_ONLINE`:  线上商品/服务交易</li></ul> |
-@@ -80,28 +80,30 @@
- | subject_info.special_operation_list.category_id | integer | true | 【行业类目id】 参看微信支付提供的 [特殊行业id对照表](https://kf.qq.com/faq/220228quYbQJ220228qiiYZF.html) |
- | subject_info.special_operation_list.operation_copy_list | array[string(255)] | false | 【行业经营许可证资质照片】 1、请根据[特殊行业ID对照表](https://kf.qq.com/faq/220228quYbQJ220228qiiYZF.html)内指引，仅当所选择的行业为【必填经营许可证】的行业时，才需上传该项资料<br>2、请填写通过《 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4012760509.md)》预先上传图片生成好的MediaID<br>3、每个行业最多支持5张资质照片 |
- | subject_info.finance_institution_info | object | false | 【金融机构许可证】 当主体是金融机构时，必填 |
--| subject_info.finance_institution_info.finance_type | string | true | 【金融机构类型】 金融机构类型需与营业执照/登记证书上一致，可参考选择 [金融机构指引](https://kf.qq.com/faq/220215IrMRZ3220215n6buiU.html)。<br>可选取值<br><ul><li>`BANK_AGENT`:  银行业，适用于商业银行、政策性银行、农村合作银行、村镇银行、开发性金融机构等</li><li>`PAYMENT_AGENT`:  支付机构，适用于非银行类支付机构</li><li>`INSURANCE`:  保险业，适用于保险、保险中介、保险代理、保险经纪等保险类业务</li><li>`TRADE_AND_SETTLE`:  交易及结算类金融机构，适用于交易所、登记结算类机构、银行卡清算机构、资金清算中心等</li><li>`OTHER`:  其他金融机构，适用于财务公司、信托公司、金融资产管理公司、金融租赁公司、汽车金融公司、贷款公司、货币经纪公司、消费金融公司、证券业、金融控股公司、股票、期货、货币兑换、小额贷款公司、金融资产管理、担保公司、商业保理公司、典当行、融资租赁公司、财经咨询等其他金融业务</li></ul> |
-+| subject_info.finance_institution_info.finance_type | string | true | 【金融机构类型】 金融机构类型需与营业执照/登记证书上一致，可参考选择 [金融机构指引](https://kf.qq.com/faq/220215IrMRZ3220215n6buiU.html)。<br>可选取值<br><ul><li>`BANK_AGENT`:  银行业，适用于商业银行、政策性银行、农村合作银行、村镇银行、开发性金融机构等</li><li>`PAYMENT_AGENT`:  支付机构，适用于非银行类支付机构</li><li>`INSURANCE`:  保险业，适用于保险、保险中介、保险代理、保险经纪等保险类业务</li><li>`TRADE_AND_SETTLE`:  交易及结算类金融机构，适用于交易所、登记结算类机构、银行卡清算机构、资金清算中心等</li><li>`SMALL_LOAN`:  小额贷款机构，适用于取得小额贷款业务经营资质、不吸收公众存款、主要经营小额贷款业务的地方金融组织</li><li>`OTHER`:  其他金融机构，适用于财务公司、信托公司、金融资产管理公司、金融租赁公司、汽车金融公司、贷款公司、货币经纪公司、消费金融公司、证券业、金融控股公司、股票、期货、货币兑换、金融资产管理、担保公司、商业保理公司、典当行、融资租赁公司、财经咨询等其他金融业务</li></ul> |
- | subject_info.finance_institution_info.finance_license_pics | array[string] | true | 【金融机构许可证图片】 1、照片应正面拍摄、清晰、四角完整、无反光或遮挡；不得翻拍、截图、镜像、PS；<br>2、上传彩色照片、彩色扫描件，复印件需加盖公章鲜章。<br>3、水印仅限于微信支付业务相关。<br>4、根据所属金融机构类型的许可证要求提供，详情查看[金融机构指引](https://kf.qq.com/faq/220215IrMRZ3220215n6buiU.html)。<br>5、请提供为“申请商家主体”所属的许可证，可授权使用总公司/分公司的特殊资质。<br>6、最多可上传5张照片，请填写通过《[图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4012760509.md)》预先上传图片生成好的MediaID。 |
- | identification_info | object | true | 【法定代表人身份信息】 法定代表人身份信息 |
- | identification_info.id_holder_type | string | false | 【证件持有人类型】 1、主体类型为政府机关/事业单位时选传：<br>（1）若上传的是法定代表人证件，则不需要上传该字段。<br>（2）若因政策保密等原因，无法提供法定代表人证件时，可上传经办人。 （经办人：经商户授权办理微信支付业务的人员，授权范围包括但不限于签约，入驻过程需完成账户验证）。<br>2、主体类型为小微/个人卖家/企业/个体户/社会组织时，默认为经营者/法定代表人，不需要上传该字段。<br>可选取值<br><ul><li>`LEGAL`:  经营者/法定代表人</li><li>`SUPER`:  经办人</li></ul> |
- | identification_info.identification_type | string | false | 【证件类型】 1、当证件持有人类型为法定代表人时，填写。其他情况，无需上传。<br>2、个体户/企业/事业单位/社会组织：可选择任一证件类型，政府机关、小微仅支持中国大陆居民-身份证类型。<br>枚举值：<br>可选取值<br><ul><li>`IDENTIFICATION_TYPE_IDCARD`:  中国大陆居民-身份证</li><li>`IDENTIFICATION_TYPE_OVERSEA_PASSPORT`:  其他国家或地区居民-护照</li><li>`IDENTIFICATION_TYPE_HONGKONG_PASSPORT`:  中国香港居民-来往内地通行证</li><li>`IDENTIFICATION_TYPE_MACAO_PASSPORT`:  中国澳门居民-来往内地通行证</li><li>`IDENTIFICATION_TYPE_TAIWAN_PASSPORT`:  中国台湾居民-来往大陆通行证</li><li>`IDENTIFICATION_TYPE_FOREIGN_RESIDENT`:  外国人居留证</li><li>`IDENTIFICATION_TYPE_HONGKONG_MACAO_RESIDENT`:  港澳居民居住证</li><li>`IDENTIFICATION_TYPE_TAIWAN_RESIDENT`:  台湾居民居住证</li></ul> |
- | identification_info.identification_name | string(1024) | false | 【证件姓名】 1、当证件持有人类型为法定代表人时，请填写法定代表人证件上的姓名。其他情况，无需上传。<br>2、长度为2-100个字符<br>3、前后不能有空格、制表符、换行符<br>4、不能仅含数字、特殊字符<br>5、仅能填写数字、英文字母、汉字及特殊字符<br>6、该字段需要使用微信支付公钥加密（推荐），请参考[获取微信支付公钥ID说明](https://pay.weixin.qq.com/doc/v3/partner/4013038589.md#Q%3A-%E5%A6%82%E4%BD%95%E8%8E%B7%E5%8F%96%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E5%85%AC%E9%92%A5ID%3F)以及[微信支付公钥加密敏感信息指引](https://pay.weixin.qq.com/doc/v3/partner/4013059044.md)，也可以使用微信支付平台证书公钥加密，参考[获取平台证书序列号](https://pay.weixin.qq.com/doc/v3/partner/4013059181.md)、[平台证书加密敏感信息指引](https://pay.weixin.qq.com/doc/v3/partner/4013059053.md) |
- | identification_info.identification_number | string(1024) | false | 【证件号码】 1、当证件持有人类型为法定代表人时，请填写法定代表人证件上的证件号码。其他情况，无需上传。<br>2、可传身份证、来往内地通行证、来往大陆通行证、护照等证件号码，号码规范如下：<br>身份证（限中国大陆居民)：17位数字+1位数字&#124;X<br>护照（限境外人士）：4-15位 数字&#124;字母&#124;连字符<br>中国香港居民--来往内地通行证：H/h开头+8或10位数字/字母<br>中国澳门居民--来往内地通行证：M/m开头+8或10位数字/字母<br>中国台湾居民--来往大陆通行证：8位数字或10位数字<br>外国人居留证：15位 数字&#124;字母<br>台湾居民居住证/港澳居民居住证：17位数字+1位数字&#124;X<br>3、该字段需要使用微信支付公钥加密（推荐），请参考[获取微信支付公钥ID说明](https://pay.weixin.qq.com/doc/v3/partner/4013038589.md#Q%3A-%E5%A6%82%E4%BD%95%E8%8E%B7%E5%8F%96%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E5%85%AC%E9%92%A5ID%3F)以及[微信支付公钥加密敏感信息指引](https://pay.weixin.qq.com/doc/v3/partner/4013059044.md)，也可以使用微信支付平台证书公钥加密，参考[获取平台证书序列号](https://pay.weixin.qq.com/doc/v3/partner/4013059181.md)、[平台证书加密敏感信息指引](https://pay.weixin.qq.com/doc/v3/partner/4013059053.md) |
--| identification_info.identification_valid_date | string(64) | false | 【证件有效日期】 1、日期格式应满足合法的YYYY-MM-DD格式，参见示例值<br>2、若证件有效期为长期，请填写：长期。<br>3、开始时间不能大于等于当前日期，结束时间需大于开始时间。<br>示例值：\[\\"2017-10-28\\",\\"长期\\"\] |
-+| identification_info.identification_valid_date | string(64) | false | 【证件有效日期】 1、日期格式应满足合法的YYYY-MM-DD格式，参见示例值<br>2、若证件有效期为长期，请填写：长期。<br>3、开始时间不能大于等于当前日期，结束时间需大于开始时间。<br>示例值：[\"2017-10-28\",\"长期\"] |
- | identification_info.identification_front_copy | string(255) | false | 【证件正面照片】 当证件持有人类型为法定代表人时，请上传法定代表人证件的正面照片。其他情况，无需上传。<br>1、证件类型不为“身份证”"时，上传证件正面照片；若法定代表人证件类型为身份证，请上传人像面照片<br>2、正面拍摄、清晰、四角完整、无反光或遮挡；不得翻拍、截图、镜像、PS。<br>3、请上传彩色照片or彩色扫描件，复印件需加盖公章鲜章，可添加“微信支付”相关水印（如微信支付认证），见【[指引文档](https://kf.qq.com/faq/230615MjMBRf230615NNn2yY.html)】<br>4、可上传1张图片，请填写通过《[图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4012760509.md)》预先上传图片生成好的MediaID |
- | identification_info.identification_back_copy | string(255) | false | 【证件反面照片】 当证件持有人类型为法定代表人时，请上传法定代表人证件的反面照片。其他情况，无需上传。<br>1、若证件类型为往来通行证、外国人居留证、港澳居民居住证、台湾居民居住证时，上传证件反面照片。<br>2、若证件类型为护照，无需上传反面照片。<br>3、若法定代表人证件类型为身份证，请上传国徽面照片<br>4、正面拍摄、清晰、四角完整、无反光或遮挡；不得翻拍、截图、镜像、PS。<br>5、请上传彩色照片or彩色扫描件，复印件需加盖公章鲜章，可添加“微信支付”相关水印（如微信支付认证），见【[指引文档](https://kf.qq.com/faq/230615MjMBRf230615NNn2yY.html)】<br>6、可上传1张图片，请填写通过《[图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4012760509.md)》预先上传图片生成好的MediaID |
- | identification_info.authorize_letter_copy | string(255) | false | 【法定代表人说明函】 1、当证件持有人类型为经办人时，必须上传。其他情况，无需上传。<br>2、若因特殊情况，无法提供法定代表人证件时，请参照 [示例图](https://kf.qq.com/faq/220127aUzAju220127UfiuQr.html) 打印法定代表人说明函，全部信息需打印，不支持手写商户信息，并加盖公章。<br>3、可上传1张图片，请填写通过 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4012760509.md) 预先上传图片生成好的MediaID。 |
- | identification_info.owner | boolean | false | 【经营者/法定代表人是否为受益人】该字段即将下线处理，无需传入<br>主体类型为企业时，需要填写：<br>1、若经营者/法定代表人是最终受益人，则填写：true。<br>2、若经营者/法定代表人不是最终受益人，则填写：false。 |
--| identification_info.identification_address | string(512) | false | 【证件居住地址】 1、主体类型为企业时，需要填写。其他主体类型，无需上传。<br>2、请按照身份证住址填写，如广东省深圳市南山区xx路xx号xx室<br>3、长度为4-128个字符<br>4、前后不能有空格、制表符、换行符<br>5、不能仅含数字、特殊字符<br>6、仅能填写数字、英文字母、汉字及特殊字符<br>7、仅支持utf-8格式<br>8、该字段需要使用微信支付公钥加密（推荐），请参考[获取微信支付公钥ID说明](https://pay.weixin.qq.com/doc/v3/partner/4013038589.md#Q%3A-%E5%A6%82%E4%BD%95%E8%8E%B7%E5%8F%96%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E5%85%AC%E9%92%A5ID%3F)以及[微信支付公钥加密敏感信息指引](https://pay.weixin.qq.com/doc/v3/partner/4013059044.md)，也可以使用微信支付平台证书公钥加密，参考[获取平台证书序列号](https://pay.weixin.qq.com/doc/v3/partner/4013059181.md)、[平台证书加密敏感信息指引](https://pay.weixin.qq.com/doc/v3/partner/4013059053.md) |
-+| identification_info.identification_address | string(512) | false | 【证件居住地址】 1、主体类型为企业时，需要填写。其他主体类型，无需上传。<br>2、请按照身份证住址填写，如广东省深圳市南山区xx路xx号xx室<br>3、长度为1-512个字符<br>4、前后不能有空格、制表符、换行符<br>5、不能仅含数字、特殊字符<br>6、仅能填写数字、英文字母、汉字及特殊字符<br>7、仅支持utf-8格式<br>8、该字段需要使用微信支付公钥加密（推荐），请参考[获取微信支付公钥ID说明](https://pay.weixin.qq.com/doc/v3/partner/4013038589.md#Q%3A-%E5%A6%82%E4%BD%95%E8%8E%B7%E5%8F%96%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E5%85%AC%E9%92%A5ID%3F)以及[微信支付公钥加密敏感信息指引](https://pay.weixin.qq.com/doc/v3/partner/4013059044.md)，也可以使用微信支付平台证书公钥加密，参考[获取平台证书序列号](https://pay.weixin.qq.com/doc/v3/partner/4013059181.md)、[平台证书加密敏感信息指引](https://pay.weixin.qq.com/doc/v3/partner/4013059053.md) |
- | addition_info | object | false | 【补充材料】 根据实际审核情况，额外要求商家提供指定的补充资料。 |
--| addition_info.confirm_mchid_list | array[string] | false | 【待确认商户号列表】 1、若有填写，创建申请单后，商家可扫码打开申请单的二维码，提前完成授权商户号； 详细流程请看产品指引<br>2、商户号填写要求如下：<br>（1）请确保商户号全称与申请单主体名称一致；<br>（2）如特殊行业商户，请确保商户号结算规则ID与经营许可证匹配；<br>（3）一个申请单最多可以提交20个商户号。<br>3、校验报错说明<br>（1）提交申请单不满足上述要求，则无法创建申请单，返回报错格式参考如下。<br>"123456789:待确认商户号不存在，请检查待确认商户号是否正确;1234567:查询待确认商户信息发生系统失败，请稍后再试\[269795842\];999990017:待确认商户号不是当前从业机构的特约商户"<br>（2）若服务商需实现剔除报错商户号逻辑，建议根据格式（如标点符号）筛选商户号，不根据报错文案筛选（因后续可能调整文案）。 |
-+| addition_info.confirm_mchid_list | array[string] | false | 【待确认商户号列表】 1、若有填写，创建申请单后，商家可扫码打开申请单的二维码，提前完成授权商户号； 详细流程请看产品指引<br>2、商户号填写要求如下：<br>（1）请确保商户号全称与申请单主体名称一致；<br>（2）如特殊行业商户，请确保商户号结算规则ID与经营许可证匹配；<br>（3）一个申请单最多可以提交20个商户号。<br>3、校验报错说明<br>（1）提交申请单不满足上述要求，则无法创建申请单，返回报错格式参考如下。<br>"123456789:待确认商户号不存在，请检查待确认商户号是否正确;1234567:查询待确认商户信息发生系统失败，请稍后再试[269795842];999990017:待确认商户号不是当前从业机构的特约商户"<br>（2）若服务商需实现剔除报错商户号逻辑，建议根据格式（如标点符号）筛选商户号，不根据报错文案筛选（因后续可能调整文案）。 |
-+| addition_info.business_addition_pics | array[string(256)] | false | 【补充材料】 1、最多可上传5个文件（支持照片或PDF文件）；<br>2、请填写通过 [文件上传API](https://pay.weixin.qq.com/doc/v3/partner/4012760490.md) 预先上传文件生成好的MediaID。 |
-+| addition_info.business_addition_msg | string(512) | false | 【补充说明】 512字以内 |
- | ubo_info_list | array[UBOInfoList] | false | 【最终受益人信息列表(UBO)】该字段即将下线处理，无需传入<br>1、主体类型为小微/个人卖家/个体户/社会组织/政府机关/事业单位时，无需填写<br>2、主体类型为企业时，按照下述要求填写<br>1）若经营者/法定代表人不是最终受益所有人，则需提填写受益所有人信息，最多上传4个。<br>2）若经营者/法定代表人是最终受益所有人之一，可在此填写其他受益所有人信息，最多上传3个。<br>根据国家相关法律法规，需要提供公司受益所有人信息，受益所有人需符合至少以下条件之一：<br>▪️直接或者间接拥有超过25%公司股权或者表决权的自然人。<br>▪️通过人事、财务等其他方式对公司进行控制的自然人。<br>▪️公司的高级管理人员，包括公司的经理、副经理、财务负责人、上市公司董事会秘书和公司章程规定的其他人员。 |
- | ubo_info_list.ubo_id_doc_type | string | false | 【证件类型】 请填写受益人的证件类型。<br>枚举值：<br>可选取值<br><ul><li>`IDENTIFICATION_TYPE_IDCARD`:  中国大陆居民-身份证</li><li>`IDENTIFICATION_TYPE_OVERSEA_PASSPORT`:  其他国家或地区居民-护照</li><li>`IDENTIFICATION_TYPE_HONGKONG_PASSPORT`:  中国香港居民-来往内地通行证</li><li>`IDENTIFICATION_TYPE_MACAO_PASSPORT`:  中国澳门居民-来往内地通行证</li><li>`IDENTIFICATION_TYPE_TAIWAN_PASSPORT`:  中国台湾居民-来往大陆通行证</li><li>`IDENTIFICATION_TYPE_FOREIGN_RESIDENT`:  外国人居留证</li><li>`IDENTIFICATION_TYPE_HONGKONG_MACAO_RESIDENT`:  港澳居民居住证</li><li>`IDENTIFICATION_TYPE_TAIWAN_RESIDENT`:  台湾居民居住证</li></ul> |
- | ubo_info_list.ubo_id_doc_copy | string(256) | false | 【证件正面照片】 1、请上传受益人证件的正面照片。<br>2、若证件类型为身份证，请上传人像面照片。<br>3、正面拍摄、清晰、四角完整、无反光或遮挡；不得翻拍、截图、镜像、PS。<br>4、请上传彩色照片or彩色扫描件，复印件需加盖公章鲜章，可添加“微信支付”相关水印（如微信支付认证），见【[指引文档](https://kf.qq.com/faq/230615MjMBRf230615NNn2yY.html)】<br>5、可上传1张图片，请填写通过 [图片上传](https://pay.weixin.qq.com/doc/v3/partner/4012760509.md) 预先上传图片生成好的MediaID。 |
- | ubo_info_list.ubo_id_doc_copy_back | string(256) | false | 【证件反面照片】 1、请上传受益人证件的反面照片。<br>2、若证件类型为身份证，请上传国徽面照片。<br>3、若证件类型为护照，无需上传反面照片。<br>4、正面拍摄、清晰、四角完整、无反光或遮挡；不得翻拍、截图、镜像、PS。<br>5、请上传彩色照片or彩色扫描件，复印件需加盖公章鲜章，可添加“微信支付”相关水印（如微信支付认证），见【[指引文档](https://kf.qq.com/faq/230615MjMBRf230615NNn2yY.html)】<br>6、可上传1张图片，请填写通过[图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4012760509.md)预先上传图片生成好的MediaID。 |
- | ubo_info_list.ubo_id_doc_name | string(1024) | false | 【证件姓名】 1、长度为2-100个字符<br>2、前后不能有空格、制表符、换行符<br>3、不能仅含数字、特殊字符<br>4、仅能填写数字、英文字母、汉字及特殊字符<br>5、该字段需要使用微信支付公钥加密（推荐），请参考[获取微信支付公钥ID说明](https://pay.weixin.qq.com/doc/v3/partner/4013038589.md#Q%3A-%E5%A6%82%E4%BD%95%E8%8E%B7%E5%8F%96%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E5%85%AC%E9%92%A5ID%3F)以及[微信支付公钥加密敏感信息指引](https://pay.weixin.qq.com/doc/v3/partner/4013059044.md)，也可以使用微信支付平台证书公钥加密，参考[获取平台证书序列号](https://pay.weixin.qq.com/doc/v3/partner/4013059181.md)、[平台证书加密敏感信息指引](https://pay.weixin.qq.com/doc/v3/partner/4013059053.md) |
- | ubo_info_list.ubo_id_doc_number | string(1024) | false | 【证件号码】 1、可传身份证、来往内地通行证、来往大陆通行证、护照等证件号码，号码规范如下：<br>身份证（限中国大陆居民)：17位数字+1位数字&#124;X<br>护照（限境外人士）：4-15位 数字&#124;字母&#124;连字符<br>中国香港居民--来往内地通行证：H/h开头+8或10位数字/字母<br>中国澳门居民--来往内地通行证：M/m开头+8或10位数字/字母<br>中国台湾居民--来往大陆通行证：8位数字或10位数字<br>外国人居留证：15位 数字&#124;字母<br>台湾居民居住证/港澳居民居住证：17位数字+1位数字&#124;X<br>2、该字段需要使用微信支付公钥加密（推荐），请参考[获取微信支付公钥ID说明](https://pay.weixin.qq.com/doc/v3/partner/4013038589.md#Q%3A-%E5%A6%82%E4%BD%95%E8%8E%B7%E5%8F%96%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E5%85%AC%E9%92%A5ID%3F)以及[微信支付公钥加密敏感信息指引](https://pay.weixin.qq.com/doc/v3/partner/4013059044.md)，也可以使用微信支付平台证书公钥加密，参考[获取平台证书序列号](https://pay.weixin.qq.com/doc/v3/partner/4013059181.md)、[平台证书加密敏感信息指引](https://pay.weixin.qq.com/doc/v3/partner/4013059053.md) |
--| ubo_info_list.ubo_id_doc_address | string(1024) | false | 【证件居住地址】 1、请按照身份证住址填写，如广东省深圳市南山区xx路xx号xx室<br>2、长度为4-128个字符<br>3、前后不能有空格、制表符、换行符<br>4、不能仅含数字、特殊字符<br>5、仅能填写数字、英文字母、汉字及特殊字符<br>6、仅支持utf-8格式<br>7、该字段需要使用微信支付公钥加密（推荐），请参考[获取微信支付公钥ID说明](https://pay.weixin.qq.com/doc/v3/partner/4013038589.md#Q%3A-%E5%A6%82%E4%BD%95%E8%8E%B7%E5%8F%96%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E5%85%AC%E9%92%A5ID%3F)以及[微信支付公钥加密敏感信息指引](https://pay.weixin.qq.com/doc/v3/partner/4013059044.md)，也可以使用微信支付平台证书公钥加密，参考[获取平台证书序列号](https://pay.weixin.qq.com/doc/v3/partner/4013059181.md)、[平台证书加密敏感信息指引](https://pay.weixin.qq.com/doc/v3/partner/4013059053.md) |
-+| ubo_info_list.ubo_id_doc_address | string | false | 【证件居住地址】 1、请按照身份证住址填写，如广东省深圳市南山区xx路xx号xx室<br>2、长度为1-512个字符<br>3、前后不能有空格、制表符、换行符<br>4、不能仅含数字、特殊字符<br>5、仅能填写数字、英文字母、汉字及特殊字符<br>6、仅支持utf-8格式<br>7、该字段需要使用微信支付公钥加密（推荐），请参考[获取微信支付公钥ID说明](https://pay.weixin.qq.com/doc/v3/partner/4013038589.md#Q%3A-%E5%A6%82%E4%BD%95%E8%8E%B7%E5%8F%96%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E5%85%AC%E9%92%A5ID%3F)以及[微信支付公钥加密敏感信息指引](https://pay.weixin.qq.com/doc/v3/partner/4013059044.md)，也可以使用微信支付平台证书公钥加密，参考[获取平台证书序列号](https://pay.weixin.qq.com/doc/v3/partner/4013059181.md)、[平台证书加密敏感信息指引](https://pay.weixin.qq.com/doc/v3/partner/4013059053.md) |
- | ubo_info_list.ubo_period_begin | string(128) | false | 【证件有效期开始时间】 1、日期格式应满足合法的YYYY-MM-DD格式<br>2、开始时间不能小于1900-01-01<br>3、开始时间不能大于等于当前日期 |
- | ubo_info_list.ubo_period_end | string(128) | false | 【证件有效期结束时间】 1、请按照示例值填写，若证件有效期为长期，请填写：长期。<br>2、结束时间大于开始时间。 |
- ## 应答参数
-@@ -117,17 +119,17 @@
+-发票开具成功后，微信后台会把相关确认结果和订单信息发送给商户，商户需要接收处理该消息，并返回应答
++开具完成后，微信后台会把相关确认结果和订单信息发送给商户，商户需要接收处理该消息，并返回应答
  
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012082324.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012082324.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
+-回调地址设置方式： 回调地址通过【[配置开发选项](https://pay.weixin.qq.com/doc/v3/partner/4015792563.md)】接口中的“callback\_url”参数设置，回调地址的设置规范和回调IP列表请参考文档：[回调通知注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md)。
++回调地址设置方式： 回调地址通过【[配置开发选项](https://pay.weixin.qq.com/doc/v3/partner/4015792563.md)】接口中的“callback_url”参数设置，回调地址的设置规范和回调IP列表请参考文档：[回调通知注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md)。
  
- ### 业务错误码
+ 注意
  
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | INVALID\_REQUEST | 无效请求 | 请查看返回的错误信息，根据错误信息进行操作 |
--| 403 | NO\_AUTH | 商户权限异常 | 请确认是否已经开通相关权限 |
-+| 400 | INVALID_REQUEST | 无效请求 | 请查看返回的错误信息，根据错误信息进行操作 |
-+| 403 | NO_AUTH | 商户权限异常 | 请确认是否已经开通相关权限 |
+@@ -35,7 +35,7 @@
+ | event_type | string | true | 通知的类型：<br>发票开具成功类型：FAPIAO.ISSUED |
+ | resource_type | string(32) | true | 通知的资源数据类型，确认成功通知为encryptresource。 |
+ | resource | object | true | 通知资源数据。 |
+-| resource.algorithm | string(32) | true | 对授权结果数据进行加密的加密算法，目前只支持AEAD\_AES\_256\_GCM。 |
++| resource.algorithm | string(32) | true | 对授权结果数据进行加密的加密算法，目前只支持AEAD_AES_256_GCM。 |
+ | resource.ciphertext | string(1048576) | true | Base64编码后的授权/解除授权结果数据密文。 |
+ | resource.associated_data | string(16) | false | 附加数据 |
+ | resource.nonce | string(16) | true | 加密使用的随机串。 |
+@@ -74,7 +74,7 @@
  
- 请求示例
+ 验签需使用请求头中的【Wechatpay-Timestamp】、【Wechatpay-Nonce】以及请求主体中JSON格式的通知参数构建出验签串，然后使用【Wechatpay-Serial】对应的[微信支付平台证书](https://pay.weixin.qq.com/doc/v3/partner/4012073044.md)/[微信支付公钥](https://pay.weixin.qq.com/doc/v3/partner/4012925323.md)对验签串和【Wechatpay-Signature】进行验签，确保接收的回调内容是来自微信支付。
+ 
+-商户可通过HTTP头"Wechatpay-Serial"中的证书序列号判断选择对应的证书验签，微信支付公钥的序列号固定采用"PUB\_KEY\_ID\_数字串"格式（例如：PUB\_KEY\_ID\_3000000001），若请求头中的序列号不符合该格式，则应使用平台证书进行验签。
++商户可通过HTTP头"Wechatpay-Serial"中的证书序列号判断选择对应的证书验签，微信支付公钥的序列号固定采用"PUB_KEY_ID_数字串"格式（例如：PUB_KEY_ID_3000000001），若请求头中的序列号不符合该格式，则应使用平台证书进行验签。
+ 
+ 详细验签步骤请参考：[如何验证签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#2.-%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E9%9C%80%E8%A6%81%E9%AA%8C%E7%AD%BE%EF%BC%9F%E5%A6%82%E4%BD%95%E9%AA%8C%E7%AD%BE%EF%BC%9F)
+ 
+@@ -143,9 +143,9 @@
+ 
+ 1. 获取服务商平台上设置的APIv3密钥，设置APIv3密钥可参考文档：[APIv3密钥设置方法](https://kf.qq.com/faq/180830E36vyQ180830AZFZvu.html)；
+ 
+-2. 通过回调通知参数resource.algorithm确认加密算法（目前仅支持AEAD\_AES\_256\_GCM，算法的接口细节，请参考：[rfc5116](https://datatracker.ietf.org/doc/html/rfc5116)）。
++2. 通过回调通知参数resource.algorithm确认加密算法（目前仅支持AEAD_AES_256_GCM，算法的接口细节，请参考：[rfc5116](https://datatracker.ietf.org/doc/html/rfc5116)）。
+ 
+-3. 使用APIv3密钥与回调通知参数resource.nonce和resource.associated\_data，对数据密文resource.ciphertext进行解密，最终可得到JSON格式的业务信息。
++3. 使用APIv3密钥与回调通知参数resource.nonce和resource.associated_data，对数据密文resource.ciphertext进行解密，最终可得到JSON格式的业务信息。
+ 
+ 
+ 解密示例代码可参考文档：[如何解密回调报文](https://pay.weixin.qq.com/doc/v3/partner/4012082320.md)
+@@ -164,8 +164,8 @@
+ | fapiao_apply_id | string(64) | true | 开票时指定的发票申请单号 |
+ | fapiao_information | array | true | 发票申请单下关联的所有发票信息 |
+ | fapiao_information.fapiao_id | string(32) | true | 商户发票单号，唯一标识一张发票 |
+-| fapiao_information.fapiao_status | string | true | 发票状态，枚举值：<br>ISSUE\_ACCEPTED：开票请求已受理<br>ISSUED：发票已开具<br>REVERSE\_ACCEPTED：冲红申请已受理<br>REVERSED：发票已冲红 |
+-| fapiao_information.card_status | string | true | 发票状态，枚举值：<br>INSERT\_ACCEPTED：已插入用户卡包<br>INSERTED：插卡已受理<br>DISCARD\_ACCEPTED：作废申请已受理<br>DISCARDED：发票卡券已作废 |
++| fapiao_information.fapiao_status | string | true | 发票状态，枚举值：<br>ISSUE_ACCEPTED：开票请求已受理<br>ISSUED：发票已开具<br>ISSUE_FAILED：发票开具失败<br>REVERSE_ACCEPTED：冲红申请已受理<br>REVERSED：发票已冲红<br>REVERSE_FAILED：发票冲红失败 |
++| fapiao_information.card_status | string | true | 发票插卡状态，枚举值：<br>INSERT_ACCEPTED：插卡已受理<br>INSERTED：已插入用户卡包<br>DISCARD_ACCEPTED：作废申请已受理<br>DISCARDED：发票卡券已作废 |
+ 
+ 商户对resource中ciphertext对象进行解密后，得到的资源对象示例
  
 ```
 
-### 提交注销提现申请
-- ID: `4013892756`
-- 路径: 平台收付通-电商交易解决方案 > 商户注销 > 注销提现（新流程） > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4013892756.md
-- 更新时间变更: 2025-03-13 04:54:44 -> 2026-12-14 02:10:11
-- 本地文件: `pages/4013892756.md`
+### 发票冲红结果通知
+- ID: `4015792571`
+- 路径: 微信电子发票 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4015792571.md
+- 更新时间变更: 2025-12-03 02:09:53 -> 2026-12-15 07:24:01
+- 本地文件: `pages/4015792571.md`
 
 ```diff
 --- old.md
 +++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2025.03.13
-+>更新时间：2026.12.14
+@@ -1,10 +1,10 @@
+->更新时间：2025.12.03
++>更新时间：2026.12.15
  
- 本接口用于商户号注销、商户号注销及提现。当平台二级商户需要注销商户号，或需要注销商户号并提现商户号可用余额的商户，由其所属的平台商户调用此接口发起申请。
+ ## 一、回调描述
  
-@@ -51,8 +51,8 @@
- | payee_info.identity_info.id_doc_type | string | false | 【证件类型】 1、对私账户开户人的身份证件类型<br>2、当收款账户为付款到对私银行卡时 必填<br>可选取值<br><ul><li>`IDENTIFICATION_TYPE_ID_CARD`:  中国大陆居民-身份证</li><li>`IDENTIFICATION_TYPE_OVERSEA_PASSPORT`:  其他国家或地区居民-护照</li><li>`IDENTIFICATION_TYPE_HONGKONG_PASSPORT`:  中国香港居民-来往内地通行证</li><li>`IDENTIFICATION_TYPE_MACAO_PASSPORT`:  中国澳门居民-来往内地通行证</li><li>`IDENTIFICATION_TYPE_TAIWAN_PASSPORT`:  中国台湾居民-来往大陆通行证</li><li>`IDENTIFICATION_TYPE_FOREIGN_RESIDENT`:  外国人居留证</li><li>`IDENTIFICATION_TYPE_HONGKONG_MACAO_RESIDENT`:  港澳居民证</li><li>`IDENTIFICATION_TYPE_TAIWAN_RESIDENT`:  台湾居民证</li></ul> |
- | payee_info.identity_info.identification_name | string(2048) | false | 【证件姓名】 1、请填写个体户经营者/法定代表人对应身份证的姓名，2~30个中文字符、英文字符、符号<br>2、该字段需进行加密处理，加密方法详见 [敏感信息加密说明](https://pay.weixin.qq.com/doc/v3/partner/4013059044.md)<br>3、当收款账户为付款到对私银行卡时, 必填 |
- | payee_info.identity_info.identification_no | string(2048) | false | 【证件号码】 1、如果证件类型为身份证, 需填写为15位数字或17位数字+1位数字&#124;X ，该字段需进行加密处理，加密方法详见 [敏感信息加密说明](https://pay.weixin.qq.com/doc/v3/partner/4013059044.md)<br>2、当收款账户为付款到对私银行卡时, 必填 |
--| proof_medias | array[ProofMedia] | false | 【付款申请材料】 填写条件：<br>主体为企业，且经营证照注吊撤，必填；<br>主体为事业单位/政府机关/社会组织，必填；<br>其他主体类型的商户，即主体为小微商户/个体工商户/经营证照存续的企业，无需填写 |
--| proof_medias.proof_media_type | string | true | 【付款申请材料类型】 付款申请材料类型<br>可选取值<br><ul><li>`WITHDRAWAL_APPLICATION`:  [模版下载](https://gtimg.wechatpay.cn/resource/xres/wechat_pay_system/merchant_basic/mch_api/%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E7%94%B5%E5%95%86%E6%94%B6%E4%BB%98%E9%80%9A%E5%AD%90%E5%95%86%E6%88%B7%E5%8F%B7%E6%B3%A8%E9%94%80%E5%90%8E%E5%8F%AF%E7%94%A8%E4%BD%99%E9%A2%9D%E6%8F%90%E5%8F%96%E7%94%B3%E8%AF%B7%E4%B9%A6.pdf)</li></ul> |
-+| proof_medias | array[ProofMedia] | false | 【付款申请材料】 填写条件：<br>主体为企业，且经营证照注吊撤、提现至对私银行账户，必填；<br>主体为事业单位/政府机关/社会组织，必填；<br>商户注销提现后发生银行退票或异常入金，需要再次发起申请，必填；<br>其他情况无需填写，包含主体为小微商户/个体工商户/经营证照存续的企业。<br>材料为注销后可用余额分账及提取申请书，请按经营证照状态提交对应模版：<br>经营证照注吊撤的个体工商户和企业： [模板下载](https://gtimg.wechatpay.cn/resource/xres/img/202612/e588fb5a28f71915a1b84d84cdf416f9.pdf)<br>小微商户/经营证照存续的个体工商户和企业主体： [模板下载](https://gtimg.wechatpay.cn/resource/xres/img/202612/9bc804d5e8f51e9ea0af91e28b5c8fc1.pdf) |
-+| proof_medias.proof_media_type | string | true | 【付款申请材料类型】 付款申请材料类型<br>可选取值<br><ul><li>`WITHDRAWAL_APPLICATION`:  注销后可用余额分账及提取申请书</li></ul> |
- | proof_medias.proof_media | string(1024) | true | 【证明材料照片】 1、请上传材料对应类型的图片<br>2、可上传1张图片，请填写通过 [图片上传](https://pay.weixin.qq.com/doc/v3/partner/4012760432.md) 接口预先上传图片生成好的MediaID |
- | additional_materials | array[string] | false | 【其他补充材料】 不在上述证明材料中的其他需要服务商补充的，请填写通过 [图片上传](https://pay.weixin.qq.com/doc/v3/partner/4012760432.md) 接口预先上传图片生成好的MediaID，最多可上传10张图片 |
- | remark | string(32) | false | 【备注】 付款申请备注，传入后将展示在收款银行系统中，可供平台与二级商户进行对账。由数字、字母、汉字组成（能否成功展示依赖银行系统支持）。 |
-@@ -70,17 +70,17 @@
+-当有发票冲红成功后，微信后台会把相关确认结果和订单信息发送给商户，商户需要接收处理该消息，并返回应答。
++当有发票冲红完成后，微信后台会把相关确认结果和订单信息发送给商户，商户需要接收处理该消息，并返回应答。
  
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012082324.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012082324.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
+-回调地址设置方式： 回调地址通过【[配置开发选项](https://pay.weixin.qq.com/doc/v3/partner/4015792563.md)】接口中的“callback\_url”参数设置，回调地址的设置规范和回调IP列表请参考文档：[回调通知注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md)。
++回调地址设置方式： 回调地址通过【[配置开发选项](https://pay.weixin.qq.com/doc/v3/partner/4015792563.md)】接口中的“callback_url”参数设置，回调地址的设置规范和回调IP列表请参考文档：[回调通知注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md)。
  
- ### 业务错误码
+ 注意
  
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | BIZ\_ERR\_NEED\_RETRY | 系统异常，请求稍后重试 | 请稍后重试 |
--| 400 | ALREADY\_EXISTS | out\_request\_no已使用 | 更换out\_request\_no重试 |
-+| 400 | BIZ_ERR_NEED_RETRY | 系统异常，请求稍后重试 | 请稍后重试 |
-+| 400 | ALREADY_EXISTS | out_request_no已使用 | 更换out_request_no重试 |
+@@ -35,7 +35,7 @@
+ | event_type | string | true | 通知的类型：<br>发票冲红成功类型：FAPIAO.REVERSED |
+ | resource_type | string(32) | true | 通知的资源数据类型，确认成功通知为encryptresource。 |
+ | resource | object | true | 通知资源数据。 |
+-| resource.algorithm | string(32) | true | 对授权结果数据进行加密的加密算法，目前只支持AEAD\_AES\_256\_GCM。 |
++| resource.algorithm | string(32) | true | 对授权结果数据进行加密的加密算法，目前只支持AEAD_AES_256_GCM。 |
+ | resource.ciphertext | string(1048576) | true | Base64编码后的授权/解除授权结果数据密文。 |
+ | resource.associated_data | string(16) | false | 附加数据 |
+ | resource.nonce | string(16) | true | 加密使用的随机串。 |
+@@ -74,7 +74,7 @@
  
- 请求示例
+ 验签需使用请求头中的【Wechatpay-Timestamp】、【Wechatpay-Nonce】以及请求主体中JSON格式的通知参数构建出验签串，然后使用【Wechatpay-Serial】对应的[微信支付平台证书](https://pay.weixin.qq.com/doc/v3/partner/4012073044.md)/[微信支付公钥](https://pay.weixin.qq.com/doc/v3/partner/4012925323.md)对验签串和【Wechatpay-Signature】进行验签，确保接收的回调内容是来自微信支付。
  
+-商户可通过HTTP头"Wechatpay-Serial"中的证书序列号判断选择对应的证书验签，微信支付公钥的序列号固定采用"PUB\_KEY\_ID\_数字串"格式（例如：PUB\_KEY\_ID\_3000000001），若请求头中的序列号不符合该格式，则应使用平台证书进行验签。
++商户可通过HTTP头"Wechatpay-Serial"中的证书序列号判断选择对应的证书验签，微信支付公钥的序列号固定采用"PUB_KEY_ID_数字串"格式（例如：PUB_KEY_ID_3000000001），若请求头中的序列号不符合该格式，则应使用平台证书进行验签。
+ 
+ 详细验签步骤请参考：[如何验证签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#2.-%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E9%9C%80%E8%A6%81%E9%AA%8C%E7%AD%BE%EF%BC%9F%E5%A6%82%E4%BD%95%E9%AA%8C%E7%AD%BE%EF%BC%9F)
+ 
+@@ -143,9 +143,9 @@
+ 
+ 1. 获取服务商平台上设置的APIv3密钥，设置APIv3密钥可参考文档：[APIv3密钥设置方法](https://kf.qq.com/faq/180830E36vyQ180830AZFZvu.html)；
+ 
+-2. 通过回调通知参数resource.algorithm确认加密算法（目前仅支持AEAD\_AES\_256\_GCM，算法的接口细节，请参考：[rfc5116](https://datatracker.ietf.org/doc/html/rfc5116)）。
++2. 通过回调通知参数resource.algorithm确认加密算法（目前仅支持AEAD_AES_256_GCM，算法的接口细节，请参考：[rfc5116](https://datatracker.ietf.org/doc/html/rfc5116)）。
+ 
+-3. 使用APIv3密钥与回调通知参数resource.nonce和resource.associated\_data，对数据密文resource.ciphertext进行解密，最终可得到JSON格式的业务信息。
++3. 使用APIv3密钥与回调通知参数resource.nonce和resource.associated_data，对数据密文resource.ciphertext进行解密，最终可得到JSON格式的业务信息。
+ 
+ 
+ 解密示例代码可参考文档：[如何解密回调报文](https://pay.weixin.qq.com/doc/v3/partner/4012082320.md)
+@@ -164,8 +164,8 @@
+ | fapiao_apply_id | string(64) | true | 开票时指定的发票申请单号 |
+ | fapiao_information | array | true | 发票申请单下关联的所有发票信息 |
+ | fapiao_information.fapiao_id | string(32) | true | 商户发票单号，唯一标识一张发票 |
+-| fapiao_information.fapiao_status | string | true | 发票状态，枚举值：<br>ISSUE\_ACCEPTED：开票请求已受理<br>ISSUED：发票已开具<br>REVERSE\_ACCEPTED：冲红申请已受理<br>REVERSED：发票已冲红 |
+-| fapiao_information.card_status | string | true | 发票状态，枚举值：<br>INSERT\_ACCEPTED：已插入用户卡包<br>INSERTED：插卡已受理<br>DISCARD\_ACCEPTED：作废申请已受理<br>DISCARDED：发票卡券已作废 |
++| fapiao_information.fapiao_status | string | true | 发票状态，枚举值：<br>ISSUE_ACCEPTED：开票请求已受理<br>ISSUED：发票已开具<br>ISSUE_FAILED：发票开具失败<br>REVERSE_ACCEPTED：冲红申请已受理<br>REVERSED：发票已冲红<br>REVERSE_FAILED：发票冲红失败 |
++| fapiao_information.card_status | string | true | 发票状态，枚举值：<br>INSERT_ACCEPTED：已插入用户卡包<br>INSERTED：插卡已受理<br>DISCARD_ACCEPTED：作废申请已受理<br>DISCARDED：发票卡券已作废 |
+ 
+ 商户对resource中ciphertext对象进行解密后，得到的资源对象示例
+ 
+```
+
+### 商户提现状态变更通知
+- ID: `4013049135`
+- 路径: 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4013049135.md
+- 更新时间变更: 2025-02-24 09:49:47 -> 2026-12-15 07:23:32
+- 本地文件: `pages/4013049135.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,10 +1,10 @@
+->更新时间：2025.02.24
++>更新时间：2026.12.15
+ 
+ ## 一、回调描述
+ 
+ 商户调用商户提现API中，当提现状态发生变更时微信支付会通过POST的请求方式，向商户预先设置的回调地址发送回调通知，让商户知晓提现状态变更（包括提现状态变为提现成功、失败、退票、关单）。
+ 
+-回调地址设置方式： 回调地址通过[平台预约提现](https://pay.weixin.qq.com/doc/v3/partner/4012476670.md)/[二级商户预约提现](https://pay.weixin.qq.com/doc/v3/partner/4012476652.md)/[平台商户给二级商户按日终余额预约提现](https://pay.weixin.qq.com/doc/v3/partner/4013328143.md)（仅对部分商户开放，如有需要请联系微信支付客服）中的“notify\_url”参数设置（仅支持HTTPS协议），回调地址的设置规范和回调IP列表请参考文档：[回调通知注意事项](https://pay.weixin.qq.com/doc/v3/merchant/4012075420.md)（如与本文档不一致的，以本文档为准）
++回调地址设置方式： 回调地址通过[平台预约提现](https://pay.weixin.qq.com/doc/v3/partner/4012476670.md)/[二级商户预约提现](https://pay.weixin.qq.com/doc/v3/partner/4012476652.md)/[平台商户给二级商户按日终余额预约提现](https://pay.weixin.qq.com/doc/v3/partner/4013328143.md)中的“notify_url”参数设置（仅支持HTTPS协议），回调地址的设置规范和回调IP列表请参考文档：[回调通知注意事项](https://pay.weixin.qq.com/doc/v3/merchant/4012075420.md)（如与本文档不一致的，以本文档为准）
+ 
+ ## 二、回调处理步骤
+ 
+@@ -21,7 +21,7 @@
+ | event_type | string(32) | true | 【通知类型】微信支付回调通知的类型，商户提现状态变更通知为：MCHWITHDRAW.CHANGE。 |
+ | resource_type | string(32) | true | 【通知数据类型】通知的资源数据类型，固定为encrypt-resource。 |
+ | resource | object | true | 【通知资源数据】json格式，见示例 |
+-| resource.original_type | string(16) | true | 【原始类型】原始回调类型，为mch\_withdraw |
++| resource.original_type | string(16) | true | 【原始类型】原始回调类型，为mch_withdraw |
+ | resource.ciphertext | string(1048576) | true | 【数据密文】Base64编码后的回调数据密文，商户解密时需用Base64解码，参考[如何解密证书和回调报文](https://pay.weixin.qq.com/doc/v3/merchant/4012071382.md)。 |
+ | resource.associated_data | string(16) | false | 【附加数据】参与解密的附加数据 |
+ | resource.nonce | string(16) | true | 【随机串】参与解密的随机串。 |
+@@ -63,7 +63,7 @@
+ 
+ 验签需使用请求头中的【Wechatpay-Timestamp】、【Wechatpay-Nonce】以及请求主体中JSON格式的通知参数构建出验签串，然后使用【Wechatpay-Serial】对应的[微信支付平台证书](https://pay.weixin.qq.com/doc/v3/partner/4012073044.md)/[微信支付公钥](https://pay.weixin.qq.com/doc/v3/partner/4012925323.md)对验签串和【Wechatpay-Signature】进行验签，确保接收的回调内容是来自微信支付。
+ 
+-商户可通过HTTP头"Wechatpay-Serial"中的证书序列号判断选择对应的证书验签，微信支付公钥的序列号固定采用"PUB\_KEY\_ID\_数字串"格式（例如：PUB\_KEY\_ID\_3000000001），若请求头中的序列号不符合该格式，则应使用平台证书进行验签。
++商户可通过HTTP头"Wechatpay-Serial"中的证书序列号判断选择对应的证书验签，微信支付公钥的序列号固定采用"PUB_KEY_ID_数字串"格式（例如：PUB_KEY_ID_3000000001），若请求头中的序列号不符合该格式，则应使用平台证书进行验签。
+ 
+ 详细验签步骤请参考：[如何验证签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#2.-%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E9%9C%80%E8%A6%81%E9%AA%8C%E7%AD%BE%EF%BC%9F%E5%A6%82%E4%BD%95%E9%AA%8C%E7%AD%BE%EF%BC%9F)
+ 
+@@ -137,7 +137,7 @@
+    1. 签名类型为 WECHATPAY2-SHA256-RSA2048，则加密算法为：AES-256-GCM
+ 
+    2. 签名类型为WECHATPAY2-SM2-WITH-SM3，则加密算法为：SM4-GCM
+-3. 使用APIv3密钥与回调通知参数resource.nonce和resource.associated\_data，对数据密文resource.ciphertext进行解密，最终可得到JSON格式的业务信息。
++3. 使用APIv3密钥与回调通知参数resource.nonce和resource.associated_data，对数据密文resource.ciphertext进行解密，最终可得到JSON格式的业务信息。
+ 
+ 
+ 解密示例代码可参考文档：[如何解密回调报文](https://pay.weixin.qq.com/doc/v3/partner/4012082320.md)
 ```
 
 ## 附录：所有页面清单
@@ -856,9 +902,9 @@
 | 666 | [上传电子发票文件](pages/4015792580.md) | `4015792580` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
 | 667 | [将电子发票插入微信用户卡包](pages/4015792579.md) | `4015792579` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
 | 668 | [用户发票抬头填写完成通知](pages/4015792559.md) | `4015792559` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 669 | [发票开具成功通知](pages/4015792570.md) | `4015792570` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 669 | [发票开具结果通知](pages/4015792570.md) | `4015792570` | 2026-12-15 07:24:01 | 微信电子发票 > API列表 |
 | 670 | [发票插入用户卡包成功通知](pages/4015792578.md) | `4015792578` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 671 | [发票冲红成功通知](pages/4015792571.md) | `4015792571` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 671 | [发票冲红结果通知](pages/4015792571.md) | `4015792571` | 2026-12-15 07:24:01 | 微信电子发票 > API列表 |
 | 672 | [发票卡券作废通知](pages/4015792560.md) | `4015792560` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
 | 673 | [成品油单位转换公式](pages/4016730844.md) | `4016730844` | 2026-07-27 06:19:53 | 微信电子发票 > 附录 |
 | 674 | [产品介绍](pages/4012062365.md) | `4012062365` | 2024-10-16 07:11:49 | 特约商户进件 |
@@ -1020,7 +1066,7 @@
 | 830 | [二级商户按日终余额预约提现](pages/4013328143.md) | `4013328143` | 2024-12-19 08:08:05 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
 | 831 | [查询二级商户按日终余额预约提现状态](pages/4013328163.md) | `4013328163` | 2024-12-19 08:08:05 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
 | 832 | [按日下载提现异常文件](pages/4012476678.md) | `4012476678` | 2024-12-19 07:11:13 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 833 | [商户提现状态变更通知](pages/4013049135.md) | `4013049135` | 2025-02-24 09:49:47 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 833 | [商户提现状态变更通知](pages/4013049135.md) | `4013049135` | 2026-12-15 07:23:32 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
 | 834 | [业务示例代码](pages/4016062108.md) | `4016062108` | 2025-12-04 01:55:05 | 平台收付通-电商交易解决方案 > 账单下载 |
 | 835 | [申请交易账单](pages/4012760667.md) | `4012760667` | 2025-04-07 01:51:03 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
 | 836 | [申请资金账单](pages/4012760672.md) | `4012760672` | 2025-04-07 01:50:55 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |

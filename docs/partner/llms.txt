@@ -1,4 +1,4 @@
->更新时间：2026.12.14
+>更新时间：2026.12.15
 
 # 微信支付合作伙伴平台文档中心
 
@@ -922,9 +922,9 @@
 - [上传电子发票文件](https://pay.weixin.qq.com/doc/v3/partner/4015792580.md)
 - [将电子发票插入微信用户卡包](https://pay.weixin.qq.com/doc/v3/partner/4015792579.md)
 - [用户发票抬头填写完成通知](https://pay.weixin.qq.com/doc/v3/partner/4015792559.md)
-- [发票开具成功通知](https://pay.weixin.qq.com/doc/v3/partner/4015792570.md)
+- [发票开具结果通知](https://pay.weixin.qq.com/doc/v3/partner/4015792570.md)
 - [发票插入用户卡包成功通知](https://pay.weixin.qq.com/doc/v3/partner/4015792578.md)
-- [发票冲红成功通知](https://pay.weixin.qq.com/doc/v3/partner/4015792571.md)
+- [发票冲红结果通知](https://pay.weixin.qq.com/doc/v3/partner/4015792571.md)
 - [发票卡券作废通知](https://pay.weixin.qq.com/doc/v3/partner/4015792560.md)
 ### 附录
 - [成品油单位转换公式](https://pay.weixin.qq.com/doc/v3/partner/4016730844.md)
