@@ -1,7 +1,7 @@
 # 微信支付文档更新报告 - 合作伙伴
 
 **文档类型**: 合作伙伴 (partner)
-**生成时间**: 20261215_195313
+**生成时间**: 20261217_064333
 **文档总数**: 930
 **数据来源**: https://pay.weixin.qq.com/doc/v3/partner/llms.txt
 
@@ -9,8 +9,8 @@
 
 - 新增: 0 个页面
 - 删除: 0 个页面
-- 修改: 3 个页面
-- 成功拉取: 3 个页面
+- 修改: 0 个页面
+- 成功拉取: 0 个页面
 - 拉取失败: 0 个页面
 - llms.txt 变更: 是
 
@@ -20,211 +20,11 @@
 --- llms_old.txt
 +++ llms.txt
 @@ -1,4 +1,4 @@
-->更新时间：2026.12.14
-+>更新时间：2026.12.15
+->更新时间：2026.12.15
++>更新时间：2026.12.17
  
  # 微信支付合作伙伴平台文档中心
  
-@@ -922,9 +922,9 @@
- - [上传电子发票文件](https://pay.weixin.qq.com/doc/v3/partner/4015792580.md)
- - [将电子发票插入微信用户卡包](https://pay.weixin.qq.com/doc/v3/partner/4015792579.md)
- - [用户发票抬头填写完成通知](https://pay.weixin.qq.com/doc/v3/partner/4015792559.md)
--- [发票开具成功通知](https://pay.weixin.qq.com/doc/v3/partner/4015792570.md)
-+- [发票开具结果通知](https://pay.weixin.qq.com/doc/v3/partner/4015792570.md)
- - [发票插入用户卡包成功通知](https://pay.weixin.qq.com/doc/v3/partner/4015792578.md)
--- [发票冲红成功通知](https://pay.weixin.qq.com/doc/v3/partner/4015792571.md)
-+- [发票冲红结果通知](https://pay.weixin.qq.com/doc/v3/partner/4015792571.md)
- - [发票卡券作废通知](https://pay.weixin.qq.com/doc/v3/partner/4015792560.md)
- ### 附录
- - [成品油单位转换公式](https://pay.weixin.qq.com/doc/v3/partner/4016730844.md)
-```
-
-## 修改页面
-
-### 发票开具结果通知
-- ID: `4015792570`
-- 路径: 微信电子发票 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4015792570.md
-- 更新时间变更: 2025-12-03 02:09:53 -> 2026-12-15 07:24:01
-- 本地文件: `pages/4015792570.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,10 +1,10 @@
-->更新时间：2025.12.03
-+>更新时间：2026.12.15
- 
- ## 一、回调描述
- 
--发票开具成功后，微信后台会把相关确认结果和订单信息发送给商户，商户需要接收处理该消息，并返回应答
-+开具完成后，微信后台会把相关确认结果和订单信息发送给商户，商户需要接收处理该消息，并返回应答
- 
--回调地址设置方式： 回调地址通过【[配置开发选项](https://pay.weixin.qq.com/doc/v3/partner/4015792563.md)】接口中的“callback\_url”参数设置，回调地址的设置规范和回调IP列表请参考文档：[回调通知注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md)。
-+回调地址设置方式： 回调地址通过【[配置开发选项](https://pay.weixin.qq.com/doc/v3/partner/4015792563.md)】接口中的“callback_url”参数设置，回调地址的设置规范和回调IP列表请参考文档：[回调通知注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md)。
- 
- 注意
- 
-@@ -35,7 +35,7 @@
- | event_type | string | true | 通知的类型：<br>发票开具成功类型：FAPIAO.ISSUED |
- | resource_type | string(32) | true | 通知的资源数据类型，确认成功通知为encryptresource。 |
- | resource | object | true | 通知资源数据。 |
--| resource.algorithm | string(32) | true | 对授权结果数据进行加密的加密算法，目前只支持AEAD\_AES\_256\_GCM。 |
-+| resource.algorithm | string(32) | true | 对授权结果数据进行加密的加密算法，目前只支持AEAD_AES_256_GCM。 |
- | resource.ciphertext | string(1048576) | true | Base64编码后的授权/解除授权结果数据密文。 |
- | resource.associated_data | string(16) | false | 附加数据 |
- | resource.nonce | string(16) | true | 加密使用的随机串。 |
-@@ -74,7 +74,7 @@
- 
- 验签需使用请求头中的【Wechatpay-Timestamp】、【Wechatpay-Nonce】以及请求主体中JSON格式的通知参数构建出验签串，然后使用【Wechatpay-Serial】对应的[微信支付平台证书](https://pay.weixin.qq.com/doc/v3/partner/4012073044.md)/[微信支付公钥](https://pay.weixin.qq.com/doc/v3/partner/4012925323.md)对验签串和【Wechatpay-Signature】进行验签，确保接收的回调内容是来自微信支付。
- 
--商户可通过HTTP头"Wechatpay-Serial"中的证书序列号判断选择对应的证书验签，微信支付公钥的序列号固定采用"PUB\_KEY\_ID\_数字串"格式（例如：PUB\_KEY\_ID\_3000000001），若请求头中的序列号不符合该格式，则应使用平台证书进行验签。
-+商户可通过HTTP头"Wechatpay-Serial"中的证书序列号判断选择对应的证书验签，微信支付公钥的序列号固定采用"PUB_KEY_ID_数字串"格式（例如：PUB_KEY_ID_3000000001），若请求头中的序列号不符合该格式，则应使用平台证书进行验签。
- 
- 详细验签步骤请参考：[如何验证签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#2.-%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E9%9C%80%E8%A6%81%E9%AA%8C%E7%AD%BE%EF%BC%9F%E5%A6%82%E4%BD%95%E9%AA%8C%E7%AD%BE%EF%BC%9F)
- 
-@@ -143,9 +143,9 @@
- 
- 1. 获取服务商平台上设置的APIv3密钥，设置APIv3密钥可参考文档：[APIv3密钥设置方法](https://kf.qq.com/faq/180830E36vyQ180830AZFZvu.html)；
- 
--2. 通过回调通知参数resource.algorithm确认加密算法（目前仅支持AEAD\_AES\_256\_GCM，算法的接口细节，请参考：[rfc5116](https://datatracker.ietf.org/doc/html/rfc5116)）。
-+2. 通过回调通知参数resource.algorithm确认加密算法（目前仅支持AEAD_AES_256_GCM，算法的接口细节，请参考：[rfc5116](https://datatracker.ietf.org/doc/html/rfc5116)）。
- 
--3. 使用APIv3密钥与回调通知参数resource.nonce和resource.associated\_data，对数据密文resource.ciphertext进行解密，最终可得到JSON格式的业务信息。
-+3. 使用APIv3密钥与回调通知参数resource.nonce和resource.associated_data，对数据密文resource.ciphertext进行解密，最终可得到JSON格式的业务信息。
- 
- 
- 解密示例代码可参考文档：[如何解密回调报文](https://pay.weixin.qq.com/doc/v3/partner/4012082320.md)
-@@ -164,8 +164,8 @@
- | fapiao_apply_id | string(64) | true | 开票时指定的发票申请单号 |
- | fapiao_information | array | true | 发票申请单下关联的所有发票信息 |
- | fapiao_information.fapiao_id | string(32) | true | 商户发票单号，唯一标识一张发票 |
--| fapiao_information.fapiao_status | string | true | 发票状态，枚举值：<br>ISSUE\_ACCEPTED：开票请求已受理<br>ISSUED：发票已开具<br>REVERSE\_ACCEPTED：冲红申请已受理<br>REVERSED：发票已冲红 |
--| fapiao_information.card_status | string | true | 发票状态，枚举值：<br>INSERT\_ACCEPTED：已插入用户卡包<br>INSERTED：插卡已受理<br>DISCARD\_ACCEPTED：作废申请已受理<br>DISCARDED：发票卡券已作废 |
-+| fapiao_information.fapiao_status | string | true | 发票状态，枚举值：<br>ISSUE_ACCEPTED：开票请求已受理<br>ISSUED：发票已开具<br>ISSUE_FAILED：发票开具失败<br>REVERSE_ACCEPTED：冲红申请已受理<br>REVERSED：发票已冲红<br>REVERSE_FAILED：发票冲红失败 |
-+| fapiao_information.card_status | string | true | 发票插卡状态，枚举值：<br>INSERT_ACCEPTED：插卡已受理<br>INSERTED：已插入用户卡包<br>DISCARD_ACCEPTED：作废申请已受理<br>DISCARDED：发票卡券已作废 |
- 
- 商户对resource中ciphertext对象进行解密后，得到的资源对象示例
- 
-```
-
-### 发票冲红结果通知
-- ID: `4015792571`
-- 路径: 微信电子发票 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4015792571.md
-- 更新时间变更: 2025-12-03 02:09:53 -> 2026-12-15 07:24:01
-- 本地文件: `pages/4015792571.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,10 +1,10 @@
-->更新时间：2025.12.03
-+>更新时间：2026.12.15
- 
- ## 一、回调描述
- 
--当有发票冲红成功后，微信后台会把相关确认结果和订单信息发送给商户，商户需要接收处理该消息，并返回应答。
-+当有发票冲红完成后，微信后台会把相关确认结果和订单信息发送给商户，商户需要接收处理该消息，并返回应答。
- 
--回调地址设置方式： 回调地址通过【[配置开发选项](https://pay.weixin.qq.com/doc/v3/partner/4015792563.md)】接口中的“callback\_url”参数设置，回调地址的设置规范和回调IP列表请参考文档：[回调通知注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md)。
-+回调地址设置方式： 回调地址通过【[配置开发选项](https://pay.weixin.qq.com/doc/v3/partner/4015792563.md)】接口中的“callback_url”参数设置，回调地址的设置规范和回调IP列表请参考文档：[回调通知注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md)。
- 
- 注意
- 
-@@ -35,7 +35,7 @@
- | event_type | string | true | 通知的类型：<br>发票冲红成功类型：FAPIAO.REVERSED |
- | resource_type | string(32) | true | 通知的资源数据类型，确认成功通知为encryptresource。 |
- | resource | object | true | 通知资源数据。 |
--| resource.algorithm | string(32) | true | 对授权结果数据进行加密的加密算法，目前只支持AEAD\_AES\_256\_GCM。 |
-+| resource.algorithm | string(32) | true | 对授权结果数据进行加密的加密算法，目前只支持AEAD_AES_256_GCM。 |
- | resource.ciphertext | string(1048576) | true | Base64编码后的授权/解除授权结果数据密文。 |
- | resource.associated_data | string(16) | false | 附加数据 |
- | resource.nonce | string(16) | true | 加密使用的随机串。 |
-@@ -74,7 +74,7 @@
- 
- 验签需使用请求头中的【Wechatpay-Timestamp】、【Wechatpay-Nonce】以及请求主体中JSON格式的通知参数构建出验签串，然后使用【Wechatpay-Serial】对应的[微信支付平台证书](https://pay.weixin.qq.com/doc/v3/partner/4012073044.md)/[微信支付公钥](https://pay.weixin.qq.com/doc/v3/partner/4012925323.md)对验签串和【Wechatpay-Signature】进行验签，确保接收的回调内容是来自微信支付。
- 
--商户可通过HTTP头"Wechatpay-Serial"中的证书序列号判断选择对应的证书验签，微信支付公钥的序列号固定采用"PUB\_KEY\_ID\_数字串"格式（例如：PUB\_KEY\_ID\_3000000001），若请求头中的序列号不符合该格式，则应使用平台证书进行验签。
-+商户可通过HTTP头"Wechatpay-Serial"中的证书序列号判断选择对应的证书验签，微信支付公钥的序列号固定采用"PUB_KEY_ID_数字串"格式（例如：PUB_KEY_ID_3000000001），若请求头中的序列号不符合该格式，则应使用平台证书进行验签。
- 
- 详细验签步骤请参考：[如何验证签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#2.-%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E9%9C%80%E8%A6%81%E9%AA%8C%E7%AD%BE%EF%BC%9F%E5%A6%82%E4%BD%95%E9%AA%8C%E7%AD%BE%EF%BC%9F)
- 
-@@ -143,9 +143,9 @@
- 
- 1. 获取服务商平台上设置的APIv3密钥，设置APIv3密钥可参考文档：[APIv3密钥设置方法](https://kf.qq.com/faq/180830E36vyQ180830AZFZvu.html)；
- 
--2. 通过回调通知参数resource.algorithm确认加密算法（目前仅支持AEAD\_AES\_256\_GCM，算法的接口细节，请参考：[rfc5116](https://datatracker.ietf.org/doc/html/rfc5116)）。
-+2. 通过回调通知参数resource.algorithm确认加密算法（目前仅支持AEAD_AES_256_GCM，算法的接口细节，请参考：[rfc5116](https://datatracker.ietf.org/doc/html/rfc5116)）。
- 
--3. 使用APIv3密钥与回调通知参数resource.nonce和resource.associated\_data，对数据密文resource.ciphertext进行解密，最终可得到JSON格式的业务信息。
-+3. 使用APIv3密钥与回调通知参数resource.nonce和resource.associated_data，对数据密文resource.ciphertext进行解密，最终可得到JSON格式的业务信息。
- 
- 
- 解密示例代码可参考文档：[如何解密回调报文](https://pay.weixin.qq.com/doc/v3/partner/4012082320.md)
-@@ -164,8 +164,8 @@
- | fapiao_apply_id | string(64) | true | 开票时指定的发票申请单号 |
- | fapiao_information | array | true | 发票申请单下关联的所有发票信息 |
- | fapiao_information.fapiao_id | string(32) | true | 商户发票单号，唯一标识一张发票 |
--| fapiao_information.fapiao_status | string | true | 发票状态，枚举值：<br>ISSUE\_ACCEPTED：开票请求已受理<br>ISSUED：发票已开具<br>REVERSE\_ACCEPTED：冲红申请已受理<br>REVERSED：发票已冲红 |
--| fapiao_information.card_status | string | true | 发票状态，枚举值：<br>INSERT\_ACCEPTED：已插入用户卡包<br>INSERTED：插卡已受理<br>DISCARD\_ACCEPTED：作废申请已受理<br>DISCARDED：发票卡券已作废 |
-+| fapiao_information.fapiao_status | string | true | 发票状态，枚举值：<br>ISSUE_ACCEPTED：开票请求已受理<br>ISSUED：发票已开具<br>ISSUE_FAILED：发票开具失败<br>REVERSE_ACCEPTED：冲红申请已受理<br>REVERSED：发票已冲红<br>REVERSE_FAILED：发票冲红失败 |
-+| fapiao_information.card_status | string | true | 发票状态，枚举值：<br>INSERT_ACCEPTED：已插入用户卡包<br>INSERTED：插卡已受理<br>DISCARD_ACCEPTED：作废申请已受理<br>DISCARDED：发票卡券已作废 |
- 
- 商户对resource中ciphertext对象进行解密后，得到的资源对象示例
- 
-```
-
-### 商户提现状态变更通知
-- ID: `4013049135`
-- 路径: 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4013049135.md
-- 更新时间变更: 2025-02-24 09:49:47 -> 2026-12-15 07:23:32
-- 本地文件: `pages/4013049135.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,10 +1,10 @@
-->更新时间：2025.02.24
-+>更新时间：2026.12.15
- 
- ## 一、回调描述
- 
- 商户调用商户提现API中，当提现状态发生变更时微信支付会通过POST的请求方式，向商户预先设置的回调地址发送回调通知，让商户知晓提现状态变更（包括提现状态变为提现成功、失败、退票、关单）。
- 
--回调地址设置方式： 回调地址通过[平台预约提现](https://pay.weixin.qq.com/doc/v3/partner/4012476670.md)/[二级商户预约提现](https://pay.weixin.qq.com/doc/v3/partner/4012476652.md)/[平台商户给二级商户按日终余额预约提现](https://pay.weixin.qq.com/doc/v3/partner/4013328143.md)（仅对部分商户开放，如有需要请联系微信支付客服）中的“notify\_url”参数设置（仅支持HTTPS协议），回调地址的设置规范和回调IP列表请参考文档：[回调通知注意事项](https://pay.weixin.qq.com/doc/v3/merchant/4012075420.md)（如与本文档不一致的，以本文档为准）
-+回调地址设置方式： 回调地址通过[平台预约提现](https://pay.weixin.qq.com/doc/v3/partner/4012476670.md)/[二级商户预约提现](https://pay.weixin.qq.com/doc/v3/partner/4012476652.md)/[平台商户给二级商户按日终余额预约提现](https://pay.weixin.qq.com/doc/v3/partner/4013328143.md)中的“notify_url”参数设置（仅支持HTTPS协议），回调地址的设置规范和回调IP列表请参考文档：[回调通知注意事项](https://pay.weixin.qq.com/doc/v3/merchant/4012075420.md)（如与本文档不一致的，以本文档为准）
- 
- ## 二、回调处理步骤
- 
-@@ -21,7 +21,7 @@
- | event_type | string(32) | true | 【通知类型】微信支付回调通知的类型，商户提现状态变更通知为：MCHWITHDRAW.CHANGE。 |
- | resource_type | string(32) | true | 【通知数据类型】通知的资源数据类型，固定为encrypt-resource。 |
- | resource | object | true | 【通知资源数据】json格式，见示例 |
--| resource.original_type | string(16) | true | 【原始类型】原始回调类型，为mch\_withdraw |
-+| resource.original_type | string(16) | true | 【原始类型】原始回调类型，为mch_withdraw |
- | resource.ciphertext | string(1048576) | true | 【数据密文】Base64编码后的回调数据密文，商户解密时需用Base64解码，参考[如何解密证书和回调报文](https://pay.weixin.qq.com/doc/v3/merchant/4012071382.md)。 |
- | resource.associated_data | string(16) | false | 【附加数据】参与解密的附加数据 |
- | resource.nonce | string(16) | true | 【随机串】参与解密的随机串。 |
-@@ -63,7 +63,7 @@
- 
- 验签需使用请求头中的【Wechatpay-Timestamp】、【Wechatpay-Nonce】以及请求主体中JSON格式的通知参数构建出验签串，然后使用【Wechatpay-Serial】对应的[微信支付平台证书](https://pay.weixin.qq.com/doc/v3/partner/4012073044.md)/[微信支付公钥](https://pay.weixin.qq.com/doc/v3/partner/4012925323.md)对验签串和【Wechatpay-Signature】进行验签，确保接收的回调内容是来自微信支付。
- 
--商户可通过HTTP头"Wechatpay-Serial"中的证书序列号判断选择对应的证书验签，微信支付公钥的序列号固定采用"PUB\_KEY\_ID\_数字串"格式（例如：PUB\_KEY\_ID\_3000000001），若请求头中的序列号不符合该格式，则应使用平台证书进行验签。
-+商户可通过HTTP头"Wechatpay-Serial"中的证书序列号判断选择对应的证书验签，微信支付公钥的序列号固定采用"PUB_KEY_ID_数字串"格式（例如：PUB_KEY_ID_3000000001），若请求头中的序列号不符合该格式，则应使用平台证书进行验签。
- 
- 详细验签步骤请参考：[如何验证签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#2.-%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E9%9C%80%E8%A6%81%E9%AA%8C%E7%AD%BE%EF%BC%9F%E5%A6%82%E4%BD%95%E9%AA%8C%E7%AD%BE%EF%BC%9F)
- 
-@@ -137,7 +137,7 @@
-    1. 签名类型为 WECHATPAY2-SHA256-RSA2048，则加密算法为：AES-256-GCM
- 
-    2. 签名类型为WECHATPAY2-SM2-WITH-SM3，则加密算法为：SM4-GCM
--3. 使用APIv3密钥与回调通知参数resource.nonce和resource.associated\_data，对数据密文resource.ciphertext进行解密，最终可得到JSON格式的业务信息。
-+3. 使用APIv3密钥与回调通知参数resource.nonce和resource.associated_data，对数据密文resource.ciphertext进行解密，最终可得到JSON格式的业务信息。
- 
- 
- 解密示例代码可参考文档：[如何解密回调报文](https://pay.weixin.qq.com/doc/v3/partner/4012082320.md)
 ```
 
 ## 附录：所有页面清单
