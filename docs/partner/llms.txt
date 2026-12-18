@@ -682,6 +682,7 @@
 - [产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4015782374.md)
 - [开发接入准备](https://pay.weixin.qq.com/doc/v3/partner/4016060552.md)
 - [开发指引](https://pay.weixin.qq.com/doc/v3/partner/4016110225.md)
+- [接入易错点](https://pay.weixin.qq.com/doc/v3/partner/4056988153.md)
 - [常见问题](https://pay.weixin.qq.com/doc/v3/partner/4017418618.md)
 ### API列表
 #### 投放计划
@@ -697,6 +698,7 @@
 - [品牌信息用户端展示规则](https://pay.weixin.qq.com/doc/v3/partner/4016110939.md)
 - [权限申请](https://pay.weixin.qq.com/doc/v3/partner/4015788437.md)
 - [运营规则](https://pay.weixin.qq.com/doc/v3/partner/4017294537.md)
+- [投放计划开发指引](https://pay.weixin.qq.com/doc/v3/partner/4071591111.md)
 ## 商品券（单券）
 > 商品券（单券）为单次使用的优惠券，每次发放只会发放一张券，支持满减、折扣、兑换等类型，可设置全场或单品可用，适合短期促销、新人礼、单品特惠等场景。
 

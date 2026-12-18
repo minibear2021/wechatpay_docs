@@ -1,5 +1,5 @@
 {
-  "totalNodes": 930,
+  "totalNodes": 932,
   "docType": "partner",
   "docTypeName": "合作伙伴",
   "nodes": [
@@ -3416,7 +3416,7 @@
       "docId": "4015782374",
       "title": "产品介绍",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015782374.md",
-      "updateTime": "1773224642",
+      "updateTime": "1797496455",
       "fullPath": "摇一摇有优惠"
     },
     {
@@ -3430,14 +3430,21 @@
       "docId": "4016110225",
       "title": "开发指引",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4016110225.md",
-      "updateTime": "1795488188",
+      "updateTime": "1797497042",
+      "fullPath": "摇一摇有优惠"
+    },
+    {
+      "docId": "4056988153",
+      "title": "接入易错点",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4056988153.md",
+      "updateTime": "1793957627",
       "fullPath": "摇一摇有优惠"
     },
     {
       "docId": "4017418618",
       "title": "常见问题",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4017418618.md",
-      "updateTime": "1769757529",
+      "updateTime": "1797478479",
       "fullPath": "摇一摇有优惠"
     },
     {
@@ -3515,6 +3522,13 @@
       "title": "运营规则",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4017294537.md",
       "updateTime": "1768901260",
+      "fullPath": "摇一摇有优惠 > 附录"
+    },
+    {
+      "docId": "4071591111",
+      "title": "投放计划开发指引",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4071591111.md",
+      "updateTime": "1797496977",
       "fullPath": "摇一摇有优惠 > 附录"
     },
     {
