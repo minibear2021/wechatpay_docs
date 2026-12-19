@@ -1,5 +1,5 @@
 {
-  "totalNodes": 932,
+  "totalNodes": 947,
   "docType": "partner",
   "docTypeName": "合作伙伴",
   "nodes": [
@@ -2097,6 +2097,111 @@
       "fullPath": "停车缴费服务 > API列表"
     },
     {
+      "docId": "4070029513",
+      "title": "产品介绍",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4070029513.md",
+      "updateTime": "1796723302",
+      "fullPath": "高速手机+免密支付"
+    },
+    {
+      "docId": "4070029514",
+      "title": "开发接入准备",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4070029514.md",
+      "updateTime": "1797414015",
+      "fullPath": "高速手机+免密支付"
+    },
+    {
+      "docId": "4070029516",
+      "title": "开发指引",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4070029516.md",
+      "updateTime": "1797494682",
+      "fullPath": "高速手机+免密支付"
+    },
+    {
+      "docId": "4070039293",
+      "title": "预签约",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4070039293.md",
+      "updateTime": "1797477289",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4070039350",
+      "title": "通过签约协议号查询签约信息",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4070039350.md",
+      "updateTime": "1797474463",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4070039402",
+      "title": "通过商户签约号查询签约信息",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4070039402.md",
+      "updateTime": "1797474463",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4070039492",
+      "title": "解约",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4070039492.md",
+      "updateTime": "1797422213",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4070042606",
+      "title": "签解约通知",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4070042606.md",
+      "updateTime": "1797502055",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4070039553",
+      "title": "创建代扣订单",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4070039553.md",
+      "updateTime": "1797422213",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4070042615",
+      "title": "支付结果通知",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4070042615.md",
+      "updateTime": "1797494722",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4070042620",
+      "title": "查询订单详情",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4070042620.md",
+      "updateTime": "1797422214",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4071039421",
+      "title": "拉起签约小程序",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4071039421.md",
+      "updateTime": "1796869606",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4071039590",
+      "title": "申请退款",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4071039590.md",
+      "updateTime": "1796869606",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4071039633",
+      "title": "查询退款",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4071039633.md",
+      "updateTime": "1796869606",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4071041118",
+      "title": "退款回调",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4071041118.md",
+      "updateTime": "1796869606",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
       "docId": "4012586132",
       "title": "产品介绍",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012586132.md",
@@ -3661,14 +3766,14 @@
       "docId": "4015781605",
       "title": "向用户发放商品券",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015781605.md",
-      "updateTime": "1762486085",
+      "updateTime": "1797582711",
       "fullPath": "商品券（单券） > API列表 > 商品券发放"
     },
     {
       "docId": "4015781575",
       "title": "确认发放用户商品券",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015781575.md",
-      "updateTime": "1762486085",
+      "updateTime": "1797582705",
       "fullPath": "商品券（单券） > API列表 > 商品券发放"
     },
     {
@@ -3689,7 +3794,7 @@
       "docId": "4015781608",
       "title": "核销用户商品券",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015781608.md",
-      "updateTime": "1761037548",
+      "updateTime": "1797582712",
       "fullPath": "商品券（单券） > API列表 > 商品券核销"
     },
     {
@@ -3703,28 +3808,28 @@
       "docId": "4015781582",
       "title": "查询用户商品券详情",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015781582.md",
-      "updateTime": "1761037548",
+      "updateTime": "1797582709",
       "fullPath": "商品券（单券） > API列表 > 商品券查询"
     },
     {
       "docId": "4015781590",
       "title": "指定券状态查询用户商品券列表",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015781590.md",
-      "updateTime": "1762486632",
+      "updateTime": "1797582712",
       "fullPath": "商品券（单券） > API列表 > 商品券查询"
     },
     {
       "docId": "4015781578",
       "title": "失效用户商品券",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015781578.md",
-      "updateTime": "1761037548",
+      "updateTime": "1797582709",
       "fullPath": "商品券（单券） > API列表 > 商品券失效与退券"
     },
     {
       "docId": "4015781599",
       "title": "退券",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015781599.md",
-      "updateTime": "1762486672",
+      "updateTime": "1797582708",
       "fullPath": "商品券（单券） > API列表 > 商品券失效与退券"
     },
     {
@@ -3745,7 +3850,7 @@
       "docId": "4015780862",
       "title": "商品券回调通知",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015780862.md",
-      "updateTime": "1793327096",
+      "updateTime": "1797576859",
       "fullPath": "商品券（单券） > API列表 > 商品券回调通知"
     },
     {
@@ -3983,14 +4088,14 @@
       "docId": "4016280664",
       "title": "向用户发放商品券批次组",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4016280664.md",
-      "updateTime": "1763607632",
+      "updateTime": "1797582715",
       "fullPath": "商品券（多次优惠） > API列表 > 商品券发放"
     },
     {
       "docId": "4016435562",
       "title": "确认发放用户商品券",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4016435562.md",
-      "updateTime": "1762496722",
+      "updateTime": "1797582705",
       "fullPath": "商品券（多次优惠） > API列表 > 商品券发放"
     },
     {
@@ -4011,7 +4116,7 @@
       "docId": "4016435636",
       "title": "核销用户商品券",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4016435636.md",
-      "updateTime": "1762496881",
+      "updateTime": "1797582712",
       "fullPath": "商品券（多次优惠） > API列表 > 商品券核销"
     },
     {
@@ -4025,28 +4130,28 @@
       "docId": "4016435702",
       "title": "查询用户商品券详情",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4016435702.md",
-      "updateTime": "1762497099",
+      "updateTime": "1797582709",
       "fullPath": "商品券（多次优惠） > API列表 > 商品券查询"
     },
     {
       "docId": "4016435703",
       "title": "指定券状态查询用户商品券列表",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4016435703.md",
-      "updateTime": "1762497099",
+      "updateTime": "1797582712",
       "fullPath": "商品券（多次优惠） > API列表 > 商品券查询"
     },
     {
       "docId": "4016280658",
       "title": "失效用户商品券组",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4016280658.md",
-      "updateTime": "1763607630",
+      "updateTime": "1797582715",
       "fullPath": "商品券（多次优惠） > API列表 > 商品券失效与退券"
     },
     {
       "docId": "4016435674",
       "title": "退券",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4016435674.md",
-      "updateTime": "1762497006",
+      "updateTime": "1797582708",
       "fullPath": "商品券（多次优惠） > API列表 > 商品券失效与退券"
     },
     {
@@ -4067,7 +4172,7 @@
       "docId": "4016435717",
       "title": "商品券回调通知",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4016435717.md",
-      "updateTime": "1793327046",
+      "updateTime": "1797576949",
       "fullPath": "商品券（多次优惠） > API列表 > 商品券回调通知"
     },
     {

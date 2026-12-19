@@ -1,4 +1,4 @@
->更新时间：2026.12.17
+>更新时间：2026.12.18
 
 # 微信支付合作伙伴平台文档中心
 
@@ -402,6 +402,23 @@
 - [查询停车场信息](https://pay.weixin.qq.com/doc/v3/partner/4023070758.md)
 - [查询停车费用](https://pay.weixin.qq.com/doc/v3/partner/4019557825.md)
 - [商户查费回调](https://pay.weixin.qq.com/doc/v3/partner/4024070065.md)
+## 高速手机+免密支付
+- [产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4070029513.md)
+- [开发接入准备](https://pay.weixin.qq.com/doc/v3/partner/4070029514.md)
+- [开发指引](https://pay.weixin.qq.com/doc/v3/partner/4070029516.md)
+### API列表
+- [预签约](https://pay.weixin.qq.com/doc/v3/partner/4070039293.md)
+- [通过签约协议号查询签约信息](https://pay.weixin.qq.com/doc/v3/partner/4070039350.md)
+- [通过商户签约号查询签约信息](https://pay.weixin.qq.com/doc/v3/partner/4070039402.md)
+- [解约](https://pay.weixin.qq.com/doc/v3/partner/4070039492.md)
+- [签解约通知](https://pay.weixin.qq.com/doc/v3/partner/4070042606.md)
+- [创建代扣订单](https://pay.weixin.qq.com/doc/v3/partner/4070039553.md)
+- [支付结果通知](https://pay.weixin.qq.com/doc/v3/partner/4070042615.md)
+- [查询订单详情](https://pay.weixin.qq.com/doc/v3/partner/4070042620.md)
+- [拉起签约小程序](https://pay.weixin.qq.com/doc/v3/partner/4071039421.md)
+- [申请退款](https://pay.weixin.qq.com/doc/v3/partner/4071039590.md)
+- [查询退款](https://pay.weixin.qq.com/doc/v3/partner/4071039633.md)
+- [退款回调](https://pay.weixin.qq.com/doc/v3/partner/4071041118.md)
 ## 微信支付分
 > 微信支付分是基于用户身份、支付行为等综合评估的信用分值，支持免押租借、先享后付等场景。支持先免、先享两种模式，帮助商户降低门槛、提升转化，订单资金可通过分账完成分配。
 

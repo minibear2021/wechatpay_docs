@@ -1,4 +1,4 @@
->更新时间：2026.12.09
+>更新时间：2026.12.18
 
 # 微信支付商户平台文档中心
 
@@ -375,6 +375,23 @@
 - [下载账单](https://pay.weixin.qq.com/doc/v3/merchant/4012289690.md)
 ### 附录
 - [分账失败处理指引](https://pay.weixin.qq.com/doc/v3/merchant/4015505684.md)
+## 高速手机+免密支付
+- [产品介绍](https://pay.weixin.qq.com/doc/v3/merchant/4070001454.md)
+- [开发接入准备](https://pay.weixin.qq.com/doc/v3/merchant/4070001464.md)
+- [开发指引](https://pay.weixin.qq.com/doc/v3/merchant/4070001490.md)
+### API列表
+- [预签约](https://pay.weixin.qq.com/doc/v3/merchant/4070039012.md)
+- [通过签约协议号查询签约信息](https://pay.weixin.qq.com/doc/v3/merchant/4070039016.md)
+- [通过商户签约号查询签约信息](https://pay.weixin.qq.com/doc/v3/merchant/4070039034.md)
+- [解约](https://pay.weixin.qq.com/doc/v3/merchant/4070039052.md)
+- [签解约通知](https://pay.weixin.qq.com/doc/v3/merchant/4070042543.md)
+- [创建代扣订单](https://pay.weixin.qq.com/doc/v3/merchant/4070039068.md)
+- [支付结果通知](https://pay.weixin.qq.com/doc/v3/merchant/4070042569.md)
+- [查询订单详情](https://pay.weixin.qq.com/doc/v3/merchant/4070042584.md)
+- [拉起签约小程序](https://pay.weixin.qq.com/doc/v3/merchant/4071038582.md)
+- [申请退款](https://pay.weixin.qq.com/doc/v3/merchant/4071039135.md)
+- [查询退款](https://pay.weixin.qq.com/doc/v3/merchant/4071039243.md)
+- [退款回调](https://pay.weixin.qq.com/doc/v3/merchant/4071039297.md)
 ## 商家转账
 > 商家转账是微信支付面向商户推出的免费转账产品，仅支持商户向用户微信零钱转账，资金实时到账且成功后不可退回。需用户在微信官方页面确认收款，支持营销奖励、佣金、赔付、货款、报销等多场景，可实名验权、查询记录并获取电子回单，安全高效。
 

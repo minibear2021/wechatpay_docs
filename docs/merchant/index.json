@@ -1,5 +1,5 @@
 {
-  "totalNodes": 577,
+  "totalNodes": 592,
   "docType": "merchant",
   "docTypeName": "直连商户",
   "nodes": [
@@ -1962,6 +1962,111 @@
       "url": "https://pay.weixin.qq.com/doc/v3/merchant/4015505684.md",
       "updateTime": "1751600512",
       "fullPath": "分账 > 附录"
+    },
+    {
+      "docId": "4070001454",
+      "title": "产品介绍",
+      "url": "https://pay.weixin.qq.com/doc/v3/merchant/4070001454.md",
+      "updateTime": "1796723301",
+      "fullPath": "高速手机+免密支付"
+    },
+    {
+      "docId": "4070001464",
+      "title": "开发接入准备",
+      "url": "https://pay.weixin.qq.com/doc/v3/merchant/4070001464.md",
+      "updateTime": "1797414043",
+      "fullPath": "高速手机+免密支付"
+    },
+    {
+      "docId": "4070001490",
+      "title": "开发指引",
+      "url": "https://pay.weixin.qq.com/doc/v3/merchant/4070001490.md",
+      "updateTime": "1797494619",
+      "fullPath": "高速手机+免密支付"
+    },
+    {
+      "docId": "4070039012",
+      "title": "预签约",
+      "url": "https://pay.weixin.qq.com/doc/v3/merchant/4070039012.md",
+      "updateTime": "1797477289",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4070039016",
+      "title": "通过签约协议号查询签约信息",
+      "url": "https://pay.weixin.qq.com/doc/v3/merchant/4070039016.md",
+      "updateTime": "1797474463",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4070039034",
+      "title": "通过商户签约号查询签约信息",
+      "url": "https://pay.weixin.qq.com/doc/v3/merchant/4070039034.md",
+      "updateTime": "1797474463",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4070039052",
+      "title": "解约",
+      "url": "https://pay.weixin.qq.com/doc/v3/merchant/4070039052.md",
+      "updateTime": "1797253325",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4070042543",
+      "title": "签解约通知",
+      "url": "https://pay.weixin.qq.com/doc/v3/merchant/4070042543.md",
+      "updateTime": "1797502055",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4070039068",
+      "title": "创建代扣订单",
+      "url": "https://pay.weixin.qq.com/doc/v3/merchant/4070039068.md",
+      "updateTime": "1797422213",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4070042569",
+      "title": "支付结果通知",
+      "url": "https://pay.weixin.qq.com/doc/v3/merchant/4070042569.md",
+      "updateTime": "1797494722",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4070042584",
+      "title": "查询订单详情",
+      "url": "https://pay.weixin.qq.com/doc/v3/merchant/4070042584.md",
+      "updateTime": "1797422214",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4071038582",
+      "title": "拉起签约小程序",
+      "url": "https://pay.weixin.qq.com/doc/v3/merchant/4071038582.md",
+      "updateTime": "1796869606",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4071039135",
+      "title": "申请退款",
+      "url": "https://pay.weixin.qq.com/doc/v3/merchant/4071039135.md",
+      "updateTime": "1796869606",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4071039243",
+      "title": "查询退款",
+      "url": "https://pay.weixin.qq.com/doc/v3/merchant/4071039243.md",
+      "updateTime": "1796869606",
+      "fullPath": "高速手机+免密支付 > API列表"
+    },
+    {
+      "docId": "4071039297",
+      "title": "退款回调",
+      "url": "https://pay.weixin.qq.com/doc/v3/merchant/4071039297.md",
+      "updateTime": "1796869606",
+      "fullPath": "高速手机+免密支付 > API列表"
     },
     {
       "docId": "4012711988",

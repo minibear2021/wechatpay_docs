@@ -1,16 +1,16 @@
 # 微信支付文档更新报告 - 合作伙伴
 
 **文档类型**: 合作伙伴 (partner)
-**生成时间**: 20261218_055900
-**文档总数**: 932
+**生成时间**: 20261219_054816
+**文档总数**: 947
 **数据来源**: https://pay.weixin.qq.com/doc/v3/partner/llms.txt
 
 ## 变更概览
 
-- 新增: 2 个页面
+- 新增: 15 个页面
 - 删除: 0 个页面
-- 修改: 3 个页面
-- 成功拉取: 5 个页面
+- 修改: 16 个页面
+- 成功拉取: 31 个页面
 - 拉取失败: 0 个页面
 - llms.txt 变更: 是
 
@@ -19,223 +19,3223 @@
 ```diff
 --- llms_old.txt
 +++ llms.txt
-@@ -682,6 +682,7 @@
- - [产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4015782374.md)
- - [开发接入准备](https://pay.weixin.qq.com/doc/v3/partner/4016060552.md)
- - [开发指引](https://pay.weixin.qq.com/doc/v3/partner/4016110225.md)
-+- [接入易错点](https://pay.weixin.qq.com/doc/v3/partner/4056988153.md)
- - [常见问题](https://pay.weixin.qq.com/doc/v3/partner/4017418618.md)
- ### API列表
- #### 投放计划
-@@ -697,6 +698,7 @@
- - [品牌信息用户端展示规则](https://pay.weixin.qq.com/doc/v3/partner/4016110939.md)
- - [权限申请](https://pay.weixin.qq.com/doc/v3/partner/4015788437.md)
- - [运营规则](https://pay.weixin.qq.com/doc/v3/partner/4017294537.md)
-+- [投放计划开发指引](https://pay.weixin.qq.com/doc/v3/partner/4071591111.md)
- ## 商品券（单券）
- > 商品券（单券）为单次使用的优惠券，每次发放只会发放一张券，支持满减、折扣、兑换等类型，可设置全场或单品可用，适合短期促销、新人礼、单品特惠等场景。
+@@ -1,4 +1,4 @@
+->更新时间：2026.12.17
++>更新时间：2026.12.18
+ 
+ # 微信支付合作伙伴平台文档中心
+ 
+@@ -402,6 +402,23 @@
+ - [查询停车场信息](https://pay.weixin.qq.com/doc/v3/partner/4023070758.md)
+ - [查询停车费用](https://pay.weixin.qq.com/doc/v3/partner/4019557825.md)
+ - [商户查费回调](https://pay.weixin.qq.com/doc/v3/partner/4024070065.md)
++## 高速手机+免密支付
++- [产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4070029513.md)
++- [开发接入准备](https://pay.weixin.qq.com/doc/v3/partner/4070029514.md)
++- [开发指引](https://pay.weixin.qq.com/doc/v3/partner/4070029516.md)
++### API列表
++- [预签约](https://pay.weixin.qq.com/doc/v3/partner/4070039293.md)
++- [通过签约协议号查询签约信息](https://pay.weixin.qq.com/doc/v3/partner/4070039350.md)
++- [通过商户签约号查询签约信息](https://pay.weixin.qq.com/doc/v3/partner/4070039402.md)
++- [解约](https://pay.weixin.qq.com/doc/v3/partner/4070039492.md)
++- [签解约通知](https://pay.weixin.qq.com/doc/v3/partner/4070042606.md)
++- [创建代扣订单](https://pay.weixin.qq.com/doc/v3/partner/4070039553.md)
++- [支付结果通知](https://pay.weixin.qq.com/doc/v3/partner/4070042615.md)
++- [查询订单详情](https://pay.weixin.qq.com/doc/v3/partner/4070042620.md)
++- [拉起签约小程序](https://pay.weixin.qq.com/doc/v3/partner/4071039421.md)
++- [申请退款](https://pay.weixin.qq.com/doc/v3/partner/4071039590.md)
++- [查询退款](https://pay.weixin.qq.com/doc/v3/partner/4071039633.md)
++- [退款回调](https://pay.weixin.qq.com/doc/v3/partner/4071041118.md)
+ ## 微信支付分
+ > 微信支付分是基于用户身份、支付行为等综合评估的信用分值，支持免押租借、先享后付等场景。支持先免、先享两种模式，帮助商户降低门槛、提升转化，订单资金可通过分账完成分配。
  
 ```
 
 ## 新增页面
 
-### 接入易错点
-- ID: `4056988153`
-- 路径: 摇一摇有优惠
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4056988153.md
-- 更新时间: 2026-11-06 09:33:47
-- 本地文件: `pages/4056988153.md`
+### 产品介绍
+- ID: `4070029513`
+- 路径: 高速手机+免密支付
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4070029513.md
+- 更新时间: 2026-12-08 09:48:22
+- 本地文件: `pages/4070029513.md`
 
-### 投放计划开发指引
-- ID: `4071591111`
-- 路径: 摇一摇有优惠 > 附录
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4071591111.md
-- 更新时间: 2026-12-17 08:42:57
-- 本地文件: `pages/4071591111.md`
+### 开发接入准备
+- ID: `4070029514`
+- 路径: 高速手机+免密支付
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4070029514.md
+- 更新时间: 2026-12-16 09:40:15
+- 本地文件: `pages/4070029514.md`
+
+### 开发指引
+- ID: `4070029516`
+- 路径: 高速手机+免密支付
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4070029516.md
+- 更新时间: 2026-12-17 08:04:42
+- 本地文件: `pages/4070029516.md`
+
+### 预签约
+- ID: `4070039293`
+- 路径: 高速手机+免密支付 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4070039293.md
+- 更新时间: 2026-12-17 03:14:49
+- 本地文件: `pages/4070039293.md`
+
+### 通过签约协议号查询签约信息
+- ID: `4070039350`
+- 路径: 高速手机+免密支付 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4070039350.md
+- 更新时间: 2026-12-17 02:27:43
+- 本地文件: `pages/4070039350.md`
+
+### 通过商户签约号查询签约信息
+- ID: `4070039402`
+- 路径: 高速手机+免密支付 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4070039402.md
+- 更新时间: 2026-12-17 02:27:43
+- 本地文件: `pages/4070039402.md`
+
+### 解约
+- ID: `4070039492`
+- 路径: 高速手机+免密支付 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4070039492.md
+- 更新时间: 2026-12-16 11:56:53
+- 本地文件: `pages/4070039492.md`
+
+### 签解约通知
+- ID: `4070042606`
+- 路径: 高速手机+免密支付 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4070042606.md
+- 更新时间: 2026-12-17 10:07:35
+- 本地文件: `pages/4070042606.md`
+
+### 创建代扣订单
+- ID: `4070039553`
+- 路径: 高速手机+免密支付 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4070039553.md
+- 更新时间: 2026-12-16 11:56:53
+- 本地文件: `pages/4070039553.md`
+
+### 支付结果通知
+- ID: `4070042615`
+- 路径: 高速手机+免密支付 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4070042615.md
+- 更新时间: 2026-12-17 08:05:22
+- 本地文件: `pages/4070042615.md`
+
+### 查询订单详情
+- ID: `4070042620`
+- 路径: 高速手机+免密支付 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4070042620.md
+- 更新时间: 2026-12-16 11:56:54
+- 本地文件: `pages/4070042620.md`
+
+### 拉起签约小程序
+- ID: `4071039421`
+- 路径: 高速手机+免密支付 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4071039421.md
+- 更新时间: 2026-12-10 02:26:46
+- 本地文件: `pages/4071039421.md`
+
+### 申请退款
+- ID: `4071039590`
+- 路径: 高速手机+免密支付 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4071039590.md
+- 更新时间: 2026-12-10 02:26:46
+- 本地文件: `pages/4071039590.md`
+
+### 查询退款
+- ID: `4071039633`
+- 路径: 高速手机+免密支付 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4071039633.md
+- 更新时间: 2026-12-10 02:26:46
+- 本地文件: `pages/4071039633.md`
+
+### 退款回调
+- ID: `4071041118`
+- 路径: 高速手机+免密支付 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4071041118.md
+- 更新时间: 2026-12-10 02:26:46
+- 本地文件: `pages/4071041118.md`
 
 ## 修改页面
 
-### 产品介绍
-- ID: `4015782374`
-- 路径: 摇一摇有优惠
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4015782374.md
-- 更新时间变更: 2026-03-11 10:24:02 -> 2026-12-17 08:34:15
-- 本地文件: `pages/4015782374.md`
+### 向用户发放商品券
+- ID: `4015781605`
+- 路径: 商品券（单券） > API列表 > 商品券发放
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4015781605.md
+- 更新时间变更: 2025-11-07 03:28:05 -> 2026-12-18 08:31:51
+- 本地文件: `pages/4015781605.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,6 +1,6 @@
+->更新时间：2025.11.07
+-
+-品牌方可以通过本接口向用户发放指定商品券批次，能否发放受限于商品券批次的发放限额：
++>更新时间：2026.12.18
++
++服务商可以通过本接口向用户发放指定商品券批次，能否发放受限于商品券批次的发放限额：
+ 
+ 1. 商品券批次总预算
+ 
+@@ -15,7 +15,7 @@
+ 
+ 2. 商品券批次所属商品券的 `usage_mode` 不为 `PROGRESSIVE_BUNDLE`
+ 
+-3. `usage_mode` 为 `PROGRESSIVE_BUNDLE` 的批次在批次组内，不可使用本接口，请使用【[向用户发放商品券批次组API](https://pay.weixin.qq.com/doc/v3/partner/4016280664.md)\]
++3. `usage_mode` 为 `PROGRESSIVE_BUNDLE` 的批次在批次组内，不可使用本接口，请使用【[向用户发放商品券批次组API](https://pay.weixin.qq.com/doc/v3/partner/4016280664.md)】
+ 
+ 
+ 
+@@ -56,9 +56,7 @@
+ | attach | string(150) | false | 【自定义附加信息】 发券时品牌方可以使用该字段附带自定义附加信息，长度限制150个UTF-8字符。微信支付不会解析该信息，仅在查询用户商品券和回调中原样返回。<br>注： 发券渠道多样，只有品牌方通过此接口发放以及调用「向用户预发放商品券」接口并在领券组件中发放的券才会在查询和回调中携带此字段，其他渠道发放的券 `attach` 为空。 |
+ | brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
+ | coupon_tag_info | object | false | 【用户商品券标签信息】 用户商品券标签信息 |
+-| coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER`:  会员标签，标识该用户商品券为会员券</li></ul> |
+-| coupon_tag_info.member_tag_info | object | false | 【会员标签信息】 当用户商品券标签列表中有 `MEMBER` 时，该字段必填 |
+-| coupon_tag_info.member_tag_info.member_card_id | string | false | 【会员卡模板ID】 通过 [商家名片会员API](https://pay.weixin.qq.com/doc/v3/partner/4015336970.md) 创建会员卡模板成功后，获得的会员卡模板ID |
++| coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER_ACTIVITY`:  会员活动标签，标识该用户券为会员活动券</li></ul> |
+ ## 应答参数
+ 
+ 200 OK
+@@ -71,7 +69,7 @@
+ | valid_end_time | string | true | 【有效期结束时间】 用户商品券可用结束时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | receive_time | string | true | 【领券时间】 用户领券时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | send_request_no | string(128) | true | 【发券请求单号】 发券时传入的请求流水号 |
+-| send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li></ul> |
++| send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li><li>`MEMBER`:  会员，品牌方通过会员相关活动或渠道进行发券</li><li>`STICKER_GIFT`:  贴图有礼，用户参与品牌贴图有礼活动后发放</li></ul> |
+ | confirm_request_no | string | false | 【确认请求单号】 品牌方确认发券请求时传入的的请求流水号。当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。 |
+ | confirm_time | string | false | 【确认发放时间】 品牌方确认发券时间，当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | deactivate_request_no | string(128) | false | 【失效请求单号】 品牌方失效券请求时传入的的请求流水号。当且仅当 `coupon_state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781578.md)】或【 [失效用户商品券组API](https://pay.weixin.qq.com/doc/v3/partner/4016280658.md)】时传入的请求流水号 |
+@@ -89,10 +87,11 @@
+ | single_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | single_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | single_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | single_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | single_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | single_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| single_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | product_coupon | object | true | 【商品券信息】 该用户商品券对应的商品券详情 |
+ | product_coupon.product_coupon_id | string(40) | true | 【商品券ID】 商品券的唯一标识，由微信支付生成 |
+ | product_coupon.scope | string | true | 【优惠范围】 商品券优惠范围<br>可选取值<br><ul><li>`ALL`:  全场商品可用券，此时券类型 `type` 仅可配置为 `NORMAL` 或 `DISCOUNT`</li><li>`SINGLE`:  部分商品可用券，此时券类型 `type` 配置不受限制，即可配置为 `NORMAL`、 `DISCOUNT` 或 `EXCHANGE`</li><li>`CATEGORY`:  品类券。适用于商户对某一品类商品提供优惠的场景；系统侧不维护商品/品类清单，具体可用商品范围由商户在 `display_info` 描述、图片等字段中向用户告知，并在核销时由商户自行判定。此时券类型 `type` 仅可配置为 `NORMAL` 或 `DISCOUNT`</li></ul> |
+@@ -100,28 +99,28 @@
+ | product_coupon.usage_mode | string | true | 【使用模式】 商品券使用模式<br>可选取值<br><ul><li>`SINGLE`:  单券，即用户只能使用一次，使用后券失效</li><li>`PROGRESSIVE_BUNDLE`:  多次优惠，由一组批次组成，每阶梯次序对应一个批次。用户按顺序使用，每次核销后发放下一张券，直到用完为止</li></ul> |
+ | product_coupon.single_usage_info | object | false | 【单券模式信息】 单券模式配置信息，仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供。 |
+ | product_coupon.single_usage_info.normal_coupon | object | false | 【满减券使用规则】 本商品券内所有批次均以此规则提供满减优惠，当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | product_coupon.single_usage_info.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | product_coupon.single_usage_info.discount_coupon | object | false | 【折扣券使用规则】 本商品券内所有批次均以此规则提供折扣优惠，当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | product_coupon.single_usage_info.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | product_coupon.progressive_bundle_usage_info | object | false | 【多次优惠模式信息】 多次优惠模式配置信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他模式不提供。 |
+ | product_coupon.progressive_bundle_usage_info.count | integer | true | 【可使用次数】 多次优惠领取后用户可使用次数，最少3次，最多15次 |
+ | product_coupon.progressive_bundle_usage_info.interval_days | integer | false | 【多次优惠使用间隔天数】 多次优惠多次使用之间需要间隔的天数，最高7天。例如：<br><ul><li>间隔 `0` 天表示不限制，使用后当天仍然可以继续使用下一次优惠</li><li>间隔 `1` 天表示使用后当天不再可用，下一次优惠需要等到次日 00:00:00 才能使用</li><li>间隔 `2` 天表示使用后当天和次日不再可用，下一次优惠需要等到第三天 00:00:00 才能使用</li><li>依此类推……</li></ul><br>默认情况下为 `0` 天，即不限制，使用后当天仍然可以继续使用下一次优惠 |
+ | product_coupon.display_info | object | true | 【展示信息】 商品券展示信息 |
+-| product_coupon.display_info.name | string(15) | true | 【商品券名称】 商品券名称，长度为3-15个UTF-8字符 |
+-| product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+-| product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
+-| product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| product_coupon.display_info.name | string(25) | true | 【商品券名称】 商品券名称，长度为3-25个UTF-8字符 |
++| product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
++| product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
+ | product_coupon.display_info.original_price | integer | false | 【商品原价】 单位为分，用于对外展示，最大为 10000000。不填写时默认为 0 |
+ | product_coupon.display_info.combo_package_list | array[object] | false | 【适用商品组合】 当 `scope` 为 `SINGLE` 必填，用于对外展示，其他优惠范围选填。最多配置 50 个组合 |
+-| product_coupon.display_info.combo_package_list.name | string(15) | true | 【适用商品名】 长度不超过15个UTF-8字符 |
++| product_coupon.display_info.combo_package_list.name | string(25) | true | 【适用商品名】 长度不超过25个UTF-8字符 |
+ | product_coupon.display_info.combo_package_list.pick_count | integer | true | 【可选单品数量】 用户可以从 `choice_list` 中选择的选项数量，例如 10 选 3，则这里填 3 |
+ | product_coupon.display_info.combo_package_list.choice_list | array[object] | true | 【单品列表】 套餐内包含的选项列表，记录每个单品的信息，最多99个单品，且不能少于设置的 `pick_count` 数量 |
+-| product_coupon.display_info.combo_package_list.choice_list.name | string(15) | true | 【单品名称】 长度不超过15个UTF-8字符 |
++| product_coupon.display_info.combo_package_list.choice_list.name | string(25) | true | 【单品名称】 长度不超过25个UTF-8字符 |
+ | product_coupon.display_info.combo_package_list.choice_list.price | integer | true | 【单品价格】 单位为分，必须大于0。 |
+ | product_coupon.display_info.combo_package_list.choice_list.count | integer | true | 【单品数量】 最多99个 |
+-| product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+ | product_coupon.display_info.combo_package_list.choice_list.mini_program_appid | string | false | 【单品跳转小程序AppID】 品牌方或服务商可展示单品的小程序AppID，小程序需与品牌方或服务商存在绑定关系，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_path` 一同填写。 |
+ | product_coupon.display_info.combo_package_list.choice_list.mini_program_path | string | false | 【单品跳转小程序路径】 单品展示信息在小程序内的跳转路径，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_appid` 一同填写。 |
+ | product_coupon.out_product_no | string | false | 【外部商品ID】 商户创建商品券时主动传入的外部商品ID，原样返回 |
+@@ -130,6 +129,8 @@
+ | product_coupon.deactivate_time | string | false | 【失效时间】 当且仅当 `state` 为 `DEACTIVATED` 时提供，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | product_coupon.deactivate_reason | string(150) | false | 【失效原因】 当且仅当 `state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781290.md)】时传入的失效原因 |
+ | product_coupon.brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
++| product_coupon.available_product_no_list | array[string] | false | 【可用商品编码列表】 商户创建商品券时主动传入的可用商品编码，原样返回 |
++| product_coupon.business_mode | string | true | 【业务模式】 商品券的业务模式；本能力上线前创建的存量商品券统一返回 `FREE`<br>可选取值<br><ul><li>`FREE`:  普通券，用户可直接领取。</li></ul> |
+ | stock | object | true | 【批次信息】 该用户商品券发券时使用的批次详情 |
+ | stock.product_coupon_id | string(40) | true | 【商品券ID】 商品券的唯一标识，由微信支付生成 |
+ | stock.stock_id | string(40) | true | 【批次ID】 商品券批次的唯一标识，由微信支付生成 |
+@@ -144,27 +145,27 @@
+ | stock.stock_send_rule.max_count_per_user | integer | true | 【每个用户领取次数上限】 每个用户最多可领取本批次的次数，最多 100 次。 |
+ | stock.single_usage_rule | object | false | 【单券使用规则】 当且仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供 |
+ | stock.single_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | stock.single_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.single_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | stock.single_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | stock.single_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | stock.usage_rule_display_info | object | true | 【券使用规则展示信息】 券使用规则展示信息 |
+ | stock.usage_rule_display_info.coupon_usage_method_list | array[string] | true | 【券使用方式列表】 可以配置多种使用方式<br>可选取值<br><ul><li>`OFFLINE`:  线下滴码核销，点击券“立即使用”跳转展示券二维码详情（投放计划暂不支持此核销方式）</li><li>`MINI_PROGRAM`:  线上小程序核销，点击券“立即使用”跳转至配置的商家小程序（需要添加小程序AppID和Path）</li><li>`APP`:  APP核销，在商家APP内核销</li><li>`PAYMENT_CODE`:  微信支付付款码核销，用户点击券“立即使用”将跳转至微信支付钱包付款码，服务商扫描付款码后可通过付款码获取到用户openid，通过openid查询并核销用户券，核销后再发起下单，适合线下支付场景</li></ul> |
+@@ -182,16 +183,12 @@
+ | stock.coupon_display_info.code_display_mode | string | true | 【用户商品券Code展示模式】 决定用户商品券Code在卡包中的展示形态<br>可选取值<br><ul><li>`INVISIBLE`:  不展示Code</li><li>`BARCODE`:  条形码</li><li>`QRCODE`:  二维码</li></ul> |
+ | stock.coupon_display_info.background_color | string | false | 【背景颜色】 券的背景颜色，可设置10种颜色，色值请参考下方说明。颜色取值为颜色图中的颜色名称，不填默认为 `Color020` 。<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/be0dc4f4366fa18064e45fcadb9c7520.png) |
+ | stock.coupon_display_info.entrance_mini_program | object | false | 【小程序入口】 展示跳转小程序的入口 |
+-| stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方小程序的AppID，可在微信公众平台查看，该小程序与品牌存在绑定关系 |
++| stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方或服务商小程序的AppID，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该小程序与品牌或服务商存在绑定关系 |
+ | stock.coupon_display_info.entrance_mini_program.path | string | true | 【小程序跳转路径】 品牌方小程序内部跳转路径 |
+ | stock.coupon_display_info.entrance_mini_program.entrance_wording | string(5) | true | 【入口文案】 小程序入口文案，长度不超过5个UTF-8字符 |
+ | stock.coupon_display_info.entrance_mini_program.guidance_wording | string(6) | true | 【引导文案】 小程序入口引导文案，长度不超过6个UTF-8字符 |
+ | stock.coupon_display_info.entrance_official_account | object | false | 【公众号入口】 展示跳转公众号的入口 |
+-| stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在微信公众平台查看，该公众号应与品牌方存在绑定关系 |
+-| stock.coupon_display_info.entrance_finder | object | false | 【视频号入口】 展示跳转视频号的入口 |
+-| stock.coupon_display_info.entrance_finder.finder_id | string | true | 【视频号ID】 关联视频号将展示在优惠券详情的顶部右侧，该视频号应与品牌方存在绑定关系 |
+-| stock.coupon_display_info.entrance_finder.finder_video_id | string | true | 【视频号视频ID】 券详情视频内容，支持配置关联视频号下的具体视频内容 |
+-| stock.coupon_display_info.entrance_finder.finder_video_cover_image_url | string | true | 【视频号封面图】 截取的视频号图片将在券到期提醒消息、券详情中展示，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>图片尺寸：716像素（宽）\*402像素（高）</li><li>图片大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该公众号应与品牌方或服务商存在绑定关系 |
+ | stock.notify_config | object | true | 【事件通知配置】 发生券相关事件时，微信支付会向服务商发送通知，需要提供通知相关配置 |
+ | stock.notify_config.notify_appid | string | true | 【事件通知AppID】 服务商或者品牌的AppID，支持小程序、服务号、公众号、APP类型的AppID，可在微信公众平台查看，用于券事件通知时计算用户的OpenID，需要与服务商或者品牌存在绑定关系 |
+ | stock.store_scope | string | true | 【可用门店范围】 控制该批次可以在品牌下哪些门店使用<br>可选取值<br><ul><li>`NONE`:  无关联门店，该批次对外不展示可用门店信息</li><li>`ALL`:  所有门店可用，该批次在品牌下的所有门店可用，品牌无需为该批次关联门店列表</li><li>`SPECIFIC`:  特定门店可用，品牌需调用关联门店接口关联门店，关联后该批次在关联的门店可用</li></ul> |
+@@ -206,54 +203,30 @@
+ | attach | string | false | 【自定义附加信息】 调用发券接口时品牌方使用 `attach` 字段主动设置的附加信息。微信支付不会解析该信息，仅在查询用户商品券和回调中原样返回。<br>注： 发券渠道多样，只有品牌方通过发券接口发放的券才会在查询和回调中携带此字段，其他渠道发放的券 `attach` 为空。 |
+ | channel_custom_info | string(1000) | false | 【渠道自定义信息】 使用微信支付提供的其他渠道（比如「摇一摇有优惠」）发放商品券时，渠道可能会设置该渠道特定的自定义信息，请根据 `send_channel` 字段判断如何解析本字段。不同渠道的自定义信息格式不同，请根据对应渠道的文档解析。 |
+ | coupon_tag_info | object | false | 【用户商品券标签信息】 用户商品券标签信息 |
+-| coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER`:  会员标签，标识该用户商品券为会员券</li></ul> |
+-| coupon_tag_info.member_tag_info | object | false | 【会员标签信息】 当用户商品券标签列表中有 `MEMBER` 时，该字段必填 |
+-| coupon_tag_info.member_tag_info.member_card_id | string | false | 【会员卡模板ID】 通过 [商家名片会员API](https://pay.weixin.qq.com/doc/v3/partner/4015336970.md) 创建会员卡模板成功后，获得的会员卡模板ID |
++| coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER_ACTIVITY`:  会员活动标签，标识该用户券为会员活动券</li></ul> |
+ ## 错误码
+ 
+ 以下是本接口返回的错误码列表。详细错误码规则，请参考[微信支付接口规则-错误码和错误提示](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md#%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E9%94%99%E8%AF%AF%E6%8F%90%E7%A4%BA)
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+-| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
+-| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
+-| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
+-| 400 | INVALID\_REQUEST | 传入参数不符合业务规则 | 请参考文档中对每个字段的要求以及组合要求，确认请求参数是否满足 |
+-| 400 | INVALID\_REQUEST | 用户领取已达到上限 | 请参考文档中对每个字段的要求以及组合要求，确认请求参数是否满足 |
+-| 400 | ALREADY\_EXISTS | out\_request\_no 冲突 | 确认 out\_request\_no 字段是否重复使用，确保不同请求的 out\_request\_no 唯一 |
+-| 400 | ALREADY\_EXISTS | coupon\_code 冲突 | 用户商品券Code冲突，请使用其他券Code |
+-| 403 | NOT\_ENOUGH | 商品券批次发放预算不足 | 请确认商品券批次发放预算是否充足 |
+-| 403 | NOT\_ENOUGH | 商品券批次预上传券Code剩余数量不足 | 请确认商品券批次预上传券Code剩余数量是否充足，并及时补充上传 |
+-| 404 | NOT\_FOUND | 未找到 product\_coupon\_id 对应的商品券 | 请确认 product\_coupon\_id 存在且属于当前品牌 |
+-| 404 | NOT\_FOUND | 未找到 stock\_id 对应的商品券批次 | 请确认 stock\_id 存在且属于当前商品券 |
+-| 429 | RATELIMIT\_EXCEEDED | 请求超过接口频率限制 | 请稍后使用原参数重试 |
++| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
++| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
++| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
++| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
++| 400 | INVALID_REQUEST | 传入参数不符合业务规则 | 请参考文档中对每个字段的要求以及组合要求，确认请求参数是否满足 |
++| 400 | INVALID_REQUEST | 用户领取已达到上限 | 请参考文档中对每个字段的要求以及组合要求，确认请求参数是否满足 |
++| 400 | ALREADY_EXISTS | out_request_no 冲突 | 确认 out_request_no 字段是否重复使用，确保不同请求的 out_request_no 唯一 |
++| 400 | ALREADY_EXISTS | coupon_code 冲突 | 用户商品券Code冲突，请使用其他券Code |
++| 403 | NOT_ENOUGH | 商品券批次发放预算不足 | 请确认商品券批次发放预算是否充足 |
++| 403 | NOT_ENOUGH | 商品券批次预上传券Code剩余数量不足 | 请确认商品券批次预上传券Code剩余数量是否充足，并及时补充上传 |
++| 404 | NOT_FOUND | 未找到 product_coupon_id 对应的商品券 | 请确认 product_coupon_id 存在且属于当前品牌 |
++| 404 | NOT_FOUND | 未找到 stock_id 对应的商品券批次 | 请确认 stock_id 存在且属于当前商品券 |
++| 429 | RATELIMIT_EXCEEDED | 请求超过接口频率限制 | 请稍后使用原参数重试 |
+ 
+ 请求示例
+ 
+ - [curl 示例](https://pay.weixin.qq.com/doc/v3/partner/4015781605-curl.md)
+-
+... 已截断其余 175 行 diff
+```
+
+### 确认发放用户商品券
+- ID: `4015781575`
+- 路径: 商品券（单券） > API列表 > 商品券发放
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4015781575.md
+- 更新时间变更: 2025-11-07 03:28:05 -> 2026-12-18 08:31:45
+- 本地文件: `pages/4015781575.md`
 
 ```diff
 --- old.md
 +++ new.md
 @@ -1,4 +1,4 @@
-->更新时间：2026.03.11
-+>更新时间：2026.12.17
+->更新时间：2025.11.07
++>更新时间：2026.12.18
  
- ## 1. 用户核心体验
+ 给用户发券后，微信支付会给服务商发送【[商品券回调通知](https://pay.weixin.qq.com/doc/v3/partner/4015780862.md)】，此时服务商应调用本接口确认发放成功。
  
-@@ -23,7 +23,13 @@
+@@ -52,7 +52,7 @@
+ | valid_end_time | string | true | 【有效期结束时间】 用户商品券可用结束时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | receive_time | string | true | 【领券时间】 用户领券时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | send_request_no | string(128) | true | 【发券请求单号】 发券时传入的请求流水号 |
+-| send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li></ul> |
++| send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li><li>`MEMBER`:  会员，品牌方通过会员相关活动或渠道进行发券</li><li>`STICKER_GIFT`:  贴图有礼，用户参与品牌贴图有礼活动后发放</li></ul> |
+ | confirm_request_no | string | false | 【确认请求单号】 品牌方确认发券请求时传入的的请求流水号。当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。 |
+ | confirm_time | string | false | 【确认发放时间】 品牌方确认发券时间，当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | deactivate_request_no | string(128) | false | 【失效请求单号】 品牌方失效券请求时传入的的请求流水号。当且仅当 `coupon_state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781578.md)】或【 [失效用户商品券组API](https://pay.weixin.qq.com/doc/v3/partner/4016280658.md)】时传入的请求流水号 |
+@@ -70,10 +70,11 @@
+ | single_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | single_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | single_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | single_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | single_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | single_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| single_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | progressive_bundle_usage_detail | object | false | 【多次优惠使用详情】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | progressive_bundle_usage_detail.use_request_no | string | false | 【券核销请求单号】 券核销的请求流水号，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供 |
+ | progressive_bundle_usage_detail.use_time | string | false | 【券核销时间】 券被核销的时间，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+@@ -86,10 +87,11 @@
+ | progressive_bundle_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | progressive_bundle_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| progressive_bundle_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | user_product_coupon_bundle_info | object | false | 【用户券组信息】 当前用户券所属用户券组的信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | user_product_coupon_bundle_info.user_coupon_bundle_id | string | true | 【用户券组ID】 本券所属的用户券组ID，【 [向用户发放商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280664.md)】时由微信支付生成 |
+ | user_product_coupon_bundle_info.user_coupon_bundle_index | integer | true | 【用户券组内索引】 本券在所属用户券组内的序号，从 0 开始编号 |
+@@ -102,28 +104,28 @@
+ | product_coupon.usage_mode | string | true | 【使用模式】 商品券使用模式<br>可选取值<br><ul><li>`SINGLE`:  单券，即用户只能使用一次，使用后券失效</li><li>`PROGRESSIVE_BUNDLE`:  多次优惠，由一组批次组成，每阶梯次序对应一个批次。用户按顺序使用，每次核销后发放下一张券，直到用完为止</li></ul> |
+ | product_coupon.single_usage_info | object | false | 【单券模式信息】 单券模式配置信息，仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供。 |
+ | product_coupon.single_usage_info.normal_coupon | object | false | 【满减券使用规则】 本商品券内所有批次均以此规则提供满减优惠，当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | product_coupon.single_usage_info.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | product_coupon.single_usage_info.discount_coupon | object | false | 【折扣券使用规则】 本商品券内所有批次均以此规则提供折扣优惠，当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | product_coupon.single_usage_info.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | product_coupon.progressive_bundle_usage_info | object | false | 【多次优惠模式信息】 多次优惠模式配置信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他模式不提供。 |
+ | product_coupon.progressive_bundle_usage_info.count | integer | true | 【可使用次数】 多次优惠领取后用户可使用次数，最少3次，最多15次 |
+ | product_coupon.progressive_bundle_usage_info.interval_days | integer | false | 【多次优惠使用间隔天数】 多次优惠多次使用之间需要间隔的天数，最高7天。例如：<br><ul><li>间隔 `0` 天表示不限制，使用后当天仍然可以继续使用下一次优惠</li><li>间隔 `1` 天表示使用后当天不再可用，下一次优惠需要等到次日 00:00:00 才能使用</li><li>间隔 `2` 天表示使用后当天和次日不再可用，下一次优惠需要等到第三天 00:00:00 才能使用</li><li>依此类推……</li></ul><br>默认情况下为 `0` 天，即不限制，使用后当天仍然可以继续使用下一次优惠 |
+ | product_coupon.display_info | object | true | 【展示信息】 商品券展示信息 |
+-| product_coupon.display_info.name | string(15) | true | 【商品券名称】 商品券名称，长度为3-15个UTF-8字符 |
+-| product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+-| product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
+-| product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| product_coupon.display_info.name | string(25) | true | 【商品券名称】 商品券名称，长度为3-25个UTF-8字符 |
++| product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
++| product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
+ | product_coupon.display_info.original_price | integer | false | 【商品原价】 单位为分，用于对外展示，最大为 10000000。不填写时默认为 0 |
+ | product_coupon.display_info.combo_package_list | array[object] | false | 【适用商品组合】 当 `scope` 为 `SINGLE` 必填，用于对外展示，其他优惠范围选填。最多配置 50 个组合 |
+-| product_coupon.display_info.combo_package_list.name | string(15) | true | 【适用商品名】 长度不超过15个UTF-8字符 |
++| product_coupon.display_info.combo_package_list.name | string(25) | true | 【适用商品名】 长度不超过25个UTF-8字符 |
+ | product_coupon.display_info.combo_package_list.pick_count | integer | true | 【可选单品数量】 用户可以从 `choice_list` 中选择的选项数量，例如 10 选 3，则这里填 3 |
+ | product_coupon.display_info.combo_package_list.choice_list | array[object] | true | 【单品列表】 套餐内包含的选项列表，记录每个单品的信息，最多99个单品，且不能少于设置的 `pick_count` 数量 |
+-| product_coupon.display_info.combo_package_list.choice_list.name | string(15) | true | 【单品名称】 长度不超过15个UTF-8字符 |
++| product_coupon.display_info.combo_package_list.choice_list.name | string(25) | true | 【单品名称】 长度不超过25个UTF-8字符 |
+ | product_coupon.display_info.combo_package_list.choice_list.price | integer | true | 【单品价格】 单位为分，必须大于0。 |
+ | product_coupon.display_info.combo_package_list.choice_list.count | integer | true | 【单品数量】 最多99个 |
+-| product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+ | product_coupon.display_info.combo_package_list.choice_list.mini_program_appid | string | false | 【单品跳转小程序AppID】 品牌方或服务商可展示单品的小程序AppID，小程序需与品牌方或服务商存在绑定关系，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_path` 一同填写。 |
+ | product_coupon.display_info.combo_package_list.choice_list.mini_program_path | string | false | 【单品跳转小程序路径】 单品展示信息在小程序内的跳转路径，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_appid` 一同填写。 |
+ | product_coupon.out_product_no | string | false | 【外部商品ID】 商户创建商品券时主动传入的外部商品ID，原样返回 |
+@@ -132,6 +134,8 @@
+ | product_coupon.deactivate_time | string | false | 【失效时间】 当且仅当 `state` 为 `DEACTIVATED` 时提供，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | product_coupon.deactivate_reason | string(150) | false | 【失效原因】 当且仅当 `state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781290.md)】时传入的失效原因 |
+ | product_coupon.brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
++| product_coupon.available_product_no_list | array[string] | false | 【可用商品编码列表】 商户创建商品券时主动传入的可用商品编码，原样返回 |
++| product_coupon.business_mode | string | true | 【业务模式】 商品券的业务模式；本能力上线前创建的存量商品券统一返回 `FREE`<br>可选取值<br><ul><li>`FREE`:  普通券，用户可直接领取。</li></ul> |
+ | stock | object | true | 【批次信息】 该用户商品券发券时使用的批次详情 |
+ | stock.product_coupon_id | string(40) | true | 【商品券ID】 商品券的唯一标识，由微信支付生成 |
+ | stock.stock_id | string(40) | true | 【批次ID】 商品券批次的唯一标识，由微信支付生成 |
+@@ -146,51 +150,51 @@
+ | stock.stock_send_rule.max_count_per_user | integer | true | 【每个用户领取次数上限】 每个用户最多可领取本批次的次数，最多 100 次。 |
+ | stock.single_usage_rule | object | false | 【单券使用规则】 当且仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供 |
+ | stock.single_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | stock.single_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.single_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | stock.single_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | stock.single_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | stock.progressive_bundle_usage_rule | object | false | 【多次优惠使用规则】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他场景不提供 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 时必填，其他类型不应填写 |
+-| stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+-| stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写\` |
+-| stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写` |
++| stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | stock.progressive_bundle_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 时必填，其他类型不应填写 |
+-| stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | stock.stock_bundle_info | object | false | 【批次组信息】 批次所在批次组信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | stock.stock_bundle_info.stock_bundle_id | string(40) | true | 【批次所属批次组ID】 商品券批次组的唯一标识，【 [创建商品券(多次优惠)](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md)】或【 [添加商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280622.md)】时由微信支付生成 |
+@@ -211,16 +215,12 @@
+ | stock.coupon_display_info.code_display_mode | string | true | 【用户商品券Code展示模式】 决定用户商品券Code在卡包中的展示形态<br>可选取值<br><ul><li>`INVISIBLE`:  不展示Code</li><li>`BARCODE`:  条形码</li><li>`QRCODE`:  二维码</li></ul> |
+ | stock.coupon_display_info.background_color | string | false | 【背景颜色】 券的背景颜色，可设置10种颜色，色值请参考下方说明。颜色取值为颜色图中的颜色名称，不填默认为 `Color020` 。<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/be0dc4f4366fa18064e45fcadb9c7520.png) |
+ | stock.coupon_display_info.entrance_mini_program | object | false | 【小程序入口】 展示跳转小程序的入口 |
+-| stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方小程序的AppID，可在微信公众平台查看，该小程序与品牌存在绑定关系 |
++| stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方或服务商小程序的AppID，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该小程序与品牌或服务商存在绑定关系 |
+ | stock.coupon_display_info.entrance_mini_program.path | string | true | 【小程序跳转路径】 品牌方小程序内部跳转路径 |
+ | stock.coupon_display_info.entrance_mini_program.entrance_wording | string(5) | true | 【入口文案】 小程序入口文案，长度不超过5个UTF-8字符 |
+ | stock.coupon_display_info.entrance_mini_program.guidance_wording | string(6) | true | 【引导文案】 小程序入口引导文案，长度不超过6个UTF-8字符 |
+ | stock.coupon_display_info.entrance_official_account | object | false | 【公众号入口】 展示跳转公众号的入口 |
+-| stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在微信公众平台查看，该公众号应与品牌方存在绑定关系 |
+-| stock.coupon_display_info.entrance_finder | object | false | 【视频号入口】 展示跳转视频号的入口 |
+-| stock.coupon_display_info.entrance_finder.finder_id | string | true | 【视频号ID】 关联视频号将展示在优惠券详情的顶部右侧，该视频号应与品牌方存在绑定关系 |
+-| stock.coupon_display_info.entrance_finder.finder_video_id | string | true | 【视频号视频ID】 券详情视频内容，支持配置关联视频号下的具体视频内容 |
+-| stock.coupon_display_info.entrance_finder.finder_video_cover_image_url | string | true | 【视频号封面图】 截取的视频号图片将在券到期提醒消息、券详情中展示，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>图片尺寸：716像素（宽）\*402像素（高）</li><li>图片大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该公众号应与品牌方或服务商存在绑定关系 |
+ | stock.notify_config | object | true | 【事件通知配置】 发生券相关事件时，微信支付会向服务商发送通知，需要提供通知相关配置 |
+ | stock.notify_config.notify_appid | string | true | 【事件通知AppID】 服务商或者品牌的AppID，支持小程序、服务号、公众号、APP类型的AppID，可在微信公众平台查看，用于券事件通知时计算用户的OpenID，需要与服务商或者品牌存在绑定关系 |
+ | stock.store_scope | string | true | 【可用门店范围】 控制该批次可以在品牌下哪些门店使用<br>可选取值<br><ul><li>`NONE`:  无关联门店，该批次对外不展示可用门店信息</li><li>`ALL`:  所有门店可用，该批次在品牌下的所有门店可用，品牌无需为该批次关联门店列表</li><li>`SPECIFIC`:  特定门店可用，品牌需调用关联门店接口关联门店，关联后该批次在关联的门店可用</li></ul> |
+@@ -235,24 +235,22 @@
+ | attach | string | false | 【自定义附加信息】 调用发券接口时品牌方使用 `attach` 字段主动设置的附加信息。微信支付不会解析该信息，仅在查询用户商品券和回调中原样返回。<br>注： 发券渠道多样，只有品牌方通过发券接口发放的券才会在查询和回调中携带此字段，其他渠道发放的券 `attach` 为空。 |
+ | channel_custom_info | string(1000) | false | 【渠道自定义信息】 使用微信支付提供的其他渠道（比如「摇一摇有优惠」）发放商品券时，渠道可能会设置该渠道特定的自定义信息，请根据 `send_channel` 字段判断如何解析本字段。不同渠道的自定义信息格式不同，请根据对应渠道的文档解析。 |
+ | coupon_tag_info | object | false | 【用户商品券标签信息】 用户商品券标签信息 |
+-| coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER`:  会员标签，标识该用户商品券为会员券</li></ul> |
+-| coupon_tag_info.member_tag_info | object | false | 【会员标签信息】 当用户商品券标签列表中有 `MEMBER` 时，该字段必填 |
+-| coupon_tag_info.member_tag_info.member_card_id | string | false | 【会员卡模板ID】 通过 [商家名片会员API](https://pay.weixin.qq.com/doc/v3/partner/4015336970.md) 创建会员卡模板成功后，获得的会员卡模板ID |
++| coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER_ACTIVITY`:  会员活动标签，标识该用户券为会员活动券</li></ul> |
+ ## 错误码
  
- ## 2. 商家经营能力
+ 以下是本接口返回的错误码列表。详细错误码规则，请参考[微信支付接口规则-错误码和错误提示](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md#%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E9%94%99%E8%AF%AF%E6%8F%90%E7%A4%BA)
  
--### 2.1、投放计划
-+### 2.1 商品券
-+
-+微信支付商品券是微信支付为品牌提供的优惠券全链路解决方案，支持商户通过API接口实现商品券的创建、发放、领取、通知、核销，券信息查询等配套功能完成商品券的管理操作，并支持将商品券用于平台流量场景与商家自有流量场景投放。
-+
-+详见：[产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4015989376.md)
-+
-+### 2.2、投放计划
- 
- 投放计划是摇一摇有优惠的投放端管理能力，创建投放计划后，优惠会进入微信多个场景进行曝光，用户有机会在支付后摇优惠、支付后领取优惠运营位、微信支付公众号、微信支付 交易凭证、商家名片、摇优惠「今日」、摇优惠「附近」、找商家等场景领取优惠，从而帮助商家实现用户拉新、老客促活等经营目标。
- 
-@@ -40,7 +46,7 @@
- 
- 注：支付后运营位等部分场景正在陆续接入中
- 
--### 2.2、智慧经营
-+### 2.3、智慧经营
- 
- 基于商户在微信支付的支付数据，提供商户精细化用户运营的「看数」「用数」一站式罗盘，帮助商户在微信内对离店用户进行触达和营销。
- 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+-| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
+-| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
+-| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
+-| 400 | INVALID\_REQUEST | 传入参数不符合业务规则 | 请参考文档中对每个字段的要求以及组合要求，确认请求参数是否满足 |
+-| 404 | NOT\_FOUND | 未找到 product\_coupon\_id 对应的商品券 | 请确认 product\_coupon\_id 存在且属于当前品牌 |
+-| 404 | NOT\_FOUND | 未找到 stock\_id 对应的商品券批次 | 请确认 stock\_id 存在且属于当前商品券 |
+-| 404 | NOT\_FOUND | 未找到 coupon\_code 对应的用户商品券 | 请确认 coupon\_code 存在且属于当前商品券批次，且已发放给用户 |
+-| 429 | RATELIMIT\_EXCEEDED | 请求超过接口频率限制 | 请稍后使用原参数重试 |
++| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+... 已截断其余 31 行 diff
 ```
 
-### 开发指引
-- ID: `4016110225`
-- 路径: 摇一摇有优惠
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4016110225.md
-- 更新时间变更: 2026-11-24 02:43:08 -> 2026-12-17 08:44:02
-- 本地文件: `pages/4016110225.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,27 +1,57 @@
-->更新时间：2026.11.24
-+>更新时间：2026.12.17
- 
--## 一、整体开发流程概览
-+## 一、开发前准备
-+
-+| 环节 | 步骤 | 执行方 | 是否必须 |
-+| --- | --- | --- | --- |
-+| 了解产品 | 阅读[产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4015782374.md)，了解摇一摇有优惠产品特性。 | 服务商 | 是 |
-+| 商户号、appid申请及关联 | 按自身需求，参考以下注册指引注册[公众平台](https://mp.weixin.qq.com/)或[开放平台](https://open.weixin.qq.com/)账号，以获取appid：<br>- 服务号、政府或媒体类型的公众号：参考指引[注册服务号/公众号](https://kf.qq.com/product/weixinmp.html#hid=87)类型的公众平台账号；<br>  <br>- 小程序：参考指引[注册小程序](https://kf.qq.com/faq/170109iQBJ3Q170109JbQfiu.html)类型的公众平台账号；<br>  <br>- 移动应用：先参考指引[注册开放平台账号](https://kf.qq.com/faq/170811QrE3En170811bUNRJb.html)，再参考指引[创建移动应用](https://developers.weixin.qq.com/doc/oplatform/Mobile_App/guideline/create.html)。 | 服务商 | 是 |
-+| 商户号、appid申请及关联 | 公众账号或开放平台账号认证（未认证的账号无法绑定服务商）：<br>- 服务号、政府或媒体类型的公众号：参考[服务号/公众号认证指引](https://kf.qq.com/product/weixinmp.html#hid=99)完成公众平台账号认证；<br>  <br>- 小程序：参考[小程序认证指引](https://kf.qq.com/faq/170109by2mQB170109zUFfqe.html)完成公众平台账号认证；<br>  <br>- 移动应用：参考[开放平台账号认证指引](https://kf.qq.com/faq/170824URbmau170824r2uY7j.html)完成开放平台账号认证。 | 服务商 | 是 |
-+| 商户号、appid申请及关联 | 参考[合作伙伴接入指引](https://kf.qq.com/faq/161220iqeAfA1612202yeURB.html)在[合作伙伴平台](https://pay.weixin.qq.com/index.php/partner/public/home)申请服务商商户号。 | 服务商 | 是 |
-+| 商户号、appid申请及关联 | 参考[服务商商户号与appid关联指引](https://pay.weixin.qq.com/doc/v3/partner/4015788437.md#5%E3%80%81%E6%9C%8D%E5%8A%A1%E5%95%86%E7%BB%91%E5%AE%9AAppID)，完成服务商商户号与appid的关联。 | 服务商 | 是 |
-+| 创建品牌 | 目前有两种方式可以创建品牌：<br>- 方式一：品牌方通过[品牌经营平台](https://pay.weixin.qq.com/xdc/brandhomeweb/brand/home)创建品牌，获取品牌ID；<br>  <br>- 方式二：服务商通过[产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4016433410.md)创建品牌，获取品牌ID。 | 服务商、品牌方 | 是 |
-+| 权限申请与授权 | 各业务调用接口的权限要求：<br>- 需要服务商参考[权限申请](https://pay.weixin.qq.com/doc/v3/partner/4015788437.md)获取品牌方授权：商品券（必要）、商家名片配置、交易连接名片、品牌门店、投放计划<br>  <br>- 需要联系微信支付运营申请权限：商品券发券组件、商品券核销组件<br>  <br>- 无需申请权限，可直接调用接口：品牌入驻<br>  <br>注意：交易连接名片、品牌门店、投放计划等业务的接口权限可根据接入方式按需申请。 | 服务商、品牌方 | 是 |
-+| 品牌关联appid | 品牌关联appid目前有两种路径，可选择其中之一进行关联，appid关联的前提为已通过微信认证：<br>- 路径一：小程序、服务号、公众号、APP类型的都可以按以下步骤进行关联：<br>  <br>  - 步骤1：品牌方在【品牌经营平台-账号管理-下单appid管理】页面，点击“关联appid”。<br>    <br>  - 步骤2：品牌经营平台完成关联后，将在次日生效，请耐心等待。<br>- 路径二：小程序、APP类型的appid，如果是用于支付交易的appid，可通过“交易连接名片”功能进行关联，具体步骤请参考下文“交易连接名片”部分。 | 品牌方 | 否 |
-+| 配置商家名片/创建品牌门店 | 需先完成[产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4016433952.md)的配置，或创建[产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4016628074.md)后才能创建投放计划。（至少完成其中一个）<br>1、商家名片目前支持支持通过两种方式配置<br>- 方式一：服务商通过[商家名片开发指引](https://pay.weixin.qq.com/doc/v3/partner/4016914463.md)为品牌方配置商家名片。<br>  <br>- 方式二：品牌方通过[商家名片&交易连接名片配置指引](https://pay.weixin.qq.com/doc/v3/partner/4016433970.md)指引配置商家名片。在配置商家名片时，需进行商家客服的配置。<br>  <br>2、品牌门店目前支持通过两种方式创建：<br>- 方式一：服务商通过[开发指引](https://pay.weixin.qq.com/doc/v3/partner/4016628135.md)为品牌方创建品牌门店。<br>  <br>- 方式二：品牌方通过[品牌经营平台管理品牌门店](https://pay.weixin.qq.com/doc/v3/partner/4016689827.md)指引创建品牌门店。 | 服务商、品牌方 | 是 |
-+| 交易连接名片 | 交易连接名片规则配置完成后，用户在相应交易场景支付成功后，点击微信支付公众号向用户下发的支付凭证，将跳转商家名片。<br>交易连接名片规则是判断“哪个支付凭证可跳转商家名片”的依据。<br>目前配置交易连接名片规则的方式有两种：<br>- 方式一：服务商通过商家名片下的“[交易连接名片开发指引](https://pay.weixin.qq.com/doc/v3/partner/4016985845.md)”功能，为品牌方关联appid。（目前只支持服务商模式）<br>  <br>- 方式二：品牌方在【品牌经营平台-商家名片-交易链接名片】页面，点击“添加”关联对应交易类型的appid。<br>  <br>注意：<br>1、配置“交易连接名片”的前提是品牌已配置“商家名片”<br>2、配置成功的连接规则将在6小时内生效 | 服务商、品牌方 | 否 |
-+| 接入商品券 | 服务商获取[品牌经营API开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4015981654.md)，进入开发流程：对接使用“[开发指引](https://pay.weixin.qq.com/doc/v3/partner/4015788446.md)”功能，为品牌方创建商品券。<br>注意：目前投放计划不支持配置核销方式（ `coupon_usage_method_list`）为“线下滴码核销”的商品券批次。 | 服务商、品牌方 | 是 |
-+| 接入商品券 | 按照自身需求选择性接入“[发券组件](https://pay.weixin.qq.com/doc/v3/partner/4015989376.md#2.5%E3%80%81%E5%B0%8F%E7%A8%8B%E5%BA%8F%E5%8F%91%E5%88%B8%E7%BB%84%E4%BB%B6%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)”功能。<br>该功能为微信支付平台提供的小程序内标准化发券组件，用户领券后，可收到消息触达，提升用户用券体验促进核销率。 | 服务商 | 否 |
-+| 接入商品券 | 按照自身需求选择性接入“[小程序核销组件开发指引](https://pay.weixin.qq.com/doc/v3/partner/4016110741.md)”功能。<br>该功能为微信支付平台提供的标准化核销组件，用于提升用户领券率与领取核销率。 | 服务商 | 否 |
-+| 配置投放计划 | 接入完成后，可通过以下三种方式创建投放计划：<br>- 方式一：品牌方可通过[品牌经营平台管理投放计划](https://pay.weixin.qq.com/doc/v3/partner/4016111064.md#2%E3%80%81%E6%B4%BB%E5%8A%A8%E5%88%9B%E5%BB%BA)指引创建投放计划。<br>  <br>- 方式二：服务商可调用[创建投放计划](https://pay.weixin.qq.com/doc/v3/partner/4016184554.md) 创建投放计划。<br>  <br>- 方式三：服务商联系微信支付运营协助创建投放计划。 | 服务商、品牌方 | 是 |
- 
- 注意事项：
- 
- 开发联调阶段，调用接口后，建议在日志中保留应答的HTTP头 `Request-ID` 值， `Request-ID` 作为[请求的唯一标识](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md#%E8%AF%B7%E6%B1%82%E7%9A%84%E5%94%AF%E4%B8%80%E6%A0%87%E8%AF%86)，在调用接口遇到问题时，可向微信侧提供该值用于快速定位到请求记录，协助排查问题原因。
- 
--### 1、【必需接入】摇优惠接入
-+## 二、整体开发流程概览
- 
--“摇一摇有优惠”是微信支付推出的一种互动营销功能，基于用户在微信支付的消费偏好，向用户提供最短路径优惠「发放」（支付完成页下发优惠券）和「使用」优惠的能力，从而帮助商户实现交易闭环与增长。商家需完成商品券接入、投放计划接入、投放计划测试、上线投放计划这4个步骤才能正式上线摇优惠活动。
-+“摇一摇有优惠”是微信支付推出的一种互动营销功能，基于用户在微信支付的消费偏好，向用户提供最短路径优惠「发放」（支付完成页下发优惠券）和「使用」优惠的能力，从而帮助商户实现交易闭环与增长。商家需完成商品券接入、商家名片配置、投放计划接入、投放计划测试、上线投放计划这5个步骤才能正式上线摇优惠活动。
-+
-+### 1、【必需接入】商品券接入
- 
- 步骤说明
- 
--| 步骤 | 步骤名称 | 操作方式 | 步骤说明 |
--| --- | --- | --- | --- |
--| 1 | 摇优惠商品券接入 | 服务商调用API接口 | 商品券是微信支付为商户提供的电子优惠券全链路解决方案，支持服务商通过API接口实现优惠券的创建、领取、通知、核销，券信息查询等配套功能完成商品券的管理操作。详细指引请参考：[商品券开发指引](https://pay.weixin.qq.com/doc/v3/partner/4015788446.md)。 |
--| 2 | 投放计划 API 接入 | 服务商调用投放计划API 接口 | 投放计划是商家投放端的统一创建和管理能力，支持服务商通过 API 接口实现投放计划的创建、管理、查询、状态变更通知等完整能力。 |
--| 3 | 投放计划测试 | 方式一：服务商联系微信支付运营配置 | / |
--| 3 | 投放计划测试 | 方式二：品牌方登录经营平台配置 | 完成商品券功能开发后，品牌方可登录[品牌经营平台](https://pay.weixin.qq.com/xdc/brandhomeweb/brand/home#/)创建“投放计划”，创建成功后会由微信侧进行人工审核，一般需要2个工作日完成审核。<br>为确保投放计划正常运行，需在审核期间提前进行的测试。通过测试帮助开发者和运营人员在上线前完成系统联调和功能验证。<br>创建投放计划、测试等流程请参考：[品牌经营平台管理投放计划](https://pay.weixin.qq.com/doc/v3/partner/4016111064.md#4%E3%80%81%E6%8A%95%E6%94%BE%E8%AE%A1%E5%88%92%E6%B5%8B%E8%AF%95)。<br>注意：若测试时长不足，请在审核通过前及时联系微信运营延后审核。 |
--| 3 | 投放计划测试 | 方式三：服务商通过投放计划 API配置 | 服务商调用投放计划 API 进行活动配置 |
--| 4 | 上线投放计划 | / | 完成测试后，等待审核通过，投放计划将正式上线。 |
-+| 步骤名称 | 操作方式 | 步骤说明 |
-+| --- | --- | --- |
-+| 摇优惠商品券接入 | 服务商调用API接口 | 商品券是微信支付为商户提供的电子优惠券全链路解决方案，支持服务商通过API接口实现优惠券的创建、领取、通知、核销，券信息查询等配套功能完成商品券的管理操作。详细指引请参考：[商品券开发指引](https://pay.weixin.qq.com/doc/v3/partner/4015788446.md)。 |
- 
--### 2、【按需接入】核销组件接入
-+### 2、【必需接入】投放计划接入
-+
-+|     |     |     |
-+| --- | --- | --- |
-+| 投放计划 API 接入 | 服务商调用投放计划API 接口 | 投放计划是商家投放端的统一创建和管理能力，支持服务商通过 API 接口实现投放计划的创建、管理、查询、状态变更通知等完整能力。 |
-+| 投放计划测试 | 方式一：服务商联系微信支付运营配置 | / |
-+| 投放计划测试 | 方式二：品牌方登录经营平台配置 | 完成商品券功能开发后，品牌方可登录[品牌经营平台](https://pay.weixin.qq.com/xdc/brandhomeweb/brand/home#/)创建“投放计划”，创建成功后会由微信侧进行人工审核，一般需要2个工作日完成审核。<br>为确保投放计划正常运行，需在审核期间提前进行的测试。通过测试帮助开发者和运营人员在上线前完成系统联调和功能验证。<br>创建投放计划、测试等流程请参考：[品牌经营平台管理投放计划](https://pay.weixin.qq.com/doc/v3/partner/4016111064.md#4%E3%80%81%E6%8A%95%E6%94%BE%E8%AE%A1%E5%88%92%E6%B5%8B%E8%AF%95)。<br>注意：若测试时长不足，请在审核通过前及时联系微信运营延后审核。 |
-+| 投放计划测试 | 方式三：服务商通过投放计划 API配置 | 服务商调用投放计划 API 进行活动配置，详细指引请参考：[投放计划开发指引](https://pay.weixin.qq.com/doc/v3/partner/4071591111.md) |
-+| 上线投放计划 | / | 完成测试后，等待审核通过，投放计划将正式上线。 |
-+
-+### 3、【必需接入】商家名片接入
-+
-+| 步骤名称 | 步骤说明 |
-+| --- | --- |
-+| 商家名片接入 | 商家名片旨在连接商家经营及服务，建立商家和用户的长连接。用户在商家交易完成后，点击微信支付下发的支付凭证，将跳转商家名片。<br>详细指引请参考：[产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4016433952.md)。 |
-+
-+### 4、【按需接入】核销组件接入
- 
- 为解决在摇一摇有优惠场景“由于用户在商家小程序未登录正确的领券账号，导致无法找到优惠券”和“用户领取优惠券后在商家小程序未能找到优惠券适用的商品”这两大核心问题，平台侧提供标准化核销组件，用于提升用户领券率与领取核销率。
- 
-@@ -40,7 +70,7 @@
- 
- ![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/b0af17b1207b3d9b86b4ee0961353048.png)
- 
--### 3、【按需接入】品牌门店接入
-+### 5、【按需接入】品牌门店接入
- 
- 品牌录入门店后可以在开展摇一摇有优惠活动时，基于门店位置更精准地投放商品券，提升领券转化率，从而提升品牌和活动可拿到的曝光量。
- 
-@@ -50,4 +80,6 @@
- 
- 注意
- 
-+有商品券线下核销场景时，品牌门店必须接入
-+
- 接入品牌后，面向交易用户的收银台、支付完成页、支付凭证、交易账单将优先展示品牌名称和品牌logo，接入前请详细了解[面向交易用户展示品牌信息的相关规则](https://pay.weixin.qq.com/doc/v3/partner/4016110939.md)。
-```
-
-### 常见问题
-- ID: `4017418618`
-- 路径: 摇一摇有优惠
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4017418618.md
-- 更新时间变更: 2026-01-30 07:18:49 -> 2026-12-17 03:34:39
-- 本地文件: `pages/4017418618.md`
+### 核销用户商品券
+- ID: `4015781608`
+- 路径: 商品券（单券） > API列表 > 商品券核销
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4015781608.md
+- 更新时间变更: 2025-10-21 09:05:48 -> 2026-12-18 08:31:52
+- 本地文件: `pages/4015781608.md`
 
 ```diff
 --- old.md
 +++ new.md
 @@ -1,4 +1,4 @@
-->更新时间：2026.01.30
-+>更新时间：2026.12.17
+->更新时间：2025.10.21
++>更新时间：2026.12.18
  
- ### Q：创建投放计划前，必须先接入哪些产品能力？
+ 服务商可以通过本接口核销已经发放给用户的商品券
  
-@@ -8,7 +8,7 @@
+@@ -37,7 +37,7 @@
+ | --- |  --- | --- | --- |
+ | product_coupon_id | string | true | 【商品券ID】 商品券的唯一标识， [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4015781289.md) 时由微信支付生成 |
+ | stock_id | string | true | 【批次ID】 商品券批次的唯一标识，商品券批次创建时由微信支付生成（可使用【 [创建商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781289.md)】或【 [添加商品券批次API](https://pay.weixin.qq.com/doc/v3/partner/4015781304.md)】创建），请确保该批次属于 `product_coupon_id` 对应的商品券 |
+-| appid | string | true | 【公众账号ID】 公众账号ID也称AppID，是（微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后在服务商平台中绑定，详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)。 |
++| appid | string | true | 【公众账号ID】 公众账号ID也称AppID，是（微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后与品牌方或服务商绑定（详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)）。 |
+ | use_time | string | true | 【核销时间】 用户商品券的核销时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | out_request_no | string(40) | true | 【核销请求单号】 品牌核销用户商品券请求的请求流水号，品牌侧需保持唯一性，可使用 数字、大小写字母、下划线 `_`、短横线 `-` 组成，长度在6-40个字符之间 |
+ | brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
+@@ -49,10 +49,11 @@
+ | associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | associated_pay_score_order_info | object | false | 【关联微信支付分订单信息】 券核销对应的关联微信支付分订单信息<br>注:<br>1、订单信息必须且只能传入 `associated_order_info` 与 `associated_pay_score_order_info` 之一<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分，不小于0<br>注：<br><ul><li>该券为 `满减券` 时，优惠金额应为减免金额；</li><li>该券为 `单品兑换券` 时，优惠金额应为商品原价减兑换价格；</li><li>该券为 `单品折扣券` 时，优惠金额应为商品原价乘以减免百分比；</li><li>该券为 `全场/品类折扣券`（scope= `ALL` 或 `CATEGORY`）时，优惠金额应为订单中通过本券优惠抵扣的金额（需要考虑券实际使用范围、折扣上限等限制条件，例如订单100元，其中参与折扣的部分是50元，8折券实际就是优惠10元）</li></ul> |
++| use_product_no_list | array[string(20)] | false | 【核销商品编码列表】 本次核销对应的商品编码。商户可自行选择传入，传入的商品编码需在批次可用商品编码列表中，否则将核销失败。 |
+ ## 应答参数
  
- 2、至少接入“商家名片”和“品牌门店”两个功能的其中一个
+ 200 OK
+@@ -65,7 +66,7 @@
+ | valid_end_time | string | true | 【有效期结束时间】 用户商品券可用结束时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | receive_time | string | true | 【领券时间】 用户领券时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | send_request_no | string(128) | true | 【发券请求单号】 发券时传入的请求流水号 |
+-| send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li></ul> |
++| send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li><li>`MEMBER`:  会员，品牌方通过会员相关活动或渠道进行发券</li><li>`STICKER_GIFT`:  贴图有礼，用户参与品牌贴图有礼活动后发放</li></ul> |
+ | confirm_request_no | string | false | 【确认请求单号】 品牌方确认发券请求时传入的的请求流水号。当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。 |
+ | confirm_time | string | false | 【确认发放时间】 品牌方确认发券时间，当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | deactivate_request_no | string(128) | false | 【失效请求单号】 品牌方失效券请求时传入的的请求流水号。当且仅当 `coupon_state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781578.md)】或【 [失效用户商品券组API](https://pay.weixin.qq.com/doc/v3/partner/4016280658.md)】时传入的请求流水号 |
+@@ -83,10 +84,11 @@
+ | single_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | single_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | single_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | single_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | single_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | single_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| single_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | progressive_bundle_usage_detail | object | false | 【多次优惠使用详情】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | progressive_bundle_usage_detail.use_request_no | string | false | 【券核销请求单号】 券核销的请求流水号，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供 |
+ | progressive_bundle_usage_detail.use_time | string | false | 【券核销时间】 券被核销的时间，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+@@ -99,10 +101,11 @@
+ | progressive_bundle_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | progressive_bundle_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| progressive_bundle_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | user_product_coupon_bundle_info | object | false | 【用户券组信息】 当前用户券所属用户券组的信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | user_product_coupon_bundle_info.user_coupon_bundle_id | string | true | 【用户券组ID】 本券所属的用户券组ID，【 [向用户发放商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280664.md)】时由微信支付生成 |
+ | user_product_coupon_bundle_info.user_coupon_bundle_index | integer | true | 【用户券组内索引】 本券在所属用户券组内的序号，从 0 开始编号 |
+@@ -115,28 +118,28 @@
+ | product_coupon.usage_mode | string | true | 【使用模式】 商品券使用模式<br>可选取值<br><ul><li>`SINGLE`:  单券，即用户只能使用一次，使用后券失效</li><li>`PROGRESSIVE_BUNDLE`:  多次优惠，由一组批次组成，每阶梯次序对应一个批次。用户按顺序使用，每次核销后发放下一张券，直到用完为止</li></ul> |
+ | product_coupon.single_usage_info | object | false | 【单券模式信息】 单券模式配置信息，仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供。 |
+ | product_coupon.single_usage_info.normal_coupon | object | false | 【满减券使用规则】 本商品券内所有批次均以此规则提供满减优惠，当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | product_coupon.single_usage_info.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | product_coupon.single_usage_info.discount_coupon | object | false | 【折扣券使用规则】 本商品券内所有批次均以此规则提供折扣优惠，当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | product_coupon.single_usage_info.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | product_coupon.progressive_bundle_usage_info | object | false | 【多次优惠模式信息】 多次优惠模式配置信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他模式不提供。 |
+ | product_coupon.progressive_bundle_usage_info.count | integer | true | 【可使用次数】 多次优惠领取后用户可使用次数，最少3次，最多15次 |
+ | product_coupon.progressive_bundle_usage_info.interval_days | integer | false | 【多次优惠使用间隔天数】 多次优惠多次使用之间需要间隔的天数，最高7天。例如：<br><ul><li>间隔 `0` 天表示不限制，使用后当天仍然可以继续使用下一次优惠</li><li>间隔 `1` 天表示使用后当天不再可用，下一次优惠需要等到次日 00:00:00 才能使用</li><li>间隔 `2` 天表示使用后当天和次日不再可用，下一次优惠需要等到第三天 00:00:00 才能使用</li><li>依此类推……</li></ul><br>默认情况下为 `0` 天，即不限制，使用后当天仍然可以继续使用下一次优惠 |
+ | product_coupon.display_info | object | true | 【展示信息】 商品券展示信息 |
+-| product_coupon.display_info.name | string(15) | true | 【商品券名称】 商品券名称，长度为3-15个UTF-8字符 |
+-| product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+-| product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
+-| product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| product_coupon.display_info.name | string(25) | true | 【商品券名称】 商品券名称，长度为3-25个UTF-8字符 |
++| product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
++| product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
+ | product_coupon.display_info.original_price | integer | false | 【商品原价】 单位为分，用于对外展示，最大为 10000000。不填写时默认为 0 |
+ | product_coupon.display_info.combo_package_list | array[object] | false | 【适用商品组合】 当 `scope` 为 `SINGLE` 必填，用于对外展示，其他优惠范围选填。最多配置 50 个组合 |
+-| product_coupon.display_info.combo_package_list.name | string(15) | true | 【适用商品名】 长度不超过15个UTF-8字符 |
++| product_coupon.display_info.combo_package_list.name | string(25) | true | 【适用商品名】 长度不超过25个UTF-8字符 |
+ | product_coupon.display_info.combo_package_list.pick_count | integer | true | 【可选单品数量】 用户可以从 `choice_list` 中选择的选项数量，例如 10 选 3，则这里填 3 |
+ | product_coupon.display_info.combo_package_list.choice_list | array[object] | true | 【单品列表】 套餐内包含的选项列表，记录每个单品的信息，最多99个单品，且不能少于设置的 `pick_count` 数量 |
+-| product_coupon.display_info.combo_package_list.choice_list.name | string(15) | true | 【单品名称】 长度不超过15个UTF-8字符 |
++| product_coupon.display_info.combo_package_list.choice_list.name | string(25) | true | 【单品名称】 长度不超过25个UTF-8字符 |
+ | product_coupon.display_info.combo_package_list.choice_list.price | integer | true | 【单品价格】 单位为分，必须大于0。 |
+ | product_coupon.display_info.combo_package_list.choice_list.count | integer | true | 【单品数量】 最多99个 |
+-| product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+ | product_coupon.display_info.combo_package_list.choice_list.mini_program_appid | string | false | 【单品跳转小程序AppID】 品牌方或服务商可展示单品的小程序AppID，小程序需与品牌方或服务商存在绑定关系，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_path` 一同填写。 |
+ | product_coupon.display_info.combo_package_list.choice_list.mini_program_path | string | false | 【单品跳转小程序路径】 单品展示信息在小程序内的跳转路径，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_appid` 一同填写。 |
+ | product_coupon.out_product_no | string | false | 【外部商品ID】 商户创建商品券时主动传入的外部商品ID，原样返回 |
+@@ -145,6 +148,8 @@
+ | product_coupon.deactivate_time | string | false | 【失效时间】 当且仅当 `state` 为 `DEACTIVATED` 时提供，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | product_coupon.deactivate_reason | string(150) | false | 【失效原因】 当且仅当 `state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781290.md)】时传入的失效原因 |
+ | product_coupon.brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
++| product_coupon.available_product_no_list | array[string] | false | 【可用商品编码列表】 商户创建商品券时主动传入的可用商品编码，原样返回 |
++| product_coupon.business_mode | string | true | 【业务模式】 商品券的业务模式；本能力上线前创建的存量商品券统一返回 `FREE`<br>可选取值<br><ul><li>`FREE`:  普通券，用户可直接领取。</li></ul> |
+ | stock | object | true | 【批次信息】 该用户商品券发券时使用的批次详情 |
+ | stock.product_coupon_id | string(40) | true | 【商品券ID】 商品券的唯一标识，由微信支付生成 |
+ | stock.stock_id | string(40) | true | 【批次ID】 商品券批次的唯一标识，由微信支付生成 |
+@@ -159,51 +164,51 @@
+ | stock.stock_send_rule.max_count_per_user | integer | true | 【每个用户领取次数上限】 每个用户最多可领取本批次的次数，最多 100 次。 |
+ | stock.single_usage_rule | object | false | 【单券使用规则】 当且仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供 |
+ | stock.single_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | stock.single_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.single_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | stock.single_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | stock.single_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | stock.progressive_bundle_usage_rule | object | false | 【多次优惠使用规则】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他场景不提供 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 时必填，其他类型不应填写 |
+-| stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+-| stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写\` |
+-| stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写` |
++| stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | stock.progressive_bundle_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 时必填，其他类型不应填写 |
+-| stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | stock.stock_bundle_info | object | false | 【批次组信息】 批次所在批次组信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | stock.stock_bundle_info.stock_bundle_id | string(40) | true | 【批次所属批次组ID】 商品券批次组的唯一标识，【 [创建商品券(多次优惠)](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md)】或【 [添加商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280622.md)】时由微信支付生成 |
+@@ -224,16 +229,12 @@
+ | stock.coupon_display_info.code_display_mode | string | true | 【用户商品券Code展示模式】 决定用户商品券Code在卡包中的展示形态<br>可选取值<br><ul><li>`INVISIBLE`:  不展示Code</li><li>`BARCODE`:  条形码</li><li>`QRCODE`:  二维码</li></ul> |
+ | stock.coupon_display_info.background_color | string | false | 【背景颜色】 券的背景颜色，可设置10种颜色，色值请参考下方说明。颜色取值为颜色图中的颜色名称，不填默认为 `Color020` 。<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/be0dc4f4366fa18064e45fcadb9c7520.png) |
+ | stock.coupon_display_info.entrance_mini_program | object | false | 【小程序入口】 展示跳转小程序的入口 |
+-| stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方小程序的AppID，可在微信公众平台查看，该小程序与品牌存在绑定关系 |
++| stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方或服务商小程序的AppID，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该小程序与品牌或服务商存在绑定关系 |
+ | stock.coupon_display_info.entrance_mini_program.path | string | true | 【小程序跳转路径】 品牌方小程序内部跳转路径 |
+ | stock.coupon_display_info.entrance_mini_program.entrance_wording | string(5) | true | 【入口文案】 小程序入口文案，长度不超过5个UTF-8字符 |
+ | stock.coupon_display_info.entrance_mini_program.guidance_wording | string(6) | true | 【引导文案】 小程序入口引导文案，长度不超过6个UTF-8字符 |
+ | stock.coupon_display_info.entrance_official_account | object | false | 【公众号入口】 展示跳转公众号的入口 |
+-| stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在微信公众平台查看，该公众号应与品牌方存在绑定关系 |
+-| stock.coupon_display_info.entrance_finder | object | false | 【视频号入口】 展示跳转视频号的入口 |
+-| stock.coupon_display_info.entrance_finder.finder_id | string | true | 【视频号ID】 关联视频号将展示在优惠券详情的顶部右侧，该视频号应与品牌方存在绑定关系 |
+-| stock.coupon_display_info.entrance_finder.finder_video_id | string | true | 【视频号视频ID】 券详情视频内容，支持配置关联视频号下的具体视频内容 |
+-| stock.coupon_display_info.entrance_finder.finder_video_cover_image_url | string | true | 【视频号封面图】 截取的视频号图片将在券到期提醒消息、券详情中展示，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>图片尺寸：716像素（宽）\*402像素（高）</li><li>图片大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该公众号应与品牌方或服务商存在绑定关系 |
+ | stock.notify_config | object | true | 【事件通知配置】 发生券相关事件时，微信支付会向服务商发送通知，需要提供通知相关配置 |
+ | stock.notify_config.notify_appid | string | true | 【事件通知AppID】 服务商或者品牌的AppID，支持小程序、服务号、公众号、APP类型的AppID，可在微信公众平台查看，用于券事件通知时计算用户的OpenID，需要与服务商或者品牌存在绑定关系 |
+ | stock.store_scope | string | true | 【可用门店范围】 控制该批次可以在品牌下哪些门店使用<br>可选取值<br><ul><li>`NONE`:  无关联门店，该批次对外不展示可用门店信息</li><li>`ALL`:  所有门店可用，该批次在品牌下的所有门店可用，品牌无需为该批次关联门店列表</li><li>`SPECIFIC`:  特定门店可用，品牌需调用关联门店接口关联门店，关联后该批次在关联的门店可用</li></ul> |
+@@ -248,25 +249,23 @@
+ | attach | string | false | 【自定义附加信息】 调用发券接口时品牌方使用 `attach` 字段主动设置的附加信息。微信支付不会解析该信息，仅在查询用户商品券和回调中原样返回。<br>注： 发券渠道多样，只有品牌方通过发券接口发放的券才会在查询和回调中携带此字段，其他渠道发放的券 `attach` 为空。 |
+... 已截断其余 55 行 diff
+```
+
+### 查询用户商品券详情
+- ID: `4015781582`
+- 路径: 商品券（单券） > API列表 > 商品券查询
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4015781582.md
+- 更新时间变更: 2025-10-21 09:05:48 -> 2026-12-18 08:31:49
+- 本地文件: `pages/4015781582.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2025.10.21
++>更新时间：2026.12.18
  
--具体可参考：摇一摇有优惠-[开发接入准备（品牌模式）](https://pay.weixin.qq.com/doc/brand/4016060309.md)/[开发接入准备（服务商模式）](https://pay.weixin.qq.com/doc/v3/partner/4016060552.md)
-+具体可参考：摇一摇有优惠-[开发接入准备（品牌模式）](https://pay.weixin.qq.com/doc/brand/4016081508.md)/[开发接入准备（服务商模式）](https://pay.weixin.qq.com/doc/v3/partner/4016110225.md)
+ 品牌方可以通过本接口查询已经发放给用户的商品券详情
  
- ### Q：投放计划的活动时间还未结束，但配置的商品券批次已失效，或批次库存已发完，投放计划是否会终止？
+@@ -36,7 +36,7 @@
+ | --- |  --- | --- | --- |
+ | product_coupon_id | string | true | 【商品券ID】 商品券的唯一标识， [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4015781289.md) 时由微信支付生成 |
+ | stock_id | string | true | 【批次ID】 商品券批次的唯一标识，商品券批次创建时由微信支付生成（可使用【 [创建商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781289.md)】或【 [添加商品券批次API](https://pay.weixin.qq.com/doc/v3/partner/4015781304.md)】创建），请确保该批次属于 `product_coupon_id` 对应的商品券 |
+-| appid | string | true | 【公众账号ID】 公众账号ID也称AppID，是（微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后在服务商平台中绑定，详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)。 |
++| appid | string | true | 【公众账号ID】 公众账号ID也称AppID，是（微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后与品牌方或服务商绑定（详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)）。 |
+ | brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
+ ## 应答参数
  
-@@ -60,6 +60,6 @@
+@@ -50,7 +50,7 @@
+ | valid_end_time | string | true | 【有效期结束时间】 用户商品券可用结束时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | receive_time | string | true | 【领券时间】 用户领券时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | send_request_no | string(128) | true | 【发券请求单号】 发券时传入的请求流水号 |
+-| send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li></ul> |
++| send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li><li>`MEMBER`:  会员，品牌方通过会员相关活动或渠道进行发券</li><li>`STICKER_GIFT`:  贴图有礼，用户参与品牌贴图有礼活动后发放</li></ul> |
+ | confirm_request_no | string | false | 【确认请求单号】 品牌方确认发券请求时传入的的请求流水号。当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。 |
+ | confirm_time | string | false | 【确认发放时间】 品牌方确认发券时间，当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | deactivate_request_no | string(128) | false | 【失效请求单号】 品牌方失效券请求时传入的的请求流水号。当且仅当 `coupon_state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781578.md)】或【 [失效用户商品券组API](https://pay.weixin.qq.com/doc/v3/partner/4016280658.md)】时传入的请求流水号 |
+@@ -68,10 +68,11 @@
+ | single_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | single_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | single_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | single_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | single_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | single_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| single_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | progressive_bundle_usage_detail | object | false | 【多次优惠使用详情】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | progressive_bundle_usage_detail.use_request_no | string | false | 【券核销请求单号】 券核销的请求流水号，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供 |
+ | progressive_bundle_usage_detail.use_time | string | false | 【券核销时间】 券被核销的时间，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+@@ -84,10 +85,11 @@
+ | progressive_bundle_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | progressive_bundle_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| progressive_bundle_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | user_product_coupon_bundle_info | object | false | 【用户券组信息】 当前用户券所属用户券组的信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | user_product_coupon_bundle_info.user_coupon_bundle_id | string | true | 【用户券组ID】 本券所属的用户券组ID，【 [向用户发放商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280664.md)】时由微信支付生成 |
+ | user_product_coupon_bundle_info.user_coupon_bundle_index | integer | true | 【用户券组内索引】 本券在所属用户券组内的序号，从 0 开始编号 |
+@@ -100,28 +102,28 @@
+ | product_coupon.usage_mode | string | true | 【使用模式】 商品券使用模式<br>可选取值<br><ul><li>`SINGLE`:  单券，即用户只能使用一次，使用后券失效</li><li>`PROGRESSIVE_BUNDLE`:  多次优惠，由一组批次组成，每阶梯次序对应一个批次。用户按顺序使用，每次核销后发放下一张券，直到用完为止</li></ul> |
+ | product_coupon.single_usage_info | object | false | 【单券模式信息】 单券模式配置信息，仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供。 |
+ | product_coupon.single_usage_info.normal_coupon | object | false | 【满减券使用规则】 本商品券内所有批次均以此规则提供满减优惠，当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | product_coupon.single_usage_info.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | product_coupon.single_usage_info.discount_coupon | object | false | 【折扣券使用规则】 本商品券内所有批次均以此规则提供折扣优惠，当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | product_coupon.single_usage_info.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | product_coupon.progressive_bundle_usage_info | object | false | 【多次优惠模式信息】 多次优惠模式配置信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他模式不提供。 |
+ | product_coupon.progressive_bundle_usage_info.count | integer | true | 【可使用次数】 多次优惠领取后用户可使用次数，最少3次，最多15次 |
+ | product_coupon.progressive_bundle_usage_info.interval_days | integer | false | 【多次优惠使用间隔天数】 多次优惠多次使用之间需要间隔的天数，最高7天。例如：<br><ul><li>间隔 `0` 天表示不限制，使用后当天仍然可以继续使用下一次优惠</li><li>间隔 `1` 天表示使用后当天不再可用，下一次优惠需要等到次日 00:00:00 才能使用</li><li>间隔 `2` 天表示使用后当天和次日不再可用，下一次优惠需要等到第三天 00:00:00 才能使用</li><li>依此类推……</li></ul><br>默认情况下为 `0` 天，即不限制，使用后当天仍然可以继续使用下一次优惠 |
+ | product_coupon.display_info | object | true | 【展示信息】 商品券展示信息 |
+-| product_coupon.display_info.name | string(15) | true | 【商品券名称】 商品券名称，长度为3-15个UTF-8字符 |
+-| product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+-| product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
+-| product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| product_coupon.display_info.name | string(25) | true | 【商品券名称】 商品券名称，长度为3-25个UTF-8字符 |
++| product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
++| product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
+ | product_coupon.display_info.original_price | integer | false | 【商品原价】 单位为分，用于对外展示，最大为 10000000。不填写时默认为 0 |
+ | product_coupon.display_info.combo_package_list | array[object] | false | 【适用商品组合】 当 `scope` 为 `SINGLE` 必填，用于对外展示，其他优惠范围选填。最多配置 50 个组合 |
+-| product_coupon.display_info.combo_package_list.name | string(15) | true | 【适用商品名】 长度不超过15个UTF-8字符 |
++| product_coupon.display_info.combo_package_list.name | string(25) | true | 【适用商品名】 长度不超过25个UTF-8字符 |
+ | product_coupon.display_info.combo_package_list.pick_count | integer | true | 【可选单品数量】 用户可以从 `choice_list` 中选择的选项数量，例如 10 选 3，则这里填 3 |
+ | product_coupon.display_info.combo_package_list.choice_list | array[object] | true | 【单品列表】 套餐内包含的选项列表，记录每个单品的信息，最多99个单品，且不能少于设置的 `pick_count` 数量 |
+-| product_coupon.display_info.combo_package_list.choice_list.name | string(15) | true | 【单品名称】 长度不超过15个UTF-8字符 |
++| product_coupon.display_info.combo_package_list.choice_list.name | string(25) | true | 【单品名称】 长度不超过25个UTF-8字符 |
+ | product_coupon.display_info.combo_package_list.choice_list.price | integer | true | 【单品价格】 单位为分，必须大于0。 |
+ | product_coupon.display_info.combo_package_list.choice_list.count | integer | true | 【单品数量】 最多99个 |
+-| product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+ | product_coupon.display_info.combo_package_list.choice_list.mini_program_appid | string | false | 【单品跳转小程序AppID】 品牌方或服务商可展示单品的小程序AppID，小程序需与品牌方或服务商存在绑定关系，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_path` 一同填写。 |
+ | product_coupon.display_info.combo_package_list.choice_list.mini_program_path | string | false | 【单品跳转小程序路径】 单品展示信息在小程序内的跳转路径，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_appid` 一同填写。 |
+ | product_coupon.out_product_no | string | false | 【外部商品ID】 商户创建商品券时主动传入的外部商品ID，原样返回 |
+@@ -130,6 +132,8 @@
+ | product_coupon.deactivate_time | string | false | 【失效时间】 当且仅当 `state` 为 `DEACTIVATED` 时提供，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | product_coupon.deactivate_reason | string(150) | false | 【失效原因】 当且仅当 `state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781290.md)】时传入的失效原因 |
+ | product_coupon.brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
++| product_coupon.available_product_no_list | array[string] | false | 【可用商品编码列表】 商户创建商品券时主动传入的可用商品编码，原样返回 |
++| product_coupon.business_mode | string | true | 【业务模式】 商品券的业务模式；本能力上线前创建的存量商品券统一返回 `FREE`<br>可选取值<br><ul><li>`FREE`:  普通券，用户可直接领取。</li></ul> |
+ | stock | object | true | 【批次信息】 该用户商品券发券时使用的批次详情 |
+ | stock.product_coupon_id | string(40) | true | 【商品券ID】 商品券的唯一标识，由微信支付生成 |
+ | stock.stock_id | string(40) | true | 【批次ID】 商品券批次的唯一标识，由微信支付生成 |
+@@ -144,51 +148,51 @@
+ | stock.stock_send_rule.max_count_per_user | integer | true | 【每个用户领取次数上限】 每个用户最多可领取本批次的次数，最多 100 次。 |
+ | stock.single_usage_rule | object | false | 【单券使用规则】 当且仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供 |
+ | stock.single_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | stock.single_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.single_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | stock.single_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | stock.single_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | stock.progressive_bundle_usage_rule | object | false | 【多次优惠使用规则】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他场景不提供 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 时必填，其他类型不应填写 |
+-| stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+-| stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写\` |
+-| stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写` |
++| stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | stock.progressive_bundle_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 时必填，其他类型不应填写 |
+-| stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | stock.stock_bundle_info | object | false | 【批次组信息】 批次所在批次组信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | stock.stock_bundle_info.stock_bundle_id | string(40) | true | 【批次所属批次组ID】 商品券批次组的唯一标识，【 [创建商品券(多次优惠)](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md)】或【 [添加商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280622.md)】时由微信支付生成 |
+@@ -209,16 +213,12 @@
+ | stock.coupon_display_info.code_display_mode | string | true | 【用户商品券Code展示模式】 决定用户商品券Code在卡包中的展示形态<br>可选取值<br><ul><li>`INVISIBLE`:  不展示Code</li><li>`BARCODE`:  条形码</li><li>`QRCODE`:  二维码</li></ul> |
+ | stock.coupon_display_info.background_color | string | false | 【背景颜色】 券的背景颜色，可设置10种颜色，色值请参考下方说明。颜色取值为颜色图中的颜色名称，不填默认为 `Color020` 。<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/be0dc4f4366fa18064e45fcadb9c7520.png) |
+ | stock.coupon_display_info.entrance_mini_program | object | false | 【小程序入口】 展示跳转小程序的入口 |
+-| stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方小程序的AppID，可在微信公众平台查看，该小程序与品牌存在绑定关系 |
++| stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方或服务商小程序的AppID，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该小程序与品牌或服务商存在绑定关系 |
+ | stock.coupon_display_info.entrance_mini_program.path | string | true | 【小程序跳转路径】 品牌方小程序内部跳转路径 |
+ | stock.coupon_display_info.entrance_mini_program.entrance_wording | string(5) | true | 【入口文案】 小程序入口文案，长度不超过5个UTF-8字符 |
+ | stock.coupon_display_info.entrance_mini_program.guidance_wording | string(6) | true | 【引导文案】 小程序入口引导文案，长度不超过6个UTF-8字符 |
+ | stock.coupon_display_info.entrance_official_account | object | false | 【公众号入口】 展示跳转公众号的入口 |
+-| stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在微信公众平台查看，该公众号应与品牌方存在绑定关系 |
+-| stock.coupon_display_info.entrance_finder | object | false | 【视频号入口】 展示跳转视频号的入口 |
+-| stock.coupon_display_info.entrance_finder.finder_id | string | true | 【视频号ID】 关联视频号将展示在优惠券详情的顶部右侧，该视频号应与品牌方存在绑定关系 |
+-| stock.coupon_display_info.entrance_finder.finder_video_id | string | true | 【视频号视频ID】 券详情视频内容，支持配置关联视频号下的具体视频内容 |
+-| stock.coupon_display_info.entrance_finder.finder_video_cover_image_url | string | true | 【视频号封面图】 截取的视频号图片将在券到期提醒消息、券详情中展示，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>图片尺寸：716像素（宽）\*402像素（高）</li><li>图片大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该公众号应与品牌方或服务商存在绑定关系 |
+ | stock.notify_config | object | true | 【事件通知配置】 发生券相关事件时，微信支付会向服务商发送通知，需要提供通知相关配置 |
+ | stock.notify_config.notify_appid | string | true | 【事件通知AppID】 服务商或者品牌的AppID，支持小程序、服务号、公众号、APP类型的AppID，可在微信公众平台查看，用于券事件通知时计算用户的OpenID，需要与服务商或者品牌存在绑定关系 |
+ | stock.store_scope | string | true | 【可用门店范围】 控制该批次可以在品牌下哪些门店使用<br>可选取值<br><ul><li>`NONE`:  无关联门店，该批次对外不展示可用门店信息</li><li>`ALL`:  所有门店可用，该批次在品牌下的所有门店可用，品牌无需为该批次关联门店列表</li><li>`SPECIFIC`:  特定门店可用，品牌需调用关联门店接口关联门店，关联后该批次在关联的门店可用</li></ul> |
+@@ -233,24 +233,22 @@
+ | attach | string | false | 【自定义附加信息】 调用发券接口时品牌方使用 `attach` 字段主动设置的附加信息。微信支付不会解析该信息，仅在查询用户商品券和回调中原样返回。<br>注： 发券渠道多样，只有品牌方通过发券接口发放的券才会在查询和回调中携带此字段，其他渠道发放的券 `attach` 为空。 |
+ | channel_custom_info | string(1000) | false | 【渠道自定义信息】 使用微信支付提供的其他渠道（比如「摇一摇有优惠」）发放商品券时，渠道可能会设置该渠道特定的自定义信息，请根据 `send_channel` 字段判断如何解析本字段。不同渠道的自定义信息格式不同，请根据对应渠道的文档解析。 |
+ | coupon_tag_info | object | false | 【用户商品券标签信息】 用户商品券标签信息 |
+-| coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER`:  会员标签，标识该用户商品券为会员券</li></ul> |
+-| coupon_tag_info.member_tag_info | object | false | 【会员标签信息】 当用户商品券标签列表中有 `MEMBER` 时，该字段必填 |
+-| coupon_tag_info.member_tag_info.member_card_id | string | false | 【会员卡模板ID】 通过 [商家名片会员API](https://pay.weixin.qq.com/doc/v3/partner/4015336970.md) 创建会员卡模板成功后，获得的会员卡模板ID |
++| coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER_ACTIVITY`:  会员活动标签，标识该用户券为会员活动券</li></ul> |
+ ## 错误码
  
- A：商品券会随批次结束时间到期而直接失效，因此投放活动的结束时间需早于批次结束时间至少1天，保证用户不会在活动期间领取到一张立即过期的券。
+ 以下是本接口返回的错误码列表。详细错误码规则，请参考[微信支付接口规则-错误码和错误提示](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md#%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E9%94%99%E8%AF%AF%E6%8F%90%E7%A4%BA)
  
--情况1: 若商品券配置了wait\_days\_after\_receive（领券后需等待N天生效）和available\_days（券生效后N天内可用），则活动结束时间最长可配置为【available\_end\_time（批次结束时间）- wait\_days\_after\_receive（领券后需等待N天生效）- available\_days（券生效后N天内可用） -1 】。
-+情况1: 若商品券配置了wait_days_after_receive（领券后需等待N天生效）和available_days（券生效后N天内可用），则活动结束时间最长可配置为【available_end_time（批次结束时间）- wait_days_after_receive（领券后需等待N天生效）- available_days（券生效后N天内可用） -1 】。
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+... 已截断其余 40 行 diff
+```
+
+### 指定券状态查询用户商品券列表
+- ID: `4015781590`
+- 路径: 商品券（单券） > API列表 > 商品券查询
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4015781590.md
+- 更新时间变更: 2025-11-07 03:37:12 -> 2026-12-18 08:31:52
+- 本地文件: `pages/4015781590.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2025.11.07
++>更新时间：2026.12.18
  
--情况2: 若商品券没有配置了wait\_days\_after\_receive（领券后需等待N天生效）和available\_days（券生效后N天内可用），则活动结束时间最长可配置为【available\_end\_time（批次结束时间） -1】。
-+情况2: 若商品券没有配置了wait_days_after_receive（领券后需等待N天生效）和available_days（券生效后N天内可用），则活动结束时间最长可配置为【available_end_time（批次结束时间） -1】。
+ 品牌方可以通过本接口查询已经发放给用户的特定状态的商品券
+ 
+@@ -35,7 +35,7 @@
+ | --- |  --- | --- | --- |
+ | product_coupon_id | string | false | 【商品券ID】 商品券的唯一标识， [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4015781289.md) 时由微信支付生成。查询指定商品券下的用户商品券列表，不传入时查询范围扩大至品牌下的所有商品券 |
+ | stock_id | string | false | 【批次ID】 商品券批次的唯一标识，商品券批次创建时由微信支付生成（可使用【 [创建商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781289.md)】或【 [添加商品券批次API](https://pay.weixin.qq.com/doc/v3/partner/4015781304.md)】创建）。查询指定商品券批次下的用户商品券列表。 |
+-| appid | string | true | 【公众账号ID】 公众账号ID也称AppID，是（微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后在服务商平台中绑定，详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)。 |
++| appid | string | true | 【公众账号ID】 公众账号ID也称AppID，是（微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后与品牌方或服务商绑定（详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)）。 |
+ | coupon_state | string | false | 【用户商品券状态】 查询指定状态的用户商品券<br>可选取值<br><ul><li>`CONFIRMING`:  待确认，用户商品券发放需要品牌方调用【 [确认发放用户商品券API(单券)](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】或【 [确认发放用户商品券API(多次优惠)](https://pay.weixin.qq.com/doc/v3/partner/4016435562.md)】后才能生效</li><li>`PENDING`:  已发放待生效，用户商品券已发放成功但尚未到达可用开始时间</li><li>`EFFECTIVE`:  已生效，用户商品券已成功发放且到达可用开始时间</li><li>`USED`:  已核销，用户商品券已核销</li><li>`EXPIRED`:  已过期，用户商品券已超过有效期，不再可用</li><li>`DELETED`:  已删除，用户主动删除该券</li><li>`DEACTIVATED`:  已失效，品牌方主动调用【 [失效用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781578.md)】或【 [失效用户商品券组API](https://pay.weixin.qq.com/doc/v3/partner/4016280658.md)】使用户商品券失效</li></ul> |
+ | user_coupon_bundle_id | string | false | 【用户券组ID】 用户券组的唯一标识，【 [向用户发放商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280664.md)】时由微信支付生成，用于查询特定用户券组内的券 |
+ | page_size | integer | false | 【分页大小】 单次拉取的数据条数上限，不填默认为20，最大值50 |
+@@ -55,7 +55,7 @@
+ | user_coupon_list.valid_end_time | string | true | 【有效期结束时间】 用户商品券可用结束时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | user_coupon_list.receive_time | string | true | 【领券时间】 用户领券时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | user_coupon_list.send_request_no | string(128) | true | 【发券请求单号】 发券时传入的请求流水号 |
+-| user_coupon_list.send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li></ul> |
++| user_coupon_list.send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li><li>`MEMBER`:  会员，品牌方通过会员相关活动或渠道进行发券</li><li>`STICKER_GIFT`:  贴图有礼，用户参与品牌贴图有礼活动后发放</li></ul> |
+ | user_coupon_list.confirm_request_no | string | false | 【确认请求单号】 品牌方确认发券请求时传入的的请求流水号。当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。 |
+ | user_coupon_list.confirm_time | string | false | 【确认发放时间】 品牌方确认发券时间，当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | user_coupon_list.deactivate_request_no | string(128) | false | 【失效请求单号】 品牌方失效券请求时传入的的请求流水号。当且仅当 `coupon_state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781578.md)】或【 [失效用户商品券组API](https://pay.weixin.qq.com/doc/v3/partner/4016280658.md)】时传入的请求流水号 |
+@@ -73,10 +73,11 @@
+ | user_coupon_list.single_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | user_coupon_list.single_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | user_coupon_list.single_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| user_coupon_list.single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| user_coupon_list.single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | user_coupon_list.single_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | user_coupon_list.single_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | user_coupon_list.single_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| user_coupon_list.single_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | user_coupon_list.progressive_bundle_usage_detail | object | false | 【多次优惠使用详情】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | user_coupon_list.progressive_bundle_usage_detail.use_request_no | string | false | 【券核销请求单号】 券核销的请求流水号，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供 |
+ | user_coupon_list.progressive_bundle_usage_detail.use_time | string | false | 【券核销时间】 券被核销的时间，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+@@ -89,10 +90,11 @@
+ | user_coupon_list.progressive_bundle_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | user_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | user_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| user_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| user_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | user_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | user_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | user_coupon_list.progressive_bundle_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| user_coupon_list.progressive_bundle_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | user_coupon_list.user_product_coupon_bundle_info | object | false | 【用户券组信息】 当前用户券所属用户券组的信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | user_coupon_list.user_product_coupon_bundle_info.user_coupon_bundle_id | string | true | 【用户券组ID】 本券所属的用户券组ID，【 [向用户发放商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280664.md)】时由微信支付生成 |
+ | user_coupon_list.user_product_coupon_bundle_info.user_coupon_bundle_index | integer | true | 【用户券组内索引】 本券在所属用户券组内的序号，从 0 开始编号 |
+@@ -105,28 +107,28 @@
+ | user_coupon_list.product_coupon.usage_mode | string | true | 【使用模式】 商品券使用模式<br>可选取值<br><ul><li>`SINGLE`:  单券，即用户只能使用一次，使用后券失效</li><li>`PROGRESSIVE_BUNDLE`:  多次优惠，由一组批次组成，每阶梯次序对应一个批次。用户按顺序使用，每次核销后发放下一张券，直到用完为止</li></ul> |
+ | user_coupon_list.product_coupon.single_usage_info | object | false | 【单券模式信息】 单券模式配置信息，仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供。 |
+ | user_coupon_list.product_coupon.single_usage_info.normal_coupon | object | false | 【满减券使用规则】 本商品券内所有批次均以此规则提供满减优惠，当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| user_coupon_list.product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_coupon_list.product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_coupon_list.product_coupon.single_usage_info.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | user_coupon_list.product_coupon.single_usage_info.discount_coupon | object | false | 【折扣券使用规则】 本商品券内所有批次均以此规则提供折扣优惠，当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| user_coupon_list.product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_coupon_list.product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_coupon_list.product_coupon.single_usage_info.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | user_coupon_list.product_coupon.progressive_bundle_usage_info | object | false | 【多次优惠模式信息】 多次优惠模式配置信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他模式不提供。 |
+ | user_coupon_list.product_coupon.progressive_bundle_usage_info.count | integer | true | 【可使用次数】 多次优惠领取后用户可使用次数，最少3次，最多15次 |
+ | user_coupon_list.product_coupon.progressive_bundle_usage_info.interval_days | integer | false | 【多次优惠使用间隔天数】 多次优惠多次使用之间需要间隔的天数，最高7天。例如：<br><ul><li>间隔 `0` 天表示不限制，使用后当天仍然可以继续使用下一次优惠</li><li>间隔 `1` 天表示使用后当天不再可用，下一次优惠需要等到次日 00:00:00 才能使用</li><li>间隔 `2` 天表示使用后当天和次日不再可用，下一次优惠需要等到第三天 00:00:00 才能使用</li><li>依此类推……</li></ul><br>默认情况下为 `0` 天，即不限制，使用后当天仍然可以继续使用下一次优惠 |
+ | user_coupon_list.product_coupon.display_info | object | true | 【展示信息】 商品券展示信息 |
+-| user_coupon_list.product_coupon.display_info.name | string(15) | true | 【商品券名称】 商品券名称，长度为3-15个UTF-8字符 |
+-| user_coupon_list.product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+-| user_coupon_list.product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
+-| user_coupon_list.product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| user_coupon_list.product_coupon.display_info.name | string(25) | true | 【商品券名称】 商品券名称，长度为3-25个UTF-8字符 |
++| user_coupon_list.product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| user_coupon_list.product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
++| user_coupon_list.product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
+ | user_coupon_list.product_coupon.display_info.original_price | integer | false | 【商品原价】 单位为分，用于对外展示，最大为 10000000。不填写时默认为 0 |
+ | user_coupon_list.product_coupon.display_info.combo_package_list | array[object] | false | 【适用商品组合】 当 `scope` 为 `SINGLE` 必填，用于对外展示，其他优惠范围选填。最多配置 50 个组合 |
+-| user_coupon_list.product_coupon.display_info.combo_package_list.name | string(15) | true | 【适用商品名】 长度不超过15个UTF-8字符 |
++| user_coupon_list.product_coupon.display_info.combo_package_list.name | string(25) | true | 【适用商品名】 长度不超过25个UTF-8字符 |
+ | user_coupon_list.product_coupon.display_info.combo_package_list.pick_count | integer | true | 【可选单品数量】 用户可以从 `choice_list` 中选择的选项数量，例如 10 选 3，则这里填 3 |
+ | user_coupon_list.product_coupon.display_info.combo_package_list.choice_list | array[object] | true | 【单品列表】 套餐内包含的选项列表，记录每个单品的信息，最多99个单品，且不能少于设置的 `pick_count` 数量 |
+-| user_coupon_list.product_coupon.display_info.combo_package_list.choice_list.name | string(15) | true | 【单品名称】 长度不超过15个UTF-8字符 |
++| user_coupon_list.product_coupon.display_info.combo_package_list.choice_list.name | string(25) | true | 【单品名称】 长度不超过25个UTF-8字符 |
+ | user_coupon_list.product_coupon.display_info.combo_package_list.choice_list.price | integer | true | 【单品价格】 单位为分，必须大于0。 |
+ | user_coupon_list.product_coupon.display_info.combo_package_list.choice_list.count | integer | true | 【单品数量】 最多99个 |
+-| user_coupon_list.product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| user_coupon_list.product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+ | user_coupon_list.product_coupon.display_info.combo_package_list.choice_list.mini_program_appid | string | false | 【单品跳转小程序AppID】 品牌方或服务商可展示单品的小程序AppID，小程序需与品牌方或服务商存在绑定关系，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_path` 一同填写。 |
+ | user_coupon_list.product_coupon.display_info.combo_package_list.choice_list.mini_program_path | string | false | 【单品跳转小程序路径】 单品展示信息在小程序内的跳转路径，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_appid` 一同填写。 |
+ | user_coupon_list.product_coupon.out_product_no | string | false | 【外部商品ID】 商户创建商品券时主动传入的外部商品ID，原样返回 |
+@@ -135,6 +137,8 @@
+ | user_coupon_list.product_coupon.deactivate_time | string | false | 【失效时间】 当且仅当 `state` 为 `DEACTIVATED` 时提供，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | user_coupon_list.product_coupon.deactivate_reason | string(150) | false | 【失效原因】 当且仅当 `state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781290.md)】时传入的失效原因 |
+ | user_coupon_list.product_coupon.brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
++| user_coupon_list.product_coupon.available_product_no_list | array[string] | false | 【可用商品编码列表】 商户创建商品券时主动传入的可用商品编码，原样返回 |
++| user_coupon_list.product_coupon.business_mode | string | true | 【业务模式】 商品券的业务模式；本能力上线前创建的存量商品券统一返回 `FREE`<br>可选取值<br><ul><li>`FREE`:  普通券，用户可直接领取。</li></ul> |
+ | user_coupon_list.stock | object | true | 【批次信息】 该用户商品券发券时使用的批次详情 |
+ | user_coupon_list.stock.product_coupon_id | string(40) | true | 【商品券ID】 商品券的唯一标识，由微信支付生成 |
+ | user_coupon_list.stock.stock_id | string(40) | true | 【批次ID】 商品券批次的唯一标识，由微信支付生成 |
+@@ -149,51 +153,51 @@
+ | user_coupon_list.stock.stock_send_rule.max_count_per_user | integer | true | 【每个用户领取次数上限】 每个用户最多可领取本批次的次数，最多 100 次。 |
+ | user_coupon_list.stock.single_usage_rule | object | false | 【单券使用规则】 当且仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供 |
+ | user_coupon_list.stock.single_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| user_coupon_list.stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| user_coupon_list.stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| user_coupon_list.stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| user_coupon_list.stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | user_coupon_list.stock.single_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | user_coupon_list.stock.single_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | user_coupon_list.stock.single_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | user_coupon_list.stock.single_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | user_coupon_list.stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| user_coupon_list.stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| user_coupon_list.stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| user_coupon_list.stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| user_coupon_list.stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | user_coupon_list.stock.single_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | user_coupon_list.stock.single_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | user_coupon_list.stock.single_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | user_coupon_list.stock.single_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | user_coupon_list.stock.single_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| user_coupon_list.stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_coupon_list.stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_coupon_list.stock.single_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | user_coupon_list.stock.single_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| user_coupon_list.stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_coupon_list.stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_coupon_list.stock.single_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | user_coupon_list.stock.single_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| user_coupon_list.stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_coupon_list.stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_coupon_list.stock.single_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule | object | false | 【多次优惠使用规则】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他场景不提供 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 时必填，其他类型不应填写 |
+-| user_coupon_list.stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_coupon_list.stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+-| user_coupon_list.stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写\` |
+-| user_coupon_list.stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_coupon_list.stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写` |
++| user_coupon_list.stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 时必填，其他类型不应填写 |
+-| user_coupon_list.stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_coupon_list.stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | user_coupon_list.stock.stock_bundle_info | object | false | 【批次组信息】 批次所在批次组信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | user_coupon_list.stock.stock_bundle_info.stock_bundle_id | string(40) | true | 【批次所属批次组ID】 商品券批次组的唯一标识，【 [创建商品券(多次优惠)](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md)】或【 [添加商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280622.md)】时由微信支付生成 |
+@@ -214,16 +218,12 @@
+ | user_coupon_list.stock.coupon_display_info.code_display_mode | string | true | 【用户商品券Code展示模式】 决定用户商品券Code在卡包中的展示形态<br>可选取值<br><ul><li>`INVISIBLE`:  不展示Code</li><li>`BARCODE`:  条形码</li><li>`QRCODE`:  二维码</li></ul> |
+ | user_coupon_list.stock.coupon_display_info.background_color | string | false | 【背景颜色】 券的背景颜色，可设置10种颜色，色值请参考下方说明。颜色取值为颜色图中的颜色名称，不填默认为 `Color020` 。<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/be0dc4f4366fa18064e45fcadb9c7520.png) |
+ | user_coupon_list.stock.coupon_display_info.entrance_mini_program | object | false | 【小程序入口】 展示跳转小程序的入口 |
+-| user_coupon_list.stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方小程序的AppID，可在微信公众平台查看，该小程序与品牌存在绑定关系 |
++| user_coupon_list.stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方或服务商小程序的AppID，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该小程序与品牌或服务商存在绑定关系 |
+ | user_coupon_list.stock.coupon_display_info.entrance_mini_program.path | string | true | 【小程序跳转路径】 品牌方小程序内部跳转路径 |
+ | user_coupon_list.stock.coupon_display_info.entrance_mini_program.entrance_wording | string(5) | true | 【入口文案】 小程序入口文案，长度不超过5个UTF-8字符 |
+ | user_coupon_list.stock.coupon_display_info.entrance_mini_program.guidance_wording | string(6) | true | 【引导文案】 小程序入口引导文案，长度不超过6个UTF-8字符 |
+ | user_coupon_list.stock.coupon_display_info.entrance_official_account | object | false | 【公众号入口】 展示跳转公众号的入口 |
+-| user_coupon_list.stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在微信公众平台查看，该公众号应与品牌方存在绑定关系 |
+-| user_coupon_list.stock.coupon_display_info.entrance_finder | object | false | 【视频号入口】 展示跳转视频号的入口 |
+-| user_coupon_list.stock.coupon_display_info.entrance_finder.finder_id | string | true | 【视频号ID】 关联视频号将展示在优惠券详情的顶部右侧，该视频号应与品牌方存在绑定关系 |
+-| user_coupon_list.stock.coupon_display_info.entrance_finder.finder_video_id | string | true | 【视频号视频ID】 券详情视频内容，支持配置关联视频号下的具体视频内容 |
+-| user_coupon_list.stock.coupon_display_info.entrance_finder.finder_video_cover_image_url | string | true | 【视频号封面图】 截取的视频号图片将在券到期提醒消息、券详情中展示，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>图片尺寸：716像素（宽）\*402像素（高）</li><li>图片大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| user_coupon_list.stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该公众号应与品牌方或服务商存在绑定关系 |
+ | user_coupon_list.stock.notify_config | object | true | 【事件通知配置】 发生券相关事件时，微信支付会向服务商发送通知，需要提供通知相关配置 |
+ | user_coupon_list.stock.notify_config.notify_appid | string | true | 【事件通知AppID】 服务商或者品牌的AppID，支持小程序、服务号、公众号、APP类型的AppID，可在微信公众平台查看，用于券事件通知时计算用户的OpenID，需要与服务商或者品牌存在绑定关系 |
+ | user_coupon_list.stock.store_scope | string | true | 【可用门店范围】 控制该批次可以在品牌下哪些门店使用<br>可选取值<br><ul><li>`NONE`:  无关联门店，该批次对外不展示可用门店信息</li><li>`ALL`:  所有门店可用，该批次在品牌下的所有门店可用，品牌无需为该批次关联门店列表</li><li>`SPECIFIC`:  特定门店可用，品牌需调用关联门店接口关联门店，关联后该批次在关联的门店可用</li></ul> |
+@@ -238,9 +238,7 @@
+ | user_coupon_list.attach | string | false | 【自定义附加信息】 调用发券接口时品牌方使用 `attach` 字段主动设置的附加信息。微信支付不会解析该信息，仅在查询用户商品券和回调中原样返回。<br>注： 发券渠道多样，只有品牌方通过发券接口发放的券才会在查询和回调中携带此字段，其他渠道发放的券 `attach` 为空。 |
+ | user_coupon_list.channel_custom_info | string(1000) | false | 【渠道自定义信息】 使用微信支付提供的其他渠道（比如「摇一摇有优惠」）发放商品券时，渠道可能会设置该渠道特定的自定义信息，请根据 `send_channel` 字段判断如何解析本字段。不同渠道的自定义信息格式不同，请根据对应渠道的文档解析。 |
+ | user_coupon_list.coupon_tag_info | object | false | 【用户商品券标签信息】 用户商品券标签信息 |
+-| user_coupon_list.coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER`:  会员标签，标识该用户商品券为会员券</li></ul> |
+-| user_coupon_list.coupon_tag_info.member_tag_info | object | false | 【会员标签信息】 当用户商品券标签列表中有 `MEMBER` 时，该字段必填 |
+-| user_coupon_list.coupon_tag_info.member_tag_info.member_card_id | string | false | 【会员卡模板ID】 通过 [商家名片会员API](https://pay.weixin.qq.com/doc/v3/partner/4015336970.md) 创建会员卡模板成功后，获得的会员卡模板ID |
++| user_coupon_list.coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER_ACTIVITY`:  会员活动标签，标识该用户券为会员活动券</li></ul> |
+ | user_coupon_list.brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
+ | next_page_token | string(100) | false | 【下一页Token】 分页查询时，如果还有更多数据，会返回下一页的Token，请在下一次查询时设置在 `page_token` 中；如果已无更多数据，则不返回此字段。 |
+ ## 错误码
+@@ -249,14 +247,14 @@
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+... 已截断其余 39 行 diff
+```
+
+### 失效用户商品券
+- ID: `4015781578`
+- 路径: 商品券（单券） > API列表 > 商品券失效与退券
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4015781578.md
+- 更新时间变更: 2025-10-21 09:05:48 -> 2026-12-18 08:31:49
+- 本地文件: `pages/4015781578.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2025.10.21
++>更新时间：2026.12.18
+ 
+ 服务商可以通过本接口将用户的商品券失效
+ 
+@@ -37,7 +37,7 @@
+ | --- |  --- | --- | --- |
+ | product_coupon_id | string | true | 【商品券ID】 商品券的唯一标识， [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4015781289.md) 时由微信支付生成 |
+ | stock_id | string | true | 【批次ID】 商品券批次的唯一标识，商品券批次创建时由微信支付生成（可使用【 [创建商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781289.md)】或【 [添加商品券批次API](https://pay.weixin.qq.com/doc/v3/partner/4015781304.md)】创建），请确保该批次属于 `product_coupon_id` 对应的商品券 |
+-| appid | string | true | 【公众账号ID】 公众账号ID也称AppID，是（微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后在服务商平台中绑定，详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)。 |
++| appid | string | true | 【公众账号ID】 公众账号ID也称AppID，是（微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后与品牌方或服务商绑定（详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)）。 |
+ | out_request_no | string(40) | true | 【失效请求单号】 品牌失效用户商品券的请求流水号，品牌侧需保持唯一性，可使用 数字、大小写字母、下划线 `_`、短横线 `-` 组成，长度在6-40个字符之间 |
+ | deactivate_reason | string(150) | true | 【失效原因】 记录用户商品券的失效原因，长度不超过150个UTF-8字符 |
+ | brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
+@@ -53,7 +53,7 @@
+ | valid_end_time | string | true | 【有效期结束时间】 用户商品券可用结束时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | receive_time | string | true | 【领券时间】 用户领券时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | send_request_no | string(128) | true | 【发券请求单号】 发券时传入的请求流水号 |
+-| send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li></ul> |
++| send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li><li>`MEMBER`:  会员，品牌方通过会员相关活动或渠道进行发券</li><li>`STICKER_GIFT`:  贴图有礼，用户参与品牌贴图有礼活动后发放</li></ul> |
+ | confirm_request_no | string | false | 【确认请求单号】 品牌方确认发券请求时传入的的请求流水号。当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。 |
+ | confirm_time | string | false | 【确认发放时间】 品牌方确认发券时间，当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | deactivate_request_no | string(128) | false | 【失效请求单号】 品牌方失效券请求时传入的的请求流水号。当且仅当 `coupon_state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781578.md)】或【 [失效用户商品券组API](https://pay.weixin.qq.com/doc/v3/partner/4016280658.md)】时传入的请求流水号 |
+@@ -71,10 +71,11 @@
+ | single_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | single_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | single_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | single_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | single_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | single_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| single_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | product_coupon | object | true | 【商品券信息】 该用户商品券对应的商品券详情 |
+ | product_coupon.product_coupon_id | string(40) | true | 【商品券ID】 商品券的唯一标识，由微信支付生成 |
+ | product_coupon.scope | string | true | 【优惠范围】 商品券优惠范围<br>可选取值<br><ul><li>`ALL`:  全场商品可用券，此时券类型 `type` 仅可配置为 `NORMAL` 或 `DISCOUNT`</li><li>`SINGLE`:  部分商品可用券，此时券类型 `type` 配置不受限制，即可配置为 `NORMAL`、 `DISCOUNT` 或 `EXCHANGE`</li><li>`CATEGORY`:  品类券。适用于商户对某一品类商品提供优惠的场景；系统侧不维护商品/品类清单，具体可用商品范围由商户在 `display_info` 描述、图片等字段中向用户告知，并在核销时由商户自行判定。此时券类型 `type` 仅可配置为 `NORMAL` 或 `DISCOUNT`</li></ul> |
+@@ -82,28 +83,28 @@
+ | product_coupon.usage_mode | string | true | 【使用模式】 商品券使用模式<br>可选取值<br><ul><li>`SINGLE`:  单券，即用户只能使用一次，使用后券失效</li><li>`PROGRESSIVE_BUNDLE`:  多次优惠，由一组批次组成，每阶梯次序对应一个批次。用户按顺序使用，每次核销后发放下一张券，直到用完为止</li></ul> |
+ | product_coupon.single_usage_info | object | false | 【单券模式信息】 单券模式配置信息，仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供。 |
+ | product_coupon.single_usage_info.normal_coupon | object | false | 【满减券使用规则】 本商品券内所有批次均以此规则提供满减优惠，当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | product_coupon.single_usage_info.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | product_coupon.single_usage_info.discount_coupon | object | false | 【折扣券使用规则】 本商品券内所有批次均以此规则提供折扣优惠，当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | product_coupon.single_usage_info.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | product_coupon.progressive_bundle_usage_info | object | false | 【多次优惠模式信息】 多次优惠模式配置信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他模式不提供。 |
+ | product_coupon.progressive_bundle_usage_info.count | integer | true | 【可使用次数】 多次优惠领取后用户可使用次数，最少3次，最多15次 |
+ | product_coupon.progressive_bundle_usage_info.interval_days | integer | false | 【多次优惠使用间隔天数】 多次优惠多次使用之间需要间隔的天数，最高7天。例如：<br><ul><li>间隔 `0` 天表示不限制，使用后当天仍然可以继续使用下一次优惠</li><li>间隔 `1` 天表示使用后当天不再可用，下一次优惠需要等到次日 00:00:00 才能使用</li><li>间隔 `2` 天表示使用后当天和次日不再可用，下一次优惠需要等到第三天 00:00:00 才能使用</li><li>依此类推……</li></ul><br>默认情况下为 `0` 天，即不限制，使用后当天仍然可以继续使用下一次优惠 |
+ | product_coupon.display_info | object | true | 【展示信息】 商品券展示信息 |
+-| product_coupon.display_info.name | string(15) | true | 【商品券名称】 商品券名称，长度为3-15个UTF-8字符 |
+-| product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+-| product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
+-| product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| product_coupon.display_info.name | string(25) | true | 【商品券名称】 商品券名称，长度为3-25个UTF-8字符 |
++| product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
++| product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
+ | product_coupon.display_info.original_price | integer | false | 【商品原价】 单位为分，用于对外展示，最大为 10000000。不填写时默认为 0 |
+ | product_coupon.display_info.combo_package_list | array[object] | false | 【适用商品组合】 当 `scope` 为 `SINGLE` 必填，用于对外展示，其他优惠范围选填。最多配置 50 个组合 |
+-| product_coupon.display_info.combo_package_list.name | string(15) | true | 【适用商品名】 长度不超过15个UTF-8字符 |
++| product_coupon.display_info.combo_package_list.name | string(25) | true | 【适用商品名】 长度不超过25个UTF-8字符 |
+ | product_coupon.display_info.combo_package_list.pick_count | integer | true | 【可选单品数量】 用户可以从 `choice_list` 中选择的选项数量，例如 10 选 3，则这里填 3 |
+ | product_coupon.display_info.combo_package_list.choice_list | array[object] | true | 【单品列表】 套餐内包含的选项列表，记录每个单品的信息，最多99个单品，且不能少于设置的 `pick_count` 数量 |
+-| product_coupon.display_info.combo_package_list.choice_list.name | string(15) | true | 【单品名称】 长度不超过15个UTF-8字符 |
++| product_coupon.display_info.combo_package_list.choice_list.name | string(25) | true | 【单品名称】 长度不超过25个UTF-8字符 |
+ | product_coupon.display_info.combo_package_list.choice_list.price | integer | true | 【单品价格】 单位为分，必须大于0。 |
+ | product_coupon.display_info.combo_package_list.choice_list.count | integer | true | 【单品数量】 最多99个 |
+-| product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+ | product_coupon.display_info.combo_package_list.choice_list.mini_program_appid | string | false | 【单品跳转小程序AppID】 品牌方或服务商可展示单品的小程序AppID，小程序需与品牌方或服务商存在绑定关系，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_path` 一同填写。 |
+ | product_coupon.display_info.combo_package_list.choice_list.mini_program_path | string | false | 【单品跳转小程序路径】 单品展示信息在小程序内的跳转路径，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_appid` 一同填写。 |
+ | product_coupon.out_product_no | string | false | 【外部商品ID】 商户创建商品券时主动传入的外部商品ID，原样返回 |
+@@ -112,6 +113,8 @@
+ | product_coupon.deactivate_time | string | false | 【失效时间】 当且仅当 `state` 为 `DEACTIVATED` 时提供，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | product_coupon.deactivate_reason | string(150) | false | 【失效原因】 当且仅当 `state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781290.md)】时传入的失效原因 |
+ | product_coupon.brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
++| product_coupon.available_product_no_list | array[string] | false | 【可用商品编码列表】 商户创建商品券时主动传入的可用商品编码，原样返回 |
++| product_coupon.business_mode | string | true | 【业务模式】 商品券的业务模式；本能力上线前创建的存量商品券统一返回 `FREE`<br>可选取值<br><ul><li>`FREE`:  普通券，用户可直接领取。</li></ul> |
+ | stock | object | true | 【批次信息】 该用户商品券发券时使用的批次详情 |
+ | stock.product_coupon_id | string(40) | true | 【商品券ID】 商品券的唯一标识，由微信支付生成 |
+ | stock.stock_id | string(40) | true | 【批次ID】 商品券批次的唯一标识，由微信支付生成 |
+@@ -126,27 +129,27 @@
+ | stock.stock_send_rule.max_count_per_user | integer | true | 【每个用户领取次数上限】 每个用户最多可领取本批次的次数，最多 100 次。 |
+ | stock.single_usage_rule | object | false | 【单券使用规则】 当且仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供 |
+ | stock.single_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | stock.single_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.single_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | stock.single_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | stock.single_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | stock.usage_rule_display_info | object | true | 【券使用规则展示信息】 券使用规则展示信息 |
+ | stock.usage_rule_display_info.coupon_usage_method_list | array[string] | true | 【券使用方式列表】 可以配置多种使用方式<br>可选取值<br><ul><li>`OFFLINE`:  线下滴码核销，点击券“立即使用”跳转展示券二维码详情（投放计划暂不支持此核销方式）</li><li>`MINI_PROGRAM`:  线上小程序核销，点击券“立即使用”跳转至配置的商家小程序（需要添加小程序AppID和Path）</li><li>`APP`:  APP核销，在商家APP内核销</li><li>`PAYMENT_CODE`:  微信支付付款码核销，用户点击券“立即使用”将跳转至微信支付钱包付款码，服务商扫描付款码后可通过付款码获取到用户openid，通过openid查询并核销用户券，核销后再发起下单，适合线下支付场景</li></ul> |
+@@ -164,16 +167,12 @@
+ | stock.coupon_display_info.code_display_mode | string | true | 【用户商品券Code展示模式】 决定用户商品券Code在卡包中的展示形态<br>可选取值<br><ul><li>`INVISIBLE`:  不展示Code</li><li>`BARCODE`:  条形码</li><li>`QRCODE`:  二维码</li></ul> |
+ | stock.coupon_display_info.background_color | string | false | 【背景颜色】 券的背景颜色，可设置10种颜色，色值请参考下方说明。颜色取值为颜色图中的颜色名称，不填默认为 `Color020` 。<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/be0dc4f4366fa18064e45fcadb9c7520.png) |
+ | stock.coupon_display_info.entrance_mini_program | object | false | 【小程序入口】 展示跳转小程序的入口 |
+-| stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方小程序的AppID，可在微信公众平台查看，该小程序与品牌存在绑定关系 |
++| stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方或服务商小程序的AppID，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该小程序与品牌或服务商存在绑定关系 |
+ | stock.coupon_display_info.entrance_mini_program.path | string | true | 【小程序跳转路径】 品牌方小程序内部跳转路径 |
+ | stock.coupon_display_info.entrance_mini_program.entrance_wording | string(5) | true | 【入口文案】 小程序入口文案，长度不超过5个UTF-8字符 |
+ | stock.coupon_display_info.entrance_mini_program.guidance_wording | string(6) | true | 【引导文案】 小程序入口引导文案，长度不超过6个UTF-8字符 |
+ | stock.coupon_display_info.entrance_official_account | object | false | 【公众号入口】 展示跳转公众号的入口 |
+-| stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在微信公众平台查看，该公众号应与品牌方存在绑定关系 |
+-| stock.coupon_display_info.entrance_finder | object | false | 【视频号入口】 展示跳转视频号的入口 |
+-| stock.coupon_display_info.entrance_finder.finder_id | string | true | 【视频号ID】 关联视频号将展示在优惠券详情的顶部右侧，该视频号应与品牌方存在绑定关系 |
+-| stock.coupon_display_info.entrance_finder.finder_video_id | string | true | 【视频号视频ID】 券详情视频内容，支持配置关联视频号下的具体视频内容 |
+-| stock.coupon_display_info.entrance_finder.finder_video_cover_image_url | string | true | 【视频号封面图】 截取的视频号图片将在券到期提醒消息、券详情中展示，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>图片尺寸：716像素（宽）\*402像素（高）</li><li>图片大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该公众号应与品牌方或服务商存在绑定关系 |
+ | stock.notify_config | object | true | 【事件通知配置】 发生券相关事件时，微信支付会向服务商发送通知，需要提供通知相关配置 |
+ | stock.notify_config.notify_appid | string | true | 【事件通知AppID】 服务商或者品牌的AppID，支持小程序、服务号、公众号、APP类型的AppID，可在微信公众平台查看，用于券事件通知时计算用户的OpenID，需要与服务商或者品牌存在绑定关系 |
+ | stock.store_scope | string | true | 【可用门店范围】 控制该批次可以在品牌下哪些门店使用<br>可选取值<br><ul><li>`NONE`:  无关联门店，该批次对外不展示可用门店信息</li><li>`ALL`:  所有门店可用，该批次在品牌下的所有门店可用，品牌无需为该批次关联门店列表</li><li>`SPECIFIC`:  特定门店可用，品牌需调用关联门店接口关联门店，关联后该批次在关联的门店可用</li></ul> |
+@@ -188,24 +187,22 @@
+ | attach | string | false | 【自定义附加信息】 调用发券接口时品牌方使用 `attach` 字段主动设置的附加信息。微信支付不会解析该信息，仅在查询用户商品券和回调中原样返回。<br>注： 发券渠道多样，只有品牌方通过发券接口发放的券才会在查询和回调中携带此字段，其他渠道发放的券 `attach` 为空。 |
+ | channel_custom_info | string(1000) | false | 【渠道自定义信息】 使用微信支付提供的其他渠道（比如「摇一摇有优惠」）发放商品券时，渠道可能会设置该渠道特定的自定义信息，请根据 `send_channel` 字段判断如何解析本字段。不同渠道的自定义信息格式不同，请根据对应渠道的文档解析。 |
+ | coupon_tag_info | object | false | 【用户商品券标签信息】 用户商品券标签信息 |
+-| coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER`:  会员标签，标识该用户商品券为会员券</li></ul> |
+-| coupon_tag_info.member_tag_info | object | false | 【会员标签信息】 当用户商品券标签列表中有 `MEMBER` 时，该字段必填 |
+-| coupon_tag_info.member_tag_info.member_card_id | string | false | 【会员卡模板ID】 通过 [商家名片会员API](https://pay.weixin.qq.com/doc/v3/partner/4015336970.md) 创建会员卡模板成功后，获得的会员卡模板ID |
++| coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER_ACTIVITY`:  会员活动标签，标识该用户券为会员活动券</li></ul> |
+ ## 错误码
+ 
+ 以下是本接口返回的错误码列表。详细错误码规则，请参考[微信支付接口规则-错误码和错误提示](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md#%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E9%94%99%E8%AF%AF%E6%8F%90%E7%A4%BA)
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+-| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
+-| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
+-| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
+-| 400 | INVALID\_REQUEST | 传入参数不符合业务规则 | 请参考文档中对每个字段的要求以及组合要求，确认请求参数是否满足 |
+-| 404 | NOT\_FOUND | 未找到 product\_coupon\_id 对应的商品券 | 请确认 product\_coupon\_id 存在且属于当前品牌 |
+-| 404 | NOT\_FOUND | 未找到 stock\_id 对应的商品券批次 | 请确认 stock\_id 存在且属于当前商品券 |
+-| 404 | NOT\_FOUND | 未找到 coupon\_code 对应的用户商品券 | 请确认 coupon\_code 存在且属于当前商品券批次，且已发放给用户 |
+-| 429 | RATELIMIT\_EXCEEDED | 请求超过接口频率限制 | 请稍后使用原参数重试 |
++| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
++| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
++| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
++| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
++| 400 | INVALID_REQUEST | 传入参数不符合业务规则 | 请参考文档中对每个字段的要求以及组合要求，确认请求参数是否满足 |
++| 404 | NOT_FOUND | 未找到 product_coupon_id 对应的商品券 | 请确认 product_coupon_id 存在且属于当前品牌 |
++| 404 | NOT_FOUND | 未找到 stock_id 对应的商品券批次 | 请确认 stock_id 存在且属于当前商品券 |
++| 404 | NOT_FOUND | 未找到 coupon_code 对应的用户商品券 | 请确认 coupon_code 存在且属于当前商品券批次，且已发放给用户 |
++| 429 | RATELIMIT_EXCEEDED | 请求超过接口频率限制 | 请稍后使用原参数重试 |
+ 
+ 请求示例
+ 
+@@ -248,6 +245,7 @@
+     "scope" : "ALL",
+     "type" : "DISCOUNT",
+     "usage_mode" : "SINGLE",
++    "business_mode" : "FREE",
+     "single_usage_info" : {
+       "discount_coupon" : {
+         "threshold" : 10000,
+@@ -321,11 +319,6 @@
+       },
+       "entrance_official_account" : {
+         "appid" : "wx1234567890"
+-      },
+-      "entrance_finder" : {
+-        "finder_id" : "gh_12345678",
+-        "finder_video_id" : "UDFsdf24df34dD456Hdf34",
+-        "finder_video_cover_image_url" : "https://wxpaylogo.qpic.cn/wxpaylogo/xxxxx/xxx"
+       }
+     },
+     "notify_config" : {
+```
+
+### 退券
+- ID: `4015781599`
+- 路径: 商品券（单券） > API列表 > 商品券失效与退券
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4015781599.md
+- 更新时间变更: 2025-11-07 03:37:52 -> 2026-12-18 08:31:48
+- 本地文件: `pages/4015781599.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2025.11.07
++>更新时间：2026.12.18
+ 
+ 服务商可以通过本接口将已经核销用户的商品券退回给用户。
+ 
+@@ -37,7 +37,7 @@
+ | --- |  --- | --- | --- |
+ | product_coupon_id | string | true | 【商品券ID】 商品券的唯一标识， [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4015781289.md) 时由微信支付生成 |
+ | stock_id | string | true | 【批次ID】 商品券批次的唯一标识，商品券批次创建时由微信支付生成（可使用【 [创建商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781289.md)】或【 [添加商品券批次API](https://pay.weixin.qq.com/doc/v3/partner/4015781304.md)】创建），请确保该批次属于 `product_coupon_id` 对应的商品券 |
+-| appid | string | true | 【公众账号ID】 公众账号ID也称AppID，是（微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后在服务商平台中绑定，详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)。 |
++| appid | string | true | 【公众账号ID】 公众账号ID也称AppID，是（微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后与品牌方或服务商绑定（详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)）。 |
+ | out_request_no | string(40) | true | 【退券请求单号】 品牌退用户商品券的请求流水号，品牌侧需保持唯一性，可使用 数字、大小写字母、下划线 `_`、短横线 `-` 组成，长度在6-40个字符之间 |
+ | brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
+ ## 应答参数
+@@ -52,7 +52,7 @@
+ | valid_end_time | string | true | 【有效期结束时间】 用户商品券可用结束时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | receive_time | string | true | 【领券时间】 用户领券时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | send_request_no | string(128) | true | 【发券请求单号】 发券时传入的请求流水号 |
+-| send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li></ul> |
++| send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li><li>`MEMBER`:  会员，品牌方通过会员相关活动或渠道进行发券</li><li>`STICKER_GIFT`:  贴图有礼，用户参与品牌贴图有礼活动后发放</li></ul> |
+ | confirm_request_no | string | false | 【确认请求单号】 品牌方确认发券请求时传入的的请求流水号。当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。 |
+ | confirm_time | string | false | 【确认发放时间】 品牌方确认发券时间，当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | deactivate_request_no | string(128) | false | 【失效请求单号】 品牌方失效券请求时传入的的请求流水号。当且仅当 `coupon_state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781578.md)】或【 [失效用户商品券组API](https://pay.weixin.qq.com/doc/v3/partner/4016280658.md)】时传入的请求流水号 |
+@@ -70,10 +70,11 @@
+ | single_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | single_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | single_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | single_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | single_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | single_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| single_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | progressive_bundle_usage_detail | object | false | 【多次优惠使用详情】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | progressive_bundle_usage_detail.use_request_no | string | false | 【券核销请求单号】 券核销的请求流水号，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供 |
+ | progressive_bundle_usage_detail.use_time | string | false | 【券核销时间】 券被核销的时间，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+@@ -86,10 +87,11 @@
+ | progressive_bundle_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | progressive_bundle_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| progressive_bundle_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | user_product_coupon_bundle_info | object | false | 【用户券组信息】 当前用户券所属用户券组的信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | user_product_coupon_bundle_info.user_coupon_bundle_id | string | true | 【用户券组ID】 本券所属的用户券组ID，【 [向用户发放商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280664.md)】时由微信支付生成 |
+ | user_product_coupon_bundle_info.user_coupon_bundle_index | integer | true | 【用户券组内索引】 本券在所属用户券组内的序号，从 0 开始编号 |
+@@ -102,28 +104,28 @@
+ | product_coupon.usage_mode | string | true | 【使用模式】 商品券使用模式<br>可选取值<br><ul><li>`SINGLE`:  单券，即用户只能使用一次，使用后券失效</li><li>`PROGRESSIVE_BUNDLE`:  多次优惠，由一组批次组成，每阶梯次序对应一个批次。用户按顺序使用，每次核销后发放下一张券，直到用完为止</li></ul> |
+ | product_coupon.single_usage_info | object | false | 【单券模式信息】 单券模式配置信息，仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供。 |
+ | product_coupon.single_usage_info.normal_coupon | object | false | 【满减券使用规则】 本商品券内所有批次均以此规则提供满减优惠，当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | product_coupon.single_usage_info.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | product_coupon.single_usage_info.discount_coupon | object | false | 【折扣券使用规则】 本商品券内所有批次均以此规则提供折扣优惠，当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | product_coupon.single_usage_info.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | product_coupon.progressive_bundle_usage_info | object | false | 【多次优惠模式信息】 多次优惠模式配置信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他模式不提供。 |
+ | product_coupon.progressive_bundle_usage_info.count | integer | true | 【可使用次数】 多次优惠领取后用户可使用次数，最少3次，最多15次 |
+ | product_coupon.progressive_bundle_usage_info.interval_days | integer | false | 【多次优惠使用间隔天数】 多次优惠多次使用之间需要间隔的天数，最高7天。例如：<br><ul><li>间隔 `0` 天表示不限制，使用后当天仍然可以继续使用下一次优惠</li><li>间隔 `1` 天表示使用后当天不再可用，下一次优惠需要等到次日 00:00:00 才能使用</li><li>间隔 `2` 天表示使用后当天和次日不再可用，下一次优惠需要等到第三天 00:00:00 才能使用</li><li>依此类推……</li></ul><br>默认情况下为 `0` 天，即不限制，使用后当天仍然可以继续使用下一次优惠 |
+ | product_coupon.display_info | object | true | 【展示信息】 商品券展示信息 |
+-| product_coupon.display_info.name | string(15) | true | 【商品券名称】 商品券名称，长度为3-15个UTF-8字符 |
+-| product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+-| product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
+-| product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| product_coupon.display_info.name | string(25) | true | 【商品券名称】 商品券名称，长度为3-25个UTF-8字符 |
++| product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
++| product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
+ | product_coupon.display_info.original_price | integer | false | 【商品原价】 单位为分，用于对外展示，最大为 10000000。不填写时默认为 0 |
+ | product_coupon.display_info.combo_package_list | array[object] | false | 【适用商品组合】 当 `scope` 为 `SINGLE` 必填，用于对外展示，其他优惠范围选填。最多配置 50 个组合 |
+-| product_coupon.display_info.combo_package_list.name | string(15) | true | 【适用商品名】 长度不超过15个UTF-8字符 |
++| product_coupon.display_info.combo_package_list.name | string(25) | true | 【适用商品名】 长度不超过25个UTF-8字符 |
+ | product_coupon.display_info.combo_package_list.pick_count | integer | true | 【可选单品数量】 用户可以从 `choice_list` 中选择的选项数量，例如 10 选 3，则这里填 3 |
+ | product_coupon.display_info.combo_package_list.choice_list | array[object] | true | 【单品列表】 套餐内包含的选项列表，记录每个单品的信息，最多99个单品，且不能少于设置的 `pick_count` 数量 |
+-| product_coupon.display_info.combo_package_list.choice_list.name | string(15) | true | 【单品名称】 长度不超过15个UTF-8字符 |
++| product_coupon.display_info.combo_package_list.choice_list.name | string(25) | true | 【单品名称】 长度不超过25个UTF-8字符 |
+ | product_coupon.display_info.combo_package_list.choice_list.price | integer | true | 【单品价格】 单位为分，必须大于0。 |
+ | product_coupon.display_info.combo_package_list.choice_list.count | integer | true | 【单品数量】 最多99个 |
+-| product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+ | product_coupon.display_info.combo_package_list.choice_list.mini_program_appid | string | false | 【单品跳转小程序AppID】 品牌方或服务商可展示单品的小程序AppID，小程序需与品牌方或服务商存在绑定关系，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_path` 一同填写。 |
+ | product_coupon.display_info.combo_package_list.choice_list.mini_program_path | string | false | 【单品跳转小程序路径】 单品展示信息在小程序内的跳转路径，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_appid` 一同填写。 |
+ | product_coupon.out_product_no | string | false | 【外部商品ID】 商户创建商品券时主动传入的外部商品ID，原样返回 |
+@@ -132,6 +134,8 @@
+ | product_coupon.deactivate_time | string | false | 【失效时间】 当且仅当 `state` 为 `DEACTIVATED` 时提供，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | product_coupon.deactivate_reason | string(150) | false | 【失效原因】 当且仅当 `state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781290.md)】时传入的失效原因 |
+ | product_coupon.brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
++| product_coupon.available_product_no_list | array[string] | false | 【可用商品编码列表】 商户创建商品券时主动传入的可用商品编码，原样返回 |
++| product_coupon.business_mode | string | true | 【业务模式】 商品券的业务模式；本能力上线前创建的存量商品券统一返回 `FREE`<br>可选取值<br><ul><li>`FREE`:  普通券，用户可直接领取。</li></ul> |
+ | stock | object | true | 【批次信息】 该用户商品券发券时使用的批次详情 |
+ | stock.product_coupon_id | string(40) | true | 【商品券ID】 商品券的唯一标识，由微信支付生成 |
+ | stock.stock_id | string(40) | true | 【批次ID】 商品券批次的唯一标识，由微信支付生成 |
+@@ -146,51 +150,51 @@
+ | stock.stock_send_rule.max_count_per_user | integer | true | 【每个用户领取次数上限】 每个用户最多可领取本批次的次数，最多 100 次。 |
+ | stock.single_usage_rule | object | false | 【单券使用规则】 当且仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供 |
+ | stock.single_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | stock.single_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.single_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | stock.single_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | stock.single_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | stock.progressive_bundle_usage_rule | object | false | 【多次优惠使用规则】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他场景不提供 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 时必填，其他类型不应填写 |
+-| stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+-| stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写\` |
+-| stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写` |
++| stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | stock.progressive_bundle_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 时必填，其他类型不应填写 |
+-| stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | stock.stock_bundle_info | object | false | 【批次组信息】 批次所在批次组信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | stock.stock_bundle_info.stock_bundle_id | string(40) | true | 【批次所属批次组ID】 商品券批次组的唯一标识，【 [创建商品券(多次优惠)](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md)】或【 [添加商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280622.md)】时由微信支付生成 |
+@@ -211,16 +215,12 @@
+ | stock.coupon_display_info.code_display_mode | string | true | 【用户商品券Code展示模式】 决定用户商品券Code在卡包中的展示形态<br>可选取值<br><ul><li>`INVISIBLE`:  不展示Code</li><li>`BARCODE`:  条形码</li><li>`QRCODE`:  二维码</li></ul> |
+ | stock.coupon_display_info.background_color | string | false | 【背景颜色】 券的背景颜色，可设置10种颜色，色值请参考下方说明。颜色取值为颜色图中的颜色名称，不填默认为 `Color020` 。<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/be0dc4f4366fa18064e45fcadb9c7520.png) |
+ | stock.coupon_display_info.entrance_mini_program | object | false | 【小程序入口】 展示跳转小程序的入口 |
+-| stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方小程序的AppID，可在微信公众平台查看，该小程序与品牌存在绑定关系 |
++| stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方或服务商小程序的AppID，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该小程序与品牌或服务商存在绑定关系 |
+ | stock.coupon_display_info.entrance_mini_program.path | string | true | 【小程序跳转路径】 品牌方小程序内部跳转路径 |
+ | stock.coupon_display_info.entrance_mini_program.entrance_wording | string(5) | true | 【入口文案】 小程序入口文案，长度不超过5个UTF-8字符 |
+ | stock.coupon_display_info.entrance_mini_program.guidance_wording | string(6) | true | 【引导文案】 小程序入口引导文案，长度不超过6个UTF-8字符 |
+ | stock.coupon_display_info.entrance_official_account | object | false | 【公众号入口】 展示跳转公众号的入口 |
+-| stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在微信公众平台查看，该公众号应与品牌方存在绑定关系 |
+-| stock.coupon_display_info.entrance_finder | object | false | 【视频号入口】 展示跳转视频号的入口 |
+-| stock.coupon_display_info.entrance_finder.finder_id | string | true | 【视频号ID】 关联视频号将展示在优惠券详情的顶部右侧，该视频号应与品牌方存在绑定关系 |
+-| stock.coupon_display_info.entrance_finder.finder_video_id | string | true | 【视频号视频ID】 券详情视频内容，支持配置关联视频号下的具体视频内容 |
+-| stock.coupon_display_info.entrance_finder.finder_video_cover_image_url | string | true | 【视频号封面图】 截取的视频号图片将在券到期提醒消息、券详情中展示，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>图片尺寸：716像素（宽）\*402像素（高）</li><li>图片大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该公众号应与品牌方或服务商存在绑定关系 |
+ | stock.notify_config | object | true | 【事件通知配置】 发生券相关事件时，微信支付会向服务商发送通知，需要提供通知相关配置 |
+ | stock.notify_config.notify_appid | string | true | 【事件通知AppID】 服务商或者品牌的AppID，支持小程序、服务号、公众号、APP类型的AppID，可在微信公众平台查看，用于券事件通知时计算用户的OpenID，需要与服务商或者品牌存在绑定关系 |
+ | stock.store_scope | string | true | 【可用门店范围】 控制该批次可以在品牌下哪些门店使用<br>可选取值<br><ul><li>`NONE`:  无关联门店，该批次对外不展示可用门店信息</li><li>`ALL`:  所有门店可用，该批次在品牌下的所有门店可用，品牌无需为该批次关联门店列表</li><li>`SPECIFIC`:  特定门店可用，品牌需调用关联门店接口关联门店，关联后该批次在关联的门店可用</li></ul> |
+@@ -235,24 +235,22 @@
+ | attach | string | false | 【自定义附加信息】 调用发券接口时品牌方使用 `attach` 字段主动设置的附加信息。微信支付不会解析该信息，仅在查询用户商品券和回调中原样返回。<br>注： 发券渠道多样，只有品牌方通过发券接口发放的券才会在查询和回调中携带此字段，其他渠道发放的券 `attach` 为空。 |
+ | channel_custom_info | string(1000) | false | 【渠道自定义信息】 使用微信支付提供的其他渠道（比如「摇一摇有优惠」）发放商品券时，渠道可能会设置该渠道特定的自定义信息，请根据 `send_channel` 字段判断如何解析本字段。不同渠道的自定义信息格式不同，请根据对应渠道的文档解析。 |
+ | coupon_tag_info | object | false | 【用户商品券标签信息】 用户商品券标签信息 |
+-| coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER`:  会员标签，标识该用户商品券为会员券</li></ul> |
+-| coupon_tag_info.member_tag_info | object | false | 【会员标签信息】 当用户商品券标签列表中有 `MEMBER` 时，该字段必填 |
+-| coupon_tag_info.member_tag_info.member_card_id | string | false | 【会员卡模板ID】 通过 [商家名片会员API](https://pay.weixin.qq.com/doc/v3/partner/4015336970.md) 创建会员卡模板成功后，获得的会员卡模板ID |
++| coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER_ACTIVITY`:  会员活动标签，标识该用户券为会员活动券</li></ul> |
+ ## 错误码
+ 
+ 以下是本接口返回的错误码列表。详细错误码规则，请参考[微信支付接口规则-错误码和错误提示](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md#%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E9%94%99%E8%AF%AF%E6%8F%90%E7%A4%BA)
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+... 已截断其余 40 行 diff
+```
+
+### 商品券回调通知
+- ID: `4015780862`
+- 路径: 商品券（单券） > API列表 > 商品券回调通知
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4015780862.md
+- 更新时间变更: 2026-10-30 02:24:56 -> 2026-12-18 06:54:19
+- 本地文件: `pages/4015780862.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2026.10.30
++>更新时间：2026.12.18
+ 
+ ## 一、回调描述
+ 
+@@ -27,10 +27,10 @@
+ | --- |  --- | --- | --- |
+ | id | string(36) | true | 【通知ID】通知的唯一ID。 |
+ | create_time | string(32) | true | 【通知创建时间】通知创建的时间，遵循 [RFC3339](https://datatracker.ietf.org/doc/html/rfc3339) 标准格式(如：2015-05-20T13:29:35+08:00)。 |
+-| event_type | string(32) | true | 【通知类型】商品券回调通知类型，枚举值：<br>PRODUCT\_COUPON\_SP.SEND：商品券领券通知 |
++| event_type | string(32) | true | 【通知类型】商品券回调通知类型，枚举值：<br>PRODUCT_COUPON_SP.SEND：商品券领券通知 |
+ | resource_type | string(32) | true | 【通知数据类型】通知的资源数据类型，为encrypt-resource。 |
+ | resource | object | true | 【通知资源数据】通知资源数据。 |
+-| resource.algorithm | string(32) | true | 【加密算法类型】对开启结果数据进行加密的加密算法，目前只支持AEAD\_AES\_256\_GCM。 |
++| resource.algorithm | string(32) | true | 【加密算法类型】对开启结果数据进行加密的加密算法，目前只支持AEAD_AES_256_GCM。 |
+ | resource.ciphertext | string | true | 【数据密文】Base64编码后的开启/停用结果数据密文。 |
+ | resource.associated_data | string(16) | false | 【附加数据】附加数据。 |
+ | resource.original_type | string(16) | true | 【原始回调类型】原始回调类型，为transaction。 |
+@@ -73,7 +73,7 @@
+ 
+ 验签需使用请求头中的【Wechatpay-Timestamp】、【Wechatpay-Nonce】以及请求主体中JSON格式的通知参数构建出验签串，然后使用【Wechatpay-Serial】对应的[微信支付平台证书](https://pay.weixin.qq.com/doc/v3/partner/4012073044.md)/[微信支付公钥](https://pay.weixin.qq.com/doc/v3/partner/4012925323.md)对验签串和【Wechatpay-Signature】进行验签，确保接收的回调内容是来自微信支付。
+ 
+-商户可通过HTTP头"Wechatpay-Serial"中的证书序列号判断选择对应的证书验签，微信支付公钥的序列号固定采用"PUB\_KEY\_ID\_数字串"格式（例如：PUB\_KEY\_ID\_3000000001），若请求头中的序列号不符合该格式，则应使用平台证书进行验签。
++商户可通过HTTP头"Wechatpay-Serial"中的证书序列号判断选择对应的证书验签，微信支付公钥的序列号固定采用"PUB_KEY_ID_数字串"格式（例如：PUB_KEY_ID_3000000001），若请求头中的序列号不符合该格式，则应使用平台证书进行验签。
+ 
+ 详细验签步骤请参考：[如何验证签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#2.-%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E9%9C%80%E8%A6%81%E9%AA%8C%E7%AD%BE%EF%BC%9F%E5%A6%82%E4%BD%95%E9%AA%8C%E7%AD%BE%EF%BC%9F)
+ 
+@@ -149,9 +149,9 @@
+ 
+ 1. 获取服务商平台上设置的APIv3密钥，设置APIv3密钥可参考文档：[APIv3密钥设置方法](https://kf.qq.com/faq/180830E36vyQ180830AZFZvu.html)；
+ 
+-2. 通过回调通知参数resource.algorithm确认加密算法（目前仅支持AEAD\_AES\_256\_GCM，算法的接口细节，请参考：[rfc5116](https://datatracker.ietf.org/doc/html/rfc5116)）。
+-
+-3. 使用APIv3密钥与回调通知参数resource.nonce和resource.associated\_data，对数据密文resource.ciphertext进行解密，最终可得到JSON格式的业务信息。
++2. 通过回调通知参数resource.algorithm确认加密算法（目前仅支持AEAD_AES_256_GCM，算法的接口细节，请参考：[rfc5116](https://datatracker.ietf.org/doc/html/rfc5116)）。
++
++3. 使用APIv3密钥与回调通知参数resource.nonce和resource.associated_data，对数据密文resource.ciphertext进行解密，最终可得到JSON格式的业务信息。
+ 
+ 
+ 解密示例代码可参考文档：[如何解密回调报文](https://pay.weixin.qq.com/doc/v3/partner/4012082320.md)
+@@ -182,7 +182,7 @@
+ | phone_number | string | false | 【领券手机号】用户授权的领券手机号，用户授权时才会提供此字段。 |
+ | country_code | string | false | 【领券手机区号】用户授权的领券手机号的国际电话区号，用户授权时才会提供此字段。开头不包含 `+`，如：中国为 `86` 。 |
+ | attach | string | false | 【自定义附加信息】调用发券接口时品牌方使用 `attach` 字段主动设置的附加信息。微信支付不会解析该信息，原样返回。<br>注： 发券渠道多样，只有服务商通过发券接口发放的券（ `send_channel` 为 `API` 、 `RECEIVE_COMPONENT`）才会在携带此字段，其他渠道发放的券 `attach` 为空。 |
+-| channel_custom_info | string | false | 【渠道自定义信息】使用微信支付提供的其他渠道（比如「摇一摇有优惠」）发放商品券时，渠道可能会设置该渠道特定的自定义信息。<br>注： 发券渠道多样，只有当 `send_channel` 为 `BRAND_MANAGE` 时才会携带此字段，具体内容与该批次关联的活动有关。 |
++| channel_custom_info | string | false | 【渠道自定义信息】使用微信支付提供的其他渠道（比如「摇一摇有优惠」、「会员优惠活动相关渠道」）发放商品券时，渠道可能会设置该渠道特定的自定义信息。<br>注： 发券渠道多样，只有当 `send_channel` 为 `BRAND_MANAGE` 时才会携带摇优惠活动信息，只有当 `send_channel` 为 `API`、 `RECEIVE_COMPONENT`、 `MEMBER、BRAND_MANAGE` 时才会携带会员优惠活动信息，具体内容与该批次关联的活动有关。 |
+ 
+ 对resource中ciphertext进行解密后，得到的资源对象示例
+ 
+```
+
+### 向用户发放商品券批次组
+- ID: `4016280664`
+- 路径: 商品券（多次优惠） > API列表 > 商品券发放
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4016280664.md
+- 更新时间变更: 2025-11-20 03:00:32 -> 2026-12-18 08:31:55
+- 本地文件: `pages/4016280664.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2025.11.20
++>更新时间：2026.12.18
+ 
+ 服务商可以通过本接口向用户发放指定商品券批次组，能否发放受限于商品券组内批次的发放限额：
+ 
+@@ -48,9 +48,7 @@
+ | attach | string(150) | false | 【自定义附加信息】 发券时品牌方可以使用该字段附带自定义附加信息，长度限制150个UTF-8字符。微信支付不会解析该信息，仅在查询用户商品券和回调中原样返回。<br>注： 发券渠道多样，只有品牌方通过此接口发放的券才会在查询和回调中携带此字段，其他渠道发放的券 `attach` 为空。 |
+ | brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
+ | coupon_tag_info | object | false | 【用户商品券标签信息】 用户商品券标签信息 |
+-| coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER`:  会员标签，标识该用户商品券为会员券</li></ul> |
+-| coupon_tag_info.member_tag_info | object | false | 【会员标签信息】 当用户商品券标签列表中有 `MEMBER` 时，该字段必填 |
+-| coupon_tag_info.member_tag_info.member_card_id | string | false | 【会员卡模板ID】 通过 [商家名片会员API](https://pay.weixin.qq.com/doc/v3/partner/4015336970.md) 创建会员卡模板成功后，获得的会员卡模板ID |
++| coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER_ACTIVITY`:  会员活动标签，标识该用户券为会员活动券</li></ul> |
+ ## 应答参数
+ 
+ 200 OK
+@@ -65,7 +63,7 @@
+ | user_product_coupon_list.valid_end_time | string | true | 【有效期结束时间】 用户商品券可用结束时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | user_product_coupon_list.receive_time | string | true | 【领券时间】 用户领券时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | user_product_coupon_list.send_request_no | string(128) | true | 【发券请求单号】 发券时传入的请求流水号 |
+-| user_product_coupon_list.send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li></ul> |
++| user_product_coupon_list.send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li><li>`MEMBER`:  会员，品牌方通过会员相关活动或渠道进行发券</li><li>`STICKER_GIFT`:  贴图有礼，用户参与品牌贴图有礼活动后发放</li></ul> |
+ | user_product_coupon_list.confirm_request_no | string | false | 【确认请求单号】 品牌方确认发券请求时传入的的请求流水号。当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4016435562.md)】后提供。 |
+ | user_product_coupon_list.confirm_time | string | false | 【确认发放时间】 品牌方确认发券时间，当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4016435562.md)】后提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | user_product_coupon_list.deactivate_request_no | string(128) | false | 【失效请求单号】 品牌方失效券请求时传入的的请求流水号。当且仅当 `coupon_state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781578.md)】或【 [失效用户商品券组API](https://pay.weixin.qq.com/doc/v3/partner/4016280658.md)】时传入的请求流水号 |
+@@ -83,10 +81,11 @@
+ | user_product_coupon_list.progressive_bundle_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | user_product_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | user_product_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| user_product_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| user_product_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | user_product_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | user_product_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | user_product_coupon_list.progressive_bundle_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| user_product_coupon_list.progressive_bundle_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | user_product_coupon_list.user_product_coupon_bundle_info | object | true | 【用户券组信息】 当前用户券所属用户券组的信息 |
+ | user_product_coupon_list.user_product_coupon_bundle_info.user_coupon_bundle_id | string | true | 【用户券组ID】 本券所属的用户券组ID，【 [向用户发放商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280664.md)】时由微信支付生成 |
+ | user_product_coupon_list.user_product_coupon_bundle_info.user_coupon_bundle_index | integer | true | 【用户券组内索引】 本券在所属用户券组内的序号，从 0 开始编号 |
+@@ -99,28 +98,28 @@
+ | user_product_coupon_list.product_coupon.usage_mode | string | true | 【使用模式】 商品券使用模式<br>可选取值<br><ul><li>`SINGLE`:  单券，即用户只能使用一次，使用后券失效</li><li>`PROGRESSIVE_BUNDLE`:  多次优惠，由一组批次组成，每阶梯次序对应一个批次。用户按顺序使用，每次核销后发放下一张券，直到用完为止</li></ul> |
+ | user_product_coupon_list.product_coupon.single_usage_info | object | false | 【单券模式信息】 单券模式配置信息，仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供。 |
+ | user_product_coupon_list.product_coupon.single_usage_info.normal_coupon | object | false | 【满减券使用规则】 本商品券内所有批次均以此规则提供满减优惠，当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| user_product_coupon_list.product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_product_coupon_list.product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_product_coupon_list.product_coupon.single_usage_info.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | user_product_coupon_list.product_coupon.single_usage_info.discount_coupon | object | false | 【折扣券使用规则】 本商品券内所有批次均以此规则提供折扣优惠，当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| user_product_coupon_list.product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_product_coupon_list.product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_product_coupon_list.product_coupon.single_usage_info.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | user_product_coupon_list.product_coupon.progressive_bundle_usage_info | object | false | 【多次优惠模式信息】 多次优惠模式配置信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他模式不提供。 |
+ | user_product_coupon_list.product_coupon.progressive_bundle_usage_info.count | integer | true | 【可使用次数】 多次优惠领取后用户可使用次数，最少3次，最多15次 |
+ | user_product_coupon_list.product_coupon.progressive_bundle_usage_info.interval_days | integer | false | 【多次优惠使用间隔天数】 多次优惠多次使用之间需要间隔的天数，最高7天。例如：<br><ul><li>间隔 `0` 天表示不限制，使用后当天仍然可以继续使用下一次优惠</li><li>间隔 `1` 天表示使用后当天不再可用，下一次优惠需要等到次日 00:00:00 才能使用</li><li>间隔 `2` 天表示使用后当天和次日不再可用，下一次优惠需要等到第三天 00:00:00 才能使用</li><li>依此类推……</li></ul><br>默认情况下为 `0` 天，即不限制，使用后当天仍然可以继续使用下一次优惠 |
+ | user_product_coupon_list.product_coupon.display_info | object | true | 【展示信息】 商品券展示信息 |
+-| user_product_coupon_list.product_coupon.display_info.name | string(15) | true | 【商品券名称】 商品券名称，长度为3-15个UTF-8字符 |
+-| user_product_coupon_list.product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4016435731.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+-| user_product_coupon_list.product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4016435731.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
+-| user_product_coupon_list.product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4016435731.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| user_product_coupon_list.product_coupon.display_info.name | string(25) | true | 【商品券名称】 商品券名称，长度为3-25个UTF-8字符 |
++| user_product_coupon_list.product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4016435731.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| user_product_coupon_list.product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4016435731.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
++| user_product_coupon_list.product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4016435731.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
+ | user_product_coupon_list.product_coupon.display_info.original_price | integer | false | 【商品原价】 单位为分，用于对外展示，最大为 10000000。不填写时默认为 0 |
+ | user_product_coupon_list.product_coupon.display_info.combo_package_list | array[object] | false | 【适用商品组合】 当 `scope` 为 `SINGLE` 必填，用于对外展示，其他优惠范围选填。最多配置 50 个组合 |
+-| user_product_coupon_list.product_coupon.display_info.combo_package_list.name | string(15) | true | 【适用商品名】 长度不超过15个UTF-8字符 |
++| user_product_coupon_list.product_coupon.display_info.combo_package_list.name | string(25) | true | 【适用商品名】 长度不超过25个UTF-8字符 |
+ | user_product_coupon_list.product_coupon.display_info.combo_package_list.pick_count | integer | true | 【可选单品数量】 用户可以从 `choice_list` 中选择的选项数量，例如 10 选 3，则这里填 3 |
+ | user_product_coupon_list.product_coupon.display_info.combo_package_list.choice_list | array[object] | true | 【单品列表】 套餐内包含的选项列表，记录每个单品的信息，最多99个单品，且不能少于设置的 `pick_count` 数量 |
+-| user_product_coupon_list.product_coupon.display_info.combo_package_list.choice_list.name | string(15) | true | 【单品名称】 长度不超过15个UTF-8字符 |
++| user_product_coupon_list.product_coupon.display_info.combo_package_list.choice_list.name | string(25) | true | 【单品名称】 长度不超过25个UTF-8字符 |
+ | user_product_coupon_list.product_coupon.display_info.combo_package_list.choice_list.price | integer | true | 【单品价格】 单位为分，必须大于0。 |
+ | user_product_coupon_list.product_coupon.display_info.combo_package_list.choice_list.count | integer | true | 【单品数量】 最多99个 |
+-| user_product_coupon_list.product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4016435731.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| user_product_coupon_list.product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4016435731.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+ | user_product_coupon_list.product_coupon.display_info.combo_package_list.choice_list.mini_program_appid | string | false | 【单品跳转小程序AppID】 品牌方或服务商可展示单品的小程序AppID，小程序需与品牌方或服务商存在绑定关系，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_path` 一同填写。 |
+ | user_product_coupon_list.product_coupon.display_info.combo_package_list.choice_list.mini_program_path | string | false | 【单品跳转小程序路径】 单品展示信息在小程序内的跳转路径，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_appid` 一同填写。 |
+ | user_product_coupon_list.product_coupon.out_product_no | string | false | 【外部商品ID】 商户创建商品券时主动传入的外部商品ID，原样返回 |
+@@ -129,6 +128,8 @@
+ | user_product_coupon_list.product_coupon.deactivate_time | string | false | 【失效时间】 当且仅当 `state` 为 `DEACTIVATED` 时提供，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | user_product_coupon_list.product_coupon.deactivate_reason | string(150) | false | 【失效原因】 当且仅当 `state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效商品券API](https://pay.weixin.qq.com/doc/v3/partner/4016434631.md)】时传入的失效原因 |
+ | user_product_coupon_list.product_coupon.brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
++| user_product_coupon_list.product_coupon.available_product_no_list | array[string] | false | 【可用商品编码列表】 商户创建商品券时主动传入的可用商品编码，原样返回 |
++| user_product_coupon_list.product_coupon.business_mode | string | true | 【业务模式】 商品券的业务模式；本能力上线前创建的存量商品券统一返回 `FREE`<br>可选取值<br><ul><li>`FREE`:  普通券，用户可直接领取。</li></ul> |
+ | user_product_coupon_list.stock | object | true | 【批次信息】 该用户商品券发券时使用的批次详情 |
+ | user_product_coupon_list.stock.product_coupon_id | string(40) | true | 【商品券ID】 商品券的唯一标识，由微信支付生成 |
+ | user_product_coupon_list.stock.stock_id | string(40) | true | 【批次ID】 商品券批次的唯一标识，由微信支付生成 |
+@@ -143,27 +144,27 @@
+ | user_product_coupon_list.stock.stock_send_rule.max_count_per_user | integer | true | 【每个用户领取次数上限】 每个用户最多可领取本批次的次数，最多 100 次。 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule | object | false | 【多次优惠使用规则】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他场景不提供 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 时必填，其他类型不应填写 |
+-| user_product_coupon_list.stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_product_coupon_list.stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+-| user_product_coupon_list.stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写\` |
+-| user_product_coupon_list.stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_product_coupon_list.stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写` |
++| user_product_coupon_list.stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 时必填，其他类型不应填写 |
+-| user_product_coupon_list.stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_product_coupon_list.stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | user_product_coupon_list.stock.stock_bundle_info | object | false | 【批次组信息】 批次所在批次组信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | user_product_coupon_list.stock.stock_bundle_info.stock_bundle_id | string(40) | true | 【批次所属批次组ID】 商品券批次组的唯一标识，【 [创建商品券(多次优惠)](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md)】或【 [添加商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280622.md)】时由微信支付生成 |
+@@ -184,16 +185,12 @@
+ | user_product_coupon_list.stock.coupon_display_info.code_display_mode | string | true | 【用户商品券Code展示模式】 决定用户商品券Code在卡包中的展示形态<br>可选取值<br><ul><li>`INVISIBLE`:  不展示Code</li><li>`BARCODE`:  条形码</li><li>`QRCODE`:  二维码</li></ul> |
+ | user_product_coupon_list.stock.coupon_display_info.background_color | string | false | 【背景颜色】 券的背景颜色，可设置10种颜色，色值请参考下方说明。颜色取值为颜色图中的颜色名称，不填默认为 `Color020` 。<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/be0dc4f4366fa18064e45fcadb9c7520.png) |
+ | user_product_coupon_list.stock.coupon_display_info.entrance_mini_program | object | false | 【小程序入口】 展示跳转小程序的入口 |
+-| user_product_coupon_list.stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方小程序的AppID，可在微信公众平台查看，该小程序与品牌存在绑定关系 |
++| user_product_coupon_list.stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方或服务商小程序的AppID，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该小程序与品牌或服务商存在绑定关系 |
+ | user_product_coupon_list.stock.coupon_display_info.entrance_mini_program.path | string | true | 【小程序跳转路径】 品牌方小程序内部跳转路径 |
+ | user_product_coupon_list.stock.coupon_display_info.entrance_mini_program.entrance_wording | string(5) | true | 【入口文案】 小程序入口文案，长度不超过5个UTF-8字符 |
+ | user_product_coupon_list.stock.coupon_display_info.entrance_mini_program.guidance_wording | string(6) | true | 【引导文案】 小程序入口引导文案，长度不超过6个UTF-8字符 |
+ | user_product_coupon_list.stock.coupon_display_info.entrance_official_account | object | false | 【公众号入口】 展示跳转公众号的入口 |
+-| user_product_coupon_list.stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在微信公众平台查看，该公众号应与品牌方存在绑定关系 |
+-| user_product_coupon_list.stock.coupon_display_info.entrance_finder | object | false | 【视频号入口】 展示跳转视频号的入口 |
+-| user_product_coupon_list.stock.coupon_display_info.entrance_finder.finder_id | string | true | 【视频号ID】 关联视频号将展示在优惠券详情的顶部右侧，该视频号应与品牌方存在绑定关系 |
+-| user_product_coupon_list.stock.coupon_display_info.entrance_finder.finder_video_id | string | true | 【视频号视频ID】 券详情视频内容，支持配置关联视频号下的具体视频内容 |
+-| user_product_coupon_list.stock.coupon_display_info.entrance_finder.finder_video_cover_image_url | string | true | 【视频号封面图】 截取的视频号图片将在券到期提醒消息、券详情中展示，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4016435731.md)】获取的图片URL地址。<br><ul><li>图片尺寸：716像素（宽）\*402像素（高）</li><li>图片大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| user_product_coupon_list.stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该公众号应与品牌方或服务商存在绑定关系 |
+ | user_product_coupon_list.stock.notify_config | object | true | 【事件通知配置】 发生券相关事件时，微信支付会向服务商发送通知，需要提供通知相关配置 |
+ | user_product_coupon_list.stock.notify_config.notify_appid | string | true | 【事件通知AppID】 服务商或者品牌的AppID，支持小程序、服务号、公众号、APP类型的AppID，可在微信公众平台查看，用于券事件通知时计算用户的OpenID，需要与服务商或者品牌存在绑定关系 |
+ | user_product_coupon_list.stock.store_scope | string | true | 【可用门店范围】 控制该批次可以在品牌下哪些门店使用<br>可选取值<br><ul><li>`NONE`:  无关联门店，该批次对外不展示可用门店信息</li><li>`ALL`:  所有门店可用，该批次在品牌下的所有门店可用，品牌无需为该批次关联门店列表</li><li>`SPECIFIC`:  特定门店可用，品牌需调用关联门店接口关联门店，关联后该批次在关联的门店可用</li></ul> |
+@@ -208,9 +205,7 @@
+ | user_product_coupon_list.attach | string | false | 【自定义附加信息】 调用发券接口时品牌方使用 `attach` 字段主动设置的附加信息。微信支付不会解析该信息，仅在查询用户商品券和回调中原样返回。<br>注： 发券渠道多样，只有品牌方通过发券接口发放的券才会在查询和回调中携带此字段，其他渠道发放的券 `attach` 为空。 |
+ | user_product_coupon_list.channel_custom_info | string(1000) | false | 【渠道自定义信息】 使用微信支付提供的其他渠道（比如「摇一摇有优惠」）发放商品券时，渠道可能会设置该渠道特定的自定义信息，请根据 `send_channel` 字段判断如何解析本字段。不同渠道的自定义信息格式不同，请根据对应渠道的文档解析。 |
+ | user_product_coupon_list.coupon_tag_info | object | false | 【用户商品券标签信息】 用户商品券标签信息 |
+-| user_product_coupon_list.coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER`:  会员标签，标识该用户商品券为会员券</li></ul> |
+-| user_product_coupon_list.coupon_tag_info.member_tag_info | object | false | 【会员标签信息】 当用户商品券标签列表中有 `MEMBER` 时，该字段必填 |
+-| user_product_coupon_list.coupon_tag_info.member_tag_info.member_card_id | string | false | 【会员卡模板ID】 通过 [商家名片会员API](https://pay.weixin.qq.com/doc/v3/partner/4015336970.md) 创建会员卡模板成功后，获得的会员卡模板ID |
++| user_product_coupon_list.coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER_ACTIVITY`:  会员活动标签，标识该用户券为会员活动券</li></ul> |
+ | user_product_coupon_list.brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
+ ## 错误码
+ 
+@@ -218,19 +213,19 @@
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+-| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
+-| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
+-| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
+-| 400 | INVALID\_REQUEST | 传入参数不符合业务规则 | 请参考文档中对每个字段的要求以及组合要求，确认请求参数是否满足 |
+-| 400 | INVALID\_REQUEST | 用户领取已达到上限 | 请参考文档中对每个字段的要求以及组合要求，确认请求参数是否满足 |
+-| 400 | ALREADY\_EXISTS | out\_request\_no 冲突 | 确认 out\_request\_no 字段是否重复使用，确保不同请求的 out\_request\_no 唯一 |
+-| 400 | ALREADY\_EXISTS | coupon\_code 冲突 | 用户商品券Code冲突，请使用其他券Code |
+-| 403 | NOT\_ENOUGH | 商品券批次发放预算不足 | 请确认商品券批次发放预算是否充足 |
+-| 403 | NOT\_ENOUGH | 商品券批次预上传券Code剩余数量不足 | 请确认商品券批次预上传券Code剩余数量是否充足，并及时补充上传 |
+-| 404 | NOT\_FOUND | 未找到 product\_coupon\_id 对应的商品券 | 请确认 product\_coupon\_id 存在且属于当前品牌 |
+-| 404 | NOT\_FOUND | 未找到 stock\_id 对应的商品券批次 | 请确认 stock\_id 存在且属于当前商品券 |
+-| 429 | RATELIMIT\_EXCEEDED | 请求超过接口频率限制 | 请稍后使用原参数重试 |
++| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
++| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
++| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
++| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
++| 400 | INVALID_REQUEST | 传入参数不符合业务规则 | 请参考文档中对每个字段的要求以及组合要求，确认请求参数是否满足 |
++| 400 | INVALID_REQUEST | 用户领取已达到上限 | 请参考文档中对每个字段的要求以及组合要求，确认请求参数是否满足 |
++| 400 | ALREADY_EXISTS | out_request_no 冲突 | 确认 out_request_no 字段是否重复使用，确保不同请求的 out_request_no 唯一 |
++| 400 | ALREADY_EXISTS | coupon_code 冲突 | 用户商品券Code冲突，请使用其他券Code |
++| 403 | NOT_ENOUGH | 商品券批次发放预算不足 | 请确认商品券批次发放预算是否充足 |
++| 403 | NOT_ENOUGH | 商品券批次预上传券Code剩余数量不足 | 请确认商品券批次预上传券Code剩余数量是否充足，并及时补充上传 |
++| 404 | NOT_FOUND | 未找到 product_coupon_id 对应的商品券 | 请确认 product_coupon_id 存在且属于当前品牌 |
++| 404 | NOT_FOUND | 未找到 stock_id 对应的商品券批次 | 请确认 stock_id 存在且属于当前商品券 |
++| 429 | RATELIMIT_EXCEEDED | 请求超过接口频率限制 | 请稍后使用原参数重试 |
+ 
+ 请求示例
+ 
+@@ -269,6 +264,7 @@
+         "scope" : "ALL",
+         "type" : "DISCOUNT",
+         "usage_mode" : "PROGRESSIVE_BUNDLE",
++        "business_mode" : "FREE",
+         "progressive_bundle_usage_info" : {
+           "count" : 3,
+           "interval_days" : 1
+@@ -348,11 +344,6 @@
+           },
+           "entrance_official_account" : {
+             "appid" : "wx1234567890"
+-          },
+... 已截断其余 7 行 diff
+```
+
+### 确认发放用户商品券
+- ID: `4016435562`
+- 路径: 商品券（多次优惠） > API列表 > 商品券发放
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4016435562.md
+- 更新时间变更: 2025-11-07 06:25:22 -> 2026-12-18 08:31:45
+- 本地文件: `pages/4016435562.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2025.11.07
++>更新时间：2026.12.18
+ 
+ 给用户发券后，微信支付会给服务商发送【[商品券回调通知](https://pay.weixin.qq.com/doc/v3/partner/4015780862.md)】，此时服务商应调用本接口确认发放成功。
+ 
+@@ -52,7 +52,7 @@
+ | valid_end_time | string | true | 【有效期结束时间】 用户商品券可用结束时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | receive_time | string | true | 【领券时间】 用户领券时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | send_request_no | string(128) | true | 【发券请求单号】 发券时传入的请求流水号 |
+-| send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li></ul> |
++| send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li><li>`MEMBER`:  会员，品牌方通过会员相关活动或渠道进行发券</li><li>`STICKER_GIFT`:  贴图有礼，用户参与品牌贴图有礼活动后发放</li></ul> |
+ | confirm_request_no | string | false | 【确认请求单号】 品牌方确认发券请求时传入的的请求流水号。当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。 |
+ | confirm_time | string | false | 【确认发放时间】 品牌方确认发券时间，当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | deactivate_request_no | string(128) | false | 【失效请求单号】 品牌方失效券请求时传入的的请求流水号。当且仅当 `coupon_state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781578.md)】或【 [失效用户商品券组API](https://pay.weixin.qq.com/doc/v3/partner/4016280658.md)】时传入的请求流水号 |
+@@ -70,10 +70,11 @@
+ | single_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | single_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | single_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | single_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | single_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | single_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| single_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | progressive_bundle_usage_detail | object | false | 【多次优惠使用详情】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | progressive_bundle_usage_detail.use_request_no | string | false | 【券核销请求单号】 券核销的请求流水号，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供 |
+ | progressive_bundle_usage_detail.use_time | string | false | 【券核销时间】 券被核销的时间，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+@@ -86,10 +87,11 @@
+ | progressive_bundle_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | progressive_bundle_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| progressive_bundle_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | user_product_coupon_bundle_info | object | false | 【用户券组信息】 当前用户券所属用户券组的信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | user_product_coupon_bundle_info.user_coupon_bundle_id | string | true | 【用户券组ID】 本券所属的用户券组ID，【 [向用户发放商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280664.md)】时由微信支付生成 |
+ | user_product_coupon_bundle_info.user_coupon_bundle_index | integer | true | 【用户券组内索引】 本券在所属用户券组内的序号，从 0 开始编号 |
+@@ -102,28 +104,28 @@
+ | product_coupon.usage_mode | string | true | 【使用模式】 商品券使用模式<br>可选取值<br><ul><li>`SINGLE`:  单券，即用户只能使用一次，使用后券失效</li><li>`PROGRESSIVE_BUNDLE`:  多次优惠，由一组批次组成，每阶梯次序对应一个批次。用户按顺序使用，每次核销后发放下一张券，直到用完为止</li></ul> |
+ | product_coupon.single_usage_info | object | false | 【单券模式信息】 单券模式配置信息，仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供。 |
+ | product_coupon.single_usage_info.normal_coupon | object | false | 【满减券使用规则】 本商品券内所有批次均以此规则提供满减优惠，当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | product_coupon.single_usage_info.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | product_coupon.single_usage_info.discount_coupon | object | false | 【折扣券使用规则】 本商品券内所有批次均以此规则提供折扣优惠，当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | product_coupon.single_usage_info.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | product_coupon.progressive_bundle_usage_info | object | false | 【多次优惠模式信息】 多次优惠模式配置信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他模式不提供。 |
+ | product_coupon.progressive_bundle_usage_info.count | integer | true | 【可使用次数】 多次优惠领取后用户可使用次数，最少3次，最多15次 |
+ | product_coupon.progressive_bundle_usage_info.interval_days | integer | false | 【多次优惠使用间隔天数】 多次优惠多次使用之间需要间隔的天数，最高7天。例如：<br><ul><li>间隔 `0` 天表示不限制，使用后当天仍然可以继续使用下一次优惠</li><li>间隔 `1` 天表示使用后当天不再可用，下一次优惠需要等到次日 00:00:00 才能使用</li><li>间隔 `2` 天表示使用后当天和次日不再可用，下一次优惠需要等到第三天 00:00:00 才能使用</li><li>依此类推……</li></ul><br>默认情况下为 `0` 天，即不限制，使用后当天仍然可以继续使用下一次优惠 |
+ | product_coupon.display_info | object | true | 【展示信息】 商品券展示信息 |
+-| product_coupon.display_info.name | string(15) | true | 【商品券名称】 商品券名称，长度为3-15个UTF-8字符 |
+-| product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+-| product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
+-| product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| product_coupon.display_info.name | string(25) | true | 【商品券名称】 商品券名称，长度为3-25个UTF-8字符 |
++| product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
++| product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
+ | product_coupon.display_info.original_price | integer | false | 【商品原价】 单位为分，用于对外展示，最大为 10000000。不填写时默认为 0 |
+ | product_coupon.display_info.combo_package_list | array[object] | false | 【适用商品组合】 当 `scope` 为 `SINGLE` 必填，用于对外展示，其他优惠范围选填。最多配置 50 个组合 |
+-| product_coupon.display_info.combo_package_list.name | string(15) | true | 【适用商品名】 长度不超过15个UTF-8字符 |
++| product_coupon.display_info.combo_package_list.name | string(25) | true | 【适用商品名】 长度不超过25个UTF-8字符 |
+ | product_coupon.display_info.combo_package_list.pick_count | integer | true | 【可选单品数量】 用户可以从 `choice_list` 中选择的选项数量，例如 10 选 3，则这里填 3 |
+ | product_coupon.display_info.combo_package_list.choice_list | array[object] | true | 【单品列表】 套餐内包含的选项列表，记录每个单品的信息，最多99个单品，且不能少于设置的 `pick_count` 数量 |
+-| product_coupon.display_info.combo_package_list.choice_list.name | string(15) | true | 【单品名称】 长度不超过15个UTF-8字符 |
++| product_coupon.display_info.combo_package_list.choice_list.name | string(25) | true | 【单品名称】 长度不超过25个UTF-8字符 |
+ | product_coupon.display_info.combo_package_list.choice_list.price | integer | true | 【单品价格】 单位为分，必须大于0。 |
+ | product_coupon.display_info.combo_package_list.choice_list.count | integer | true | 【单品数量】 最多99个 |
+-| product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+ | product_coupon.display_info.combo_package_list.choice_list.mini_program_appid | string | false | 【单品跳转小程序AppID】 品牌方或服务商可展示单品的小程序AppID，小程序需与品牌方或服务商存在绑定关系，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_path` 一同填写。 |
+ | product_coupon.display_info.combo_package_list.choice_list.mini_program_path | string | false | 【单品跳转小程序路径】 单品展示信息在小程序内的跳转路径，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_appid` 一同填写。 |
+ | product_coupon.out_product_no | string | false | 【外部商品ID】 商户创建商品券时主动传入的外部商品ID，原样返回 |
+@@ -132,6 +134,8 @@
+ | product_coupon.deactivate_time | string | false | 【失效时间】 当且仅当 `state` 为 `DEACTIVATED` 时提供，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | product_coupon.deactivate_reason | string(150) | false | 【失效原因】 当且仅当 `state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781290.md)】时传入的失效原因 |
+ | product_coupon.brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
++| product_coupon.available_product_no_list | array[string] | false | 【可用商品编码列表】 商户创建商品券时主动传入的可用商品编码，原样返回 |
++| product_coupon.business_mode | string | true | 【业务模式】 商品券的业务模式；本能力上线前创建的存量商品券统一返回 `FREE`<br>可选取值<br><ul><li>`FREE`:  普通券，用户可直接领取。</li></ul> |
+ | stock | object | true | 【批次信息】 该用户商品券发券时使用的批次详情 |
+ | stock.product_coupon_id | string(40) | true | 【商品券ID】 商品券的唯一标识，由微信支付生成 |
+ | stock.stock_id | string(40) | true | 【批次ID】 商品券批次的唯一标识，由微信支付生成 |
+@@ -146,51 +150,51 @@
+ | stock.stock_send_rule.max_count_per_user | integer | true | 【每个用户领取次数上限】 每个用户最多可领取本批次的次数，最多 100 次。 |
+ | stock.single_usage_rule | object | false | 【单券使用规则】 当且仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供 |
+ | stock.single_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | stock.single_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.single_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | stock.single_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | stock.single_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | stock.progressive_bundle_usage_rule | object | false | 【多次优惠使用规则】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他场景不提供 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 时必填，其他类型不应填写 |
+-| stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+-| stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写\` |
+-| stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写` |
++| stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | stock.progressive_bundle_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 时必填，其他类型不应填写 |
+-| stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | stock.stock_bundle_info | object | false | 【批次组信息】 批次所在批次组信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | stock.stock_bundle_info.stock_bundle_id | string(40) | true | 【批次所属批次组ID】 商品券批次组的唯一标识，【 [创建商品券(多次优惠)](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md)】或【 [添加商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280622.md)】时由微信支付生成 |
+@@ -211,16 +215,12 @@
+ | stock.coupon_display_info.code_display_mode | string | true | 【用户商品券Code展示模式】 决定用户商品券Code在卡包中的展示形态<br>可选取值<br><ul><li>`INVISIBLE`:  不展示Code</li><li>`BARCODE`:  条形码</li><li>`QRCODE`:  二维码</li></ul> |
+ | stock.coupon_display_info.background_color | string | false | 【背景颜色】 券的背景颜色，可设置10种颜色，色值请参考下方说明。颜色取值为颜色图中的颜色名称，不填默认为 `Color020` 。<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/be0dc4f4366fa18064e45fcadb9c7520.png) |
+ | stock.coupon_display_info.entrance_mini_program | object | false | 【小程序入口】 展示跳转小程序的入口 |
+-| stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方小程序的AppID，可在微信公众平台查看，该小程序与品牌存在绑定关系 |
++| stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方或服务商小程序的AppID，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该小程序与品牌或服务商存在绑定关系 |
+ | stock.coupon_display_info.entrance_mini_program.path | string | true | 【小程序跳转路径】 品牌方小程序内部跳转路径 |
+ | stock.coupon_display_info.entrance_mini_program.entrance_wording | string(5) | true | 【入口文案】 小程序入口文案，长度不超过5个UTF-8字符 |
+ | stock.coupon_display_info.entrance_mini_program.guidance_wording | string(6) | true | 【引导文案】 小程序入口引导文案，长度不超过6个UTF-8字符 |
+ | stock.coupon_display_info.entrance_official_account | object | false | 【公众号入口】 展示跳转公众号的入口 |
+-| stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在微信公众平台查看，该公众号应与品牌方存在绑定关系 |
+-| stock.coupon_display_info.entrance_finder | object | false | 【视频号入口】 展示跳转视频号的入口 |
+-| stock.coupon_display_info.entrance_finder.finder_id | string | true | 【视频号ID】 关联视频号将展示在优惠券详情的顶部右侧，该视频号应与品牌方存在绑定关系 |
+-| stock.coupon_display_info.entrance_finder.finder_video_id | string | true | 【视频号视频ID】 券详情视频内容，支持配置关联视频号下的具体视频内容 |
+-| stock.coupon_display_info.entrance_finder.finder_video_cover_image_url | string | true | 【视频号封面图】 截取的视频号图片将在券到期提醒消息、券详情中展示，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>图片尺寸：716像素（宽）\*402像素（高）</li><li>图片大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该公众号应与品牌方或服务商存在绑定关系 |
+ | stock.notify_config | object | true | 【事件通知配置】 发生券相关事件时，微信支付会向服务商发送通知，需要提供通知相关配置 |
+ | stock.notify_config.notify_appid | string | true | 【事件通知AppID】 服务商或者品牌的AppID，支持小程序、服务号、公众号、APP类型的AppID，可在微信公众平台查看，用于券事件通知时计算用户的OpenID，需要与服务商或者品牌存在绑定关系 |
+ | stock.store_scope | string | true | 【可用门店范围】 控制该批次可以在品牌下哪些门店使用<br>可选取值<br><ul><li>`NONE`:  无关联门店，该批次对外不展示可用门店信息</li><li>`ALL`:  所有门店可用，该批次在品牌下的所有门店可用，品牌无需为该批次关联门店列表</li><li>`SPECIFIC`:  特定门店可用，品牌需调用关联门店接口关联门店，关联后该批次在关联的门店可用</li></ul> |
+@@ -235,24 +235,22 @@
+ | attach | string | false | 【自定义附加信息】 调用发券接口时品牌方使用 `attach` 字段主动设置的附加信息。微信支付不会解析该信息，仅在查询用户商品券和回调中原样返回。<br>注： 发券渠道多样，只有品牌方通过发券接口发放的券才会在查询和回调中携带此字段，其他渠道发放的券 `attach` 为空。 |
+ | channel_custom_info | string(1000) | false | 【渠道自定义信息】 使用微信支付提供的其他渠道（比如「摇一摇有优惠」）发放商品券时，渠道可能会设置该渠道特定的自定义信息，请根据 `send_channel` 字段判断如何解析本字段。不同渠道的自定义信息格式不同，请根据对应渠道的文档解析。 |
+ | coupon_tag_info | object | false | 【用户商品券标签信息】 用户商品券标签信息 |
+-| coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER`:  会员标签，标识该用户商品券为会员券</li></ul> |
+-| coupon_tag_info.member_tag_info | object | false | 【会员标签信息】 当用户商品券标签列表中有 `MEMBER` 时，该字段必填 |
+-| coupon_tag_info.member_tag_info.member_card_id | string | false | 【会员卡模板ID】 通过 [商家名片会员API](https://pay.weixin.qq.com/doc/v3/partner/4015336970.md) 创建会员卡模板成功后，获得的会员卡模板ID |
++| coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER_ACTIVITY`:  会员活动标签，标识该用户券为会员活动券</li></ul> |
+ ## 错误码
+ 
+ 以下是本接口返回的错误码列表。详细错误码规则，请参考[微信支付接口规则-错误码和错误提示](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md#%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E9%94%99%E8%AF%AF%E6%8F%90%E7%A4%BA)
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+-| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
+-| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
+-| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
+-| 400 | INVALID\_REQUEST | 传入参数不符合业务规则 | 请参考文档中对每个字段的要求以及组合要求，确认请求参数是否满足 |
+-| 404 | NOT\_FOUND | 未找到 product\_coupon\_id 对应的商品券 | 请确认 product\_coupon\_id 存在且属于当前品牌 |
+-| 404 | NOT\_FOUND | 未找到 stock\_id 对应的商品券批次 | 请确认 stock\_id 存在且属于当前商品券 |
+-| 404 | NOT\_FOUND | 未找到 coupon\_code 对应的用户商品券 | 请确认 coupon\_code 存在且属于当前商品券批次，且已发放给用户 |
+-| 429 | RATELIMIT\_EXCEEDED | 请求超过接口频率限制 | 请稍后使用原参数重试 |
++| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+... 已截断其余 31 行 diff
+```
+
+### 核销用户商品券
+- ID: `4016435636`
+- 路径: 商品券（多次优惠） > API列表 > 商品券核销
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4016435636.md
+- 更新时间变更: 2025-11-07 06:28:01 -> 2026-12-18 08:31:52
+- 本地文件: `pages/4016435636.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2025.11.07
++>更新时间：2026.12.18
+ 
+ 服务商可以通过本接口核销已经发放给用户的商品券
+ 
+@@ -37,7 +37,7 @@
+ | --- |  --- | --- | --- |
+ | product_coupon_id | string | true | 【商品券ID】 商品券的唯一标识， [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4015781289.md) 时由微信支付生成 |
+ | stock_id | string | true | 【批次ID】 商品券批次的唯一标识，商品券批次创建时由微信支付生成（可使用【 [创建商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781289.md)】或【 [添加商品券批次API](https://pay.weixin.qq.com/doc/v3/partner/4015781304.md)】创建），请确保该批次属于 `product_coupon_id` 对应的商品券 |
+-| appid | string | true | 【公众账号ID】 公众账号ID也称AppID，是（微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后在服务商平台中绑定，详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)。 |
++| appid | string | true | 【公众账号ID】 公众账号ID也称AppID，是（微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后与品牌方或服务商绑定（详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)）。 |
+ | use_time | string | true | 【核销时间】 用户商品券的核销时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | out_request_no | string(40) | true | 【核销请求单号】 品牌核销用户商品券请求的请求流水号，品牌侧需保持唯一性，可使用 数字、大小写字母、下划线 `_`、短横线 `-` 组成，长度在6-40个字符之间 |
+ | brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
+@@ -49,10 +49,11 @@
+ | associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | associated_pay_score_order_info | object | false | 【关联微信支付分订单信息】 券核销对应的关联微信支付分订单信息<br>注:<br>1、订单信息必须且只能传入 `associated_order_info` 与 `associated_pay_score_order_info` 之一<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分，不小于0<br>注：<br><ul><li>该券为 `满减券` 时，优惠金额应为减免金额；</li><li>该券为 `单品兑换券` 时，优惠金额应为商品原价减兑换价格；</li><li>该券为 `单品折扣券` 时，优惠金额应为商品原价乘以减免百分比；</li><li>该券为 `全场/品类折扣券`（scope= `ALL` 或 `CATEGORY`）时，优惠金额应为订单中通过本券优惠抵扣的金额（需要考虑券实际使用范围、折扣上限等限制条件，例如订单100元，其中参与折扣的部分是50元，8折券实际就是优惠10元）</li></ul> |
++| use_product_no_list | array[string(20)] | false | 【核销商品编码列表】 本次核销对应的商品编码。商户可自行选择传入，传入的商品编码需在批次可用商品编码列表中，否则将核销失败。 |
+ ## 应答参数
+ 
+ 200 OK
+@@ -65,7 +66,7 @@
+ | valid_end_time | string | true | 【有效期结束时间】 用户商品券可用结束时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | receive_time | string | true | 【领券时间】 用户领券时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | send_request_no | string(128) | true | 【发券请求单号】 发券时传入的请求流水号 |
+-| send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li></ul> |
++| send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li><li>`MEMBER`:  会员，品牌方通过会员相关活动或渠道进行发券</li><li>`STICKER_GIFT`:  贴图有礼，用户参与品牌贴图有礼活动后发放</li></ul> |
+ | confirm_request_no | string | false | 【确认请求单号】 品牌方确认发券请求时传入的的请求流水号。当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。 |
+ | confirm_time | string | false | 【确认发放时间】 品牌方确认发券时间，当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | deactivate_request_no | string(128) | false | 【失效请求单号】 品牌方失效券请求时传入的的请求流水号。当且仅当 `coupon_state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781578.md)】或【 [失效用户商品券组API](https://pay.weixin.qq.com/doc/v3/partner/4016280658.md)】时传入的请求流水号 |
+@@ -83,10 +84,11 @@
+ | single_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | single_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | single_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | single_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | single_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | single_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| single_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | progressive_bundle_usage_detail | object | false | 【多次优惠使用详情】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | progressive_bundle_usage_detail.use_request_no | string | false | 【券核销请求单号】 券核销的请求流水号，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供 |
+ | progressive_bundle_usage_detail.use_time | string | false | 【券核销时间】 券被核销的时间，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+@@ -99,10 +101,11 @@
+ | progressive_bundle_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | progressive_bundle_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| progressive_bundle_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | user_product_coupon_bundle_info | object | false | 【用户券组信息】 当前用户券所属用户券组的信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | user_product_coupon_bundle_info.user_coupon_bundle_id | string | true | 【用户券组ID】 本券所属的用户券组ID，【 [向用户发放商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280664.md)】时由微信支付生成 |
+ | user_product_coupon_bundle_info.user_coupon_bundle_index | integer | true | 【用户券组内索引】 本券在所属用户券组内的序号，从 0 开始编号 |
+@@ -115,28 +118,28 @@
+ | product_coupon.usage_mode | string | true | 【使用模式】 商品券使用模式<br>可选取值<br><ul><li>`SINGLE`:  单券，即用户只能使用一次，使用后券失效</li><li>`PROGRESSIVE_BUNDLE`:  多次优惠，由一组批次组成，每阶梯次序对应一个批次。用户按顺序使用，每次核销后发放下一张券，直到用完为止</li></ul> |
+ | product_coupon.single_usage_info | object | false | 【单券模式信息】 单券模式配置信息，仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供。 |
+ | product_coupon.single_usage_info.normal_coupon | object | false | 【满减券使用规则】 本商品券内所有批次均以此规则提供满减优惠，当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | product_coupon.single_usage_info.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | product_coupon.single_usage_info.discount_coupon | object | false | 【折扣券使用规则】 本商品券内所有批次均以此规则提供折扣优惠，当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | product_coupon.single_usage_info.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | product_coupon.progressive_bundle_usage_info | object | false | 【多次优惠模式信息】 多次优惠模式配置信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他模式不提供。 |
+ | product_coupon.progressive_bundle_usage_info.count | integer | true | 【可使用次数】 多次优惠领取后用户可使用次数，最少3次，最多15次 |
+ | product_coupon.progressive_bundle_usage_info.interval_days | integer | false | 【多次优惠使用间隔天数】 多次优惠多次使用之间需要间隔的天数，最高7天。例如：<br><ul><li>间隔 `0` 天表示不限制，使用后当天仍然可以继续使用下一次优惠</li><li>间隔 `1` 天表示使用后当天不再可用，下一次优惠需要等到次日 00:00:00 才能使用</li><li>间隔 `2` 天表示使用后当天和次日不再可用，下一次优惠需要等到第三天 00:00:00 才能使用</li><li>依此类推……</li></ul><br>默认情况下为 `0` 天，即不限制，使用后当天仍然可以继续使用下一次优惠 |
+ | product_coupon.display_info | object | true | 【展示信息】 商品券展示信息 |
+-| product_coupon.display_info.name | string(15) | true | 【商品券名称】 商品券名称，长度为3-15个UTF-8字符 |
+-| product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+-| product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
+-| product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| product_coupon.display_info.name | string(25) | true | 【商品券名称】 商品券名称，长度为3-25个UTF-8字符 |
++| product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
++| product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
+ | product_coupon.display_info.original_price | integer | false | 【商品原价】 单位为分，用于对外展示，最大为 10000000。不填写时默认为 0 |
+ | product_coupon.display_info.combo_package_list | array[object] | false | 【适用商品组合】 当 `scope` 为 `SINGLE` 必填，用于对外展示，其他优惠范围选填。最多配置 50 个组合 |
+-| product_coupon.display_info.combo_package_list.name | string(15) | true | 【适用商品名】 长度不超过15个UTF-8字符 |
++| product_coupon.display_info.combo_package_list.name | string(25) | true | 【适用商品名】 长度不超过25个UTF-8字符 |
+ | product_coupon.display_info.combo_package_list.pick_count | integer | true | 【可选单品数量】 用户可以从 `choice_list` 中选择的选项数量，例如 10 选 3，则这里填 3 |
+ | product_coupon.display_info.combo_package_list.choice_list | array[object] | true | 【单品列表】 套餐内包含的选项列表，记录每个单品的信息，最多99个单品，且不能少于设置的 `pick_count` 数量 |
+-| product_coupon.display_info.combo_package_list.choice_list.name | string(15) | true | 【单品名称】 长度不超过15个UTF-8字符 |
++| product_coupon.display_info.combo_package_list.choice_list.name | string(25) | true | 【单品名称】 长度不超过25个UTF-8字符 |
+ | product_coupon.display_info.combo_package_list.choice_list.price | integer | true | 【单品价格】 单位为分，必须大于0。 |
+ | product_coupon.display_info.combo_package_list.choice_list.count | integer | true | 【单品数量】 最多99个 |
+-| product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+ | product_coupon.display_info.combo_package_list.choice_list.mini_program_appid | string | false | 【单品跳转小程序AppID】 品牌方或服务商可展示单品的小程序AppID，小程序需与品牌方或服务商存在绑定关系，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_path` 一同填写。 |
+ | product_coupon.display_info.combo_package_list.choice_list.mini_program_path | string | false | 【单品跳转小程序路径】 单品展示信息在小程序内的跳转路径，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_appid` 一同填写。 |
+ | product_coupon.out_product_no | string | false | 【外部商品ID】 商户创建商品券时主动传入的外部商品ID，原样返回 |
+@@ -145,6 +148,8 @@
+ | product_coupon.deactivate_time | string | false | 【失效时间】 当且仅当 `state` 为 `DEACTIVATED` 时提供，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | product_coupon.deactivate_reason | string(150) | false | 【失效原因】 当且仅当 `state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781290.md)】时传入的失效原因 |
+ | product_coupon.brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
++| product_coupon.available_product_no_list | array[string] | false | 【可用商品编码列表】 商户创建商品券时主动传入的可用商品编码，原样返回 |
++| product_coupon.business_mode | string | true | 【业务模式】 商品券的业务模式；本能力上线前创建的存量商品券统一返回 `FREE`<br>可选取值<br><ul><li>`FREE`:  普通券，用户可直接领取。</li></ul> |
+ | stock | object | true | 【批次信息】 该用户商品券发券时使用的批次详情 |
+ | stock.product_coupon_id | string(40) | true | 【商品券ID】 商品券的唯一标识，由微信支付生成 |
+ | stock.stock_id | string(40) | true | 【批次ID】 商品券批次的唯一标识，由微信支付生成 |
+@@ -159,51 +164,51 @@
+ | stock.stock_send_rule.max_count_per_user | integer | true | 【每个用户领取次数上限】 每个用户最多可领取本批次的次数，最多 100 次。 |
+ | stock.single_usage_rule | object | false | 【单券使用规则】 当且仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供 |
+ | stock.single_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | stock.single_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.single_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | stock.single_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | stock.single_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | stock.progressive_bundle_usage_rule | object | false | 【多次优惠使用规则】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他场景不提供 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 时必填，其他类型不应填写 |
+-| stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+-| stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写\` |
+-| stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写` |
++| stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | stock.progressive_bundle_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 时必填，其他类型不应填写 |
+-| stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | stock.stock_bundle_info | object | false | 【批次组信息】 批次所在批次组信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | stock.stock_bundle_info.stock_bundle_id | string(40) | true | 【批次所属批次组ID】 商品券批次组的唯一标识，【 [创建商品券(多次优惠)](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md)】或【 [添加商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280622.md)】时由微信支付生成 |
+@@ -224,16 +229,12 @@
+ | stock.coupon_display_info.code_display_mode | string | true | 【用户商品券Code展示模式】 决定用户商品券Code在卡包中的展示形态<br>可选取值<br><ul><li>`INVISIBLE`:  不展示Code</li><li>`BARCODE`:  条形码</li><li>`QRCODE`:  二维码</li></ul> |
+ | stock.coupon_display_info.background_color | string | false | 【背景颜色】 券的背景颜色，可设置10种颜色，色值请参考下方说明。颜色取值为颜色图中的颜色名称，不填默认为 `Color020` 。<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/be0dc4f4366fa18064e45fcadb9c7520.png) |
+ | stock.coupon_display_info.entrance_mini_program | object | false | 【小程序入口】 展示跳转小程序的入口 |
+-| stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方小程序的AppID，可在微信公众平台查看，该小程序与品牌存在绑定关系 |
++| stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方或服务商小程序的AppID，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该小程序与品牌或服务商存在绑定关系 |
+ | stock.coupon_display_info.entrance_mini_program.path | string | true | 【小程序跳转路径】 品牌方小程序内部跳转路径 |
+ | stock.coupon_display_info.entrance_mini_program.entrance_wording | string(5) | true | 【入口文案】 小程序入口文案，长度不超过5个UTF-8字符 |
+ | stock.coupon_display_info.entrance_mini_program.guidance_wording | string(6) | true | 【引导文案】 小程序入口引导文案，长度不超过6个UTF-8字符 |
+ | stock.coupon_display_info.entrance_official_account | object | false | 【公众号入口】 展示跳转公众号的入口 |
+-| stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在微信公众平台查看，该公众号应与品牌方存在绑定关系 |
+-| stock.coupon_display_info.entrance_finder | object | false | 【视频号入口】 展示跳转视频号的入口 |
+-| stock.coupon_display_info.entrance_finder.finder_id | string | true | 【视频号ID】 关联视频号将展示在优惠券详情的顶部右侧，该视频号应与品牌方存在绑定关系 |
+-| stock.coupon_display_info.entrance_finder.finder_video_id | string | true | 【视频号视频ID】 券详情视频内容，支持配置关联视频号下的具体视频内容 |
+-| stock.coupon_display_info.entrance_finder.finder_video_cover_image_url | string | true | 【视频号封面图】 截取的视频号图片将在券到期提醒消息、券详情中展示，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>图片尺寸：716像素（宽）\*402像素（高）</li><li>图片大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该公众号应与品牌方或服务商存在绑定关系 |
+ | stock.notify_config | object | true | 【事件通知配置】 发生券相关事件时，微信支付会向服务商发送通知，需要提供通知相关配置 |
+ | stock.notify_config.notify_appid | string | true | 【事件通知AppID】 服务商或者品牌的AppID，支持小程序、服务号、公众号、APP类型的AppID，可在微信公众平台查看，用于券事件通知时计算用户的OpenID，需要与服务商或者品牌存在绑定关系 |
+ | stock.store_scope | string | true | 【可用门店范围】 控制该批次可以在品牌下哪些门店使用<br>可选取值<br><ul><li>`NONE`:  无关联门店，该批次对外不展示可用门店信息</li><li>`ALL`:  所有门店可用，该批次在品牌下的所有门店可用，品牌无需为该批次关联门店列表</li><li>`SPECIFIC`:  特定门店可用，品牌需调用关联门店接口关联门店，关联后该批次在关联的门店可用</li></ul> |
+@@ -248,25 +249,23 @@
+ | attach | string | false | 【自定义附加信息】 调用发券接口时品牌方使用 `attach` 字段主动设置的附加信息。微信支付不会解析该信息，仅在查询用户商品券和回调中原样返回。<br>注： 发券渠道多样，只有品牌方通过发券接口发放的券才会在查询和回调中携带此字段，其他渠道发放的券 `attach` 为空。 |
+... 已截断其余 55 行 diff
+```
+
+### 查询用户商品券详情
+- ID: `4016435702`
+- 路径: 商品券（多次优惠） > API列表 > 商品券查询
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4016435702.md
+- 更新时间变更: 2025-11-07 06:31:39 -> 2026-12-18 08:31:49
+- 本地文件: `pages/4016435702.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2025.11.07
++>更新时间：2026.12.18
+ 
+ 品牌方可以通过本接口查询已经发放给用户的商品券详情
+ 
+@@ -36,7 +36,7 @@
+ | --- |  --- | --- | --- |
+ | product_coupon_id | string | true | 【商品券ID】 商品券的唯一标识， [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4015781289.md) 时由微信支付生成 |
+ | stock_id | string | true | 【批次ID】 商品券批次的唯一标识，商品券批次创建时由微信支付生成（可使用【 [创建商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781289.md)】或【 [添加商品券批次API](https://pay.weixin.qq.com/doc/v3/partner/4015781304.md)】创建），请确保该批次属于 `product_coupon_id` 对应的商品券 |
+-| appid | string | true | 【公众账号ID】 公众账号ID也称AppID，是（微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后在服务商平台中绑定，详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)。 |
++| appid | string | true | 【公众账号ID】 公众账号ID也称AppID，是（微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后与品牌方或服务商绑定（详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)）。 |
+ | brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
+ ## 应答参数
+ 
+@@ -50,7 +50,7 @@
+ | valid_end_time | string | true | 【有效期结束时间】 用户商品券可用结束时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | receive_time | string | true | 【领券时间】 用户领券时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | send_request_no | string(128) | true | 【发券请求单号】 发券时传入的请求流水号 |
+-| send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li></ul> |
++| send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li><li>`MEMBER`:  会员，品牌方通过会员相关活动或渠道进行发券</li><li>`STICKER_GIFT`:  贴图有礼，用户参与品牌贴图有礼活动后发放</li></ul> |
+ | confirm_request_no | string | false | 【确认请求单号】 品牌方确认发券请求时传入的的请求流水号。当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。 |
+ | confirm_time | string | false | 【确认发放时间】 品牌方确认发券时间，当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | deactivate_request_no | string(128) | false | 【失效请求单号】 品牌方失效券请求时传入的的请求流水号。当且仅当 `coupon_state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781578.md)】或【 [失效用户商品券组API](https://pay.weixin.qq.com/doc/v3/partner/4016280658.md)】时传入的请求流水号 |
+@@ -68,10 +68,11 @@
+ | single_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | single_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | single_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | single_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | single_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | single_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| single_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | progressive_bundle_usage_detail | object | false | 【多次优惠使用详情】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | progressive_bundle_usage_detail.use_request_no | string | false | 【券核销请求单号】 券核销的请求流水号，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供 |
+ | progressive_bundle_usage_detail.use_time | string | false | 【券核销时间】 券被核销的时间，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+@@ -84,10 +85,11 @@
+ | progressive_bundle_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | progressive_bundle_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| progressive_bundle_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | user_product_coupon_bundle_info | object | false | 【用户券组信息】 当前用户券所属用户券组的信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | user_product_coupon_bundle_info.user_coupon_bundle_id | string | true | 【用户券组ID】 本券所属的用户券组ID，【 [向用户发放商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280664.md)】时由微信支付生成 |
+ | user_product_coupon_bundle_info.user_coupon_bundle_index | integer | true | 【用户券组内索引】 本券在所属用户券组内的序号，从 0 开始编号 |
+@@ -100,28 +102,28 @@
+ | product_coupon.usage_mode | string | true | 【使用模式】 商品券使用模式<br>可选取值<br><ul><li>`SINGLE`:  单券，即用户只能使用一次，使用后券失效</li><li>`PROGRESSIVE_BUNDLE`:  多次优惠，由一组批次组成，每阶梯次序对应一个批次。用户按顺序使用，每次核销后发放下一张券，直到用完为止</li></ul> |
+ | product_coupon.single_usage_info | object | false | 【单券模式信息】 单券模式配置信息，仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供。 |
+ | product_coupon.single_usage_info.normal_coupon | object | false | 【满减券使用规则】 本商品券内所有批次均以此规则提供满减优惠，当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | product_coupon.single_usage_info.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | product_coupon.single_usage_info.discount_coupon | object | false | 【折扣券使用规则】 本商品券内所有批次均以此规则提供折扣优惠，当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | product_coupon.single_usage_info.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | product_coupon.progressive_bundle_usage_info | object | false | 【多次优惠模式信息】 多次优惠模式配置信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他模式不提供。 |
+ | product_coupon.progressive_bundle_usage_info.count | integer | true | 【可使用次数】 多次优惠领取后用户可使用次数，最少3次，最多15次 |
+ | product_coupon.progressive_bundle_usage_info.interval_days | integer | false | 【多次优惠使用间隔天数】 多次优惠多次使用之间需要间隔的天数，最高7天。例如：<br><ul><li>间隔 `0` 天表示不限制，使用后当天仍然可以继续使用下一次优惠</li><li>间隔 `1` 天表示使用后当天不再可用，下一次优惠需要等到次日 00:00:00 才能使用</li><li>间隔 `2` 天表示使用后当天和次日不再可用，下一次优惠需要等到第三天 00:00:00 才能使用</li><li>依此类推……</li></ul><br>默认情况下为 `0` 天，即不限制，使用后当天仍然可以继续使用下一次优惠 |
+ | product_coupon.display_info | object | true | 【展示信息】 商品券展示信息 |
+-| product_coupon.display_info.name | string(15) | true | 【商品券名称】 商品券名称，长度为3-15个UTF-8字符 |
+-| product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+-| product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
+-| product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| product_coupon.display_info.name | string(25) | true | 【商品券名称】 商品券名称，长度为3-25个UTF-8字符 |
++| product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
++| product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
+ | product_coupon.display_info.original_price | integer | false | 【商品原价】 单位为分，用于对外展示，最大为 10000000。不填写时默认为 0 |
+ | product_coupon.display_info.combo_package_list | array[object] | false | 【适用商品组合】 当 `scope` 为 `SINGLE` 必填，用于对外展示，其他优惠范围选填。最多配置 50 个组合 |
+-| product_coupon.display_info.combo_package_list.name | string(15) | true | 【适用商品名】 长度不超过15个UTF-8字符 |
++| product_coupon.display_info.combo_package_list.name | string(25) | true | 【适用商品名】 长度不超过25个UTF-8字符 |
+ | product_coupon.display_info.combo_package_list.pick_count | integer | true | 【可选单品数量】 用户可以从 `choice_list` 中选择的选项数量，例如 10 选 3，则这里填 3 |
+ | product_coupon.display_info.combo_package_list.choice_list | array[object] | true | 【单品列表】 套餐内包含的选项列表，记录每个单品的信息，最多99个单品，且不能少于设置的 `pick_count` 数量 |
+-| product_coupon.display_info.combo_package_list.choice_list.name | string(15) | true | 【单品名称】 长度不超过15个UTF-8字符 |
++| product_coupon.display_info.combo_package_list.choice_list.name | string(25) | true | 【单品名称】 长度不超过25个UTF-8字符 |
+ | product_coupon.display_info.combo_package_list.choice_list.price | integer | true | 【单品价格】 单位为分，必须大于0。 |
+ | product_coupon.display_info.combo_package_list.choice_list.count | integer | true | 【单品数量】 最多99个 |
+-| product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+ | product_coupon.display_info.combo_package_list.choice_list.mini_program_appid | string | false | 【单品跳转小程序AppID】 品牌方或服务商可展示单品的小程序AppID，小程序需与品牌方或服务商存在绑定关系，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_path` 一同填写。 |
+ | product_coupon.display_info.combo_package_list.choice_list.mini_program_path | string | false | 【单品跳转小程序路径】 单品展示信息在小程序内的跳转路径，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_appid` 一同填写。 |
+ | product_coupon.out_product_no | string | false | 【外部商品ID】 商户创建商品券时主动传入的外部商品ID，原样返回 |
+@@ -130,6 +132,8 @@
+ | product_coupon.deactivate_time | string | false | 【失效时间】 当且仅当 `state` 为 `DEACTIVATED` 时提供，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | product_coupon.deactivate_reason | string(150) | false | 【失效原因】 当且仅当 `state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781290.md)】时传入的失效原因 |
+ | product_coupon.brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
++| product_coupon.available_product_no_list | array[string] | false | 【可用商品编码列表】 商户创建商品券时主动传入的可用商品编码，原样返回 |
++| product_coupon.business_mode | string | true | 【业务模式】 商品券的业务模式；本能力上线前创建的存量商品券统一返回 `FREE`<br>可选取值<br><ul><li>`FREE`:  普通券，用户可直接领取。</li></ul> |
+ | stock | object | true | 【批次信息】 该用户商品券发券时使用的批次详情 |
+ | stock.product_coupon_id | string(40) | true | 【商品券ID】 商品券的唯一标识，由微信支付生成 |
+ | stock.stock_id | string(40) | true | 【批次ID】 商品券批次的唯一标识，由微信支付生成 |
+@@ -144,51 +148,51 @@
+ | stock.stock_send_rule.max_count_per_user | integer | true | 【每个用户领取次数上限】 每个用户最多可领取本批次的次数，最多 100 次。 |
+ | stock.single_usage_rule | object | false | 【单券使用规则】 当且仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供 |
+ | stock.single_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | stock.single_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.single_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | stock.single_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | stock.single_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | stock.progressive_bundle_usage_rule | object | false | 【多次优惠使用规则】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他场景不提供 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 时必填，其他类型不应填写 |
+-| stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+-| stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写\` |
+-| stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写` |
++| stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | stock.progressive_bundle_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 时必填，其他类型不应填写 |
+-| stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | stock.stock_bundle_info | object | false | 【批次组信息】 批次所在批次组信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | stock.stock_bundle_info.stock_bundle_id | string(40) | true | 【批次所属批次组ID】 商品券批次组的唯一标识，【 [创建商品券(多次优惠)](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md)】或【 [添加商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280622.md)】时由微信支付生成 |
+@@ -209,16 +213,12 @@
+ | stock.coupon_display_info.code_display_mode | string | true | 【用户商品券Code展示模式】 决定用户商品券Code在卡包中的展示形态<br>可选取值<br><ul><li>`INVISIBLE`:  不展示Code</li><li>`BARCODE`:  条形码</li><li>`QRCODE`:  二维码</li></ul> |
+ | stock.coupon_display_info.background_color | string | false | 【背景颜色】 券的背景颜色，可设置10种颜色，色值请参考下方说明。颜色取值为颜色图中的颜色名称，不填默认为 `Color020` 。<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/be0dc4f4366fa18064e45fcadb9c7520.png) |
+ | stock.coupon_display_info.entrance_mini_program | object | false | 【小程序入口】 展示跳转小程序的入口 |
+-| stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方小程序的AppID，可在微信公众平台查看，该小程序与品牌存在绑定关系 |
++| stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方或服务商小程序的AppID，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该小程序与品牌或服务商存在绑定关系 |
+ | stock.coupon_display_info.entrance_mini_program.path | string | true | 【小程序跳转路径】 品牌方小程序内部跳转路径 |
+ | stock.coupon_display_info.entrance_mini_program.entrance_wording | string(5) | true | 【入口文案】 小程序入口文案，长度不超过5个UTF-8字符 |
+ | stock.coupon_display_info.entrance_mini_program.guidance_wording | string(6) | true | 【引导文案】 小程序入口引导文案，长度不超过6个UTF-8字符 |
+ | stock.coupon_display_info.entrance_official_account | object | false | 【公众号入口】 展示跳转公众号的入口 |
+-| stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在微信公众平台查看，该公众号应与品牌方存在绑定关系 |
+-| stock.coupon_display_info.entrance_finder | object | false | 【视频号入口】 展示跳转视频号的入口 |
+-| stock.coupon_display_info.entrance_finder.finder_id | string | true | 【视频号ID】 关联视频号将展示在优惠券详情的顶部右侧，该视频号应与品牌方存在绑定关系 |
+-| stock.coupon_display_info.entrance_finder.finder_video_id | string | true | 【视频号视频ID】 券详情视频内容，支持配置关联视频号下的具体视频内容 |
+-| stock.coupon_display_info.entrance_finder.finder_video_cover_image_url | string | true | 【视频号封面图】 截取的视频号图片将在券到期提醒消息、券详情中展示，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>图片尺寸：716像素（宽）\*402像素（高）</li><li>图片大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该公众号应与品牌方或服务商存在绑定关系 |
+ | stock.notify_config | object | true | 【事件通知配置】 发生券相关事件时，微信支付会向服务商发送通知，需要提供通知相关配置 |
+ | stock.notify_config.notify_appid | string | true | 【事件通知AppID】 服务商或者品牌的AppID，支持小程序、服务号、公众号、APP类型的AppID，可在微信公众平台查看，用于券事件通知时计算用户的OpenID，需要与服务商或者品牌存在绑定关系 |
+ | stock.store_scope | string | true | 【可用门店范围】 控制该批次可以在品牌下哪些门店使用<br>可选取值<br><ul><li>`NONE`:  无关联门店，该批次对外不展示可用门店信息</li><li>`ALL`:  所有门店可用，该批次在品牌下的所有门店可用，品牌无需为该批次关联门店列表</li><li>`SPECIFIC`:  特定门店可用，品牌需调用关联门店接口关联门店，关联后该批次在关联的门店可用</li></ul> |
+@@ -233,24 +233,22 @@
+ | attach | string | false | 【自定义附加信息】 调用发券接口时品牌方使用 `attach` 字段主动设置的附加信息。微信支付不会解析该信息，仅在查询用户商品券和回调中原样返回。<br>注： 发券渠道多样，只有品牌方通过发券接口发放的券才会在查询和回调中携带此字段，其他渠道发放的券 `attach` 为空。 |
+ | channel_custom_info | string(1000) | false | 【渠道自定义信息】 使用微信支付提供的其他渠道（比如「摇一摇有优惠」）发放商品券时，渠道可能会设置该渠道特定的自定义信息，请根据 `send_channel` 字段判断如何解析本字段。不同渠道的自定义信息格式不同，请根据对应渠道的文档解析。 |
+ | coupon_tag_info | object | false | 【用户商品券标签信息】 用户商品券标签信息 |
+-| coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER`:  会员标签，标识该用户商品券为会员券</li></ul> |
+-| coupon_tag_info.member_tag_info | object | false | 【会员标签信息】 当用户商品券标签列表中有 `MEMBER` 时，该字段必填 |
+-| coupon_tag_info.member_tag_info.member_card_id | string | false | 【会员卡模板ID】 通过 [商家名片会员API](https://pay.weixin.qq.com/doc/v3/partner/4015336970.md) 创建会员卡模板成功后，获得的会员卡模板ID |
++| coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER_ACTIVITY`:  会员活动标签，标识该用户券为会员活动券</li></ul> |
+ ## 错误码
+ 
+ 以下是本接口返回的错误码列表。详细错误码规则，请参考[微信支付接口规则-错误码和错误提示](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md#%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E9%94%99%E8%AF%AF%E6%8F%90%E7%A4%BA)
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+... 已截断其余 40 行 diff
+```
+
+### 指定券状态查询用户商品券列表
+- ID: `4016435703`
+- 路径: 商品券（多次优惠） > API列表 > 商品券查询
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4016435703.md
+- 更新时间变更: 2025-11-07 06:31:39 -> 2026-12-18 08:31:52
+- 本地文件: `pages/4016435703.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2025.11.07
++>更新时间：2026.12.18
+ 
+ 品牌方可以通过本接口查询已经发放给用户的特定状态的商品券
+ 
+@@ -35,7 +35,7 @@
+ | --- |  --- | --- | --- |
+ | product_coupon_id | string | false | 【商品券ID】 商品券的唯一标识， [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4015781289.md) 时由微信支付生成。查询指定商品券下的用户商品券列表，不传入时查询范围扩大至品牌下的所有商品券 |
+ | stock_id | string | false | 【批次ID】 商品券批次的唯一标识，商品券批次创建时由微信支付生成（可使用【 [创建商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781289.md)】或【 [添加商品券批次API](https://pay.weixin.qq.com/doc/v3/partner/4015781304.md)】创建）。查询指定商品券批次下的用户商品券列表。 |
+-| appid | string | true | 【公众账号ID】 公众账号ID也称AppID，是（微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后在服务商平台中绑定，详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)。 |
++| appid | string | true | 【公众账号ID】 公众账号ID也称AppID，是（微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后与品牌方或服务商绑定（详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)）。 |
+ | coupon_state | string | false | 【用户商品券状态】 查询指定状态的用户商品券<br>可选取值<br><ul><li>`CONFIRMING`:  待确认，用户商品券发放需要品牌方调用【 [确认发放用户商品券API(单券)](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】或【 [确认发放用户商品券API(多次优惠)](https://pay.weixin.qq.com/doc/v3/partner/4016435562.md)】后才能生效</li><li>`PENDING`:  已发放待生效，用户商品券已发放成功但尚未到达可用开始时间</li><li>`EFFECTIVE`:  已生效，用户商品券已成功发放且到达可用开始时间</li><li>`USED`:  已核销，用户商品券已核销</li><li>`EXPIRED`:  已过期，用户商品券已超过有效期，不再可用</li><li>`DELETED`:  已删除，用户主动删除该券</li><li>`DEACTIVATED`:  已失效，品牌方主动调用【 [失效用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781578.md)】或【 [失效用户商品券组API](https://pay.weixin.qq.com/doc/v3/partner/4016280658.md)】使用户商品券失效</li></ul> |
+ | user_coupon_bundle_id | string | false | 【用户券组ID】 用户券组的唯一标识，【 [向用户发放商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280664.md)】时由微信支付生成，用于查询特定用户券组内的券 |
+ | page_size | integer | false | 【分页大小】 单次拉取的数据条数上限，不填默认为20，最大值50 |
+@@ -55,7 +55,7 @@
+ | user_coupon_list.valid_end_time | string | true | 【有效期结束时间】 用户商品券可用结束时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | user_coupon_list.receive_time | string | true | 【领券时间】 用户领券时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | user_coupon_list.send_request_no | string(128) | true | 【发券请求单号】 发券时传入的请求流水号 |
+-| user_coupon_list.send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li></ul> |
++| user_coupon_list.send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li><li>`MEMBER`:  会员，品牌方通过会员相关活动或渠道进行发券</li><li>`STICKER_GIFT`:  贴图有礼，用户参与品牌贴图有礼活动后发放</li></ul> |
+ | user_coupon_list.confirm_request_no | string | false | 【确认请求单号】 品牌方确认发券请求时传入的的请求流水号。当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。 |
+ | user_coupon_list.confirm_time | string | false | 【确认发放时间】 品牌方确认发券时间，当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | user_coupon_list.deactivate_request_no | string(128) | false | 【失效请求单号】 品牌方失效券请求时传入的的请求流水号。当且仅当 `coupon_state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781578.md)】或【 [失效用户商品券组API](https://pay.weixin.qq.com/doc/v3/partner/4016280658.md)】时传入的请求流水号 |
+@@ -73,10 +73,11 @@
+ | user_coupon_list.single_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | user_coupon_list.single_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | user_coupon_list.single_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| user_coupon_list.single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| user_coupon_list.single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | user_coupon_list.single_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | user_coupon_list.single_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | user_coupon_list.single_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| user_coupon_list.single_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | user_coupon_list.progressive_bundle_usage_detail | object | false | 【多次优惠使用详情】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | user_coupon_list.progressive_bundle_usage_detail.use_request_no | string | false | 【券核销请求单号】 券核销的请求流水号，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供 |
+ | user_coupon_list.progressive_bundle_usage_detail.use_time | string | false | 【券核销时间】 券被核销的时间，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+@@ -89,10 +90,11 @@
+ | user_coupon_list.progressive_bundle_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | user_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | user_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| user_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| user_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | user_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | user_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | user_coupon_list.progressive_bundle_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| user_coupon_list.progressive_bundle_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | user_coupon_list.user_product_coupon_bundle_info | object | false | 【用户券组信息】 当前用户券所属用户券组的信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | user_coupon_list.user_product_coupon_bundle_info.user_coupon_bundle_id | string | true | 【用户券组ID】 本券所属的用户券组ID，【 [向用户发放商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280664.md)】时由微信支付生成 |
+ | user_coupon_list.user_product_coupon_bundle_info.user_coupon_bundle_index | integer | true | 【用户券组内索引】 本券在所属用户券组内的序号，从 0 开始编号 |
+@@ -105,28 +107,28 @@
+ | user_coupon_list.product_coupon.usage_mode | string | true | 【使用模式】 商品券使用模式<br>可选取值<br><ul><li>`SINGLE`:  单券，即用户只能使用一次，使用后券失效</li><li>`PROGRESSIVE_BUNDLE`:  多次优惠，由一组批次组成，每阶梯次序对应一个批次。用户按顺序使用，每次核销后发放下一张券，直到用完为止</li></ul> |
+ | user_coupon_list.product_coupon.single_usage_info | object | false | 【单券模式信息】 单券模式配置信息，仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供。 |
+ | user_coupon_list.product_coupon.single_usage_info.normal_coupon | object | false | 【满减券使用规则】 本商品券内所有批次均以此规则提供满减优惠，当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| user_coupon_list.product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_coupon_list.product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_coupon_list.product_coupon.single_usage_info.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | user_coupon_list.product_coupon.single_usage_info.discount_coupon | object | false | 【折扣券使用规则】 本商品券内所有批次均以此规则提供折扣优惠，当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| user_coupon_list.product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_coupon_list.product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_coupon_list.product_coupon.single_usage_info.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | user_coupon_list.product_coupon.progressive_bundle_usage_info | object | false | 【多次优惠模式信息】 多次优惠模式配置信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他模式不提供。 |
+ | user_coupon_list.product_coupon.progressive_bundle_usage_info.count | integer | true | 【可使用次数】 多次优惠领取后用户可使用次数，最少3次，最多15次 |
+ | user_coupon_list.product_coupon.progressive_bundle_usage_info.interval_days | integer | false | 【多次优惠使用间隔天数】 多次优惠多次使用之间需要间隔的天数，最高7天。例如：<br><ul><li>间隔 `0` 天表示不限制，使用后当天仍然可以继续使用下一次优惠</li><li>间隔 `1` 天表示使用后当天不再可用，下一次优惠需要等到次日 00:00:00 才能使用</li><li>间隔 `2` 天表示使用后当天和次日不再可用，下一次优惠需要等到第三天 00:00:00 才能使用</li><li>依此类推……</li></ul><br>默认情况下为 `0` 天，即不限制，使用后当天仍然可以继续使用下一次优惠 |
+ | user_coupon_list.product_coupon.display_info | object | true | 【展示信息】 商品券展示信息 |
+-| user_coupon_list.product_coupon.display_info.name | string(15) | true | 【商品券名称】 商品券名称，长度为3-15个UTF-8字符 |
+-| user_coupon_list.product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+-| user_coupon_list.product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
+-| user_coupon_list.product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| user_coupon_list.product_coupon.display_info.name | string(25) | true | 【商品券名称】 商品券名称，长度为3-25个UTF-8字符 |
++| user_coupon_list.product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| user_coupon_list.product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
++| user_coupon_list.product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
+ | user_coupon_list.product_coupon.display_info.original_price | integer | false | 【商品原价】 单位为分，用于对外展示，最大为 10000000。不填写时默认为 0 |
+ | user_coupon_list.product_coupon.display_info.combo_package_list | array[object] | false | 【适用商品组合】 当 `scope` 为 `SINGLE` 必填，用于对外展示，其他优惠范围选填。最多配置 50 个组合 |
+-| user_coupon_list.product_coupon.display_info.combo_package_list.name | string(15) | true | 【适用商品名】 长度不超过15个UTF-8字符 |
++| user_coupon_list.product_coupon.display_info.combo_package_list.name | string(25) | true | 【适用商品名】 长度不超过25个UTF-8字符 |
+ | user_coupon_list.product_coupon.display_info.combo_package_list.pick_count | integer | true | 【可选单品数量】 用户可以从 `choice_list` 中选择的选项数量，例如 10 选 3，则这里填 3 |
+ | user_coupon_list.product_coupon.display_info.combo_package_list.choice_list | array[object] | true | 【单品列表】 套餐内包含的选项列表，记录每个单品的信息，最多99个单品，且不能少于设置的 `pick_count` 数量 |
+-| user_coupon_list.product_coupon.display_info.combo_package_list.choice_list.name | string(15) | true | 【单品名称】 长度不超过15个UTF-8字符 |
++| user_coupon_list.product_coupon.display_info.combo_package_list.choice_list.name | string(25) | true | 【单品名称】 长度不超过25个UTF-8字符 |
+ | user_coupon_list.product_coupon.display_info.combo_package_list.choice_list.price | integer | true | 【单品价格】 单位为分，必须大于0。 |
+ | user_coupon_list.product_coupon.display_info.combo_package_list.choice_list.count | integer | true | 【单品数量】 最多99个 |
+-| user_coupon_list.product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| user_coupon_list.product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+ | user_coupon_list.product_coupon.display_info.combo_package_list.choice_list.mini_program_appid | string | false | 【单品跳转小程序AppID】 品牌方或服务商可展示单品的小程序AppID，小程序需与品牌方或服务商存在绑定关系，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_path` 一同填写。 |
+ | user_coupon_list.product_coupon.display_info.combo_package_list.choice_list.mini_program_path | string | false | 【单品跳转小程序路径】 单品展示信息在小程序内的跳转路径，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_appid` 一同填写。 |
+ | user_coupon_list.product_coupon.out_product_no | string | false | 【外部商品ID】 商户创建商品券时主动传入的外部商品ID，原样返回 |
+@@ -135,6 +137,8 @@
+ | user_coupon_list.product_coupon.deactivate_time | string | false | 【失效时间】 当且仅当 `state` 为 `DEACTIVATED` 时提供，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | user_coupon_list.product_coupon.deactivate_reason | string(150) | false | 【失效原因】 当且仅当 `state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781290.md)】时传入的失效原因 |
+ | user_coupon_list.product_coupon.brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
++| user_coupon_list.product_coupon.available_product_no_list | array[string] | false | 【可用商品编码列表】 商户创建商品券时主动传入的可用商品编码，原样返回 |
++| user_coupon_list.product_coupon.business_mode | string | true | 【业务模式】 商品券的业务模式；本能力上线前创建的存量商品券统一返回 `FREE`<br>可选取值<br><ul><li>`FREE`:  普通券，用户可直接领取。</li></ul> |
+ | user_coupon_list.stock | object | true | 【批次信息】 该用户商品券发券时使用的批次详情 |
+ | user_coupon_list.stock.product_coupon_id | string(40) | true | 【商品券ID】 商品券的唯一标识，由微信支付生成 |
+ | user_coupon_list.stock.stock_id | string(40) | true | 【批次ID】 商品券批次的唯一标识，由微信支付生成 |
+@@ -149,51 +153,51 @@
+ | user_coupon_list.stock.stock_send_rule.max_count_per_user | integer | true | 【每个用户领取次数上限】 每个用户最多可领取本批次的次数，最多 100 次。 |
+ | user_coupon_list.stock.single_usage_rule | object | false | 【单券使用规则】 当且仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供 |
+ | user_coupon_list.stock.single_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| user_coupon_list.stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| user_coupon_list.stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| user_coupon_list.stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| user_coupon_list.stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | user_coupon_list.stock.single_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | user_coupon_list.stock.single_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | user_coupon_list.stock.single_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | user_coupon_list.stock.single_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | user_coupon_list.stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| user_coupon_list.stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| user_coupon_list.stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| user_coupon_list.stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| user_coupon_list.stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | user_coupon_list.stock.single_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | user_coupon_list.stock.single_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | user_coupon_list.stock.single_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | user_coupon_list.stock.single_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | user_coupon_list.stock.single_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| user_coupon_list.stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_coupon_list.stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_coupon_list.stock.single_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | user_coupon_list.stock.single_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| user_coupon_list.stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_coupon_list.stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_coupon_list.stock.single_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | user_coupon_list.stock.single_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| user_coupon_list.stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_coupon_list.stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_coupon_list.stock.single_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule | object | false | 【多次优惠使用规则】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他场景不提供 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 时必填，其他类型不应填写 |
+-| user_coupon_list.stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_coupon_list.stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+-| user_coupon_list.stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写\` |
+-| user_coupon_list.stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_coupon_list.stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写` |
++| user_coupon_list.stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 时必填，其他类型不应填写 |
+-| user_coupon_list.stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_coupon_list.stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_coupon_list.stock.progressive_bundle_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | user_coupon_list.stock.stock_bundle_info | object | false | 【批次组信息】 批次所在批次组信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | user_coupon_list.stock.stock_bundle_info.stock_bundle_id | string(40) | true | 【批次所属批次组ID】 商品券批次组的唯一标识，【 [创建商品券(多次优惠)](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md)】或【 [添加商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280622.md)】时由微信支付生成 |
+@@ -214,16 +218,12 @@
+ | user_coupon_list.stock.coupon_display_info.code_display_mode | string | true | 【用户商品券Code展示模式】 决定用户商品券Code在卡包中的展示形态<br>可选取值<br><ul><li>`INVISIBLE`:  不展示Code</li><li>`BARCODE`:  条形码</li><li>`QRCODE`:  二维码</li></ul> |
+ | user_coupon_list.stock.coupon_display_info.background_color | string | false | 【背景颜色】 券的背景颜色，可设置10种颜色，色值请参考下方说明。颜色取值为颜色图中的颜色名称，不填默认为 `Color020` 。<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/be0dc4f4366fa18064e45fcadb9c7520.png) |
+ | user_coupon_list.stock.coupon_display_info.entrance_mini_program | object | false | 【小程序入口】 展示跳转小程序的入口 |
+-| user_coupon_list.stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方小程序的AppID，可在微信公众平台查看，该小程序与品牌存在绑定关系 |
++| user_coupon_list.stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方或服务商小程序的AppID，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该小程序与品牌或服务商存在绑定关系 |
+ | user_coupon_list.stock.coupon_display_info.entrance_mini_program.path | string | true | 【小程序跳转路径】 品牌方小程序内部跳转路径 |
+ | user_coupon_list.stock.coupon_display_info.entrance_mini_program.entrance_wording | string(5) | true | 【入口文案】 小程序入口文案，长度不超过5个UTF-8字符 |
+ | user_coupon_list.stock.coupon_display_info.entrance_mini_program.guidance_wording | string(6) | true | 【引导文案】 小程序入口引导文案，长度不超过6个UTF-8字符 |
+ | user_coupon_list.stock.coupon_display_info.entrance_official_account | object | false | 【公众号入口】 展示跳转公众号的入口 |
+-| user_coupon_list.stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在微信公众平台查看，该公众号应与品牌方存在绑定关系 |
+-| user_coupon_list.stock.coupon_display_info.entrance_finder | object | false | 【视频号入口】 展示跳转视频号的入口 |
+-| user_coupon_list.stock.coupon_display_info.entrance_finder.finder_id | string | true | 【视频号ID】 关联视频号将展示在优惠券详情的顶部右侧，该视频号应与品牌方存在绑定关系 |
+-| user_coupon_list.stock.coupon_display_info.entrance_finder.finder_video_id | string | true | 【视频号视频ID】 券详情视频内容，支持配置关联视频号下的具体视频内容 |
+-| user_coupon_list.stock.coupon_display_info.entrance_finder.finder_video_cover_image_url | string | true | 【视频号封面图】 截取的视频号图片将在券到期提醒消息、券详情中展示，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>图片尺寸：716像素（宽）\*402像素（高）</li><li>图片大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| user_coupon_list.stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该公众号应与品牌方或服务商存在绑定关系 |
+ | user_coupon_list.stock.notify_config | object | true | 【事件通知配置】 发生券相关事件时，微信支付会向服务商发送通知，需要提供通知相关配置 |
+ | user_coupon_list.stock.notify_config.notify_appid | string | true | 【事件通知AppID】 服务商或者品牌的AppID，支持小程序、服务号、公众号、APP类型的AppID，可在微信公众平台查看，用于券事件通知时计算用户的OpenID，需要与服务商或者品牌存在绑定关系 |
+ | user_coupon_list.stock.store_scope | string | true | 【可用门店范围】 控制该批次可以在品牌下哪些门店使用<br>可选取值<br><ul><li>`NONE`:  无关联门店，该批次对外不展示可用门店信息</li><li>`ALL`:  所有门店可用，该批次在品牌下的所有门店可用，品牌无需为该批次关联门店列表</li><li>`SPECIFIC`:  特定门店可用，品牌需调用关联门店接口关联门店，关联后该批次在关联的门店可用</li></ul> |
+@@ -238,9 +238,7 @@
+ | user_coupon_list.attach | string | false | 【自定义附加信息】 调用发券接口时品牌方使用 `attach` 字段主动设置的附加信息。微信支付不会解析该信息，仅在查询用户商品券和回调中原样返回。<br>注： 发券渠道多样，只有品牌方通过发券接口发放的券才会在查询和回调中携带此字段，其他渠道发放的券 `attach` 为空。 |
+ | user_coupon_list.channel_custom_info | string(1000) | false | 【渠道自定义信息】 使用微信支付提供的其他渠道（比如「摇一摇有优惠」）发放商品券时，渠道可能会设置该渠道特定的自定义信息，请根据 `send_channel` 字段判断如何解析本字段。不同渠道的自定义信息格式不同，请根据对应渠道的文档解析。 |
+ | user_coupon_list.coupon_tag_info | object | false | 【用户商品券标签信息】 用户商品券标签信息 |
+-| user_coupon_list.coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER`:  会员标签，标识该用户商品券为会员券</li></ul> |
+-| user_coupon_list.coupon_tag_info.member_tag_info | object | false | 【会员标签信息】 当用户商品券标签列表中有 `MEMBER` 时，该字段必填 |
+-| user_coupon_list.coupon_tag_info.member_tag_info.member_card_id | string | false | 【会员卡模板ID】 通过 [商家名片会员API](https://pay.weixin.qq.com/doc/v3/partner/4015336970.md) 创建会员卡模板成功后，获得的会员卡模板ID |
++| user_coupon_list.coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER_ACTIVITY`:  会员活动标签，标识该用户券为会员活动券</li></ul> |
+ | user_coupon_list.brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
+ | next_page_token | string(100) | false | 【下一页Token】 分页查询时，如果还有更多数据，会返回下一页的Token，请在下一次查询时设置在 `page_token` 中；如果已无更多数据，则不返回此字段。 |
+ ## 错误码
+@@ -249,14 +247,14 @@
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+... 已截断其余 39 行 diff
+```
+
+### 失效用户商品券组
+- ID: `4016280658`
+- 路径: 商品券（多次优惠） > API列表 > 商品券失效与退券
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4016280658.md
+- 更新时间变更: 2025-11-20 03:00:30 -> 2026-12-18 08:31:55
+- 本地文件: `pages/4016280658.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2025.11.20
++>更新时间：2026.12.18
+ 
+ 服务商可以通过本接口将用户商品券组内的所有商品券同步失效
+ 
+@@ -37,7 +37,7 @@
+ | --- |  --- | --- | --- |
+ | product_coupon_id | string | true | 【商品券ID】 商品券的唯一标识， [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md) 时由微信支付生成 |
+ | stock_bundle_id | string | true | 【批次组ID】 商品券批次组的唯一标识，【 [创建商品券(多次优惠)](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md)】或【 [添加商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280622.md)】时由微信支付生成，请确保该批次组属于 `product_coupon_id` 对应的商品券 |
+-| appid | string | true | 【公众账号ID】 公众账号ID也称AppID，是（微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后在服务商平台中绑定，详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)。 |
++| appid | string | true | 【公众账号ID】 公众账号ID也称AppID，是（微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后与品牌方或服务商绑定（详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)）。 |
+ | out_request_no | string(40) | true | 【失效请求单号】 品牌失效用户商品券的请求流水号，品牌侧需保持唯一性，可使用 数字、大小写字母、下划线 `_`、短横线 `-` 组成，长度在6-40个字符之间 |
+ | deactivate_reason | string(150) | true | 【失效原因】 记录用户商品券的失效原因，长度不超过150个UTF-8字符 |
+ | brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
+@@ -55,7 +55,7 @@
+ | user_product_coupon_list.valid_end_time | string | true | 【有效期结束时间】 用户商品券可用结束时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | user_product_coupon_list.receive_time | string | true | 【领券时间】 用户领券时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | user_product_coupon_list.send_request_no | string(128) | true | 【发券请求单号】 发券时传入的请求流水号 |
+-| user_product_coupon_list.send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li></ul> |
++| user_product_coupon_list.send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li><li>`MEMBER`:  会员，品牌方通过会员相关活动或渠道进行发券</li><li>`STICKER_GIFT`:  贴图有礼，用户参与品牌贴图有礼活动后发放</li></ul> |
+ | user_product_coupon_list.confirm_request_no | string | false | 【确认请求单号】 品牌方确认发券请求时传入的的请求流水号。当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4016435562.md)】后提供。 |
+ | user_product_coupon_list.confirm_time | string | false | 【确认发放时间】 品牌方确认发券时间，当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4016435562.md)】后提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | user_product_coupon_list.deactivate_request_no | string(128) | false | 【失效请求单号】 品牌方失效券请求时传入的的请求流水号。当且仅当 `coupon_state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781578.md)】或【 [失效用户商品券组API](https://pay.weixin.qq.com/doc/v3/partner/4016280658.md)】时传入的请求流水号 |
+@@ -73,10 +73,11 @@
+ | user_product_coupon_list.progressive_bundle_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | user_product_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | user_product_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| user_product_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| user_product_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | user_product_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | user_product_coupon_list.progressive_bundle_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | user_product_coupon_list.progressive_bundle_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| user_product_coupon_list.progressive_bundle_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | user_product_coupon_list.user_product_coupon_bundle_info | object | true | 【用户券组信息】 当前用户券所属用户券组的信息 |
+ | user_product_coupon_list.user_product_coupon_bundle_info.user_coupon_bundle_id | string | true | 【用户券组ID】 本券所属的用户券组ID，【 [向用户发放商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280664.md)】时由微信支付生成 |
+ | user_product_coupon_list.user_product_coupon_bundle_info.user_coupon_bundle_index | integer | true | 【用户券组内索引】 本券在所属用户券组内的序号，从 0 开始编号 |
+@@ -89,28 +90,28 @@
+ | user_product_coupon_list.product_coupon.usage_mode | string | true | 【使用模式】 商品券使用模式<br>可选取值<br><ul><li>`SINGLE`:  单券，即用户只能使用一次，使用后券失效</li><li>`PROGRESSIVE_BUNDLE`:  多次优惠，由一组批次组成，每阶梯次序对应一个批次。用户按顺序使用，每次核销后发放下一张券，直到用完为止</li></ul> |
+ | user_product_coupon_list.product_coupon.single_usage_info | object | false | 【单券模式信息】 单券模式配置信息，仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供。 |
+ | user_product_coupon_list.product_coupon.single_usage_info.normal_coupon | object | false | 【满减券使用规则】 本商品券内所有批次均以此规则提供满减优惠，当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| user_product_coupon_list.product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_product_coupon_list.product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_product_coupon_list.product_coupon.single_usage_info.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | user_product_coupon_list.product_coupon.single_usage_info.discount_coupon | object | false | 【折扣券使用规则】 本商品券内所有批次均以此规则提供折扣优惠，当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| user_product_coupon_list.product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_product_coupon_list.product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_product_coupon_list.product_coupon.single_usage_info.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | user_product_coupon_list.product_coupon.progressive_bundle_usage_info | object | false | 【多次优惠模式信息】 多次优惠模式配置信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他模式不提供。 |
+ | user_product_coupon_list.product_coupon.progressive_bundle_usage_info.count | integer | true | 【可使用次数】 多次优惠领取后用户可使用次数，最少3次，最多15次 |
+ | user_product_coupon_list.product_coupon.progressive_bundle_usage_info.interval_days | integer | false | 【多次优惠使用间隔天数】 多次优惠多次使用之间需要间隔的天数，最高7天。例如：<br><ul><li>间隔 `0` 天表示不限制，使用后当天仍然可以继续使用下一次优惠</li><li>间隔 `1` 天表示使用后当天不再可用，下一次优惠需要等到次日 00:00:00 才能使用</li><li>间隔 `2` 天表示使用后当天和次日不再可用，下一次优惠需要等到第三天 00:00:00 才能使用</li><li>依此类推……</li></ul><br>默认情况下为 `0` 天，即不限制，使用后当天仍然可以继续使用下一次优惠 |
+ | user_product_coupon_list.product_coupon.display_info | object | true | 【展示信息】 商品券展示信息 |
+-| user_product_coupon_list.product_coupon.display_info.name | string(15) | true | 【商品券名称】 商品券名称，长度为3-15个UTF-8字符 |
+-| user_product_coupon_list.product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4016435731.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+-| user_product_coupon_list.product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4016435731.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
+-| user_product_coupon_list.product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4016435731.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| user_product_coupon_list.product_coupon.display_info.name | string(25) | true | 【商品券名称】 商品券名称，长度为3-25个UTF-8字符 |
++| user_product_coupon_list.product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4016435731.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| user_product_coupon_list.product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4016435731.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
++| user_product_coupon_list.product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4016435731.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
+ | user_product_coupon_list.product_coupon.display_info.original_price | integer | false | 【商品原价】 单位为分，用于对外展示，最大为 10000000。不填写时默认为 0 |
+ | user_product_coupon_list.product_coupon.display_info.combo_package_list | array[object] | false | 【适用商品组合】 当 `scope` 为 `SINGLE` 必填，用于对外展示，其他优惠范围选填。最多配置 50 个组合 |
+-| user_product_coupon_list.product_coupon.display_info.combo_package_list.name | string(15) | true | 【适用商品名】 长度不超过15个UTF-8字符 |
++| user_product_coupon_list.product_coupon.display_info.combo_package_list.name | string(25) | true | 【适用商品名】 长度不超过25个UTF-8字符 |
+ | user_product_coupon_list.product_coupon.display_info.combo_package_list.pick_count | integer | true | 【可选单品数量】 用户可以从 `choice_list` 中选择的选项数量，例如 10 选 3，则这里填 3 |
+ | user_product_coupon_list.product_coupon.display_info.combo_package_list.choice_list | array[object] | true | 【单品列表】 套餐内包含的选项列表，记录每个单品的信息，最多99个单品，且不能少于设置的 `pick_count` 数量 |
+-| user_product_coupon_list.product_coupon.display_info.combo_package_list.choice_list.name | string(15) | true | 【单品名称】 长度不超过15个UTF-8字符 |
++| user_product_coupon_list.product_coupon.display_info.combo_package_list.choice_list.name | string(25) | true | 【单品名称】 长度不超过25个UTF-8字符 |
+ | user_product_coupon_list.product_coupon.display_info.combo_package_list.choice_list.price | integer | true | 【单品价格】 单位为分，必须大于0。 |
+ | user_product_coupon_list.product_coupon.display_info.combo_package_list.choice_list.count | integer | true | 【单品数量】 最多99个 |
+-| user_product_coupon_list.product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4016435731.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| user_product_coupon_list.product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4016435731.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+ | user_product_coupon_list.product_coupon.display_info.combo_package_list.choice_list.mini_program_appid | string | false | 【单品跳转小程序AppID】 品牌方或服务商可展示单品的小程序AppID，小程序需与品牌方或服务商存在绑定关系，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_path` 一同填写。 |
+ | user_product_coupon_list.product_coupon.display_info.combo_package_list.choice_list.mini_program_path | string | false | 【单品跳转小程序路径】 单品展示信息在小程序内的跳转路径，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_appid` 一同填写。 |
+ | user_product_coupon_list.product_coupon.out_product_no | string | false | 【外部商品ID】 商户创建商品券时主动传入的外部商品ID，原样返回 |
+@@ -119,6 +120,8 @@
+ | user_product_coupon_list.product_coupon.deactivate_time | string | false | 【失效时间】 当且仅当 `state` 为 `DEACTIVATED` 时提供，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | user_product_coupon_list.product_coupon.deactivate_reason | string(150) | false | 【失效原因】 当且仅当 `state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效商品券API](https://pay.weixin.qq.com/doc/v3/partner/4016434631.md)】时传入的失效原因 |
+ | user_product_coupon_list.product_coupon.brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
++| user_product_coupon_list.product_coupon.available_product_no_list | array[string] | false | 【可用商品编码列表】 商户创建商品券时主动传入的可用商品编码，原样返回 |
++| user_product_coupon_list.product_coupon.business_mode | string | true | 【业务模式】 商品券的业务模式；本能力上线前创建的存量商品券统一返回 `FREE`<br>可选取值<br><ul><li>`FREE`:  普通券，用户可直接领取。</li></ul> |
+ | user_product_coupon_list.stock | object | true | 【批次信息】 该用户商品券发券时使用的批次详情 |
+ | user_product_coupon_list.stock.product_coupon_id | string(40) | true | 【商品券ID】 商品券的唯一标识，由微信支付生成 |
+ | user_product_coupon_list.stock.stock_id | string(40) | true | 【批次ID】 商品券批次的唯一标识，由微信支付生成 |
+@@ -133,27 +136,27 @@
+ | user_product_coupon_list.stock.stock_send_rule.max_count_per_user | integer | true | 【每个用户领取次数上限】 每个用户最多可领取本批次的次数，最多 100 次。 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule | object | false | 【多次优惠使用规则】 本批次属于某个多次优惠批次组，这里记录的是本批次的使用规则，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他场景不提供 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 时必填，其他类型不应填写 |
+-| user_product_coupon_list.stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_product_coupon_list.stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+-| user_product_coupon_list.stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写\` |
+-| user_product_coupon_list.stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_product_coupon_list.stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写` |
++| user_product_coupon_list.stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 时必填，其他类型不应填写 |
+-| user_product_coupon_list.stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| user_product_coupon_list.stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | user_product_coupon_list.stock.progressive_bundle_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | user_product_coupon_list.stock.stock_bundle_info | object | true | 【批次组信息】 本批次所属的商品券批次组信息 |
+ | user_product_coupon_list.stock.stock_bundle_info.stock_bundle_id | string(40) | true | 【批次所属批次组ID】 商品券批次组的唯一标识，【 [创建商品券(多次优惠)](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md)】或【 [添加商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280622.md)】时由微信支付生成 |
+@@ -174,16 +177,12 @@
+ | user_product_coupon_list.stock.coupon_display_info.code_display_mode | string | true | 【用户商品券Code展示模式】 决定用户商品券Code在卡包中的展示形态<br>可选取值<br><ul><li>`INVISIBLE`:  不展示Code</li><li>`BARCODE`:  条形码</li><li>`QRCODE`:  二维码</li></ul> |
+ | user_product_coupon_list.stock.coupon_display_info.background_color | string | false | 【背景颜色】 券的背景颜色，可设置10种颜色，色值请参考下方说明。颜色取值为颜色图中的颜色名称，不填默认为 `Color020` 。<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/be0dc4f4366fa18064e45fcadb9c7520.png) |
+ | user_product_coupon_list.stock.coupon_display_info.entrance_mini_program | object | false | 【小程序入口】 展示跳转小程序的入口 |
+-| user_product_coupon_list.stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方小程序的AppID，可在微信公众平台查看，该小程序与品牌存在绑定关系 |
++| user_product_coupon_list.stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方或服务商小程序的AppID，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该小程序与品牌或服务商存在绑定关系 |
+ | user_product_coupon_list.stock.coupon_display_info.entrance_mini_program.path | string | true | 【小程序跳转路径】 品牌方小程序内部跳转路径 |
+ | user_product_coupon_list.stock.coupon_display_info.entrance_mini_program.entrance_wording | string(5) | true | 【入口文案】 小程序入口文案，长度不超过5个UTF-8字符 |
+ | user_product_coupon_list.stock.coupon_display_info.entrance_mini_program.guidance_wording | string(6) | true | 【引导文案】 小程序入口引导文案，长度不超过6个UTF-8字符 |
+ | user_product_coupon_list.stock.coupon_display_info.entrance_official_account | object | false | 【公众号入口】 展示跳转公众号的入口 |
+-| user_product_coupon_list.stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在微信公众平台查看，该公众号应与品牌方存在绑定关系 |
+-| user_product_coupon_list.stock.coupon_display_info.entrance_finder | object | false | 【视频号入口】 展示跳转视频号的入口 |
+-| user_product_coupon_list.stock.coupon_display_info.entrance_finder.finder_id | string | true | 【视频号ID】 关联视频号将展示在优惠券详情的顶部右侧，该视频号应与品牌方存在绑定关系 |
+-| user_product_coupon_list.stock.coupon_display_info.entrance_finder.finder_video_id | string | true | 【视频号视频ID】 券详情视频内容，支持配置关联视频号下的具体视频内容 |
+-| user_product_coupon_list.stock.coupon_display_info.entrance_finder.finder_video_cover_image_url | string | true | 【视频号封面图】 截取的视频号图片将在券到期提醒消息、券详情中展示，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4016435731.md)】获取的图片URL地址。<br><ul><li>图片尺寸：716像素（宽）\*402像素（高）</li><li>图片大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| user_product_coupon_list.stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该公众号应与品牌方或服务商存在绑定关系 |
+ | user_product_coupon_list.stock.notify_config | object | true | 【事件通知配置】 发生券相关事件时，微信支付会向服务商发送通知，需要提供通知相关配置 |
+ | user_product_coupon_list.stock.notify_config.notify_appid | string | true | 【事件通知AppID】 服务商或者品牌的AppID，支持小程序、服务号、公众号、APP类型的AppID，可在微信公众平台查看，用于券事件通知时计算用户的OpenID，需要与服务商或者品牌存在绑定关系 |
+ | user_product_coupon_list.stock.store_scope | string | true | 【可用门店范围】 控制该批次可以在品牌下哪些门店使用<br>可选取值<br><ul><li>`NONE`:  无关联门店，该批次对外不展示可用门店信息</li><li>`ALL`:  所有门店可用，该批次在品牌下的所有门店可用，品牌无需为该批次关联门店列表</li><li>`SPECIFIC`:  特定门店可用，品牌需调用关联门店接口关联门店，关联后该批次在关联的门店可用</li></ul> |
+@@ -198,9 +197,7 @@
+ | user_product_coupon_list.attach | string | false | 【自定义附加信息】 调用发券接口时品牌方使用 `attach` 字段主动设置的附加信息。微信支付不会解析该信息，仅在查询用户商品券和回调中原样返回。<br>注： 发券渠道多样，只有品牌方通过发券接口发放的券才会在查询和回调中携带此字段，其他渠道发放的券 `attach` 为空。 |
+ | user_product_coupon_list.channel_custom_info | string(1000) | false | 【渠道自定义信息】 使用微信支付提供的其他渠道（比如「摇一摇有优惠」）发放商品券时，渠道可能会设置该渠道特定的自定义信息，请根据 `send_channel` 字段判断如何解析本字段。不同渠道的自定义信息格式不同，请根据对应渠道的文档解析。 |
+ | user_product_coupon_list.coupon_tag_info | object | false | 【用户商品券标签信息】 用户商品券标签信息 |
+-| user_product_coupon_list.coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER`:  会员标签，标识该用户商品券为会员券</li></ul> |
+-| user_product_coupon_list.coupon_tag_info.member_tag_info | object | false | 【会员标签信息】 当用户商品券标签列表中有 `MEMBER` 时，该字段必填 |
+-| user_product_coupon_list.coupon_tag_info.member_tag_info.member_card_id | string | false | 【会员卡模板ID】 通过 [商家名片会员API](https://pay.weixin.qq.com/doc/v3/partner/4015336970.md) 创建会员卡模板成功后，获得的会员卡模板ID |
++| user_product_coupon_list.coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER_ACTIVITY`:  会员活动标签，标识该用户券为会员活动券</li></ul> |
+ | user_product_coupon_list.brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
+ ## 错误码
+ 
+@@ -208,15 +205,15 @@
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+-| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
+-| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
+-| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
+-| 400 | INVALID\_REQUEST | 传入参数不符合业务规则 | 请参考文档中对每个字段的要求以及组合要求，确认请求参数是否满足 |
+-| 404 | NOT\_FOUND | 未找到 product\_coupon\_id 对应的商品券 | 请确认 product\_coupon\_id 存在且属于当前品牌 |
+-| 404 | NOT\_FOUND | 未找到 stock\_id 对应的商品券批次 | 请确认 stock\_id 存在且属于当前商品券 |
+-| 404 | NOT\_FOUND | 未找到 coupon\_code 对应的用户商品券 | 请确认 coupon\_code 存在且属于当前商品券批次，且已发放给用户 |
+-| 429 | RATELIMIT\_EXCEEDED | 请求超过接口频率限制 | 请稍后使用原参数重试 |
++| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
++| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
++| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
++| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
++| 400 | INVALID_REQUEST | 传入参数不符合业务规则 | 请参考文档中对每个字段的要求以及组合要求，确认请求参数是否满足 |
++| 404 | NOT_FOUND | 未找到 product_coupon_id 对应的商品券 | 请确认 product_coupon_id 存在且属于当前品牌 |
++| 404 | NOT_FOUND | 未找到 stock_id 对应的商品券批次 | 请确认 stock_id 存在且属于当前商品券 |
++| 404 | NOT_FOUND | 未找到 coupon_code 对应的用户商品券 | 请确认 coupon_code 存在且属于当前商品券批次，且已发放给用户 |
++| 429 | RATELIMIT_EXCEEDED | 请求超过接口频率限制 | 请稍后使用原参数重试 |
+ 
+ 请求示例
+ 
+@@ -263,7 +260,10 @@
+           "mchid" : "1234567890",
+           "sub_mchid" : "1234567890"
+         },
+-        "saved_amount" : 1000
++        "saved_amount" : 1000,
++        "use_product_no_list" : [
++          "30001267"
++        ]
+       },
+       "user_product_coupon_bundle_info" : {
+         "user_coupon_bundle_id" : "7014123823561283749832",
+@@ -320,7 +320,11 @@
+         "deactivate_request_no" : "1002600620019090123143254436",
+         "deactivate_time" : "2025-06-20T13:29:35+08:00",
+         "deactivate_reason" : "商品已下架",
+-        "brand_id" : "120344"
++        "brand_id" : "120344",
++        "available_product_no_list" : [
++          "30001267"
++        ],
++        "business_mode" : "FREE"
+       },
+... 已截断其余 28 行 diff
+```
+
+### 退券
+- ID: `4016435674`
+- 路径: 商品券（多次优惠） > API列表 > 商品券失效与退券
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4016435674.md
+- 更新时间变更: 2025-11-07 06:30:06 -> 2026-12-18 08:31:48
+- 本地文件: `pages/4016435674.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2025.11.07
++>更新时间：2026.12.18
+ 
+ 服务商可以通过本接口将已经核销用户的商品券退回给用户。
+ 
+@@ -37,7 +37,7 @@
+ | --- |  --- | --- | --- |
+ | product_coupon_id | string | true | 【商品券ID】 商品券的唯一标识， [创建商品券](https://pay.weixin.qq.com/doc/v3/partner/4015781289.md) 时由微信支付生成 |
+ | stock_id | string | true | 【批次ID】 商品券批次的唯一标识，商品券批次创建时由微信支付生成（可使用【 [创建商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781289.md)】或【 [添加商品券批次API](https://pay.weixin.qq.com/doc/v3/partner/4015781304.md)】创建），请确保该批次属于 `product_coupon_id` 对应的商品券 |
+-| appid | string | true | 【公众账号ID】 公众账号ID也称AppID，是（微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后在服务商平台中绑定，详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)。 |
++| appid | string | true | 【公众账号ID】 公众账号ID也称AppID，是（微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后与品牌方或服务商绑定（详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)）。 |
+ | out_request_no | string(40) | true | 【退券请求单号】 品牌退用户商品券的请求流水号，品牌侧需保持唯一性，可使用 数字、大小写字母、下划线 `_`、短横线 `-` 组成，长度在6-40个字符之间 |
+ | brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
+ ## 应答参数
+@@ -52,7 +52,7 @@
+ | valid_end_time | string | true | 【有效期结束时间】 用户商品券可用结束时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | receive_time | string | true | 【领券时间】 用户领券时间。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | send_request_no | string(128) | true | 【发券请求单号】 发券时传入的请求流水号 |
+-| send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li></ul> |
++| send_channel | string | true | 【发券渠道】 描述用户商品券是经由什么渠道发送的<br>可选取值<br><ul><li>`BRAND_MANAGE`:  摇一摇有优惠，通过摇一摇有优惠渠道发放</li><li>`API`:  服务商自主发券，服务商通过发券接口自主发券到商家名片</li><li>`RECEIVE_COMPONENT`:  小程序领券组件，服务商通过小程序领券组件发券</li><li>`MEMBER`:  会员，品牌方通过会员相关活动或渠道进行发券</li><li>`STICKER_GIFT`:  贴图有礼，用户参与品牌贴图有礼活动后发放</li></ul> |
+ | confirm_request_no | string | false | 【确认请求单号】 品牌方确认发券请求时传入的的请求流水号。当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。 |
+ | confirm_time | string | false | 【确认发放时间】 品牌方确认发券时间，当且仅当 品牌方调用【 [确认发放用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781575.md)】后提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+ | deactivate_request_no | string(128) | false | 【失效请求单号】 品牌方失效券请求时传入的的请求流水号。当且仅当 `coupon_state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效用户商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781578.md)】或【 [失效用户商品券组API](https://pay.weixin.qq.com/doc/v3/partner/4016280658.md)】时传入的请求流水号 |
+@@ -70,10 +70,11 @@
+ | single_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | single_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | single_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| single_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | single_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | single_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | single_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| single_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | progressive_bundle_usage_detail | object | false | 【多次优惠使用详情】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | progressive_bundle_usage_detail.use_request_no | string | false | 【券核销请求单号】 券核销的请求流水号，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供 |
+ | progressive_bundle_usage_detail.use_time | string | false | 【券核销时间】 券被核销的时间，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供。遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间） |
+@@ -86,10 +87,11 @@
+ | progressive_bundle_usage_detail.associated_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_trade_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_trade_no` 时可忽略此字段 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info | object | false | 【券核销的关联微信支付分订单信息】 券核销的关联微信支付分订单信息，当且仅当用户商品券状态 `coupon_state` 为 `USED` 时提供,<br>注:<br>1、 `associated_order_info` 与 `associated_pay_score_order_info` 会根据核销请求时的传入参数决定返回对应字段<br>2、订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.order_id | string | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识。<br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付单。 |
+-| progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
++| progressive_bundle_usage_detail.associated_pay_score_order_info.out_order_no | string | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124; 且在同一个商户号下唯一。：<br><ul><li>如果此单为服务商模式下单，则需提供 父商户号 `mchid` 以及 子商户号 `sub_mchid`</li><li>如果此单为直连商户模式下单，则需提供 直连商户号 `mchid`</li></ul><br>注：订单信息必须至少传入 `order_id` 与 `out_order_no` 之一，亦可同时传入，同时传入时应保证二者指向同一笔微信支付服务单。 |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.mchid | string | false | 【商户号】 当提供 `out_order_no` 时此字段必传，否则可以省略。参考如下规则传入：<br><ul><li>若为服务商模式，则此字段为服务商商户号</li><li>若为直连商户模式，则此字段为商户号</li></ul> |
+ | progressive_bundle_usage_detail.associated_pay_score_order_info.sub_mchid | string | false | 【子商户号】 当提供 `out_order_no` 时，参考如下规则传入：<br><ul><li>若为服务商模式，则此字段必填，为子商户号</li><li>若为直连商户模式，则此字段为空</li></ul><br>不提供 `out_order_no` 时可忽略此字段 |
+ | progressive_bundle_usage_detail.saved_amount | integer | false | 【优惠金额】 使用本券的实际优惠金额，单位为分<br>注：<br><ul><li>当本券为全场/品类折扣券（scope= `ALL` 或 `CATEGORY`）时，提供的是传入的值</li></ul> |
++| progressive_bundle_usage_detail.use_product_no_list | array[string] | false | 【核销商品编码列表】 核销商品编码列表<br>注：<br><ul><li>当该券优惠范围为单品或品类且商户核销时传入的商品编码列表正确时提供</li></ul> |
+ | user_product_coupon_bundle_info | object | false | 【用户券组信息】 当前用户券所属用户券组的信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | user_product_coupon_bundle_info.user_coupon_bundle_id | string | true | 【用户券组ID】 本券所属的用户券组ID，【 [向用户发放商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280664.md)】时由微信支付生成 |
+ | user_product_coupon_bundle_info.user_coupon_bundle_index | integer | true | 【用户券组内索引】 本券在所属用户券组内的序号，从 0 开始编号 |
+@@ -102,28 +104,28 @@
+ | product_coupon.usage_mode | string | true | 【使用模式】 商品券使用模式<br>可选取值<br><ul><li>`SINGLE`:  单券，即用户只能使用一次，使用后券失效</li><li>`PROGRESSIVE_BUNDLE`:  多次优惠，由一组批次组成，每阶梯次序对应一个批次。用户按顺序使用，每次核销后发放下一张券，直到用完为止</li></ul> |
+ | product_coupon.single_usage_info | object | false | 【单券模式信息】 单券模式配置信息，仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供。 |
+ | product_coupon.single_usage_info.normal_coupon | object | false | 【满减券使用规则】 本商品券内所有批次均以此规则提供满减优惠，当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| product_coupon.single_usage_info.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | product_coupon.single_usage_info.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | product_coupon.single_usage_info.discount_coupon | object | false | 【折扣券使用规则】 本商品券内所有批次均以此规则提供折扣优惠，当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `ALL` 或 `CATEGORY` 时必填，其他类型不应填写。 |
+-| product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| product_coupon.single_usage_info.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | product_coupon.single_usage_info.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | product_coupon.progressive_bundle_usage_info | object | false | 【多次优惠模式信息】 多次优惠模式配置信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他模式不提供。 |
+ | product_coupon.progressive_bundle_usage_info.count | integer | true | 【可使用次数】 多次优惠领取后用户可使用次数，最少3次，最多15次 |
+ | product_coupon.progressive_bundle_usage_info.interval_days | integer | false | 【多次优惠使用间隔天数】 多次优惠多次使用之间需要间隔的天数，最高7天。例如：<br><ul><li>间隔 `0` 天表示不限制，使用后当天仍然可以继续使用下一次优惠</li><li>间隔 `1` 天表示使用后当天不再可用，下一次优惠需要等到次日 00:00:00 才能使用</li><li>间隔 `2` 天表示使用后当天和次日不再可用，下一次优惠需要等到第三天 00:00:00 才能使用</li><li>依此类推……</li></ul><br>默认情况下为 `0` 天，即不限制，使用后当天仍然可以继续使用下一次优惠 |
+ | product_coupon.display_info | object | true | 【展示信息】 商品券展示信息 |
+-| product_coupon.display_info.name | string(15) | true | 【商品券名称】 商品券名称，长度为3-15个UTF-8字符 |
+-| product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+-| product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
+-| product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| product_coupon.display_info.name | string(25) | true | 【商品券名称】 商品券名称，长度为3-25个UTF-8字符 |
++| product_coupon.display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| product_coupon.display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
++| product_coupon.display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
+ | product_coupon.display_info.original_price | integer | false | 【商品原价】 单位为分，用于对外展示，最大为 10000000。不填写时默认为 0 |
+ | product_coupon.display_info.combo_package_list | array[object] | false | 【适用商品组合】 当 `scope` 为 `SINGLE` 必填，用于对外展示，其他优惠范围选填。最多配置 50 个组合 |
+-| product_coupon.display_info.combo_package_list.name | string(15) | true | 【适用商品名】 长度不超过15个UTF-8字符 |
++| product_coupon.display_info.combo_package_list.name | string(25) | true | 【适用商品名】 长度不超过25个UTF-8字符 |
+ | product_coupon.display_info.combo_package_list.pick_count | integer | true | 【可选单品数量】 用户可以从 `choice_list` 中选择的选项数量，例如 10 选 3，则这里填 3 |
+ | product_coupon.display_info.combo_package_list.choice_list | array[object] | true | 【单品列表】 套餐内包含的选项列表，记录每个单品的信息，最多99个单品，且不能少于设置的 `pick_count` 数量 |
+-| product_coupon.display_info.combo_package_list.choice_list.name | string(15) | true | 【单品名称】 长度不超过15个UTF-8字符 |
++| product_coupon.display_info.combo_package_list.choice_list.name | string(25) | true | 【单品名称】 长度不超过25个UTF-8字符 |
+ | product_coupon.display_info.combo_package_list.choice_list.price | integer | true | 【单品价格】 单位为分，必须大于0。 |
+ | product_coupon.display_info.combo_package_list.choice_list.count | integer | true | 【单品数量】 最多99个 |
+-| product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
++| product_coupon.display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
+ | product_coupon.display_info.combo_package_list.choice_list.mini_program_appid | string | false | 【单品跳转小程序AppID】 品牌方或服务商可展示单品的小程序AppID，小程序需与品牌方或服务商存在绑定关系，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_path` 一同填写。 |
+ | product_coupon.display_info.combo_package_list.choice_list.mini_program_path | string | false | 【单品跳转小程序路径】 单品展示信息在小程序内的跳转路径，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_appid` 一同填写。 |
+ | product_coupon.out_product_no | string | false | 【外部商品ID】 商户创建商品券时主动传入的外部商品ID，原样返回 |
+@@ -132,6 +134,8 @@
+ | product_coupon.deactivate_time | string | false | 【失效时间】 当且仅当 `state` 为 `DEACTIVATED` 时提供，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | product_coupon.deactivate_reason | string(150) | false | 【失效原因】 当且仅当 `state` 为 `DEACTIVATED` 时提供，返回品牌方调用【 [失效商品券API](https://pay.weixin.qq.com/doc/v3/partner/4015781290.md)】时传入的失效原因 |
+ | product_coupon.brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
++| product_coupon.available_product_no_list | array[string] | false | 【可用商品编码列表】 商户创建商品券时主动传入的可用商品编码，原样返回 |
++| product_coupon.business_mode | string | true | 【业务模式】 商品券的业务模式；本能力上线前创建的存量商品券统一返回 `FREE`<br>可选取值<br><ul><li>`FREE`:  普通券，用户可直接领取。</li></ul> |
+ | stock | object | true | 【批次信息】 该用户商品券发券时使用的批次详情 |
+ | stock.product_coupon_id | string(40) | true | 【商品券ID】 商品券的唯一标识，由微信支付生成 |
+ | stock.stock_id | string(40) | true | 【批次ID】 商品券批次的唯一标识，由微信支付生成 |
+@@ -146,51 +150,51 @@
+ | stock.stock_send_rule.max_count_per_user | integer | true | 【每个用户领取次数上限】 每个用户最多可领取本批次的次数，最多 100 次。 |
+ | stock.single_usage_rule | object | false | 【单券使用规则】 当且仅当 `usage_mode` 为 `SINGLE` 时提供，其他场景不提供 |
+ | stock.single_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| stock.single_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| stock.single_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | stock.single_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| stock.single_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.single_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.single_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | stock.single_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+ | stock.single_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | stock.single_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 且 `scope` 为 `SINGLE` 时必填，其他类型不应填写 |
+-| stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.single_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.single_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | stock.progressive_bundle_usage_rule | object | false | 【多次优惠使用规则】 当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供，其他场景不提供 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
++| stock.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
++| stock.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】 日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
+-| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
++| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
++| stock.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
+ | stock.progressive_bundle_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。最大为86400（24小时），且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
+ | stock.progressive_bundle_usage_rule.normal_coupon | object | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 时必填，其他类型不应填写 |
+-| stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
+-| stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写\` |
+-| stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写` |
++| stock.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
+ | stock.progressive_bundle_usage_rule.exchange_coupon | object | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 时必填，其他类型不应填写 |
+-| stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
++| stock.progressive_bundle_usage_rule.exchange_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
+ | stock.progressive_bundle_usage_rule.exchange_coupon.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
+ | stock.stock_bundle_info | object | false | 【批次组信息】 批次所在批次组信息，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时提供 |
+ | stock.stock_bundle_info.stock_bundle_id | string(40) | true | 【批次所属批次组ID】 商品券批次组的唯一标识，【 [创建商品券(多次优惠)](https://pay.weixin.qq.com/doc/v3/partner/4016434630.md)】或【 [添加商品券批次组](https://pay.weixin.qq.com/doc/v3/partner/4016280622.md)】时由微信支付生成 |
+@@ -211,16 +215,12 @@
+ | stock.coupon_display_info.code_display_mode | string | true | 【用户商品券Code展示模式】 决定用户商品券Code在卡包中的展示形态<br>可选取值<br><ul><li>`INVISIBLE`:  不展示Code</li><li>`BARCODE`:  条形码</li><li>`QRCODE`:  二维码</li></ul> |
+ | stock.coupon_display_info.background_color | string | false | 【背景颜色】 券的背景颜色，可设置10种颜色，色值请参考下方说明。颜色取值为颜色图中的颜色名称，不填默认为 `Color020` 。<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/be0dc4f4366fa18064e45fcadb9c7520.png) |
+ | stock.coupon_display_info.entrance_mini_program | object | false | 【小程序入口】 展示跳转小程序的入口 |
+-| stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方小程序的AppID，可在微信公众平台查看，该小程序与品牌存在绑定关系 |
++| stock.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方或服务商小程序的AppID，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该小程序与品牌或服务商存在绑定关系 |
+ | stock.coupon_display_info.entrance_mini_program.path | string | true | 【小程序跳转路径】 品牌方小程序内部跳转路径 |
+ | stock.coupon_display_info.entrance_mini_program.entrance_wording | string(5) | true | 【入口文案】 小程序入口文案，长度不超过5个UTF-8字符 |
+ | stock.coupon_display_info.entrance_mini_program.guidance_wording | string(6) | true | 【引导文案】 小程序入口引导文案，长度不超过6个UTF-8字符 |
+ | stock.coupon_display_info.entrance_official_account | object | false | 【公众号入口】 展示跳转公众号的入口 |
+-| stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在微信公众平台查看，该公众号应与品牌方存在绑定关系 |
+-| stock.coupon_display_info.entrance_finder | object | false | 【视频号入口】 展示跳转视频号的入口 |
+-| stock.coupon_display_info.entrance_finder.finder_id | string | true | 【视频号ID】 关联视频号将展示在优惠券详情的顶部右侧，该视频号应与品牌方存在绑定关系 |
+-| stock.coupon_display_info.entrance_finder.finder_video_id | string | true | 【视频号视频ID】 券详情视频内容，支持配置关联视频号下的具体视频内容 |
+-| stock.coupon_display_info.entrance_finder.finder_video_cover_image_url | string | true | 【视频号封面图】 截取的视频号图片将在券到期提醒消息、券详情中展示，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>图片尺寸：716像素（宽）\*402像素（高）</li><li>图片大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
++| stock.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该公众号应与品牌方或服务商存在绑定关系 |
+ | stock.notify_config | object | true | 【事件通知配置】 发生券相关事件时，微信支付会向服务商发送通知，需要提供通知相关配置 |
+ | stock.notify_config.notify_appid | string | true | 【事件通知AppID】 服务商或者品牌的AppID，支持小程序、服务号、公众号、APP类型的AppID，可在微信公众平台查看，用于券事件通知时计算用户的OpenID，需要与服务商或者品牌存在绑定关系 |
+ | stock.store_scope | string | true | 【可用门店范围】 控制该批次可以在品牌下哪些门店使用<br>可选取值<br><ul><li>`NONE`:  无关联门店，该批次对外不展示可用门店信息</li><li>`ALL`:  所有门店可用，该批次在品牌下的所有门店可用，品牌无需为该批次关联门店列表</li><li>`SPECIFIC`:  特定门店可用，品牌需调用关联门店接口关联门店，关联后该批次在关联的门店可用</li></ul> |
+@@ -235,24 +235,22 @@
+ | attach | string | false | 【自定义附加信息】 调用发券接口时品牌方使用 `attach` 字段主动设置的附加信息。微信支付不会解析该信息，仅在查询用户商品券和回调中原样返回。<br>注： 发券渠道多样，只有品牌方通过发券接口发放的券才会在查询和回调中携带此字段，其他渠道发放的券 `attach` 为空。 |
+ | channel_custom_info | string(1000) | false | 【渠道自定义信息】 使用微信支付提供的其他渠道（比如「摇一摇有优惠」）发放商品券时，渠道可能会设置该渠道特定的自定义信息，请根据 `send_channel` 字段判断如何解析本字段。不同渠道的自定义信息格式不同，请根据对应渠道的文档解析。 |
+ | coupon_tag_info | object | false | 【用户商品券标签信息】 用户商品券标签信息 |
+-| coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER`:  会员标签，标识该用户商品券为会员券</li></ul> |
+-| coupon_tag_info.member_tag_info | object | false | 【会员标签信息】 当用户商品券标签列表中有 `MEMBER` 时，该字段必填 |
+-| coupon_tag_info.member_tag_info.member_card_id | string | false | 【会员卡模板ID】 通过 [商家名片会员API](https://pay.weixin.qq.com/doc/v3/partner/4015336970.md) 创建会员卡模板成功后，获得的会员卡模板ID |
++| coupon_tag_info.coupon_tag_list | array[string] | false | 【用户商品券标签列表】 用户商品券标签列表<br>可选取值<br><ul><li>`MEMBER_ACTIVITY`:  会员活动标签，标识该用户券为会员活动券</li></ul> |
+ ## 错误码
+ 
+ 以下是本接口返回的错误码列表。详细错误码规则，请参考[微信支付接口规则-错误码和错误提示](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md#%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E9%94%99%E8%AF%AF%E6%8F%90%E7%A4%BA)
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+... 已截断其余 40 行 diff
+```
+
+### 商品券回调通知
+- ID: `4016435717`
+- 路径: 商品券（多次优惠） > API列表 > 商品券回调通知
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4016435717.md
+- 更新时间变更: 2026-10-30 02:24:06 -> 2026-12-18 06:55:49
+- 本地文件: `pages/4016435717.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2026.10.30
++>更新时间：2026.12.18
+ 
+ ## 一、回调描述
+ 
+@@ -29,10 +29,10 @@
+ | --- |  --- | --- | --- |
+ | id | string(36) | true | 【通知ID】通知的唯一ID。 |
+ | create_time | string(32) | true | 【通知创建时间】通知创建的时间，遵循 [RFC3339](https://datatracker.ietf.org/doc/html/rfc3339) 标准格式(如：2015-05-20T13:29:35+08:00)。 |
+-| event_type | string(32) | true | 【通知类型】商品券回调通知类型，枚举值：<br>PRODUCT\_COUPON\_SP.SEND：商品券领券通知 |
++| event_type | string(32) | true | 【通知类型】商品券回调通知类型，枚举值：<br>PRODUCT_COUPON_SP.SEND：商品券领券通知 |
+ | resource_type | string(32) | true | 【通知数据类型】通知的资源数据类型，为encrypt-resource。 |
+ | resource | object | true | 【通知资源数据】通知资源数据。 |
+-| resource.algorithm | string(32) | true | 【加密算法类型】对开启结果数据进行加密的加密算法，目前只支持AEAD\_AES\_256\_GCM。 |
++| resource.algorithm | string(32) | true | 【加密算法类型】对开启结果数据进行加密的加密算法，目前只支持AEAD_AES_256_GCM。 |
+ | resource.ciphertext | string | true | 【数据密文】Base64编码后的开启/停用结果数据密文。 |
+ | resource.associated_data | string(16) | false | 【附加数据】附加数据。 |
+ | resource.original_type | string(16) | true | 【原始回调类型】原始回调类型，为transaction。 |
+@@ -75,7 +75,7 @@
+ 
+ 验签需使用请求头中的【Wechatpay-Timestamp】、【Wechatpay-Nonce】以及请求主体中JSON格式的通知参数构建出验签串，然后使用【Wechatpay-Serial】对应的[微信支付平台证书](https://pay.weixin.qq.com/doc/v3/partner/4012073044.md)/[微信支付公钥](https://pay.weixin.qq.com/doc/v3/partner/4012925323.md)对验签串和【Wechatpay-Signature】进行验签，确保接收的回调内容是来自微信支付。
+ 
+-商户可通过HTTP头"Wechatpay-Serial"中的证书序列号判断选择对应的证书验签，微信支付公钥的序列号固定采用"PUB\_KEY\_ID\_数字串"格式（例如：PUB\_KEY\_ID\_3000000001），若请求头中的序列号不符合该格式，则应使用平台证书进行验签。
++商户可通过HTTP头"Wechatpay-Serial"中的证书序列号判断选择对应的证书验签，微信支付公钥的序列号固定采用"PUB_KEY_ID_数字串"格式（例如：PUB_KEY_ID_3000000001），若请求头中的序列号不符合该格式，则应使用平台证书进行验签。
+ 
+ 详细验签步骤请参考：[如何验证签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#2.-%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E9%9C%80%E8%A6%81%E9%AA%8C%E7%AD%BE%EF%BC%9F%E5%A6%82%E4%BD%95%E9%AA%8C%E7%AD%BE%EF%BC%9F)
+ 
+@@ -151,9 +151,9 @@
+ 
+ 1. 获取服务商平台上设置的APIv3密钥，设置APIv3密钥可参考文档：[APIv3密钥设置方法](https://kf.qq.com/faq/180830E36vyQ180830AZFZvu.html)；
+ 
+-2. 通过回调通知参数resource.algorithm确认加密算法（目前仅支持AEAD\_AES\_256\_GCM，算法的接口细节，请参考：[rfc5116](https://datatracker.ietf.org/doc/html/rfc5116)）。
+-
+-3. 使用APIv3密钥与回调通知参数resource.nonce和resource.associated\_data，对数据密文resource.ciphertext进行解密，最终可得到JSON格式的业务信息。
++2. 通过回调通知参数resource.algorithm确认加密算法（目前仅支持AEAD_AES_256_GCM，算法的接口细节，请参考：[rfc5116](https://datatracker.ietf.org/doc/html/rfc5116)）。
++
++3. 使用APIv3密钥与回调通知参数resource.nonce和resource.associated_data，对数据密文resource.ciphertext进行解密，最终可得到JSON格式的业务信息。
+ 
+ 
+ 解密示例代码可参考文档：[如何解密回调报文](https://pay.weixin.qq.com/doc/v3/partner/4012082320.md)
+@@ -184,7 +184,7 @@
+ | phone_number | string | false | 【领券手机号】用户授权的领券手机号，用户授权时才会提供此字段。 |
+ | country_code | string | false | 【领券手机区号】用户授权的领券手机号的国际电话区号，用户授权时才会提供此字段。开头不包含 `+`，如：中国为 `86` 。 |
+ | attach | string | false | 【自定义附加信息】调用发券接口时品牌方使用 `attach` 字段主动设置的附加信息。微信支付不会解析该信息，原样返回。<br>注： 发券渠道多样，只有服务商通过发券接口、领券组件发放的券（ `send_channel` 为 `API`、 `RECEIVE_COMPONENT` ）才会在携带此字段，其他渠道发放的券 `attach` 为空。 |
+-| channel_custom_info | string | false | 【渠道自定义信息】使用微信支付提供的其他渠道（比如「摇一摇有优惠」）发放商品券时，渠道可能会设置该渠道特定的自定义信息。<br>注：只有 `send_channel` 为 `BRAND_MANAGE` 才会在携带此字段，具体内容与该批次关联的活动有关。 |
++| channel_custom_info | string | false | 【渠道自定义信息】使用微信支付提供的其他渠道（比如「摇一摇有优惠」、「会员优惠活动相关渠道」）发放商品券时，渠道可能会设置该渠道特定的自定义信息。<br>注： 发券渠道多样，只有当 `send_channel` 为 `BRAND_MANAGE` 时才会携带摇优惠活动信息，只有当 `send_channel` 为 `API`、 `RECEIVE_COMPONENT`、 `MEMBER、BRAND_MANAGE` 时才会携带会员优惠活动信息，具体内容与该批次关联的活动有关。 |
+ 
+ 对resource中ciphertext进行解密后，得到的资源对象示例
+ 
 ```
 
 ## 附录：所有页面清单
 
 <details>
-<summary>点击查看全部 932 个页面</summary>
+<summary>点击查看全部 947 个页面</summary>
 
 | 序号 | 标题（链接） | ID | 更新时间 | 完整路径 |
 |------|-------------|----|----------|----------|
@@ -538,638 +3538,653 @@
 | 297 | [查询停车场信息](pages/4023070758.md) | `4023070758` | 2026-06-29 02:59:56 | 停车缴费服务 > API列表 |
 | 298 | [查询停车费用](pages/4019557825.md) | `4019557825` | 2026-06-29 02:59:56 | 停车缴费服务 > API列表 |
 | 299 | [商户查费回调](pages/4024070065.md) | `4024070065` | 2026-08-13 09:05:25 | 停车缴费服务 > API列表 |
-| 300 | [产品介绍](pages/4012586132.md) | `4012586132` | 2026-05-26 09:26:57 | 微信支付分 |
-| 301 | [开发接入准备](pages/4012586133.md) | `4012586133` | 2026-10-20 02:53:34 | 微信支付分 |
-| 302 | [开发指引](pages/4012586134.md) | `4012586134` | 2026-10-20 02:54:40 | 微信支付分 |
-| 303 | [接入易错点](pages/4054257731.md) | `4054257731` | 2026-10-30 13:22:44 | 微信支付分 |
-| 304 | [常见问题](pages/4012586139.md) | `4012586139` | 2026-05-09 08:57:42 | 微信支付分 |
-| 305 | [创建支付分订单](pages/4013138534.md) | `4013138534` | 2024-12-06 08:29:26 | 微信支付分 > API列表 |
-| 306 | [查询支付分订单](pages/4013138559.md) | `4013138559` | 2024-12-06 08:29:26 | 微信支付分 > API列表 |
-| 307 | [取消支付分订单](pages/4013138589.md) | `4013138589` | 2024-12-06 08:29:26 | 微信支付分 > API列表 |
-| 308 | [确认订单回调通知](pages/4012586137.md) | `4012586137` | 2024-12-06 08:29:26 | 微信支付分 > API列表 |
-| 309 | [完结支付分订单](pages/4013138598.md) | `4013138598` | 2024-12-06 08:29:26 | 微信支付分 > API列表 |
-| 310 | [修改支付分订单金额](pages/4013138819.md) | `4013138819` | 2024-12-06 08:29:26 | 微信支付分 > API列表 |
-| 311 | [同步支付分订单状态](pages/4013138975.md) | `4013138975` | 2024-12-06 08:29:39 | 微信支付分 > API列表 |
-| 312 | [支付成功回调通知](pages/4012586136.md) | `4012586136` | 2024-12-06 08:29:26 | 微信支付分 > API列表 |
-| 313 | [申请退款](pages/4013138987.md) | `4013138987` | 2024-12-06 08:29:26 | 微信支付分 > API列表 |
-| 314 | [查询退款](pages/4013139077.md) | `4013139077` | 2024-12-06 08:29:26 | 微信支付分 > API列表 |
-| 315 | [退款结果通知](pages/4012586138.md) | `4012586138` | 2024-12-06 08:29:26 | 微信支付分 > API列表 |
-| 316 | [JSAPI调起支付分确认订单页](pages/4012607505.md) | `4012607505` | 2024-12-05 07:33:34 | 微信支付分 > API列表 > 拉起支付分小程序确认订单页 |
-| 317 | [Android](pages/4012607507.md) | `4012607507` | 2024-12-05 07:31:51 | 微信支付分 > API列表 > 拉起支付分小程序确认订单页 > APP调起支付分确认订单页 |
-| 318 | [iOS](pages/4012607508.md) | `4012607508` | 2024-12-05 07:32:18 | 微信支付分 > API列表 > 拉起支付分小程序确认订单页 > APP调起支付分确认订单页 |
-| 319 | [鸿蒙](pages/4015271745.md) | `4015271745` | 2025-06-18 06:57:03 | 微信支付分 > API列表 > 拉起支付分小程序确认订单页 > APP调起支付分确认订单页 |
-| 320 | [wx.openBusinessView](pages/4012607510.md) | `4012607510` | 2024-12-05 07:32:49 | 微信支付分 > API列表 > 拉起支付分小程序确认订单页 > 小程序调起支付分确认订单页 |
-| 321 | [wx.navigateToMiniProgram（停止新增）](pages/4012607511.md) | `4012607511` | 2024-12-05 07:33:11 | 微信支付分 > API列表 > 拉起支付分小程序确认订单页 > 小程序调起支付分确认订单页 |
-| 322 | [JSAPI调起支付分订单详情页](pages/4012607518.md) | `4012607518` | 2024-12-05 07:36:11 | 微信支付分 > API列表 > 拉起支付分小程序订单详情页 |
-| 323 | [Android](pages/4012607513.md) | `4012607513` | 2024-12-05 07:34:23 | 微信支付分 > API列表 > 拉起支付分小程序订单详情页 > APP调起支付分订单详情页 |
-| 324 | [iOS](pages/4012607514.md) | `4012607514` | 2024-12-05 07:34:53 | 微信支付分 > API列表 > 拉起支付分小程序订单详情页 > APP调起支付分订单详情页 |
-| 325 | [鸿蒙](pages/4015271776.md) | `4015271776` | 2025-06-18 06:57:00 | 微信支付分 > API列表 > 拉起支付分小程序订单详情页 > APP调起支付分订单详情页 |
-| 326 | [wx.openBusinessView](pages/4012607516.md) | `4012607516` | 2024-12-05 07:35:16 | 微信支付分 > API列表 > 拉起支付分小程序订单详情页 > 小程序调起支付分订单详情页 |
-| 327 | [wx.navigateToMiniProgram（停止新增）](pages/4012607517.md) | `4012607517` | 2024-12-05 07:35:36 | 微信支付分 > API列表 > 拉起支付分小程序订单详情页 > 小程序调起支付分订单详情页 |
-| 328 | [支付分合作品牌线上应用规范](pages/4012586152.md) | `4012586152` | 2025-03-20 07:09:22 | 微信支付分 > 附录 |
-| 329 | [支付分权限申请邮件模板](pages/4012586142.md) | `4012586142` | 2024-12-09 02:47:16 | 微信支付分 > 附录 |
-| 330 | [测试微信号配置指引](pages/4012586141.md) | `4012586141` | 2024-12-09 10:14:05 | 微信支付分 > 附录 |
-| 331 | [服务ID新增绑定邮件流程](pages/4012624851.md) | `4012624851` | 2024-12-09 10:13:56 | 微信支付分 > 附录 |
-| 332 | [开发集成接入用例](pages/4061594137.md) | `4061594137` | 2026-12-01 08:47:17 | 微信支付分 > 附录 |
-| 333 | [总览](pages/4013163663.md) | `4013163663` | 2024-12-09 09:41:21 | 微信支付分 > 附录 > post_payments(后付费项目)字段传参说明 |
-| 334 | [二轮电动车充电桩](pages/4012586150.md) | `4012586150` | 2024-12-09 09:41:03 | 微信支付分 > 附录 > post_payments(后付费项目)字段传参说明 |
-| 335 | [充电宝](pages/4012586148.md) | `4012586148` | 2024-12-09 09:40:59 | 微信支付分 > 附录 > post_payments(后付费项目)字段传参说明 |
-| 336 | [共享单车](pages/4012586145.md) | `4012586145` | 2024-12-09 09:40:55 | 微信支付分 > 附录 > post_payments(后付费项目)字段传参说明 |
-| 337 | [快递行业](pages/4012586144.md) | `4012586144` | 2024-12-09 09:40:52 | 微信支付分 > 附录 > post_payments(后付费项目)字段传参说明 |
-| 338 | [智慧零售(无人设备)](pages/4012586146.md) | `4012586146` | 2026-08-20 10:19:32 | 微信支付分 > 附录 > post_payments(后付费项目)字段传参说明 |
-| 339 | [汽车充电桩](pages/4012586149.md) | `4012586149` | 2024-12-09 09:40:46 | 微信支付分 > 附录 > post_payments(后付费项目)字段传参说明 |
-| 340 | [汽车租赁](pages/4012586151.md) | `4012586151` | 2024-12-09 09:40:42 | 微信支付分 > 附录 > post_payments(后付费项目)字段传参说明 |
-| 341 | [酒店行业](pages/4012586147.md) | `4012586147` | 2024-12-09 10:14:02 | 微信支付分 > 附录 > post_payments(后付费项目)字段传参说明 |
-| 342 | [产品介绍](pages/4012085549.md) | `4012085549` | 2026-06-12 09:58:58 | 微信支付分停车服务 |
-| 343 | [开发接入准备](pages/4012085632.md) | `4012085632` | 2026-06-12 09:59:11 | 微信支付分停车服务 |
-| 344 | [开发指引](pages/4012085711.md) | `4012085711` | 2026-10-19 08:12:08 | 微信支付分停车服务 |
-| 345 | [接入易错点](pages/4054257732.md) | `4054257732` | 2026-10-30 13:22:03 | 微信支付分停车服务 |
-| 346 | [常见问题](pages/4016183529.md) | `4016183529` | 2025-12-12 02:16:53 | 微信支付分停车服务 |
-| 347 | [创建停车入场](pages/4012533994.md) | `4012533994` | 2025-02-21 08:25:44 | 微信支付分停车服务 > API列表 > 停车入场 |
-| 348 | [停车入场状态变更通知](pages/4012085798.md) | `4012085798` | 2025-02-19 07:23:03 | 微信支付分停车服务 > API列表 > 停车入场 |
-| 349 | [查询车牌服务开通信息](pages/4012534183.md) | `4012534183` | 2025-02-21 08:25:08 | 微信支付分停车服务 > API列表 > 服务 |
-| 350 | [小程序调起微信支付分停车服务开通页](pages/4012085969.md) | `4012085969` | 2024-10-31 07:43:33 | 微信支付分停车服务 > API列表 > 服务 |
-| 351 | [H5调起微信支付分停车服务开通页](pages/4012085997.md) | `4012085997` | 2024-10-31 07:46:05 | 微信支付分停车服务 > API列表 > 服务 |
-| 352 | [App拉起微信支付分停车服务开通页](pages/4012086028.md) | `4012086028` | 2024-10-22 09:54:33 | 微信支付分停车服务 > API列表 > 服务 |
-| 353 | [查询订单](pages/4012534441.md) | `4012534441` | 2025-02-21 08:26:35 | 微信支付分停车服务 > API列表 > 扣费受理 |
-| 354 | [扣费受理](pages/4012534427.md) | `4012534427` | 2025-03-11 03:03:56 | 微信支付分停车服务 > API列表 > 扣费受理 |
-| 355 | [订单支付结果通知](pages/4012086059.md) | `4012086059` | 2025-02-19 07:20:38 | 微信支付分停车服务 > API列表 > 扣费受理 |
-| 356 | [微信垫资还款](pages/4012086207.md) | `4012086207` | 2024-11-04 02:10:45 | 微信支付分停车服务 > API列表 > 还款 |
-| 357 | [退款申请](pages/4012760545.md) | `4012760545` | 2025-04-07 01:50:02 | 微信支付分停车服务 > API列表 > 退款 |
-| 358 | [退款结果通知](pages/4012086319.md) | `4012086319` | 2025-02-20 03:14:52 | 微信支付分停车服务 > API列表 > 退款 |
-| 359 | [查询单笔退款（通过商户退款单号）](pages/4012760554.md) | `4012760554` | 2025-04-07 01:49:56 | 微信支付分停车服务 > API列表 > 退款 |
-| 360 | [开发集成接入用例](pages/4061594138.md) | `4061594138` | 2026-12-01 08:47:17 | 微信支付分停车服务 > 附录 |
-| 361 | [现金红包（V2）](pages/4012851209.md) | `4012851209` | 2025-04-25 07:53:50 | 现金红包（V2） |
-| 362 | [产品介绍](pages/4012087800.md) | `4012087800` | 2025-10-14 07:18:06 | 代金券 |
-| 363 | [开发接入准备](pages/4012087801.md) | `4012087801` | 2026-05-19 08:44:06 | 代金券 |
-| 364 | [开发指引](pages/4012087802.md) | `4012087802` | 2026-06-09 07:58:19 | 代金券 |
-| 365 | [接入易错点](pages/4054257733.md) | `4054257733` | 2026-10-31 09:44:18 | 代金券 |
-| 366 | [常见问题](pages/4015880931.md) | `4015880931` | 2025-12-19 02:28:02 | 代金券 |
-| 367 | [核销事件回调通知](pages/4012285807.md) | `4012285807` | 2025-02-20 07:10:47 | 代金券 > API列表 |
-| 368 | [图片上传（营销专用）](pages/4012759802.md) | `4012759802` | 2024-11-18 09:26:00 | 代金券 > API列表 |
-| 369 | [创建代金券批次](pages/4012534537.md) | `4012534537` | 2024-11-18 09:25:53 | 代金券 > API列表 > 批次 |
-| 370 | [激活代金券批次](pages/4012460237.md) | `4012460237` | 2024-11-18 09:26:00 | 代金券 > API列表 > 批次 |
-| 371 | [暂停代金券批次](pages/4012460340.md) | `4012460340` | 2024-11-18 09:26:00 | 代金券 > API列表 > 批次 |
-| 372 | [重启代金券批次](pages/4012460448.md) | `4012460448` | 2024-11-18 09:25:43 | 代金券 > API列表 > 批次 |
-| 373 | [条件查询批次列表](pages/4012460518.md) | `4012460518` | 2025-03-25 08:44:52 | 代金券 > API列表 > 批次 |
-| 374 | [查询批次详情](pages/4012460606.md) | `4012460606` | 2025-03-25 08:44:50 | 代金券 > API列表 > 批次 |
-| 375 | [查询代金券可用商户](pages/4012463409.md) | `4012463409` | 2024-11-18 09:25:45 | 代金券 > API列表 > 批次 |
-| 376 | [查询代金券可用单品](pages/4012463475.md) | `4012463475` | 2024-11-18 09:25:55 | 代金券 > API列表 > 批次 |
-| 377 | [下载批次退款明细](pages/4012463548.md) | `4012463548` | 2024-11-18 09:25:43 | 代金券 > API列表 > 批次 |
-| 378 | [下载批次核销明细](pages/4012463698.md) | `4012463698` | 2024-11-18 09:25:53 | 代金券 > API列表 > 批次 |
-| 379 | [根据商户号查用户的券](pages/4012494237.md) | `4012494237` | 2024-11-18 09:25:43 | 代金券 > API列表 > 券 |
-| 380 | [发放指定批次的代金券](pages/4012463807.md) | `4012463807` | 2024-11-18 09:25:41 | 代金券 > API列表 > 券 |
-| 381 | [查询代金券详情](pages/4012492796.md) | `4012492796` | 2024-11-18 09:26:04 | 代金券 > API列表 > 券 |
-| 382 | [查询代金券消息通知地址](pages/4012464155.md) | `4012464155` | 2026-10-14 10:37:21 | 代金券 > API列表 > 消息通知地址 |
-| 383 | [设置代金券消息通知地址](pages/4012464176.md) | `4012464176` | 2026-10-14 10:37:20 | 代金券 > API列表 > 消息通知地址 |
-| 384 | [产品介绍](pages/4012071996.md) | `4012071996` | 2024-07-23 08:00:45 | 委托营销 |
-| 385 | [开发接入准备](pages/4012071997.md) | `4012071997` | 2026-05-19 08:45:58 | 委托营销 |
-| 386 | [开发指引](pages/4012071998.md) | `4012071998` | 2026-10-19 08:26:53 | 委托营销 |
-| 387 | [建立合作关系](pages/4012381469.md) | `4012381469` | 2026-10-16 01:54:44 | 委托营销 > API列表 |
-| 388 | [查询合作关系列表](pages/4012381479.md) | `4012381479` | 2024-11-18 09:25:58 | 委托营销 > API列表 |
-| 389 | [产品介绍](pages/4012072117.md) | `4012072117` | 2025-11-11 11:20:38 | 支付有礼 |
-| 390 | [开发接入准备](pages/4012072118.md) | `4012072118` | 2026-05-19 08:46:11 | 支付有礼 |
-| 391 | [开发指引](pages/4012072119.md) | `4012072119` | 2026-06-09 09:46:59 | 支付有礼 |
-| 392 | [接入易错点](pages/4055251397.md) | `4055251397` | 2026-11-05 02:53:52 | 支付有礼 |
-| 393 | [图片上传（营销专用）](pages/4012760270.md) | `4012760270` | 2024-11-18 09:26:00 | 支付有礼 > API列表 |
-| 394 | [创建全场满额送活动](pages/4012492900.md) | `4012492900` | 2024-11-18 09:25:56 | 支付有礼 > API列表 > 支付有礼活动 |
-| 395 | [获取活动详情接口](pages/4012492967.md) | `4012492967` | 2024-11-18 09:25:58 | 支付有礼 > API列表 > 支付有礼活动 |
-| 396 | [获取活动发券商户号](pages/4012466191.md) | `4012466191` | 2024-11-18 09:25:52 | 支付有礼 > API列表 > 支付有礼活动 |
-| 397 | [获取活动指定商品列表](pages/4012466492.md) | `4012466492` | 2024-11-18 09:25:51 | 支付有礼 > API列表 > 支付有礼活动 |
-| 398 | [终止活动](pages/4012466633.md) | `4012466633` | 2024-11-18 09:25:39 | 支付有礼 > API列表 > 支付有礼活动 |
-| 399 | [新增活动发券商户号](pages/4012466735.md) | `4012466735` | 2024-11-18 09:25:55 | 支付有礼 > API列表 > 支付有礼活动 |
-| 400 | [获取支付有礼活动列表](pages/4012493214.md) | `4012493214` | 2024-11-18 09:25:51 | 支付有礼 > API列表 > 支付有礼活动 |
-| 401 | [删除活动发券商户号](pages/4012466827.md) | `4012466827` | 2024-11-18 09:25:40 | 支付有礼 > API列表 > 支付有礼活动 |
-| 402 | [产品介绍](pages/4012072233.md) | `4012072233` | 2025-03-21 10:25:07 | 小程序发券插件 |
-| 403 | [开发接入准备](pages/4012072234.md) | `4012072234` | 2026-05-19 08:46:25 | 小程序发券插件 |
-| 404 | [接入易错点](pages/4054257736.md) | `4054257736` | 2026-10-30 13:21:43 | 小程序发券插件 |
-| 405 | [小程序发券插件](pages/4012285878.md) | `4012285878` | 2025-02-19 03:55:31 | 小程序发券插件 > API列表 |
-| 406 | [产品介绍](pages/4012075048.md) | `4012075048` | 2025-03-21 07:41:31 | H5发券 |
-| 407 | [开发接入准备](pages/4012075086.md) | `4012075086` | 2026-05-19 08:46:39 | H5发券 |
-| 408 | [H5发券](pages/4012285900.md) | `4012285900` | 2025-03-21 07:39:58 | H5发券 > API列表 |
-| 409 | [产品介绍](pages/4012075220.md) | `4012075220` | 2025-03-21 07:41:21 | 智慧商圈 |
-| 410 | [开发接入准备](pages/4012075231.md) | `4012075231` | 2026-05-19 08:46:54 | 智慧商圈 |
-| 411 | [开发指引](pages/4012075386.md) | `4012075386` | 2026-06-09 07:58:14 | 智慧商圈 |
-| 412 | [接入易错点](pages/4054257737.md) | `4054257737` | 2026-10-30 13:19:25 | 智慧商圈 |
-| 413 | [常见问题](pages/4016111726.md) | `4016111726` | 2026-08-07 08:09:47 | 智慧商圈 |
-| 414 | [商圈会员积分服务授权结果通知](pages/4012076406.md) | `4012076406` | 2025-02-19 03:56:03 | 智慧商圈 > API列表 |
-| 415 | [商圈会员场内支付结果通知](pages/4012076414.md) | `4012076414` | 2025-02-19 03:56:03 | 智慧商圈 > API列表 |
-| 416 | [商圈会员积分同步](pages/4012474133.md) | `4012474133` | 2024-11-18 09:25:47 | 智慧商圈 > API列表 |
-| 417 | [商圈会员场内退款结果通知](pages/4012076419.md) | `4012076419` | 2025-02-19 03:56:03 | 智慧商圈 > API列表 |
-| 418 | [商圈会员积分服务授权查询](pages/4012474135.md) | `4012474135` | 2024-11-18 09:25:40 | 智慧商圈 > API列表 |
-| 419 | [商圈会员待积分状态查询](pages/4012474129.md) | `4012474129` | 2024-11-28 06:23:32 | 智慧商圈 > API列表 |
-| 420 | [商圈会员停车状态同步](pages/4012474127.md) | `4012474127` | 2024-11-28 06:23:40 | 智慧商圈 > API列表 |
-| 421 | [开发集成接入用例](pages/4061594141.md) | `4061594141` | 2026-12-01 08:47:17 | 智慧商圈 > 附录 |
-| 422 | [产品介绍](pages/4012076036.md) | `4012076036` | 2026-06-10 07:28:54 | 支付即服务 |
-| 423 | [开发接入准备](pages/4012076037.md) | `4012076037` | 2026-05-19 08:47:09 | 支付即服务 |
-| 424 | [开发指引](pages/4012076038.md) | `4012076038` | 2026-06-09 09:46:56 | 支付即服务 |
-| 425 | [常见问题](pages/4016913657.md) | `4016913657` | 2025-12-19 02:14:14 | 支付即服务 |
-| 426 | [服务人员查询](pages/4012688558.md) | `4012688558` | 2025-01-09 03:09:59 | 支付即服务 > API列表 |
-| 427 | [服务人员注册](pages/4012688564.md) | `4012688564` | 2025-01-09 03:10:21 | 支付即服务 > API列表 |
-| 428 | [服务人员更新](pages/4012688570.md) | `4012688570` | 2025-01-09 03:10:22 | 支付即服务 > API列表 |
-| 429 | [服务人员分配](pages/4012474145.md) | `4012474145` | 2024-11-18 09:26:02 | 支付即服务 > API列表 |
-| 430 | [服务人员称谓申请指引](pages/4012076039.md) | `4012076039` | 2024-07-24 02:26:28 | 支付即服务 > 附录 |
-| 431 | [免开发版本操作指引](pages/4012076040.md) | `4012076040` | 2026-10-20 10:23:28 | 支付即服务 > 附录 |
-| 432 | [个人微信服务人员注册](pages/4012076041.md) | `4012076041` | 2024-08-02 07:09:59 | 支付即服务 > 附录 |
-| 433 | [产品介绍](pages/4012072130.md) | `4012072130` | 2025-09-04 06:45:36 | 点金计划 |
-| 434 | [开发接入准备](pages/4012072158.md) | `4012072158` | 2026-10-20 10:23:07 | 点金计划 |
-| 435 | [开发指引](pages/4012072262.md) | `4012072262` | 2026-06-09 09:46:53 | 点金计划 |
-| 436 | [常见问题](pages/4016241762.md) | `4016241762` | 2026-01-23 03:27:42 | 点金计划 |
-| 437 | [点金计划管理](pages/4012473796.md) | `4012473796` | 2024-11-18 09:26:00 | 点金计划 > API列表 |
-| 438 | [商家小票管理](pages/4012473788.md) | `4012473788` | 2024-11-18 09:25:49 | 点金计划 > API列表 |
-| 439 | [同业过滤标签管理](pages/4012473784.md) | `4012473784` | 2024-11-18 09:25:53 | 点金计划 > API列表 |
-| 440 | [开通广告展示](pages/4012473794.md) | `4012473794` | 2024-11-18 09:25:55 | 点金计划 > API列表 |
-| 441 | [关闭广告展示](pages/4012473781.md) | `4012473781` | 2024-11-18 09:25:47 | 点金计划 > API列表 |
-| 442 | [小程序左上角返回键管理](pages/4012072514.md) | `4012072514` | 2025-02-19 07:20:53 | 点金计划 > API列表 |
-| 443 | [产品介绍](pages/4016433410.md) | `4016433410` | 2026-11-06 09:13:06 | 品牌入驻 |
-| 444 | [开发指引](pages/4016985537.md) | `4016985537` | 2026-10-20 08:20:32 | 品牌入驻 |
-| 445 | [常见问题](pages/4017027854.md) | `4017027854` | 2026-01-04 03:49:11 | 品牌入驻 |
-| 446 | [提交入驻申请](pages/4016249989.md) | `4016249989` | 2026-10-27 03:41:46 | 品牌入驻 > API列表 |
-| 447 | [根据业务申请编号查询申请状态](pages/4016257694.md) | `4016257694` | 2025-10-23 06:29:49 | 品牌入驻 > API列表 |
-| 448 | [根据申请单ID查询申请状态](pages/4016257685.md) | `4016257685` | 2025-10-23 06:29:49 | 品牌入驻 > API列表 |
-| 449 | [撤销申请](pages/4016257700.md) | `4016257700` | 2025-10-23 06:29:49 | 品牌入驻 > API列表 |
-| 450 | [图片上传](pages/4016276333.md) | `4016276333` | 2025-10-23 06:29:49 | 品牌入驻 > API列表 |
-| 451 | [品牌能力介绍](pages/4016433389.md) | `4016433389` | 2026-04-02 12:48:03 | 品牌入驻 > 附录 |
-| 452 | [服务商申请品牌授权流程](pages/4016026183.md) | `4016026183` | 2026-03-11 09:48:51 | 品牌入驻 > 附录 |
-| 453 | [产品介绍](pages/4016433952.md) | `4016433952` | 2025-11-12 07:52:53 | 商家名片 |
-| 454 | [常见问题](pages/4017027862.md) | `4017027862` | 2026-01-04 03:49:05 | 商家名片 |
-| 455 | [商家名片开发指引](pages/4016914463.md) | `4016914463` | 2026-06-10 07:28:50 | 商家名片 > 开发指引 |
-| 456 | [交易连接名片开发指引](pages/4016985845.md) | `4016985845` | 2026-06-10 07:28:47 | 商家名片 > 开发指引 |
-| 457 | [提交商家名片配置申请](pages/4016468440.md) | `4016468440` | 2025-11-13 06:54:09 | 商家名片 > API列表 > 商家名片配置 |
-| 458 | [发布商家名片配置](pages/4016475176.md) | `4016475176` | 2025-11-13 06:54:27 | 商家名片 > API列表 > 商家名片配置 |
-| 459 | [撤销商家名片配置申请](pages/4016475172.md) | `4016475172` | 2025-11-13 06:54:39 | 商家名片 > API列表 > 商家名片配置 |
-| 460 | [查询商家名片配置申请状态](pages/4016475174.md) | `4016475174` | 2025-11-13 06:54:51 | 商家名片 > API列表 > 商家名片配置 |
-| 461 | [获取商家名片预览二维码](pages/4016641998.md) | `4016641998` | 2025-11-20 07:20:12 | 商家名片 > API列表 > 商家名片配置 |
-| 462 | [添加交易连接名片规则申请](pages/4016333302.md) | `4016333302` | 2025-10-30 09:56:20 | 商家名片 > API列表 > 交易连接名片 |
-| 463 | [解除已生效交易连接名片场景](pages/4016366804.md) | `4016366804` | 2025-10-30 09:56:20 | 商家名片 > API列表 > 交易连接名片 |
-| 464 | [撤销交易连接名片配置申请](pages/4016366797.md) | `4016366797` | 2025-10-30 09:56:20 | 商家名片 > API列表 > 交易连接名片 |
-| 465 | [查询已生效交易连接名片规则](pages/4016366785.md) | `4016366785` | 2025-10-30 09:56:20 | 商家名片 > API列表 > 交易连接名片 |
-| 466 | [根据业务申请编号查询添加申请状态](pages/4016366816.md) | `4016366816` | 2025-10-30 09:56:20 | 商家名片 > API列表 > 交易连接名片 |
-| 467 | [商家名片&交易连接名片配置指引](pages/4016433970.md) | `4016433970` | 2026-04-02 12:57:33 | 商家名片 > 附录 |
-| 468 | [产品介绍](pages/4015274636.md) | `4015274636` | 2026-11-05 07:18:49 | 商家名片会员 |
-| 469 | [开发指引](pages/4015274639.md) | `4015274639` | 2026-10-12 03:08:03 | 商家名片会员 |
-| 470 | [常见问题](pages/4017418554.md) | `4017418554` | 2026-01-30 07:18:54 | 商家名片会员 |
-| 471 | [图片上传](pages/4015900513.md) | `4015900513` | 2025-11-14 07:32:05 | 商家名片会员 > API列表 |
-| 472 | [创建会员卡模板](pages/4015336970.md) | `4015336970` | 2026-11-11 06:32:15 | 商家名片会员 > API列表 > 会员卡模板管理 |
-| 473 | [查询会员卡模板列表](pages/4015336976.md) | `4015336976` | 2026-11-11 06:30:44 | 商家名片会员 > API列表 > 会员卡模板管理 |
-| 474 | [查询会员卡模板信息](pages/4015336974.md) | `4015336974` | 2026-11-11 06:34:35 | 商家名片会员 > API列表 > 会员卡模板管理 |
-| 475 | [修改会员卡模板信息](pages/4015336977.md) | `4015336977` | 2026-11-11 06:35:06 | 商家名片会员 > API列表 > 会员卡模板管理 |
-| 476 | [作废会员卡模板](pages/4015336972.md) | `4015336972` | 2026-11-17 08:49:38 | 商家名片会员 > API列表 > 会员卡模板管理 |
-| 477 | [查询用户会员卡信息](pages/4015336980.md) | `4015336980` | 2025-07-25 03:00:22 | 商家名片会员 > API列表 > 用户会员卡管理 |
-| 478 | [查询用户在品牌下所有会员卡](pages/4015336984.md) | `4015336984` | 2025-07-25 03:00:22 | 商家名片会员 > API列表 > 用户会员卡管理 |
-| 479 | [修改用户会员卡信息](pages/4015336985.md) | `4015336985` | 2025-07-25 03:00:22 | 商家名片会员 > API列表 > 用户会员卡管理 |
-| 480 | [作废用户会员卡](pages/4015336983.md) | `4015336983` | 2025-07-25 03:00:22 | 商家名片会员 > API列表 > 用户会员卡管理 |
-| 481 | [品牌会员入会组件预授权](pages/4015336986.md) | `4015336986` | 2025-11-19 04:10:23 | 商家名片会员 > API列表 > 用户开通会员卡 |
-| 482 | [小程序拉起品牌会员入会组件](pages/4015273633.md) | `4015273633` | 2026-11-17 08:50:18 | 商家名片会员 > API列表 > 用户开通会员卡 |
-| 483 | [H5拉起品牌会员入会组件](pages/4015331476.md) | `4015331476` | 2025-12-23 08:54:29 | 商家名片会员 > API列表 > 用户开通会员卡 |
-| 484 | [根据OPENID导入用户会员卡](pages/4015336981.md) | `4015336981` | 2025-06-22 08:21:27 | 商家名片会员 > API列表 > 商家同步会员身份 |
-| 485 | [同步会员开通结果](pages/4015336979.md) | `4015336979` | 2025-06-22 08:22:08 | 商家名片会员 > API列表 > 商家同步会员身份 |
-| 486 | [会员卡事件通知](pages/4015283692.md) | `4015283692` | 2026-11-04 07:44:04 | 商家名片会员 > API列表 > 事件通知 |
-| 487 | [下单同步用户实时动态](pages/4015534755.md) | `4015534755` | 2026-10-20 11:53:26 | 商家名片会员 > API列表 > 用户动态 |
-| 488 | [产品介绍](pages/4015782374.md) | `4015782374` | 2026-12-17 08:34:15 | 摇一摇有优惠 |
-| 489 | [开发接入准备](pages/4016060552.md) | `4016060552` | 2026-10-20 08:46:40 | 摇一摇有优惠 |
-| 490 | [开发指引](pages/4016110225.md) | `4016110225` | 2026-12-17 08:44:02 | 摇一摇有优惠 |
-| 491 | [接入易错点](pages/4056988153.md) | `4056988153` | 2026-11-06 09:33:47 | 摇一摇有优惠 |
-| 492 | [常见问题](pages/4017418618.md) | `4017418618` | 2026-12-17 03:34:39 | 摇一摇有优惠 |
-| 493 | [创建投放计划](pages/4016184554.md) | `4016184554` | 2026-12-11 07:35:13 | 摇一摇有优惠 > API列表 > 投放计划 |
-| 494 | [分页查询投放计划列表](pages/4016184563.md) | `4016184563` | 2026-12-11 07:35:14 | 摇一摇有优惠 > API列表 > 投放计划 |
-| 495 | [更新投放计划](pages/4016184594.md) | `4016184594` | 2026-12-11 07:35:15 | 摇一摇有优惠 > API列表 > 投放计划 |
-| 496 | [终止投放计划](pages/4016184572.md) | `4016184572` | 2025-09-27 11:06:52 | 摇一摇有优惠 > API列表 > 投放计划 |
-| 497 | [设置投放计划回调地址](pages/4016184598.md) | `4016184598` | 2026-12-11 07:35:15 | 摇一摇有优惠 > API列表 > 投放计划 |
-| 498 | [投放计划状态变更通知](pages/4016168699.md) | `4016168699` | 2026-03-23 07:44:52 | 摇一摇有优惠 > API列表 > 投放计划 |
-| 499 | [投放计划功能介绍](pages/4016402231.md) | `4016402231` | 2026-06-10 07:28:14 | 摇一摇有优惠 > 附录 |
-| 500 | [投放计划配置指引](pages/4016111064.md) | `4016111064` | 2026-11-10 07:21:18 | 摇一摇有优惠 > 附录 |
-| 501 | [品牌信息用户端展示规则](pages/4016110939.md) | `4016110939` | 2025-11-07 03:08:03 | 摇一摇有优惠 > 附录 |
-| 502 | [权限申请](pages/4015788437.md) | `4015788437` | 2026-11-13 02:43:55 | 摇一摇有优惠 > 附录 |
-| 503 | [运营规则](pages/4017294537.md) | `4017294537` | 2026-01-20 09:27:40 | 摇一摇有优惠 > 附录 |
-| 504 | [投放计划开发指引](pages/4071591111.md) | `4071591111` | 2026-12-17 08:42:57 | 摇一摇有优惠 > 附录 |
-| 505 | [产品介绍](pages/4015989376.md) | `4015989376` | 2026-11-26 06:36:42 | 商品券（单券） |
-| 506 | [开发指引](pages/4015788446.md) | `4015788446` | 2026-07-08 12:14:11 | 商品券（单券） |
-| 507 | [常见问题](pages/4016950421.md) | `4016950421` | 2025-12-23 02:29:29 | 商品券（单券） |
-| 508 | [图片上传](pages/4015781275.md) | `4015781275` | 2025-11-07 03:39:13 | 商品券（单券） > API列表 |
-| 509 | [创建商品券](pages/4015781289.md) | `4015781289` | 2025-12-31 07:51:19 | 商品券（单券） > API列表 > 商品券管理 |
-| 510 | [修改商品券](pages/4015781296.md) | `4015781296` | 2025-08-20 03:37:14 | 商品券（单券） > API列表 > 商品券管理 |
-| 511 | [查询商品券](pages/4015781292.md) | `4015781292` | 2025-08-20 03:37:35 | 商品券（单券） > API列表 > 商品券管理 |
-| 512 | [失效商品券](pages/4015781290.md) | `4015781290` | 2025-08-20 03:38:31 | 商品券（单券） > API列表 > 商品券管理 |
-| 513 | [添加商品券批次](pages/4015781304.md) | `4015781304` | 2025-10-21 09:04:51 | 商品券（单券） > API列表 > 商品券批次管理 |
-| 514 | [查询商品券批次列表](pages/4015781553.md) | `4015781553` | 2025-10-21 09:04:51 | 商品券（单券） > API列表 > 商品券批次管理 |
-| 515 | [查询商品券指定批次](pages/4015781542.md) | `4015781542` | 2025-10-21 09:04:51 | 商品券（单券） > API列表 > 商品券批次管理 |
-| 516 | [修改商品券批次](pages/4015781556.md) | `4015781556` | 2025-10-21 09:04:51 | 商品券（单券） > API列表 > 商品券批次管理 |
-| 517 | [修改商品券批次发放预算](pages/4015781561.md) | `4015781561` | 2025-10-21 09:04:51 | 商品券（单券） > API列表 > 商品券批次管理 |
-| 518 | [失效商品券批次](pages/4015781532.md) | `4015781532` | 2025-10-21 09:04:51 | 商品券（单券） > API列表 > 商品券批次管理 |
-| 519 | [批次关联门店](pages/4015781302.md) | `4015781302` | 2025-10-21 09:04:51 | 商品券（单券） > API列表 > 商品券批次管理 |
-| 520 | [查询批次关联门店列表](pages/4015781546.md) | `4015781546` | 2025-10-21 09:04:51 | 商品券（单券） > API列表 > 商品券批次管理 |
-| 521 | [批次取消关联门店](pages/4015781537.md) | `4015781537` | 2025-10-21 09:04:51 | 商品券（单券） > API列表 > 商品券批次管理 |
-| 522 | [预上传券Code](pages/4015781572.md) | `4015781572` | 2025-10-21 09:04:51 | 商品券（单券） > API列表 > 商品券批次管理 |
-| 523 | [向用户发放商品券](pages/4015781605.md) | `4015781605` | 2025-11-07 03:28:05 | 商品券（单券） > API列表 > 商品券发放 |
-| 524 | [确认发放用户商品券](pages/4015781575.md) | `4015781575` | 2025-11-07 03:28:05 | 商品券（单券） > API列表 > 商品券发放 |
-| 525 | [向用户预发放商品券](pages/4016434365.md) | `4016434365` | 2026-12-02 07:49:31 | 商品券（单券） > API列表 > 商品券发放 > 小程序发券组件 |
-| 526 | [调起小程序发券组件](pages/4016434346.md) | `4016434346` | 2025-12-23 09:05:06 | 商品券（单券） > API列表 > 商品券发放 > 小程序发券组件 |
-| 527 | [核销用户商品券](pages/4015781608.md) | `4015781608` | 2025-10-21 09:05:48 | 商品券（单券） > API列表 > 商品券核销 |
-| 528 | [调起小程序核销组件](pages/4016110739.md) | `4016110739` | 2025-11-07 08:58:44 | 商品券（单券） > API列表 > 商品券核销 |
-| 529 | [查询用户商品券详情](pages/4015781582.md) | `4015781582` | 2025-10-21 09:05:48 | 商品券（单券） > API列表 > 商品券查询 |
-| 530 | [指定券状态查询用户商品券列表](pages/4015781590.md) | `4015781590` | 2025-11-07 03:37:12 | 商品券（单券） > API列表 > 商品券查询 |
-| 531 | [失效用户商品券](pages/4015781578.md) | `4015781578` | 2025-10-21 09:05:48 | 商品券（单券） > API列表 > 商品券失效与退券 |
-| 532 | [退券](pages/4015781599.md) | `4015781599` | 2025-11-07 03:37:52 | 商品券（单券） > API列表 > 商品券失效与退券 |
-| 533 | [获取商品券事件通知地址](pages/4015781284.md) | `4015781284` | 2025-08-28 02:02:45 | 商品券（单券） > API列表 > 商品券回调通知 |
-| 534 | [设置商品券事件通知地址](pages/4015781286.md) | `4015781286` | 2025-08-28 02:02:45 | 商品券（单券） > API列表 > 商品券回调通知 |
-| 535 | [商品券回调通知](pages/4015780862.md) | `4015780862` | 2026-10-30 02:24:56 | 商品券（单券） > API列表 > 商品券回调通知 |
-| 536 | [提交图片生成任务](pages/4017327735.md) | `4017327735` | 2026-01-26 03:27:31 | 商品券（单券） > API列表 > 生成商品券头图 |
-| 537 | [查询图片生成任务执行结果](pages/4017327739.md) | `4017327739` | 2026-01-26 03:27:31 | 商品券（单券） > API列表 > 生成商品券头图 |
-| 538 | [图片生成回调通知](pages/4017327744.md) | `4017327744` | 2026-01-26 03:27:31 | 商品券（单券） > API列表 > 生成商品券头图 |
-| 539 | [小程序发券组件开发指引](pages/4016434329.md) | `4016434329` | 2026-11-26 08:23:48 | 商品券（单券） > 附录 |
-| 540 | [小程序核销组件开发指引](pages/4016110741.md) | `4016110741` | 2026-04-02 14:44:14 | 商品券（单券） > 附录 |
-| 541 | [品牌、服务商、appid关联关系](pages/4018984107.md) | `4018984107` | 2026-03-26 06:44:08 | 商品券（单券） > 附录 |
-| 542 | [商品券可核销时间规则说明（coupon_available_period）](pages/4016675999.md) | `4016675999` | 2025-11-25 03:05:19 | 商品券（单券） > 附录 |
-| 543 | [商品券客户端消息推送页面](pages/4019005729.md) | `4019005729` | 2026-03-27 06:57:51 | 商品券（单券） > 附录 |
-| 544 | [商品券结构及修改说明](pages/4018984452.md) | `4018984452` | 2026-03-27 02:47:11 | 商品券（单券） > 附录 |
-| 545 | [品类券头图设计规范](pages/4043213639.md) | `4043213639` | 2026-09-21 09:21:27 | 商品券（单券） > 附录 |
-| 546 | [券类型选型](pages/4043817598.md) | `4043817598` | 2026-09-23 02:56:41 | 商品券（单券） > 附录 |
-| 547 | [【单券-全场-折扣券】API请求示例](pages/4016756270.md) | `4016756270` | 2025-12-02 13:12:50 | 商品券（单券） > 附录 > API请求示例-创建商品券 |
-| 548 | [【单券-全场-满减券】API请求示例](pages/4016756271.md) | `4016756271` | 2025-12-02 13:13:02 | 商品券（单券） > 附录 > API请求示例-创建商品券 |
-| 549 | [【单券-单品-折扣券】API请求示例](pages/4016756272.md) | `4016756272` | 2025-12-25 11:53:38 | 商品券（单券） > 附录 > API请求示例-创建商品券 |
-| 550 | [【单券-单品-满减券】API请求示例](pages/4016756273.md) | `4016756273` | 2025-12-25 11:54:13 | 商品券（单券） > 附录 > API请求示例-创建商品券 |
-| 551 | [【单券-单品-兑换券】API请求示例](pages/4016756274.md) | `4016756274` | 2025-12-25 11:55:51 | 商品券（单券） > 附录 > API请求示例-创建商品券 |
-| 552 | [产品介绍](pages/4016438787.md) | `4016438787` | 2026-11-26 06:41:03 | 商品券（多次优惠） |
-| 553 | [开发指引](pages/4016438816.md) | `4016438816` | 2026-06-10 07:28:08 | 商品券（多次优惠） |
-| 554 | [常见问题](pages/4016950439.md) | `4016950439` | 2025-12-23 02:29:27 | 商品券（多次优惠） |
-| 555 | [图片上传](pages/4016435731.md) | `4016435731` | 2025-11-07 06:33:45 | 商品券（多次优惠） > API列表 |
-| 556 | [创建商品券](pages/4016434630.md) | `4016434630` | 2025-12-31 07:51:33 | 商品券（多次优惠） > API列表 > 商品券管理 |
-| 557 | [修改商品券](pages/4016434633.md) | `4016434633` | 2025-11-07 03:42:29 | 商品券（多次优惠） > API列表 > 商品券管理 |
-| 558 | [查询商品券](pages/4016434632.md) | `4016434632` | 2025-11-07 03:42:29 | 商品券（多次优惠） > API列表 > 商品券管理 |
-| 559 | [失效商品券](pages/4016434631.md) | `4016434631` | 2025-11-07 03:42:29 | 商品券（多次优惠） > API列表 > 商品券管理 |
-| 560 | [添加商品券批次组](pages/4016280622.md) | `4016280622` | 2025-11-20 03:00:43 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
-| 561 | [查询商品券批次列表](pages/4016434641.md) | `4016434641` | 2025-11-07 03:50:02 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
-| 562 | [查询商品券指定批次](pages/4016434649.md) | `4016434649` | 2025-11-07 03:50:02 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
-| 563 | [修改商品券批次组](pages/4016280633.md) | `4016280633` | 2025-11-20 03:00:41 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
-| 564 | [修改商品券批次组发放预算](pages/4016280642.md) | `4016280642` | 2025-11-20 03:00:40 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
-| 565 | [批次组批量关联门店](pages/4016280620.md) | `4016280620` | 2025-11-20 03:00:37 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
-| 566 | [批次组批量取消关联门店](pages/4016280629.md) | `4016280629` | 2025-11-20 03:00:33 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
-| 567 | [查询批次关联门店列表](pages/4016434665.md) | `4016434665` | 2025-11-07 03:50:02 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
-| 568 | [预上传券Code](pages/4016434668.md) | `4016434668` | 2025-11-07 03:50:02 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
-| 569 | [向用户发放商品券批次组](pages/4016280664.md) | `4016280664` | 2025-11-20 03:00:32 | 商品券（多次优惠） > API列表 > 商品券发放 |
-| 570 | [确认发放用户商品券](pages/4016435562.md) | `4016435562` | 2025-11-07 06:25:22 | 商品券（多次优惠） > API列表 > 商品券发放 |
-| 571 | [向用户预发放商品券批次组](pages/4016280670.md) | `4016280670` | 2026-12-02 07:49:33 | 商品券（多次优惠） > API列表 > 商品券发放 > 小程序发券组件 |
-| 572 | [调起小程序发券组件](pages/4016435568.md) | `4016435568` | 2025-12-23 08:54:20 | 商品券（多次优惠） > API列表 > 商品券发放 > 小程序发券组件 |
-| 573 | [核销用户商品券](pages/4016435636.md) | `4016435636` | 2025-11-07 06:28:01 | 商品券（多次优惠） > API列表 > 商品券核销 |
-| 574 | [调起小程序核销组件](pages/4016435640.md) | `4016435640` | 2025-11-07 08:58:05 | 商品券（多次优惠） > API列表 > 商品券核销 |
-| 575 | [查询用户商品券详情](pages/4016435702.md) | `4016435702` | 2025-11-07 06:31:39 | 商品券（多次优惠） > API列表 > 商品券查询 |
-| 576 | [指定券状态查询用户商品券列表](pages/4016435703.md) | `4016435703` | 2025-11-07 06:31:39 | 商品券（多次优惠） > API列表 > 商品券查询 |
-| 577 | [失效用户商品券组](pages/4016280658.md) | `4016280658` | 2025-11-20 03:00:30 | 商品券（多次优惠） > API列表 > 商品券失效与退券 |
-| 578 | [退券](pages/4016435674.md) | `4016435674` | 2025-11-07 06:30:06 | 商品券（多次优惠） > API列表 > 商品券失效与退券 |
-| 579 | [获取商品券事件通知地址](pages/4016435718.md) | `4016435718` | 2025-11-07 06:32:46 | 商品券（多次优惠） > API列表 > 商品券回调通知 |
-| 580 | [设置商品券事件通知地址](pages/4016435719.md) | `4016435719` | 2025-11-07 06:32:46 | 商品券（多次优惠） > API列表 > 商品券回调通知 |
-| 581 | [商品券回调通知](pages/4016435717.md) | `4016435717` | 2026-10-30 02:24:06 | 商品券（多次优惠） > API列表 > 商品券回调通知 |
-| 582 | [提交图片生成任务](pages/4017327752.md) | `4017327752` | 2026-01-26 03:27:42 | 商品券（多次优惠） > API列表 > 生成商品券头图 |
-| 583 | [查询图片生成任务执行结果](pages/4017327753.md) | `4017327753` | 2026-01-26 03:27:42 | 商品券（多次优惠） > API列表 > 生成商品券头图 |
-| 584 | [图片生成回调通知](pages/4017327759.md) | `4017327759` | 2026-01-26 03:27:42 | 商品券（多次优惠） > API列表 > 生成商品券头图 |
-| 585 | [小程序发券组件开发指引](pages/4016435566.md) | `4016435566` | 2026-11-26 08:24:20 | 商品券（多次优惠） > 附录 |
-| 586 | [小程序核销组件开发指引](pages/4016435642.md) | `4016435642` | 2026-04-02 14:46:11 | 商品券（多次优惠） > 附录 |
-| 587 | [品牌、服务商、appid关联关系](pages/4018984192.md) | `4018984192` | 2026-03-26 06:44:07 | 商品券（多次优惠） > 附录 |
-| 588 | [商品券可核销时间规则说明（coupon_available_period）](pages/4016676012.md) | `4016676012` | 2025-11-25 11:47:16 | 商品券（多次优惠） > 附录 |
-| 589 | [商品券客户端消息推送页面](pages/4019005741.md) | `4019005741` | 2026-03-27 06:57:49 | 商品券（多次优惠） > 附录 |
-| 590 | [商品券结构及修改说明](pages/4018984437.md) | `4018984437` | 2026-03-27 02:47:05 | 商品券（多次优惠） > 附录 |
-| 591 | [品类券头图设计规范](pages/4043213651.md) | `4043213651` | 2026-09-21 09:21:25 | 商品券（多次优惠） > 附录 |
-| 592 | [【多次优惠-全场-折扣券】API请求示例](pages/4016756283.md) | `4016756283` | 2025-12-04 07:57:31 | 商品券（多次优惠） > 附录 > API请求示例-创建商品券 |
-| 593 | [【多次优惠-全场-满减券】API请求示例](pages/4016756284.md) | `4016756284` | 2025-12-04 07:59:00 | 商品券（多次优惠） > 附录 > API请求示例-创建商品券 |
-| 594 | [【多次优惠-单品-折扣券】API请求示例](pages/4016756285.md) | `4016756285` | 2025-12-04 08:00:48 | 商品券（多次优惠） > 附录 > API请求示例-创建商品券 |
-| 595 | [【多次优惠-单品-满减券】API请求示例](pages/4016756286.md) | `4016756286` | 2025-12-04 08:01:18 | 商品券（多次优惠） > 附录 > API请求示例-创建商品券 |
-| 596 | [【多次优惠-单品-兑换券】API请求示例](pages/4016756287.md) | `4016756287` | 2025-12-04 08:01:50 | 商品券（多次优惠） > 附录 > API请求示例-创建商品券 |
-| 597 | [产品介绍](pages/4016628074.md) | `4016628074` | 2025-11-19 02:54:10 | 品牌门店 |
-| 598 | [开发指引](pages/4016628135.md) | `4016628135` | 2026-11-11 03:58:05 | 品牌门店 |
-| 599 | [常见问题](pages/4016705104.md) | `4016705104` | 2025-11-27 04:06:48 | 品牌门店 |
-| 600 | [创建品牌门店](pages/4015783183.md) | `4015783183` | 2025-12-02 11:35:44 | 品牌门店 > API列表 |
-| 601 | [查询品牌门店](pages/4015783153.md) | `4015783153` | 2025-12-02 11:35:44 | 品牌门店 > API列表 |
-| 602 | [查询品牌门店列表](pages/4016756674.md) | `4016756674` | 2025-12-16 02:56:33 | 品牌门店 > API列表 |
-| 603 | [更新品牌门店](pages/4015783158.md) | `4015783158` | 2025-12-02 11:35:44 | 品牌门店 > API列表 |
-| 604 | [删除品牌门店](pages/4015783113.md) | `4015783113` | 2025-12-02 11:35:44 | 品牌门店 > API列表 |
-| 605 | [暂停门店营业](pages/4016756671.md) | `4016756671` | 2025-12-16 02:56:33 | 品牌门店 > API列表 |
-| 606 | [恢复门店营业](pages/4016756672.md) | `4016756672` | 2025-12-16 02:56:33 | 品牌门店 > API列表 |
-| 607 | [品牌经营平台管理品牌门店](pages/4016689827.md) | `4016689827` | 2025-11-25 10:04:14 | 品牌门店 > 附录 |
-| 608 | [获得品牌已授权且在生效中的产品权限信息](pages/4017410365.md) | `4017410365` | 2026-01-29 09:12:34 | 品牌服务商授权 > API列表 |
-| 609 | [产品介绍](pages/4012072620.md) | `4012072620` | 2024-07-23 08:51:32 | 连锁品牌分账 |
-| 610 | [开发接入准备](pages/4012072625.md) | `4012072625` | 2026-05-19 09:30:42 | 连锁品牌分账 |
-| 611 | [开发指引](pages/4012072637.md) | `4012072637` | 2026-06-09 09:46:07 | 连锁品牌分账 |
-| 612 | [业务示例代码](pages/4015871675.md) | `4015871675` | 2026-06-09 09:46:50 | 连锁品牌分账 |
-| 613 | [常见问题](pages/4015981574.md) | `4015981574` | 2026-02-06 03:12:47 | 连锁品牌分账 |
-| 614 | [请求分账](pages/4012692975.md) | `4012692975` | 2025-09-29 03:46:37 | 连锁品牌分账 > API列表 |
-| 615 | [查询分账结果](pages/4012467002.md) | `4012467002` | 2025-09-29 03:45:52 | 连锁品牌分账 > API列表 |
-| 616 | [请求分账回退](pages/4012467097.md) | `4012467097` | 2025-09-29 03:43:29 | 连锁品牌分账 > API列表 |
-| 617 | [查询分账回退结果](pages/4012467011.md) | `4012467011` | 2025-09-29 03:43:57 | 连锁品牌分账 > API列表 |
-| 618 | [解冻剩余资金](pages/4012467016.md) | `4012467016` | 2025-09-29 03:43:07 | 连锁品牌分账 > API列表 |
-| 619 | [查询订单剩余待分金额](pages/4012467021.md) | `4012467021` | 2025-09-29 03:42:34 | 连锁品牌分账 > API列表 |
-| 620 | [查询最大分账比例](pages/4012467022.md) | `4012467022` | 2025-09-29 03:42:11 | 连锁品牌分账 > API列表 |
-| 621 | [添加分账接收方](pages/4012467100.md) | `4012467100` | 2025-09-29 03:41:51 | 连锁品牌分账 > API列表 |
-| 622 | [删除分账接收方](pages/4012467103.md) | `4012467103` | 2025-09-29 02:38:34 | 连锁品牌分账 > API列表 |
-| 623 | [分账动账通知](pages/4012075400.md) | `4012075400` | 2025-02-19 03:56:03 | 连锁品牌分账 > API列表 |
-| 624 | [申请分账账单](pages/4012715572.md) | `4012715572` | 2025-09-29 02:37:48 | 连锁品牌分账 > API列表 |
-| 625 | [下载账单](pages/4012076073.md) | `4012076073` | 2024-10-30 06:42:53 | 连锁品牌分账 > API列表 |
-| 626 | [分账失败处理指引](pages/4015504918.md) | `4015504918` | 2025-07-04 03:08:09 | 连锁品牌分账 > 附录 |
-| 627 | [清关报关（V2）](pages/4012851220.md) | `4012851220` | 2025-04-25 07:53:42 | 清关报关（V2） |
-| 628 | [产品介绍](pages/4012072827.md) | `4012072827` | 2025-08-25 10:00:14 | 消费者投诉2.0 |
-| 629 | [开发接入准备](pages/4012072844.md) | `4012072844` | 2026-05-19 09:30:57 | 消费者投诉2.0 |
-| 630 | [开发指引](pages/4012072858.md) | `4012072858` | 2026-10-20 03:51:53 | 消费者投诉2.0 |
-| 631 | [业务示例代码](pages/4015933338.md) | `4015933338` | 2026-06-09 09:46:01 | 消费者投诉2.0 |
-| 632 | [接入易错点](pages/4054257738.md) | `4054257738` | 2026-10-30 14:13:17 | 消费者投诉2.0 |
-| 633 | [常见问题](pages/4016111688.md) | `4016111688` | 2026-11-05 09:31:00 | 消费者投诉2.0 |
-| 634 | [查询投诉单列表](pages/4012691285.md) | `4012691285` | 2025-09-02 02:28:31 | 消费者投诉2.0 > API列表 > 主动查询投诉信息 |
-| 635 | [查询投诉单详情](pages/4012691648.md) | `4012691648` | 2025-08-28 02:43:42 | 消费者投诉2.0 > API列表 > 主动查询投诉信息 |
-| 636 | [查询投诉单协商历史](pages/4012691802.md) | `4012691802` | 2025-08-28 02:43:30 | 消费者投诉2.0 > API列表 > 主动查询投诉信息 |
-| 637 | [投诉通知回调](pages/4012076174.md) | `4012076174` | 2025-02-19 03:56:03 | 消费者投诉2.0 > API列表 > 实时获取投诉信息 |
-| 638 | [创建投诉通知回调地址](pages/4012458106.md) | `4012458106` | 2025-08-28 02:43:28 | 消费者投诉2.0 > API列表 > 实时获取投诉信息 |
-| 639 | [查询投诉通知回调地址](pages/4012459065.md) | `4012459065` | 2025-08-28 02:43:23 | 消费者投诉2.0 > API列表 > 实时获取投诉信息 |
-| 640 | [更新投诉通知回调地址](pages/4012459287.md) | `4012459287` | 2025-08-28 02:43:25 | 消费者投诉2.0 > API列表 > 实时获取投诉信息 |
-| 641 | [删除投诉通知回调地址](pages/4012460474.md) | `4012460474` | 2025-08-28 02:43:21 | 消费者投诉2.0 > API列表 > 实时获取投诉信息 |
-| 642 | [回复用户](pages/4012467213.md) | `4012467213` | 2025-09-01 02:27:29 | 消费者投诉2.0 > API列表 > 商户处理用户投诉 |
-| 643 | [反馈处理完成](pages/4012467217.md) | `4012467217` | 2025-09-01 02:25:00 | 消费者投诉2.0 > API列表 > 商户处理用户投诉 |
-| 644 | [更新退款审批结果](pages/4012467218.md) | `4012467218` | 2025-09-01 02:24:26 | 消费者投诉2.0 > API列表 > 商户处理用户投诉 |
-| 645 | [回复需要即时服务的投诉单](pages/4017151726.md) | `4017151726` | 2026-01-22 08:02:14 | 消费者投诉2.0 > API列表 > 商户处理用户投诉 |
-| 646 | [图片上传接口](pages/4012467222.md) | `4012467222` | 2025-09-01 02:10:00 | 消费者投诉2.0 > API列表 > 商户反馈图片 |
-| 647 | [图片请求接口](pages/4012467223.md) | `4012467223` | 2025-09-02 02:43:19 | 消费者投诉2.0 > API列表 > 商户反馈图片 |
-| 648 | [产品介绍](pages/4015792553.md) | `4015792553` | 2025-11-28 08:19:11 | 微信电子发票 |
-| 649 | [开发接入准备](pages/4015792554.md) | `4015792554` | 2026-10-20 10:23:12 | 微信电子发票 |
-| 650 | [开发指引](pages/4015792556.md) | `4015792556` | 2026-07-27 08:21:58 | 微信电子发票 |
-| 651 | [业务示例代码](pages/4016078358.md) | `4016078358` | 2026-06-10 07:28:02 | 微信电子发票 |
-| 652 | [常见问题](pages/4016960715.md) | `4016960715` | 2026-08-05 06:11:58 | 微信电子发票 |
-| 653 | [获取开通服务商电子发票能力邀请链接](pages/4015941495.md) | `4015941495` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 654 | [获取邀请开通的商户信息](pages/4015941524.md) | `4015941524` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 655 | [检查子商户开票功能状态](pages/4015792561.md) | `4015792561` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 656 | [创建电子发票卡券模板](pages/4015792562.md) | `4015792562` | 2026-12-07 06:26:29 | 微信电子发票 > API列表 |
-| 657 | [配置开发选项](pages/4015792563.md) | `4015792563` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 658 | [获取用户抬头填写链接](pages/4015770776.md) | `4015770776` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 659 | [获取用户填写抬头信息](pages/4015784260.md) | `4015784260` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 660 | [开具通用行业电子发票](pages/4015792574.md) | `4015792574` | 2026-12-02 07:06:06 | 微信电子发票 > API列表 |
-| 661 | [开具不动产租赁行业电子发票](pages/4015941740.md) | `4015941740` | 2026-12-02 07:06:04 | 微信电子发票 > API列表 |
-| 662 | [开具成品油行业电子发票](pages/4016760559.md) | `4016760559` | 2026-12-02 07:06:06 | 微信电子发票 > API列表 |
-| 663 | [开具旅客运输行业电子发票](pages/4025863376.md) | `4025863376` | 2026-12-02 07:06:07 | 微信电子发票 > API列表 |
-| 664 | [冲红电子发票](pages/4015792575.md) | `4015792575` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 665 | [查询电子发票](pages/4015792567.md) | `4015792567` | 2026-11-05 12:26:55 | 微信电子发票 > API列表 |
-| 666 | [获取发票下载信息](pages/4015792576.md) | `4015792576` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 667 | [下载发票文件](pages/4015792569.md) | `4015792569` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 668 | [上传电子发票文件](pages/4015792580.md) | `4015792580` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 669 | [将电子发票插入微信用户卡包](pages/4015792579.md) | `4015792579` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 670 | [用户发票抬头填写完成通知](pages/4015792559.md) | `4015792559` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 671 | [发票开具结果通知](pages/4015792570.md) | `4015792570` | 2026-12-15 07:24:01 | 微信电子发票 > API列表 |
-| 672 | [发票插入用户卡包成功通知](pages/4015792578.md) | `4015792578` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 673 | [发票冲红结果通知](pages/4015792571.md) | `4015792571` | 2026-12-15 07:24:01 | 微信电子发票 > API列表 |
-| 674 | [发票卡券作废通知](pages/4015792560.md) | `4015792560` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 675 | [成品油单位转换公式](pages/4016730844.md) | `4016730844` | 2026-07-27 06:19:53 | 微信电子发票 > 附录 |
-| 676 | [产品介绍](pages/4012062365.md) | `4012062365` | 2024-10-16 07:11:49 | 特约商户进件 |
-| 677 | [开发接入准备](pages/4012062375.md) | `4012062375` | 2026-10-20 10:21:17 | 特约商户进件 |
-| 678 | [开发指引](pages/4012062379.md) | `4012062379` | 2026-06-09 09:45:48 | 特约商户进件 |
-| 679 | [常见问题](pages/4016058480.md) | `4016058480` | 2026-08-05 06:17:02 | 特约商户进件 |
-| 680 | [提交申请单](pages/4012719997.md) | `4012719997` | 2025-03-26 06:58:27 | 特约商户进件 > API列表 |
-| 681 | [申请单号查询申请状态](pages/4012697052.md) | `4012697052` | 2025-03-24 04:07:15 | 特约商户进件 > API列表 |
-| 682 | [业务申请编号查询申请状态](pages/4012697168.md) | `4012697168` | 2025-03-24 04:07:17 | 特约商户进件 > API列表 |
-| 683 | [修改结算账户](pages/4012761102.md) | `4012761102` | 2025-01-22 01:35:52 | 特约商户进件 > API列表 |
-| 684 | [查询结算账户](pages/4012761113.md) | `4012761113` | 2025-01-21 03:41:29 | 特约商户进件 > API列表 |
-| 685 | [查询结算账户修改申请状态](pages/4012761120.md) | `4012761120` | 2025-01-21 03:41:31 | 特约商户进件 > API列表 |
-| 686 | [文件上传](pages/4012760490.md) | `4012760490` | 2026-05-09 07:01:44 | 特约商户进件 > API列表 |
-| 687 | [视频上传](pages/4012761084.md) | `4012761084` | 2024-11-18 09:25:56 | 特约商户进件 > API列表 |
-| 688 | [产品介绍](pages/4012064820.md) | `4012064820` | 2024-10-24 08:22:24 | 商户开户意愿确认 |
-| 689 | [开发接入准备](pages/4012064824.md) | `4012064824` | 2026-10-22 11:09:03 | 商户开户意愿确认 |
-| 690 | [开发指引](pages/4012064832.md) | `4012064832` | 2026-10-20 07:56:31 | 商户开户意愿确认 |
-| 691 | [常见问题](pages/4016644196.md) | `4016644196` | 2026-01-16 03:48:52 | 商户开户意愿确认 |
-| 692 | [提交申请单](pages/4012722388.md) | `4012722388` | 2026-12-14 02:10:11 | 商户开户意愿确认 > API列表 |
-| 693 | [撤销申请单](pages/4012697627.md) | `4012697627` | 2024-12-04 02:03:31 | 商户开户意愿确认 > API列表 |
-| 694 | [查询申请单审核结果](pages/4012697715.md) | `4012697715` | 2024-11-04 07:59:30 | 商户开户意愿确认 > API列表 |
-| 695 | [获取商户开户意愿确认状态](pages/4012467549.md) | `4012467549` | 2024-10-24 09:20:46 | 商户开户意愿确认 > API列表 |
-| 696 | [图片上传](pages/4012760509.md) | `4012760509` | 2024-11-18 09:25:43 | 商户开户意愿确认 > API列表 |
-| 697 | [产品介绍](pages/4016022264.md) | `4016022264` | 2025-09-17 04:03:07 | 合作伙伴订阅 |
-| 698 | [开发指引](pages/4016022266.md) | `4016022266` | 2025-09-16 03:35:57 | 合作伙伴订阅 |
-| 699 | [常见问题](pages/4016550707.md) | `4016550707` | 2026-08-05 06:17:27 | 合作伙伴订阅 |
-| 700 | [产品介绍](pages/4012165270.md) | `4012165270` | 2026-10-20 08:13:40 | 商户被管控能力及原因查询 |
-| 701 | [查询子商户管控情况](pages/4012803072.md) | `4012803072` | 2026-11-30 09:27:52 | 商户被管控能力及原因查询 > API列表 |
-| 702 | [产品介绍](pages/4012064898.md) | `4012064898` | 2026-05-25 07:06:33 | 不活跃商户身份核实 |
-| 703 | [开发接入准备](pages/4012064902.md) | `4012064902` | 2026-05-19 09:33:57 | 不活跃商户身份核实 |
-| 704 | [开发指引](pages/4012064909.md) | `4012064909` | 2026-06-09 09:45:41 | 不活跃商户身份核实 |
-| 705 | [常见问题](pages/4012064915.md) | `4012064915` | 2024-07-24 08:05:05 | 不活跃商户身份核实 |
-| 706 | [发起不活跃商户身份核实](pages/4012471357.md) | `4012471357` | 2025-08-08 07:33:04 | 不活跃商户身份核实 > API列表 |
-| 707 | [查询不活跃商户身份核实结果](pages/4012471359.md) | `4012471359` | 2025-08-08 08:00:48 | 不活跃商户身份核实 > API列表 |
-| 708 | [关键概念](pages/4012064904.md) | `4012064904` | 2024-10-25 02:37:34 | 不活跃商户身份核实 > 附录 |
-| 709 | [产品介绍](pages/4012064844.md) | `4012064844` | 2026-03-10 07:23:55 | 商户平台处置通知（下线中） |
-| 710 | [开发接入准备](pages/4012064851.md) | `4012064851` | 2026-05-19 09:33:15 | 商户平台处置通知（下线中） |
-| 711 | [开发指引](pages/4012064853.md) | `4012064853` | 2026-10-20 08:03:31 | 商户平台处置通知（下线中） |
-| 712 | [业务示例代码](pages/4015949382.md) | `4015949382` | 2025-09-03 03:01:42 | 商户平台处置通知（下线中） |
-| 713 | [查询商户违规通知回调地址](pages/4012471327.md) | `4012471327` | 2025-08-28 09:27:26 | 商户平台处置通知（下线中） > API列表 > 商户违规通知回调 |
-| 714 | [修改商户违规通知回调地址](pages/4012471330.md) | `4012471330` | 2026-11-30 02:50:55 | 商户平台处置通知（下线中） > API列表 > 商户违规通知回调 |
-| 715 | [创建商户违规通知回调地址](pages/4012471333.md) | `4012471333` | 2026-11-30 02:50:56 | 商户平台处置通知（下线中） > API列表 > 商户违规通知回调 |
-| 716 | [删除商户违规通知回调地址](pages/4012471334.md) | `4012471334` | 2025-08-28 09:27:05 | 商户平台处置通知（下线中） > API列表 > 商户违规通知回调 |
-| 717 | [商户平台处置记录回调通知](pages/4012079216.md) | `4012079216` | 2025-02-19 03:56:03 | 商户平台处置通知（下线中） > API列表 > 商户违规通知回调 |
-| 718 | [证书密钥概览](pages/4025464285.md) | `4025464285` | 2026-07-21 04:03:55 | 证书密钥概览 |
-| 719 | [产品介绍](pages/4057926576.md) | `4057926576` | 2026-11-09 10:05:28 | 商户API证书 |
-| 720 | [常见问题](pages/4058384718.md) | `4058384718` | 2026-11-10 03:03:30 | 商户API证书 |
-| 721 | [产品介绍](pages/4012925323.md) | `4012925323` | 2026-05-20 03:21:30 | 微信支付公钥 |
-| 722 | [接入易错点](pages/4054257740.md) | `4054257740` | 2026-10-30 13:18:21 | 微信支付公钥 |
-| 723 | [常见问题](pages/4013038589.md) | `4013038589` | 2025-03-04 07:15:22 | 微信支付公钥 |
-| 724 | [商户签名验签／加解密测试](pages/4015139289.md) | `4015139289` | 2026-04-08 03:50:21 | 微信支付公钥 > API列表 |
-| 725 | [回调接口](pages/4019605946.md) | `4019605946` | 2026-04-10 08:15:23 | 微信支付公钥 > API列表 |
-| 726 | [如何从平台证书切换成微信支付公钥](pages/4012925289.md) | `4012925289` | 2024-12-12 02:59:29 | 微信支付公钥 > 附录 |
-| 727 | [如何从微信支付公钥切换成平台证书](pages/4015419376.md) | `4015419376` | 2026-03-17 09:45:27 | 微信支付公钥 > 附录 |
-| 728 | [产品介绍](pages/4012073044.md) | `4012073044` | 2026-05-21 07:25:38 | 平台证书 |
-| 729 | [接入易错点](pages/4054257739.md) | `4054257739` | 2026-11-05 08:10:05 | 平台证书 |
-| 730 | [常见问题](pages/4012073263.md) | `4012073263` | 2024-11-29 09:45:35 | 平台证书 |
-| 731 | [下载平台证书](pages/4012715700.md) | `4012715700` | 2024-10-15 08:45:31 | 平台证书 > API列表 |
-| 732 | [平台证书更换操作指引](pages/4012073146.md) | `4012073146` | 2024-12-04 06:35:09 | 平台证书 > 附录 |
-| 733 | [产品介绍](pages/4057926638.md) | `4057926638` | 2026-11-09 10:05:53 | APIv3密钥 |
-| 734 | [产品介绍](pages/4012086891.md) | `4012086891` | 2026-10-20 10:21:01 | 平台收付通-电商交易解决方案 |
-| 735 | [开发接入准备](pages/4012086921.md) | `4012086921` | 2026-10-20 10:20:57 | 平台收付通-电商交易解决方案 |
-| 736 | [消费者投诉2.0](pages/4016312079.md) | `4016312079` | 2026-07-16 03:40:54 | 平台收付通-电商交易解决方案 |
-| 737 | [开发指引](pages/4012087137.md) | `4012087137` | 2026-06-16 07:46:00 | 平台收付通-电商交易解决方案 > 商户进件 |
-| 738 | [常见问题](pages/4012525423.md) | `4012525423` | 2026-05-26 08:53:06 | 平台收付通-电商交易解决方案 > 商户进件 |
-| 739 | [提交申请单](pages/4012713017.md) | `4012713017` | 2025-02-28 12:07:34 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
-| 740 | [通过业务申请编号查询申请状态](pages/4012691376.md) | `4012691376` | 2024-11-28 06:22:29 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
-| 741 | [通过申请单ID查询申请状态](pages/4012691469.md) | `4012691469` | 2024-11-28 06:22:27 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
-| 742 | [撤销申请单-使用业务申请编号](pages/4015616721.md) | `4015616721` | 2026-11-30 08:12:33 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
-| 743 | [撤销申请单-使用申请单号](pages/4015616720.md) | `4015616720` | 2026-11-30 08:12:33 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
-| 744 | [修改结算账户](pages/4012761138.md) | `4012761138` | 2026-01-14 06:27:19 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
-| 745 | [查询结算账户](pages/4012761142.md) | `4012761142` | 2026-01-14 06:27:41 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
-| 746 | [查询结算账户修改申请状态](pages/4012761169.md) | `4012761169` | 2025-01-21 03:41:31 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
-| 747 | [文件上传](pages/4012760432.md) | `4012760432` | 2026-05-09 07:02:14 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
-| 748 | [产品介绍](pages/4018153750.md) | `4018153750` | 2026-06-11 07:25:17 | 平台收付通-电商交易解决方案 > 商户注销 |
-| 749 | [商户注销资格校验](pages/4016420099.md) | `4016420099` | 2025-11-05 09:41:04 | 平台收付通-电商交易解决方案 > 商户注销 > 注销预校验 > API列表 |
-| 750 | [提交注销提现申请](pages/4013892756.md) | `4013892756` | 2026-12-14 02:10:11 | 平台收付通-电商交易解决方案 > 商户注销 > 注销提现（新流程） > API列表 |
-| 751 | [商户申请单号查询申请单状态](pages/4013892759.md) | `4013892759` | 2025-09-26 02:25:46 | 平台收付通-电商交易解决方案 > 商户注销 > 注销提现（新流程） > API列表 |
-| 752 | [微信支付申请单号查询申请单状态](pages/4013892765.md) | `4013892765` | 2025-09-26 02:25:56 | 平台收付通-电商交易解决方案 > 商户注销 > 注销提现（新流程） > API列表 |
-| 753 | [常见问题](pages/4015943239.md) | `4015943239` | 2025-11-07 06:48:10 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） |
-| 754 | [提交注销申请单](pages/4012476217.md) | `4012476217` | 2025-02-17 10:16:34 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销申请 > 注销申请单 |
-| 755 | [查询注销单状态](pages/4012476223.md) | `4012476223` | 2024-11-05 02:04:20 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销申请 > 注销申请单 |
-| 756 | [图片上传](pages/4012691710.md) | `4012691710` | 2024-11-05 02:05:52 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销申请 > 图片上传 |
-| 757 | [提交已注销商户号可用余额提现申请单](pages/4012488950.md) | `4012488950` | 2025-01-09 03:10:34 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销后提现 > API列表 |
-| 758 | [商户提现申请单号查询提现申请单状态](pages/4012476164.md) | `4012476164` | 2024-11-05 02:15:27 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销后提现 > API列表 |
-| 759 | [微信支付提现申请单号查询提现申请单状态](pages/4012778400.md) | `4012778400` | 2024-11-05 02:16:19 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销后提现 > API列表 |
-| 760 | [查询指定主体子商户列表](pages/4033742105.md) | `4033742105` | 2026-08-19 02:04:07 | 平台收付通-电商交易解决方案 > 商户注销 > 商户查询 > API列表 |
-| 761 | [开发指引](pages/4012088031.md) | `4012088031` | 2026-06-10 07:28:44 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 |
-| 762 | [常见问题](pages/4012525474.md) | `4012525474` | 2026-05-09 08:54:23 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 |
-| 763 | [APP下单](pages/4012714669.md) | `4012714669` | 2024-10-24 03:39:28 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > APP支付 |
-| 764 | [APP调起支付](pages/4012090168.md) | `4012090168` | 2025-02-20 03:00:52 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > APP支付 |
-| 765 | [JSAPI下单](pages/4012714678.md) | `4012714678` | 2024-10-24 03:49:34 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > JSAPI支付 |
-| 766 | [JSAPI调起支付](pages/4012090156.md) | `4012090156` | 2025-02-26 07:08:25 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > JSAPI支付 |
-| 767 | [Native下单](pages/4012714902.md) | `4012714902` | 2024-10-24 06:18:18 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > Native支付 |
-| 768 | [Native调起支付](pages/4012090180.md) | `4012090180` | 2025-03-21 07:41:33 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > Native支付 |
-| 769 | [小程序下单](pages/4012714911.md) | `4012714911` | 2024-10-24 03:49:34 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 小程序支付 |
-| 770 | [小程序调起支付](pages/4012090181.md) | `4012090181` | 2025-02-26 07:10:30 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 小程序支付 |
-| 771 | [H5下单](pages/4012714759.md) | `4012714759` | 2024-10-24 06:27:02 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > H5支付 |
-| 772 | [H5调起支付](pages/4012090177.md) | `4012090177` | 2024-12-23 02:14:31 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > H5支付 |
-| 773 | [微信支付订单号查询订单](pages/4012760565.md) | `4012760565` | 2025-04-07 01:51:41 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 公共API |
-| 774 | [微信支付商户订单号查询订单](pages/4012760568.md) | `4012760568` | 2025-04-07 01:51:51 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 公共API |
-| 775 | [关闭订单](pages/4012760574.md) | `4012760574` | 2025-04-07 01:51:49 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 公共API |
-| 776 | [支付结果通知](pages/4012090195.md) | `4012090195` | 2025-04-07 01:52:18 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 公共API |
-| 777 | [开发指引](pages/4012089542.md) | `4012089542` | 2026-06-10 07:28:43 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 |
-| 778 | [常见问题](pages/4012525491.md) | `4012525491` | 2026-05-09 08:54:07 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 |
-| 779 | [合单下单-JSAPI](pages/4012760615.md) | `4012760615` | 2024-11-14 08:12:09 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > JSAPI合单支付 |
-| 780 | [JSAPI调起支付](pages/4012090843.md) | `4012090843` | 2025-02-19 03:55:15 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > JSAPI合单支付 |
-| 781 | [合单下单-APP](pages/4012760622.md) | `4012760622` | 2024-11-14 08:12:11 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > APP合单支付 |
-| 782 | [APP调起支付](pages/4012090949.md) | `4012090949` | 2025-03-28 10:57:37 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > APP合单支付 |
-| 783 | [合单下单-H5](pages/4012760626.md) | `4012760626` | 2024-11-14 08:12:10 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > H5合单支付 |
-| 784 | [H5调起支付](pages/4012091014.md) | `4012091014` | 2024-10-28 02:58:30 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > H5合单支付 |
-| 785 | [合单下单-NATIVE](pages/4012760629.md) | `4012760629` | 2024-11-14 08:12:12 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > Native合单支付 |
-| 786 | [Native调起支付](pages/4012091224.md) | `4012091224` | 2024-10-28 02:54:47 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > Native合单支付 |
-| 787 | [合单下单-小程序](pages/4012760633.md) | `4012760633` | 2024-11-14 08:12:09 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 小程序合单支付 |
-| 788 | [小程序调起支付](pages/4012091236.md) | `4012091236` | 2025-02-18 11:41:37 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 小程序合单支付 |
-| 789 | [合单查询订单](pages/4012761049.md) | `4012761049` | 2024-10-24 07:08:30 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 公共API |
-| 790 | [合单关闭订单](pages/4012761093.md) | `4012761093` | 2024-10-24 07:09:52 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 公共API |
-| 791 | [支付通知](pages/4012237246.md) | `4012237246` | 2024-11-18 09:25:58 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 公共API |
-| 792 | [开发指引](pages/4012087888.md) | `4012087888` | 2026-06-10 07:27:51 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 |
-| 793 | [业务示例代码](pages/4015870957.md) | `4015870957` | 2026-06-09 09:46:47 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 |
-| 794 | [常见问题](pages/4012525463.md) | `4012525463` | 2026-05-21 07:43:02 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 |
-| 795 | [请求分账](pages/4012691594.md) | `4012691594` | 2025-09-29 06:45:52 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
-| 796 | [查询分账结果](pages/4012477734.md) | `4012477734` | 2025-09-29 02:09:30 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
-| 797 | [请求分账回退](pages/4012477737.md) | `4012477737` | 2025-09-29 02:06:15 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
-| 798 | [查询分账回退结果](pages/4012477740.md) | `4012477740` | 2025-09-29 02:04:34 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
-| 799 | [解冻剩余资金](pages/4012477745.md) | `4012477745` | 2025-09-29 02:03:23 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
-| 800 | [查询订单剩余待分金额](pages/4012477751.md) | `4012477751` | 2025-09-29 02:02:25 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
-| 801 | [添加分账接收方](pages/4012477758.md) | `4012477758` | 2025-09-29 02:01:53 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
-| 802 | [删除分账接收方](pages/4012477759.md) | `4012477759` | 2025-09-29 02:00:58 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
-| 803 | [分账动账通知](pages/4012116672.md) | `4012116672` | 2025-02-19 03:56:03 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
-| 804 | [分账失败处理指引](pages/4015504955.md) | `4015504955` | 2025-07-04 03:08:08 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > 附录 |
-| 805 | [业务示例代码](pages/4015593692.md) | `4015593692` | 2026-06-10 07:27:50 | 平台收付通-电商交易解决方案 > 补差与分账 > 补差 |
-| 806 | [常见问题](pages/4015942503.md) | `4015942503` | 2026-01-22 06:48:53 | 平台收付通-电商交易解决方案 > 补差与分账 > 补差 |
-| 807 | [请求补差](pages/4012477631.md) | `4012477631` | 2024-11-04 11:30:10 | 平台收付通-电商交易解决方案 > 补差与分账 > 补差 > API列表 |
-| 808 | [请求补差回退](pages/4012477636.md) | `4012477636` | 2024-11-04 11:30:36 | 平台收付通-电商交易解决方案 > 补差与分账 > 补差 > API列表 |
-| 809 | [取消补差](pages/4012477639.md) | `4012477639` | 2024-10-24 08:47:04 | 平台收付通-电商交易解决方案 > 补差与分账 > 补差 > API列表 |
-| 810 | [业务示例代码](pages/4015217874.md) | `4015217874` | 2026-06-10 07:27:49 | 平台收付通-电商交易解决方案 > 交易退款 |
-| 811 | [申请退款](pages/4012476892.md) | `4012476892` | 2024-11-04 11:33:40 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
-| 812 | [查询单笔退款（按微信支付退款单号）](pages/4012476908.md) | `4012476908` | 2024-11-04 11:36:44 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
-| 813 | [查询单笔退款（按商户退款单号）](pages/4012476911.md) | `4012476911` | 2024-11-04 11:36:11 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
-| 814 | [退款结果通知](pages/4012124635.md) | `4012124635` | 2024-11-18 09:25:58 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
-| 815 | [查询垫付回补结果](pages/4012476916.md) | `4012476916` | 2024-11-04 11:40:17 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
-| 816 | [垫付退款回补](pages/4012476927.md) | `4012476927` | 2024-11-04 11:41:31 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
-| 817 | [发起异常退款](pages/4015181616.md) | `4015181616` | 2025-06-06 08:23:46 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
-| 818 | [开发集成接入用例](pages/4061594120.md) | `4061594120` | 2026-12-01 08:47:17 | 平台收付通-电商交易解决方案 > 交易退款 > 附录 |
-| 819 | [常见问题](pages/4016644075.md) | `4016644075` | 2025-11-21 03:07:14 | 平台收付通-电商交易解决方案 > 账户资金管理 > 余额查询 |
-| 820 | [查询二级商户账户实时余额](pages/4012476690.md) | `4012476690` | 2024-11-04 11:47:34 | 平台收付通-电商交易解决方案 > 账户资金管理 > 余额查询 > API列表 |
-| 821 | [查询二级商户账户日终余额](pages/4012476693.md) | `4012476693` | 2024-11-04 11:47:25 | 平台收付通-电商交易解决方案 > 账户资金管理 > 余额查询 > API列表 |
-| 822 | [查询平台账户实时余额](pages/4012476700.md) | `4012476700` | 2024-11-04 11:46:09 | 平台收付通-电商交易解决方案 > 账户资金管理 > 余额查询 > API列表 |
-| 823 | [查询平台账户日终余额](pages/4012476702.md) | `4012476702` | 2024-11-04 11:46:15 | 平台收付通-电商交易解决方案 > 账户资金管理 > 余额查询 > API列表 |
-| 824 | [业务示例代码](pages/4019899593.md) | `4019899593` | 2026-06-10 07:27:45 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 |
-| 825 | [常见问题](pages/4014075940.md) | `4014075940` | 2026-06-29 01:57:55 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 |
-| 826 | [二级商户预约提现](pages/4012476652.md) | `4012476652` | 2024-12-19 07:33:30 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 827 | [二级商户查询预约提现状态（根据商户预约提现单号查询）](pages/4012476656.md) | `4012476656` | 2024-12-19 07:33:26 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 828 | [二级商户查询预约提现状态（根据微信支付预约提现单号查询）](pages/4012476665.md) | `4012476665` | 2024-12-19 07:33:24 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 829 | [平台预约提现](pages/4012476670.md) | `4012476670` | 2024-12-19 07:33:21 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 830 | [平台查询预约提现状态（根据商户预约提现单号查询）](pages/4012476672.md) | `4012476672` | 2024-12-19 07:33:18 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 831 | [平台查询预约提现状态（根据微信支付预约提现单号查询）](pages/4012476674.md) | `4012476674` | 2024-12-19 07:33:16 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 832 | [二级商户按日终余额预约提现](pages/4013328143.md) | `4013328143` | 2024-12-19 08:08:05 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 833 | [查询二级商户按日终余额预约提现状态](pages/4013328163.md) | `4013328163` | 2024-12-19 08:08:05 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 834 | [按日下载提现异常文件](pages/4012476678.md) | `4012476678` | 2024-12-19 07:11:13 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 835 | [商户提现状态变更通知](pages/4013049135.md) | `4013049135` | 2026-12-15 07:23:32 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 836 | [业务示例代码](pages/4016062108.md) | `4016062108` | 2025-12-04 01:55:05 | 平台收付通-电商交易解决方案 > 账单下载 |
-| 837 | [申请交易账单](pages/4012760667.md) | `4012760667` | 2025-04-07 01:51:03 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
-| 838 | [申请资金账单](pages/4012760672.md) | `4012760672` | 2025-04-07 01:50:55 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
-| 839 | [申请分账账单](pages/4012761131.md) | `4012761131` | 2025-01-20 08:06:16 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
-| 840 | [下载账单](pages/4012124894.md) | `4012124894` | 2025-04-16 09:44:14 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
-| 841 | [申请二级商户资金账单](pages/4012760697.md) | `4012760697` | 2024-10-23 08:14:36 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
-| 842 | [下载单个子商户/二级商户资金账单](pages/4014314390.md) | `4014314390` | 2025-04-16 03:21:56 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
-| 843 | [开发集成接入用例](pages/4061594121.md) | `4061594121` | 2026-12-01 08:47:17 | 平台收付通-电商交易解决方案 > 账单下载 > 附录 |
-| 844 | [业务示例代码](pages/4015593257.md) | `4015593257` | 2026-06-10 07:27:44 | 平台收付通-电商交易解决方案 > 跨境付款 |
-| 845 | [查询订单剩余可出境余额](pages/4012476109.md) | `4012476109` | 2024-11-05 02:17:34 | 平台收付通-电商交易解决方案 > 跨境付款 > API列表 |
-| 846 | [申请资金出境](pages/4012476113.md) | `4012476113` | 2024-11-05 02:22:26 | 平台收付通-电商交易解决方案 > 跨境付款 > API列表 |
-| 847 | [查询出境结果](pages/4012476127.md) | `4012476127` | 2024-11-05 02:23:59 | 平台收付通-电商交易解决方案 > 跨境付款 > API列表 |
-| 848 | [获取购付汇账单文件下载链接](pages/4012476132.md) | `4012476132` | 2024-11-05 02:32:27 | 平台收付通-电商交易解决方案 > 跨境付款 > API列表 |
-| 849 | [提交申请单](pages/4014090649.md) | `4014090649` | 2026-12-11 07:57:11 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
-| 850 | [撤销申请单](pages/4014090672.md) | `4014090672` | 2025-03-31 06:45:49 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
-| 851 | [查询申请单状态-使用业务单号](pages/4014090667.md) | `4014090667` | 2025-03-31 06:45:50 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
-| 852 | [查询申请单状态-使用申请单号](pages/4014090655.md) | `4014090655` | 2025-03-31 06:45:51 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
-| 853 | [APIv3概述](pages/4012081673.md) | `4012081673` | 2024-11-21 08:19:57 | Optional > 开发须知 |
-| 854 | [总述-APIv3如何签名和验签](pages/4012365870.md) | `4012365870` | 2024-11-21 10:50:08 | Optional > 开发须知 |
-| 855 | [基本规则](pages/4012081726.md) | `4012081726` | 2024-07-25 02:06:07 | Optional > 开发须知 > 接口规则说明 |
-| 856 | [HTTP状态码](pages/4012081727.md) | `4012081727` | 2024-07-25 02:07:36 | Optional > 开发须知 > 接口规则说明 |
-| 857 | [开发必要参数说明](pages/4013080340.md) | `4013080340` | 2026-10-13 03:52:59 | Optional > 开发须知 > 开发参数申请和配置 |
-| 858 | [mchid与appid申请](pages/4012081990.md) | `4012081990` | 2025-10-28 03:00:48 | Optional > 开发须知 > 开发参数申请和配置 |
-| 859 | [管理商户号绑定的APPID账号](pages/4016329059.md) | `4016329059` | 2026-11-20 02:33:32 | Optional > 开发须知 > 开发参数申请和配置 |
-| 860 | [配置APIv3密钥](pages/4012081991.md) | `4012081991` | 2025-10-28 03:00:48 | Optional > 开发须知 > 开发参数申请和配置 |
-| 861 | [品牌经营API开发必要参数说明](pages/4015981654.md) | `4015981654` | 2025-12-15 01:50:19 | Optional > 开发须知 > 开发参数申请和配置 |
-| 862 | [平台员工权限管理](pages/4013080349.md) | `4013080349` | 2025-09-19 01:36:32 | Optional > 开发须知 > 开发参数申请和配置 |
-| 863 | [申请商户API证书](pages/4012081992.md) | `4012081992` | 2025-10-28 03:01:36 | Optional > 开发须知 > 开发参数申请和配置 > 商户API证书管理 |
-| 864 | [如何更换商户API证书？](pages/4013058943.md) | `4013058943` | 2024-11-20 03:18:41 | Optional > 开发须知 > 开发参数申请和配置 > 商户API证书管理 |
-| 865 | [请求参数里带Path参数（路径参数），如何计算签名](pages/4012365862.md) | `4012365862` | 2025-02-18 08:09:32 | Optional > 开发须知 > 如何签名 > 如何构造接口请求签名 |
-| 866 | [请求参数里带Body参数(包体参数），如何计算签名](pages/4012365864.md) | `4012365864` | 2025-02-18 09:53:43 | Optional > 开发须知 > 如何签名 > 如何构造接口请求签名 |
-| 867 | [请求参数里有Query（查询参数），如何计算签名](pages/4012365865.md) | `4012365865` | 2025-02-18 09:53:41 | Optional > 开发须知 > 如何签名 > 如何构造接口请求签名 |
-| 868 | [图片上传接口，如何计算签名](pages/4012365863.md) | `4012365863` | 2025-03-25 03:03:49 | Optional > 开发须知 > 如何签名 > 如何构造接口请求签名 |
-| 869 | [APP调起支付签名](pages/4012365868.md) | `4012365868` | 2025-03-26 09:28:08 | Optional > 开发须知 > 如何签名 > 如何构造调起支付签名 |
-| 870 | [JSAPI调起支付签名](pages/4012365867.md) | `4012365867` | 2025-03-26 09:28:07 | Optional > 开发须知 > 如何签名 > 如何构造调起支付签名 |
-| 871 | [小程序调起支付签名](pages/4012365869.md) | `4012365869` | 2025-03-26 09:28:05 | Optional > 开发须知 > 如何签名 > 如何构造调起支付签名 |
-| 872 | [如何使用微信支付公钥验签](pages/4013059017.md) | `4013059017` | 2024-11-20 06:55:05 | Optional > 开发须知 > 如何验签 |
-| 873 | [如何使用平台证书验签名](pages/4013059030.md) | `4013059030` | 2024-11-29 09:43:48 | Optional > 开发须知 > 如何验签 > 如何使用平台证书验签 |
-| 874 | [如何使用签名/验签工具](pages/4012365880.md) | `4012365880` | 2024-12-27 04:05:13 | Optional > 开发须知 > 如何验签 > 如何使用平台证书验签 |
-| 875 | [如何使用微信支付公钥加密敏感字段](pages/4013059044.md) | `4013059044` | 2025-03-19 08:49:11 | Optional > 开发须知 > 如何加解密敏感字段 |
-| 876 | [如何使用平台证书加密敏感字段](pages/4013059053.md) | `4013059053` | 2025-03-19 08:49:03 | Optional > 开发须知 > 如何加解密敏感字段 |
-| 877 | [如何使用API证书解密敏感字段](pages/4013059060.md) | `4013059060` | 2024-11-20 03:29:55 | Optional > 开发须知 > 如何加解密敏感字段 |
-| 878 | [如何解密回调报文和平台证书](pages/4012082320.md) | `4012082320` | 2024-11-29 08:22:52 | Optional > 开发须知 > 如何解密微信支付回调报文 |
-| 879 | [报错：HTTP header缺少微信支付平台证书序列号(Wechatpay-Serial)](pages/4012365874.md) | `4012365874` | 2024-11-19 09:07:14 | Optional > 开发须知 > 常见问题 |
-| 880 | [报错：Http头Authorization值格式错误，请参考《微信支付商户REST API签名规则》或者“Authorization不合法”](pages/4012365872.md) | `4012365872` | 2026-01-23 03:31:55 | Optional > 开发须知 > 常见问题 |
-| 881 | [报错：商户证书序列号有误。请使用签名私钥匹配的证书序列号](pages/4012365873.md) | `4012365873` | 2024-12-12 03:12:16 | Optional > 开发须知 > 常见问题 |
-| 882 | [报错：状态码401或者“错误的签名，验签失败”或者“签名错误，请检查后再试”](pages/4012365875.md) | `4012365875` | 2024-12-12 03:12:14 | Optional > 开发须知 > 常见问题 |
-| 883 | [调起支付报错：支付验证签名失败](pages/4012365876.md) | `4012365876` | 2025-03-26 09:28:04 | Optional > 开发须知 > 常见问题 |
-| 884 | [使用Java加载密钥时，抛出异常InvalidKeyException: Illegal key size](pages/4013059103.md) | `4013059103` | 2024-11-20 03:37:11 | Optional > 开发须知 > 常见问题 |
-| 885 | [使用Java解密时，抛出异常AEADBadTagException: Tag mismatch](pages/4013059153.md) | `4013059153` | 2024-11-20 03:38:02 | Optional > 开发须知 > 常见问题 |
-| 886 | [请求返回{"code":"PARAM_ERROR","message":"平台证书序列号Wechatpay-Serial错误"}](pages/4013059161.md) | `4013059161` | 2024-11-20 03:38:49 | Optional > 开发须知 > 常见问题 |
-| 887 | [为什么微信支付的回调缺少签名的几个HTTP头？](pages/4013059166.md) | `4013059166` | 2024-11-20 03:39:20 | Optional > 开发须知 > 常见问题 |
-| 888 | [如何在程序中加载商户API证书私钥](pages/4013059175.md) | `4013059175` | 2025-12-25 06:37:41 | Optional > 开发须知 > 常见问题 |
-| 889 | [为什么请求返回401 Unauthorized？](pages/4012082324.md) | `4012082324` | 2024-11-25 08:53:06 | Optional > 开发须知 > 常见问题 |
-| 890 | [验证微信支付响应的签名报错：签名验证失败](pages/4016241895.md) | `4016241895` | 2025-10-14 06:39:36 | Optional > 开发须知 > 常见问题 |
-| 891 | [调用接口报错：“平台私钥解密失败”](pages/4016913182.md) | `4016913182` | 2025-12-19 02:59:24 | Optional > 开发须知 > 常见问题 |
-| 892 | [跨城冗灾升级指引](pages/4012082567.md) | `4012082567` | 2025-03-21 07:37:49 | Optional > 最佳实践 |
-| 893 | [支付回调和查单实现指引](pages/4012082568.md) | `4012082568` | 2026-10-13 09:08:37 | Optional > 最佳实践 |
-| 894 | [专线商户Notify升级指引](pages/4012082569.md) | `4012082569` | 2024-07-25 03:04:49 | Optional > 最佳实践 |
-| 895 | [回调通知注意事项](pages/4012082570.md) | `4012082570` | 2024-07-25 03:04:49 | Optional > 最佳实践 |
-| 896 | [最佳安全实践](pages/4012082456.md) | `4012082456` | 2024-11-27 09:15:00 | Optional > 最佳实践 > API安全最佳实践 |
-| 897 | [安全漏洞checklist](pages/4013059657.md) | `4013059657` | 2024-11-27 09:14:52 | Optional > 最佳实践 > API安全最佳实践 |
-| 898 | [系统漏洞检测及修复](pages/4013059668.md) | `4013059668` | 2025-03-21 07:40:38 | Optional > 最佳实践 > API安全最佳实践 |
-| 899 | [Web漏洞检测及修复](pages/4013059740.md) | `4013059740` | 2025-03-21 08:53:52 | Optional > 最佳实践 > API安全最佳实践 |
-| 900 | [最新安全漏洞及修复](pages/4013059970.md) | `4013059970` | 2024-11-27 09:14:33 | Optional > 最佳实践 > API安全最佳实践 |
-| 901 | [密钥泄漏修复指引](pages/4012082455.md) | `4012082455` | 2024-12-24 01:54:38 | Optional > 最佳实践 > API安全最佳实践 |
-| 902 | [国家商用密码简介](pages/4012082627.md) | `4012082627` | 2024-07-25 03:09:50 | Optional > 国家商用密码接入指南 |
-| 903 | [获取国家商用密码证书和密钥](pages/4012082628.md) | `4012082628` | 2024-07-25 03:09:50 | Optional > 国家商用密码接入指南 |
-| 904 | [APIv3接口使用国家商用密码指引](pages/4012082629.md) | `4012082629` | 2024-07-25 03:09:50 | Optional > 国家商用密码接入指南 |
-| 905 | [开户银行全称对照表](pages/4012082812.md) | `4012082812` | 2024-07-25 03:24:06 | Optional > 对照表 |
-| 906 | [开户银行对照表](pages/4012082813.md) | `4012082813` | 2025-02-19 07:30:19 | Optional > 对照表 |
-| 907 | [银行类型对照表](pages/4012082814.md) | `4012082814` | 2024-07-25 03:24:06 | Optional > 对照表 |
-| 908 | [省市区编号对照表](pages/4012082815.md) | `4012082815` | 2024-07-25 03:24:06 | Optional > 对照表 |
-| 909 | [优惠费率活动对照表](pages/4012082816.md) | `4012082816` | 2024-12-26 08:48:22 | Optional > 对照表 |
-| 910 | [跨境电商二级商户费率对照表](pages/4012082817.md) | `4012082817` | 2024-07-25 03:24:06 | Optional > 对照表 |
-| 911 | [商户行业编码](pages/4012082818.md) | `4012082818` | 2024-07-25 03:24:06 | Optional > 对照表 |
-| 912 | [特殊行业ID对照表](pages/4012082819.md) | `4012082819` | 2024-07-25 03:24:06 | Optional > 对照表 |
-| 913 | [接入模式](pages/4012081931.md) | `4012081931` | 2026-06-01 06:16:40 | Optional > 名词表 |
-| 914 | [支付产品](pages/4012081932.md) | `4012081932` | 2024-07-25 02:23:51 | Optional > 名词表 |
-| 915 | [业务平台](pages/4012081933.md) | `4012081933` | 2024-07-25 02:23:51 | Optional > 名词表 |
-| 916 | [业务系统](pages/4012081934.md) | `4012081934` | 2024-07-25 02:23:51 | Optional > 名词表 |
-| 917 | [参数说明](pages/4012081935.md) | `4012081935` | 2026-10-13 09:47:01 | Optional > 名词表 |
-| 918 | [常见问题](pages/4016183684.md) | `4016183684` | 2026-08-05 06:15:10 | Optional > 名词表 |
-| 919 | [微信支付链路界面与交互规范](pages/4020527499.md) | `4020527499` | 2026-05-19 02:15:32 | Optional > 服务运营规范 |
-| 920 | [Postman调试工具](pages/4012083114.md) | `4012083114` | 2024-11-29 09:45:15 | Optional > 开发工具 |
-| 921 | [平台证书下载工具](pages/4012083115.md) | `4012083115` | 2024-11-27 09:13:57 | Optional > 开发工具 |
-| 922 | [验签工具](pages/4012083116.md) | `4012083116` | 2025-01-03 07:02:48 | Optional > 开发工具 |
-| 923 | [产品介绍](pages/4012083118.md) | `4012083118` | 2025-03-21 07:39:41 | Optional > 网络云排查 |
-| 924 | [网络问题排查指南](pages/4012083119.md) | `4012083119` | 2025-03-21 07:39:03 | Optional > 网络云排查 |
-| 925 | [常见问题](pages/4012083120.md) | `4012083120` | 2024-07-25 03:43:58 | Optional > 网络云排查 |
-| 926 | [产品介绍](pages/4012083122.md) | `4012083122` | 2024-07-25 03:43:58 | Optional > 安全医生 |
-| 927 | [诊断链接绑定指引](pages/4012083123.md) | `4012083123` | 2024-07-25 03:43:58 | Optional > 安全医生 |
-| 928 | [安全联系人设置指引](pages/4012083124.md) | `4012083124` | 2024-07-25 03:43:58 | Optional > 安全医生 |
-| 929 | [SDK概述](pages/4012083109.md) | `4012083109` | 2026-04-24 09:22:07 | Optional > SDK |
-| 930 | [使用 Java SDK](pages/4012083111.md) | `4012083111` | 2025-05-29 03:32:06 | Optional > SDK |
-| 931 | [使用 PHP SDK](pages/4012083112.md) | `4012083112` | 2025-05-29 03:32:04 | Optional > SDK |
-| 932 | [使用 Go SDK](pages/4012083113.md) | `4012083113` | 2025-05-29 03:36:58 | Optional > SDK |
+| 300 | [产品介绍](pages/4070029513.md) | `4070029513` | 2026-12-08 09:48:22 | 高速手机+免密支付 |
+| 301 | [开发接入准备](pages/4070029514.md) | `4070029514` | 2026-12-16 09:40:15 | 高速手机+免密支付 |
+| 302 | [开发指引](pages/4070029516.md) | `4070029516` | 2026-12-17 08:04:42 | 高速手机+免密支付 |
+| 303 | [预签约](pages/4070039293.md) | `4070039293` | 2026-12-17 03:14:49 | 高速手机+免密支付 > API列表 |
+| 304 | [通过签约协议号查询签约信息](pages/4070039350.md) | `4070039350` | 2026-12-17 02:27:43 | 高速手机+免密支付 > API列表 |
+| 305 | [通过商户签约号查询签约信息](pages/4070039402.md) | `4070039402` | 2026-12-17 02:27:43 | 高速手机+免密支付 > API列表 |
+| 306 | [解约](pages/4070039492.md) | `4070039492` | 2026-12-16 11:56:53 | 高速手机+免密支付 > API列表 |
+| 307 | [签解约通知](pages/4070042606.md) | `4070042606` | 2026-12-17 10:07:35 | 高速手机+免密支付 > API列表 |
+| 308 | [创建代扣订单](pages/4070039553.md) | `4070039553` | 2026-12-16 11:56:53 | 高速手机+免密支付 > API列表 |
+| 309 | [支付结果通知](pages/4070042615.md) | `4070042615` | 2026-12-17 08:05:22 | 高速手机+免密支付 > API列表 |
+| 310 | [查询订单详情](pages/4070042620.md) | `4070042620` | 2026-12-16 11:56:54 | 高速手机+免密支付 > API列表 |
+| 311 | [拉起签约小程序](pages/4071039421.md) | `4071039421` | 2026-12-10 02:26:46 | 高速手机+免密支付 > API列表 |
+| 312 | [申请退款](pages/4071039590.md) | `4071039590` | 2026-12-10 02:26:46 | 高速手机+免密支付 > API列表 |
+| 313 | [查询退款](pages/4071039633.md) | `4071039633` | 2026-12-10 02:26:46 | 高速手机+免密支付 > API列表 |
+| 314 | [退款回调](pages/4071041118.md) | `4071041118` | 2026-12-10 02:26:46 | 高速手机+免密支付 > API列表 |
+| 315 | [产品介绍](pages/4012586132.md) | `4012586132` | 2026-05-26 09:26:57 | 微信支付分 |
+| 316 | [开发接入准备](pages/4012586133.md) | `4012586133` | 2026-10-20 02:53:34 | 微信支付分 |
+| 317 | [开发指引](pages/4012586134.md) | `4012586134` | 2026-10-20 02:54:40 | 微信支付分 |
+| 318 | [接入易错点](pages/4054257731.md) | `4054257731` | 2026-10-30 13:22:44 | 微信支付分 |
+| 319 | [常见问题](pages/4012586139.md) | `4012586139` | 2026-05-09 08:57:42 | 微信支付分 |
+| 320 | [创建支付分订单](pages/4013138534.md) | `4013138534` | 2024-12-06 08:29:26 | 微信支付分 > API列表 |
+| 321 | [查询支付分订单](pages/4013138559.md) | `4013138559` | 2024-12-06 08:29:26 | 微信支付分 > API列表 |
+| 322 | [取消支付分订单](pages/4013138589.md) | `4013138589` | 2024-12-06 08:29:26 | 微信支付分 > API列表 |
+| 323 | [确认订单回调通知](pages/4012586137.md) | `4012586137` | 2024-12-06 08:29:26 | 微信支付分 > API列表 |
+| 324 | [完结支付分订单](pages/4013138598.md) | `4013138598` | 2024-12-06 08:29:26 | 微信支付分 > API列表 |
+| 325 | [修改支付分订单金额](pages/4013138819.md) | `4013138819` | 2024-12-06 08:29:26 | 微信支付分 > API列表 |
+| 326 | [同步支付分订单状态](pages/4013138975.md) | `4013138975` | 2024-12-06 08:29:39 | 微信支付分 > API列表 |
+| 327 | [支付成功回调通知](pages/4012586136.md) | `4012586136` | 2024-12-06 08:29:26 | 微信支付分 > API列表 |
+| 328 | [申请退款](pages/4013138987.md) | `4013138987` | 2024-12-06 08:29:26 | 微信支付分 > API列表 |
+| 329 | [查询退款](pages/4013139077.md) | `4013139077` | 2024-12-06 08:29:26 | 微信支付分 > API列表 |
+| 330 | [退款结果通知](pages/4012586138.md) | `4012586138` | 2024-12-06 08:29:26 | 微信支付分 > API列表 |
+| 331 | [JSAPI调起支付分确认订单页](pages/4012607505.md) | `4012607505` | 2024-12-05 07:33:34 | 微信支付分 > API列表 > 拉起支付分小程序确认订单页 |
+| 332 | [Android](pages/4012607507.md) | `4012607507` | 2024-12-05 07:31:51 | 微信支付分 > API列表 > 拉起支付分小程序确认订单页 > APP调起支付分确认订单页 |
+| 333 | [iOS](pages/4012607508.md) | `4012607508` | 2024-12-05 07:32:18 | 微信支付分 > API列表 > 拉起支付分小程序确认订单页 > APP调起支付分确认订单页 |
+| 334 | [鸿蒙](pages/4015271745.md) | `4015271745` | 2025-06-18 06:57:03 | 微信支付分 > API列表 > 拉起支付分小程序确认订单页 > APP调起支付分确认订单页 |
+| 335 | [wx.openBusinessView](pages/4012607510.md) | `4012607510` | 2024-12-05 07:32:49 | 微信支付分 > API列表 > 拉起支付分小程序确认订单页 > 小程序调起支付分确认订单页 |
+| 336 | [wx.navigateToMiniProgram（停止新增）](pages/4012607511.md) | `4012607511` | 2024-12-05 07:33:11 | 微信支付分 > API列表 > 拉起支付分小程序确认订单页 > 小程序调起支付分确认订单页 |
+| 337 | [JSAPI调起支付分订单详情页](pages/4012607518.md) | `4012607518` | 2024-12-05 07:36:11 | 微信支付分 > API列表 > 拉起支付分小程序订单详情页 |
+| 338 | [Android](pages/4012607513.md) | `4012607513` | 2024-12-05 07:34:23 | 微信支付分 > API列表 > 拉起支付分小程序订单详情页 > APP调起支付分订单详情页 |
+| 339 | [iOS](pages/4012607514.md) | `4012607514` | 2024-12-05 07:34:53 | 微信支付分 > API列表 > 拉起支付分小程序订单详情页 > APP调起支付分订单详情页 |
+| 340 | [鸿蒙](pages/4015271776.md) | `4015271776` | 2025-06-18 06:57:00 | 微信支付分 > API列表 > 拉起支付分小程序订单详情页 > APP调起支付分订单详情页 |
+| 341 | [wx.openBusinessView](pages/4012607516.md) | `4012607516` | 2024-12-05 07:35:16 | 微信支付分 > API列表 > 拉起支付分小程序订单详情页 > 小程序调起支付分订单详情页 |
+| 342 | [wx.navigateToMiniProgram（停止新增）](pages/4012607517.md) | `4012607517` | 2024-12-05 07:35:36 | 微信支付分 > API列表 > 拉起支付分小程序订单详情页 > 小程序调起支付分订单详情页 |
+| 343 | [支付分合作品牌线上应用规范](pages/4012586152.md) | `4012586152` | 2025-03-20 07:09:22 | 微信支付分 > 附录 |
+| 344 | [支付分权限申请邮件模板](pages/4012586142.md) | `4012586142` | 2024-12-09 02:47:16 | 微信支付分 > 附录 |
+| 345 | [测试微信号配置指引](pages/4012586141.md) | `4012586141` | 2024-12-09 10:14:05 | 微信支付分 > 附录 |
+| 346 | [服务ID新增绑定邮件流程](pages/4012624851.md) | `4012624851` | 2024-12-09 10:13:56 | 微信支付分 > 附录 |
+| 347 | [开发集成接入用例](pages/4061594137.md) | `4061594137` | 2026-12-01 08:47:17 | 微信支付分 > 附录 |
+| 348 | [总览](pages/4013163663.md) | `4013163663` | 2024-12-09 09:41:21 | 微信支付分 > 附录 > post_payments(后付费项目)字段传参说明 |
+| 349 | [二轮电动车充电桩](pages/4012586150.md) | `4012586150` | 2024-12-09 09:41:03 | 微信支付分 > 附录 > post_payments(后付费项目)字段传参说明 |
+| 350 | [充电宝](pages/4012586148.md) | `4012586148` | 2024-12-09 09:40:59 | 微信支付分 > 附录 > post_payments(后付费项目)字段传参说明 |
+| 351 | [共享单车](pages/4012586145.md) | `4012586145` | 2024-12-09 09:40:55 | 微信支付分 > 附录 > post_payments(后付费项目)字段传参说明 |
+| 352 | [快递行业](pages/4012586144.md) | `4012586144` | 2024-12-09 09:40:52 | 微信支付分 > 附录 > post_payments(后付费项目)字段传参说明 |
+| 353 | [智慧零售(无人设备)](pages/4012586146.md) | `4012586146` | 2026-08-20 10:19:32 | 微信支付分 > 附录 > post_payments(后付费项目)字段传参说明 |
+| 354 | [汽车充电桩](pages/4012586149.md) | `4012586149` | 2024-12-09 09:40:46 | 微信支付分 > 附录 > post_payments(后付费项目)字段传参说明 |
+| 355 | [汽车租赁](pages/4012586151.md) | `4012586151` | 2024-12-09 09:40:42 | 微信支付分 > 附录 > post_payments(后付费项目)字段传参说明 |
+| 356 | [酒店行业](pages/4012586147.md) | `4012586147` | 2024-12-09 10:14:02 | 微信支付分 > 附录 > post_payments(后付费项目)字段传参说明 |
+| 357 | [产品介绍](pages/4012085549.md) | `4012085549` | 2026-06-12 09:58:58 | 微信支付分停车服务 |
+| 358 | [开发接入准备](pages/4012085632.md) | `4012085632` | 2026-06-12 09:59:11 | 微信支付分停车服务 |
+| 359 | [开发指引](pages/4012085711.md) | `4012085711` | 2026-10-19 08:12:08 | 微信支付分停车服务 |
+| 360 | [接入易错点](pages/4054257732.md) | `4054257732` | 2026-10-30 13:22:03 | 微信支付分停车服务 |
+| 361 | [常见问题](pages/4016183529.md) | `4016183529` | 2025-12-12 02:16:53 | 微信支付分停车服务 |
+| 362 | [创建停车入场](pages/4012533994.md) | `4012533994` | 2025-02-21 08:25:44 | 微信支付分停车服务 > API列表 > 停车入场 |
+| 363 | [停车入场状态变更通知](pages/4012085798.md) | `4012085798` | 2025-02-19 07:23:03 | 微信支付分停车服务 > API列表 > 停车入场 |
+| 364 | [查询车牌服务开通信息](pages/4012534183.md) | `4012534183` | 2025-02-21 08:25:08 | 微信支付分停车服务 > API列表 > 服务 |
+| 365 | [小程序调起微信支付分停车服务开通页](pages/4012085969.md) | `4012085969` | 2024-10-31 07:43:33 | 微信支付分停车服务 > API列表 > 服务 |
+| 366 | [H5调起微信支付分停车服务开通页](pages/4012085997.md) | `4012085997` | 2024-10-31 07:46:05 | 微信支付分停车服务 > API列表 > 服务 |
+| 367 | [App拉起微信支付分停车服务开通页](pages/4012086028.md) | `4012086028` | 2024-10-22 09:54:33 | 微信支付分停车服务 > API列表 > 服务 |
+| 368 | [查询订单](pages/4012534441.md) | `4012534441` | 2025-02-21 08:26:35 | 微信支付分停车服务 > API列表 > 扣费受理 |
+| 369 | [扣费受理](pages/4012534427.md) | `4012534427` | 2025-03-11 03:03:56 | 微信支付分停车服务 > API列表 > 扣费受理 |
+| 370 | [订单支付结果通知](pages/4012086059.md) | `4012086059` | 2025-02-19 07:20:38 | 微信支付分停车服务 > API列表 > 扣费受理 |
+| 371 | [微信垫资还款](pages/4012086207.md) | `4012086207` | 2024-11-04 02:10:45 | 微信支付分停车服务 > API列表 > 还款 |
+| 372 | [退款申请](pages/4012760545.md) | `4012760545` | 2025-04-07 01:50:02 | 微信支付分停车服务 > API列表 > 退款 |
+| 373 | [退款结果通知](pages/4012086319.md) | `4012086319` | 2025-02-20 03:14:52 | 微信支付分停车服务 > API列表 > 退款 |
+| 374 | [查询单笔退款（通过商户退款单号）](pages/4012760554.md) | `4012760554` | 2025-04-07 01:49:56 | 微信支付分停车服务 > API列表 > 退款 |
+| 375 | [开发集成接入用例](pages/4061594138.md) | `4061594138` | 2026-12-01 08:47:17 | 微信支付分停车服务 > 附录 |
+| 376 | [现金红包（V2）](pages/4012851209.md) | `4012851209` | 2025-04-25 07:53:50 | 现金红包（V2） |
+| 377 | [产品介绍](pages/4012087800.md) | `4012087800` | 2025-10-14 07:18:06 | 代金券 |
+| 378 | [开发接入准备](pages/4012087801.md) | `4012087801` | 2026-05-19 08:44:06 | 代金券 |
+| 379 | [开发指引](pages/4012087802.md) | `4012087802` | 2026-06-09 07:58:19 | 代金券 |
+| 380 | [接入易错点](pages/4054257733.md) | `4054257733` | 2026-10-31 09:44:18 | 代金券 |
+| 381 | [常见问题](pages/4015880931.md) | `4015880931` | 2025-12-19 02:28:02 | 代金券 |
+| 382 | [核销事件回调通知](pages/4012285807.md) | `4012285807` | 2025-02-20 07:10:47 | 代金券 > API列表 |
+| 383 | [图片上传（营销专用）](pages/4012759802.md) | `4012759802` | 2024-11-18 09:26:00 | 代金券 > API列表 |
+| 384 | [创建代金券批次](pages/4012534537.md) | `4012534537` | 2024-11-18 09:25:53 | 代金券 > API列表 > 批次 |
+| 385 | [激活代金券批次](pages/4012460237.md) | `4012460237` | 2024-11-18 09:26:00 | 代金券 > API列表 > 批次 |
+| 386 | [暂停代金券批次](pages/4012460340.md) | `4012460340` | 2024-11-18 09:26:00 | 代金券 > API列表 > 批次 |
+| 387 | [重启代金券批次](pages/4012460448.md) | `4012460448` | 2024-11-18 09:25:43 | 代金券 > API列表 > 批次 |
+| 388 | [条件查询批次列表](pages/4012460518.md) | `4012460518` | 2025-03-25 08:44:52 | 代金券 > API列表 > 批次 |
+| 389 | [查询批次详情](pages/4012460606.md) | `4012460606` | 2025-03-25 08:44:50 | 代金券 > API列表 > 批次 |
+| 390 | [查询代金券可用商户](pages/4012463409.md) | `4012463409` | 2024-11-18 09:25:45 | 代金券 > API列表 > 批次 |
+| 391 | [查询代金券可用单品](pages/4012463475.md) | `4012463475` | 2024-11-18 09:25:55 | 代金券 > API列表 > 批次 |
+| 392 | [下载批次退款明细](pages/4012463548.md) | `4012463548` | 2024-11-18 09:25:43 | 代金券 > API列表 > 批次 |
+| 393 | [下载批次核销明细](pages/4012463698.md) | `4012463698` | 2024-11-18 09:25:53 | 代金券 > API列表 > 批次 |
+| 394 | [根据商户号查用户的券](pages/4012494237.md) | `4012494237` | 2024-11-18 09:25:43 | 代金券 > API列表 > 券 |
+| 395 | [发放指定批次的代金券](pages/4012463807.md) | `4012463807` | 2024-11-18 09:25:41 | 代金券 > API列表 > 券 |
+| 396 | [查询代金券详情](pages/4012492796.md) | `4012492796` | 2024-11-18 09:26:04 | 代金券 > API列表 > 券 |
+| 397 | [查询代金券消息通知地址](pages/4012464155.md) | `4012464155` | 2026-10-14 10:37:21 | 代金券 > API列表 > 消息通知地址 |
+| 398 | [设置代金券消息通知地址](pages/4012464176.md) | `4012464176` | 2026-10-14 10:37:20 | 代金券 > API列表 > 消息通知地址 |
+| 399 | [产品介绍](pages/4012071996.md) | `4012071996` | 2024-07-23 08:00:45 | 委托营销 |
+| 400 | [开发接入准备](pages/4012071997.md) | `4012071997` | 2026-05-19 08:45:58 | 委托营销 |
+| 401 | [开发指引](pages/4012071998.md) | `4012071998` | 2026-10-19 08:26:53 | 委托营销 |
+| 402 | [建立合作关系](pages/4012381469.md) | `4012381469` | 2026-10-16 01:54:44 | 委托营销 > API列表 |
+| 403 | [查询合作关系列表](pages/4012381479.md) | `4012381479` | 2024-11-18 09:25:58 | 委托营销 > API列表 |
+| 404 | [产品介绍](pages/4012072117.md) | `4012072117` | 2025-11-11 11:20:38 | 支付有礼 |
+| 405 | [开发接入准备](pages/4012072118.md) | `4012072118` | 2026-05-19 08:46:11 | 支付有礼 |
+| 406 | [开发指引](pages/4012072119.md) | `4012072119` | 2026-06-09 09:46:59 | 支付有礼 |
+| 407 | [接入易错点](pages/4055251397.md) | `4055251397` | 2026-11-05 02:53:52 | 支付有礼 |
+| 408 | [图片上传（营销专用）](pages/4012760270.md) | `4012760270` | 2024-11-18 09:26:00 | 支付有礼 > API列表 |
+| 409 | [创建全场满额送活动](pages/4012492900.md) | `4012492900` | 2024-11-18 09:25:56 | 支付有礼 > API列表 > 支付有礼活动 |
+| 410 | [获取活动详情接口](pages/4012492967.md) | `4012492967` | 2024-11-18 09:25:58 | 支付有礼 > API列表 > 支付有礼活动 |
+| 411 | [获取活动发券商户号](pages/4012466191.md) | `4012466191` | 2024-11-18 09:25:52 | 支付有礼 > API列表 > 支付有礼活动 |
+| 412 | [获取活动指定商品列表](pages/4012466492.md) | `4012466492` | 2024-11-18 09:25:51 | 支付有礼 > API列表 > 支付有礼活动 |
+| 413 | [终止活动](pages/4012466633.md) | `4012466633` | 2024-11-18 09:25:39 | 支付有礼 > API列表 > 支付有礼活动 |
+| 414 | [新增活动发券商户号](pages/4012466735.md) | `4012466735` | 2024-11-18 09:25:55 | 支付有礼 > API列表 > 支付有礼活动 |
+| 415 | [获取支付有礼活动列表](pages/4012493214.md) | `4012493214` | 2024-11-18 09:25:51 | 支付有礼 > API列表 > 支付有礼活动 |
+| 416 | [删除活动发券商户号](pages/4012466827.md) | `4012466827` | 2024-11-18 09:25:40 | 支付有礼 > API列表 > 支付有礼活动 |
+| 417 | [产品介绍](pages/4012072233.md) | `4012072233` | 2025-03-21 10:25:07 | 小程序发券插件 |
+| 418 | [开发接入准备](pages/4012072234.md) | `4012072234` | 2026-05-19 08:46:25 | 小程序发券插件 |
+| 419 | [接入易错点](pages/4054257736.md) | `4054257736` | 2026-10-30 13:21:43 | 小程序发券插件 |
+| 420 | [小程序发券插件](pages/4012285878.md) | `4012285878` | 2025-02-19 03:55:31 | 小程序发券插件 > API列表 |
+| 421 | [产品介绍](pages/4012075048.md) | `4012075048` | 2025-03-21 07:41:31 | H5发券 |
+| 422 | [开发接入准备](pages/4012075086.md) | `4012075086` | 2026-05-19 08:46:39 | H5发券 |
+| 423 | [H5发券](pages/4012285900.md) | `4012285900` | 2025-03-21 07:39:58 | H5发券 > API列表 |
+| 424 | [产品介绍](pages/4012075220.md) | `4012075220` | 2025-03-21 07:41:21 | 智慧商圈 |
+| 425 | [开发接入准备](pages/4012075231.md) | `4012075231` | 2026-05-19 08:46:54 | 智慧商圈 |
+| 426 | [开发指引](pages/4012075386.md) | `4012075386` | 2026-06-09 07:58:14 | 智慧商圈 |
+| 427 | [接入易错点](pages/4054257737.md) | `4054257737` | 2026-10-30 13:19:25 | 智慧商圈 |
+| 428 | [常见问题](pages/4016111726.md) | `4016111726` | 2026-08-07 08:09:47 | 智慧商圈 |
+| 429 | [商圈会员积分服务授权结果通知](pages/4012076406.md) | `4012076406` | 2025-02-19 03:56:03 | 智慧商圈 > API列表 |
+| 430 | [商圈会员场内支付结果通知](pages/4012076414.md) | `4012076414` | 2025-02-19 03:56:03 | 智慧商圈 > API列表 |
+| 431 | [商圈会员积分同步](pages/4012474133.md) | `4012474133` | 2024-11-18 09:25:47 | 智慧商圈 > API列表 |
+| 432 | [商圈会员场内退款结果通知](pages/4012076419.md) | `4012076419` | 2025-02-19 03:56:03 | 智慧商圈 > API列表 |
+| 433 | [商圈会员积分服务授权查询](pages/4012474135.md) | `4012474135` | 2024-11-18 09:25:40 | 智慧商圈 > API列表 |
+| 434 | [商圈会员待积分状态查询](pages/4012474129.md) | `4012474129` | 2024-11-28 06:23:32 | 智慧商圈 > API列表 |
+| 435 | [商圈会员停车状态同步](pages/4012474127.md) | `4012474127` | 2024-11-28 06:23:40 | 智慧商圈 > API列表 |
+| 436 | [开发集成接入用例](pages/4061594141.md) | `4061594141` | 2026-12-01 08:47:17 | 智慧商圈 > 附录 |
+| 437 | [产品介绍](pages/4012076036.md) | `4012076036` | 2026-06-10 07:28:54 | 支付即服务 |
+| 438 | [开发接入准备](pages/4012076037.md) | `4012076037` | 2026-05-19 08:47:09 | 支付即服务 |
+| 439 | [开发指引](pages/4012076038.md) | `4012076038` | 2026-06-09 09:46:56 | 支付即服务 |
+| 440 | [常见问题](pages/4016913657.md) | `4016913657` | 2025-12-19 02:14:14 | 支付即服务 |
+| 441 | [服务人员查询](pages/4012688558.md) | `4012688558` | 2025-01-09 03:09:59 | 支付即服务 > API列表 |
+| 442 | [服务人员注册](pages/4012688564.md) | `4012688564` | 2025-01-09 03:10:21 | 支付即服务 > API列表 |
+| 443 | [服务人员更新](pages/4012688570.md) | `4012688570` | 2025-01-09 03:10:22 | 支付即服务 > API列表 |
+| 444 | [服务人员分配](pages/4012474145.md) | `4012474145` | 2024-11-18 09:26:02 | 支付即服务 > API列表 |
+| 445 | [服务人员称谓申请指引](pages/4012076039.md) | `4012076039` | 2024-07-24 02:26:28 | 支付即服务 > 附录 |
+| 446 | [免开发版本操作指引](pages/4012076040.md) | `4012076040` | 2026-10-20 10:23:28 | 支付即服务 > 附录 |
+| 447 | [个人微信服务人员注册](pages/4012076041.md) | `4012076041` | 2024-08-02 07:09:59 | 支付即服务 > 附录 |
+| 448 | [产品介绍](pages/4012072130.md) | `4012072130` | 2025-09-04 06:45:36 | 点金计划 |
+| 449 | [开发接入准备](pages/4012072158.md) | `4012072158` | 2026-10-20 10:23:07 | 点金计划 |
+| 450 | [开发指引](pages/4012072262.md) | `4012072262` | 2026-06-09 09:46:53 | 点金计划 |
+| 451 | [常见问题](pages/4016241762.md) | `4016241762` | 2026-01-23 03:27:42 | 点金计划 |
+| 452 | [点金计划管理](pages/4012473796.md) | `4012473796` | 2024-11-18 09:26:00 | 点金计划 > API列表 |
+| 453 | [商家小票管理](pages/4012473788.md) | `4012473788` | 2024-11-18 09:25:49 | 点金计划 > API列表 |
+| 454 | [同业过滤标签管理](pages/4012473784.md) | `4012473784` | 2024-11-18 09:25:53 | 点金计划 > API列表 |
+| 455 | [开通广告展示](pages/4012473794.md) | `4012473794` | 2024-11-18 09:25:55 | 点金计划 > API列表 |
+| 456 | [关闭广告展示](pages/4012473781.md) | `4012473781` | 2024-11-18 09:25:47 | 点金计划 > API列表 |
+| 457 | [小程序左上角返回键管理](pages/4012072514.md) | `4012072514` | 2025-02-19 07:20:53 | 点金计划 > API列表 |
+| 458 | [产品介绍](pages/4016433410.md) | `4016433410` | 2026-11-06 09:13:06 | 品牌入驻 |
+| 459 | [开发指引](pages/4016985537.md) | `4016985537` | 2026-10-20 08:20:32 | 品牌入驻 |
+| 460 | [常见问题](pages/4017027854.md) | `4017027854` | 2026-01-04 03:49:11 | 品牌入驻 |
+| 461 | [提交入驻申请](pages/4016249989.md) | `4016249989` | 2026-10-27 03:41:46 | 品牌入驻 > API列表 |
+| 462 | [根据业务申请编号查询申请状态](pages/4016257694.md) | `4016257694` | 2025-10-23 06:29:49 | 品牌入驻 > API列表 |
+| 463 | [根据申请单ID查询申请状态](pages/4016257685.md) | `4016257685` | 2025-10-23 06:29:49 | 品牌入驻 > API列表 |
+| 464 | [撤销申请](pages/4016257700.md) | `4016257700` | 2025-10-23 06:29:49 | 品牌入驻 > API列表 |
+| 465 | [图片上传](pages/4016276333.md) | `4016276333` | 2025-10-23 06:29:49 | 品牌入驻 > API列表 |
+| 466 | [品牌能力介绍](pages/4016433389.md) | `4016433389` | 2026-04-02 12:48:03 | 品牌入驻 > 附录 |
+| 467 | [服务商申请品牌授权流程](pages/4016026183.md) | `4016026183` | 2026-03-11 09:48:51 | 品牌入驻 > 附录 |
+| 468 | [产品介绍](pages/4016433952.md) | `4016433952` | 2025-11-12 07:52:53 | 商家名片 |
+| 469 | [常见问题](pages/4017027862.md) | `4017027862` | 2026-01-04 03:49:05 | 商家名片 |
+| 470 | [商家名片开发指引](pages/4016914463.md) | `4016914463` | 2026-06-10 07:28:50 | 商家名片 > 开发指引 |
+| 471 | [交易连接名片开发指引](pages/4016985845.md) | `4016985845` | 2026-06-10 07:28:47 | 商家名片 > 开发指引 |
+| 472 | [提交商家名片配置申请](pages/4016468440.md) | `4016468440` | 2025-11-13 06:54:09 | 商家名片 > API列表 > 商家名片配置 |
+| 473 | [发布商家名片配置](pages/4016475176.md) | `4016475176` | 2025-11-13 06:54:27 | 商家名片 > API列表 > 商家名片配置 |
+| 474 | [撤销商家名片配置申请](pages/4016475172.md) | `4016475172` | 2025-11-13 06:54:39 | 商家名片 > API列表 > 商家名片配置 |
+| 475 | [查询商家名片配置申请状态](pages/4016475174.md) | `4016475174` | 2025-11-13 06:54:51 | 商家名片 > API列表 > 商家名片配置 |
+| 476 | [获取商家名片预览二维码](pages/4016641998.md) | `4016641998` | 2025-11-20 07:20:12 | 商家名片 > API列表 > 商家名片配置 |
+| 477 | [添加交易连接名片规则申请](pages/4016333302.md) | `4016333302` | 2025-10-30 09:56:20 | 商家名片 > API列表 > 交易连接名片 |
+| 478 | [解除已生效交易连接名片场景](pages/4016366804.md) | `4016366804` | 2025-10-30 09:56:20 | 商家名片 > API列表 > 交易连接名片 |
+| 479 | [撤销交易连接名片配置申请](pages/4016366797.md) | `4016366797` | 2025-10-30 09:56:20 | 商家名片 > API列表 > 交易连接名片 |
+| 480 | [查询已生效交易连接名片规则](pages/4016366785.md) | `4016366785` | 2025-10-30 09:56:20 | 商家名片 > API列表 > 交易连接名片 |
+| 481 | [根据业务申请编号查询添加申请状态](pages/4016366816.md) | `4016366816` | 2025-10-30 09:56:20 | 商家名片 > API列表 > 交易连接名片 |
+| 482 | [商家名片&交易连接名片配置指引](pages/4016433970.md) | `4016433970` | 2026-04-02 12:57:33 | 商家名片 > 附录 |
+| 483 | [产品介绍](pages/4015274636.md) | `4015274636` | 2026-11-05 07:18:49 | 商家名片会员 |
+| 484 | [开发指引](pages/4015274639.md) | `4015274639` | 2026-10-12 03:08:03 | 商家名片会员 |
+| 485 | [常见问题](pages/4017418554.md) | `4017418554` | 2026-01-30 07:18:54 | 商家名片会员 |
+| 486 | [图片上传](pages/4015900513.md) | `4015900513` | 2025-11-14 07:32:05 | 商家名片会员 > API列表 |
+| 487 | [创建会员卡模板](pages/4015336970.md) | `4015336970` | 2026-11-11 06:32:15 | 商家名片会员 > API列表 > 会员卡模板管理 |
+| 488 | [查询会员卡模板列表](pages/4015336976.md) | `4015336976` | 2026-11-11 06:30:44 | 商家名片会员 > API列表 > 会员卡模板管理 |
+| 489 | [查询会员卡模板信息](pages/4015336974.md) | `4015336974` | 2026-11-11 06:34:35 | 商家名片会员 > API列表 > 会员卡模板管理 |
+| 490 | [修改会员卡模板信息](pages/4015336977.md) | `4015336977` | 2026-11-11 06:35:06 | 商家名片会员 > API列表 > 会员卡模板管理 |
+| 491 | [作废会员卡模板](pages/4015336972.md) | `4015336972` | 2026-11-17 08:49:38 | 商家名片会员 > API列表 > 会员卡模板管理 |
+| 492 | [查询用户会员卡信息](pages/4015336980.md) | `4015336980` | 2025-07-25 03:00:22 | 商家名片会员 > API列表 > 用户会员卡管理 |
+| 493 | [查询用户在品牌下所有会员卡](pages/4015336984.md) | `4015336984` | 2025-07-25 03:00:22 | 商家名片会员 > API列表 > 用户会员卡管理 |
+| 494 | [修改用户会员卡信息](pages/4015336985.md) | `4015336985` | 2025-07-25 03:00:22 | 商家名片会员 > API列表 > 用户会员卡管理 |
+| 495 | [作废用户会员卡](pages/4015336983.md) | `4015336983` | 2025-07-25 03:00:22 | 商家名片会员 > API列表 > 用户会员卡管理 |
+| 496 | [品牌会员入会组件预授权](pages/4015336986.md) | `4015336986` | 2025-11-19 04:10:23 | 商家名片会员 > API列表 > 用户开通会员卡 |
+| 497 | [小程序拉起品牌会员入会组件](pages/4015273633.md) | `4015273633` | 2026-11-17 08:50:18 | 商家名片会员 > API列表 > 用户开通会员卡 |
+| 498 | [H5拉起品牌会员入会组件](pages/4015331476.md) | `4015331476` | 2025-12-23 08:54:29 | 商家名片会员 > API列表 > 用户开通会员卡 |
+| 499 | [根据OPENID导入用户会员卡](pages/4015336981.md) | `4015336981` | 2025-06-22 08:21:27 | 商家名片会员 > API列表 > 商家同步会员身份 |
+| 500 | [同步会员开通结果](pages/4015336979.md) | `4015336979` | 2025-06-22 08:22:08 | 商家名片会员 > API列表 > 商家同步会员身份 |
+| 501 | [会员卡事件通知](pages/4015283692.md) | `4015283692` | 2026-11-04 07:44:04 | 商家名片会员 > API列表 > 事件通知 |
+| 502 | [下单同步用户实时动态](pages/4015534755.md) | `4015534755` | 2026-10-20 11:53:26 | 商家名片会员 > API列表 > 用户动态 |
+| 503 | [产品介绍](pages/4015782374.md) | `4015782374` | 2026-12-17 08:34:15 | 摇一摇有优惠 |
+| 504 | [开发接入准备](pages/4016060552.md) | `4016060552` | 2026-10-20 08:46:40 | 摇一摇有优惠 |
+| 505 | [开发指引](pages/4016110225.md) | `4016110225` | 2026-12-17 08:44:02 | 摇一摇有优惠 |
+| 506 | [接入易错点](pages/4056988153.md) | `4056988153` | 2026-11-06 09:33:47 | 摇一摇有优惠 |
+| 507 | [常见问题](pages/4017418618.md) | `4017418618` | 2026-12-17 03:34:39 | 摇一摇有优惠 |
+| 508 | [创建投放计划](pages/4016184554.md) | `4016184554` | 2026-12-11 07:35:13 | 摇一摇有优惠 > API列表 > 投放计划 |
+| 509 | [分页查询投放计划列表](pages/4016184563.md) | `4016184563` | 2026-12-11 07:35:14 | 摇一摇有优惠 > API列表 > 投放计划 |
+| 510 | [更新投放计划](pages/4016184594.md) | `4016184594` | 2026-12-11 07:35:15 | 摇一摇有优惠 > API列表 > 投放计划 |
+| 511 | [终止投放计划](pages/4016184572.md) | `4016184572` | 2025-09-27 11:06:52 | 摇一摇有优惠 > API列表 > 投放计划 |
+| 512 | [设置投放计划回调地址](pages/4016184598.md) | `4016184598` | 2026-12-11 07:35:15 | 摇一摇有优惠 > API列表 > 投放计划 |
+| 513 | [投放计划状态变更通知](pages/4016168699.md) | `4016168699` | 2026-03-23 07:44:52 | 摇一摇有优惠 > API列表 > 投放计划 |
+| 514 | [投放计划功能介绍](pages/4016402231.md) | `4016402231` | 2026-06-10 07:28:14 | 摇一摇有优惠 > 附录 |
+| 515 | [投放计划配置指引](pages/4016111064.md) | `4016111064` | 2026-11-10 07:21:18 | 摇一摇有优惠 > 附录 |
+| 516 | [品牌信息用户端展示规则](pages/4016110939.md) | `4016110939` | 2025-11-07 03:08:03 | 摇一摇有优惠 > 附录 |
+| 517 | [权限申请](pages/4015788437.md) | `4015788437` | 2026-11-13 02:43:55 | 摇一摇有优惠 > 附录 |
+| 518 | [运营规则](pages/4017294537.md) | `4017294537` | 2026-01-20 09:27:40 | 摇一摇有优惠 > 附录 |
+| 519 | [投放计划开发指引](pages/4071591111.md) | `4071591111` | 2026-12-17 08:42:57 | 摇一摇有优惠 > 附录 |
+| 520 | [产品介绍](pages/4015989376.md) | `4015989376` | 2026-11-26 06:36:42 | 商品券（单券） |
+| 521 | [开发指引](pages/4015788446.md) | `4015788446` | 2026-07-08 12:14:11 | 商品券（单券） |
+| 522 | [常见问题](pages/4016950421.md) | `4016950421` | 2025-12-23 02:29:29 | 商品券（单券） |
+| 523 | [图片上传](pages/4015781275.md) | `4015781275` | 2025-11-07 03:39:13 | 商品券（单券） > API列表 |
+| 524 | [创建商品券](pages/4015781289.md) | `4015781289` | 2025-12-31 07:51:19 | 商品券（单券） > API列表 > 商品券管理 |
+| 525 | [修改商品券](pages/4015781296.md) | `4015781296` | 2025-08-20 03:37:14 | 商品券（单券） > API列表 > 商品券管理 |
+| 526 | [查询商品券](pages/4015781292.md) | `4015781292` | 2025-08-20 03:37:35 | 商品券（单券） > API列表 > 商品券管理 |
+| 527 | [失效商品券](pages/4015781290.md) | `4015781290` | 2025-08-20 03:38:31 | 商品券（单券） > API列表 > 商品券管理 |
+| 528 | [添加商品券批次](pages/4015781304.md) | `4015781304` | 2025-10-21 09:04:51 | 商品券（单券） > API列表 > 商品券批次管理 |
+| 529 | [查询商品券批次列表](pages/4015781553.md) | `4015781553` | 2025-10-21 09:04:51 | 商品券（单券） > API列表 > 商品券批次管理 |
+| 530 | [查询商品券指定批次](pages/4015781542.md) | `4015781542` | 2025-10-21 09:04:51 | 商品券（单券） > API列表 > 商品券批次管理 |
+| 531 | [修改商品券批次](pages/4015781556.md) | `4015781556` | 2025-10-21 09:04:51 | 商品券（单券） > API列表 > 商品券批次管理 |
+| 532 | [修改商品券批次发放预算](pages/4015781561.md) | `4015781561` | 2025-10-21 09:04:51 | 商品券（单券） > API列表 > 商品券批次管理 |
+| 533 | [失效商品券批次](pages/4015781532.md) | `4015781532` | 2025-10-21 09:04:51 | 商品券（单券） > API列表 > 商品券批次管理 |
+| 534 | [批次关联门店](pages/4015781302.md) | `4015781302` | 2025-10-21 09:04:51 | 商品券（单券） > API列表 > 商品券批次管理 |
+| 535 | [查询批次关联门店列表](pages/4015781546.md) | `4015781546` | 2025-10-21 09:04:51 | 商品券（单券） > API列表 > 商品券批次管理 |
+| 536 | [批次取消关联门店](pages/4015781537.md) | `4015781537` | 2025-10-21 09:04:51 | 商品券（单券） > API列表 > 商品券批次管理 |
+| 537 | [预上传券Code](pages/4015781572.md) | `4015781572` | 2025-10-21 09:04:51 | 商品券（单券） > API列表 > 商品券批次管理 |
+| 538 | [向用户发放商品券](pages/4015781605.md) | `4015781605` | 2026-12-18 08:31:51 | 商品券（单券） > API列表 > 商品券发放 |
+| 539 | [确认发放用户商品券](pages/4015781575.md) | `4015781575` | 2026-12-18 08:31:45 | 商品券（单券） > API列表 > 商品券发放 |
+| 540 | [向用户预发放商品券](pages/4016434365.md) | `4016434365` | 2026-12-02 07:49:31 | 商品券（单券） > API列表 > 商品券发放 > 小程序发券组件 |
+| 541 | [调起小程序发券组件](pages/4016434346.md) | `4016434346` | 2025-12-23 09:05:06 | 商品券（单券） > API列表 > 商品券发放 > 小程序发券组件 |
+| 542 | [核销用户商品券](pages/4015781608.md) | `4015781608` | 2026-12-18 08:31:52 | 商品券（单券） > API列表 > 商品券核销 |
+| 543 | [调起小程序核销组件](pages/4016110739.md) | `4016110739` | 2025-11-07 08:58:44 | 商品券（单券） > API列表 > 商品券核销 |
+| 544 | [查询用户商品券详情](pages/4015781582.md) | `4015781582` | 2026-12-18 08:31:49 | 商品券（单券） > API列表 > 商品券查询 |
+| 545 | [指定券状态查询用户商品券列表](pages/4015781590.md) | `4015781590` | 2026-12-18 08:31:52 | 商品券（单券） > API列表 > 商品券查询 |
+| 546 | [失效用户商品券](pages/4015781578.md) | `4015781578` | 2026-12-18 08:31:49 | 商品券（单券） > API列表 > 商品券失效与退券 |
+| 547 | [退券](pages/4015781599.md) | `4015781599` | 2026-12-18 08:31:48 | 商品券（单券） > API列表 > 商品券失效与退券 |
+| 548 | [获取商品券事件通知地址](pages/4015781284.md) | `4015781284` | 2025-08-28 02:02:45 | 商品券（单券） > API列表 > 商品券回调通知 |
+| 549 | [设置商品券事件通知地址](pages/4015781286.md) | `4015781286` | 2025-08-28 02:02:45 | 商品券（单券） > API列表 > 商品券回调通知 |
+| 550 | [商品券回调通知](pages/4015780862.md) | `4015780862` | 2026-12-18 06:54:19 | 商品券（单券） > API列表 > 商品券回调通知 |
+| 551 | [提交图片生成任务](pages/4017327735.md) | `4017327735` | 2026-01-26 03:27:31 | 商品券（单券） > API列表 > 生成商品券头图 |
+| 552 | [查询图片生成任务执行结果](pages/4017327739.md) | `4017327739` | 2026-01-26 03:27:31 | 商品券（单券） > API列表 > 生成商品券头图 |
+| 553 | [图片生成回调通知](pages/4017327744.md) | `4017327744` | 2026-01-26 03:27:31 | 商品券（单券） > API列表 > 生成商品券头图 |
+| 554 | [小程序发券组件开发指引](pages/4016434329.md) | `4016434329` | 2026-11-26 08:23:48 | 商品券（单券） > 附录 |
+| 555 | [小程序核销组件开发指引](pages/4016110741.md) | `4016110741` | 2026-04-02 14:44:14 | 商品券（单券） > 附录 |
+| 556 | [品牌、服务商、appid关联关系](pages/4018984107.md) | `4018984107` | 2026-03-26 06:44:08 | 商品券（单券） > 附录 |
+| 557 | [商品券可核销时间规则说明（coupon_available_period）](pages/4016675999.md) | `4016675999` | 2025-11-25 03:05:19 | 商品券（单券） > 附录 |
+| 558 | [商品券客户端消息推送页面](pages/4019005729.md) | `4019005729` | 2026-03-27 06:57:51 | 商品券（单券） > 附录 |
+| 559 | [商品券结构及修改说明](pages/4018984452.md) | `4018984452` | 2026-03-27 02:47:11 | 商品券（单券） > 附录 |
+| 560 | [品类券头图设计规范](pages/4043213639.md) | `4043213639` | 2026-09-21 09:21:27 | 商品券（单券） > 附录 |
+| 561 | [券类型选型](pages/4043817598.md) | `4043817598` | 2026-09-23 02:56:41 | 商品券（单券） > 附录 |
+| 562 | [【单券-全场-折扣券】API请求示例](pages/4016756270.md) | `4016756270` | 2025-12-02 13:12:50 | 商品券（单券） > 附录 > API请求示例-创建商品券 |
+| 563 | [【单券-全场-满减券】API请求示例](pages/4016756271.md) | `4016756271` | 2025-12-02 13:13:02 | 商品券（单券） > 附录 > API请求示例-创建商品券 |
+| 564 | [【单券-单品-折扣券】API请求示例](pages/4016756272.md) | `4016756272` | 2025-12-25 11:53:38 | 商品券（单券） > 附录 > API请求示例-创建商品券 |
+| 565 | [【单券-单品-满减券】API请求示例](pages/4016756273.md) | `4016756273` | 2025-12-25 11:54:13 | 商品券（单券） > 附录 > API请求示例-创建商品券 |
+| 566 | [【单券-单品-兑换券】API请求示例](pages/4016756274.md) | `4016756274` | 2025-12-25 11:55:51 | 商品券（单券） > 附录 > API请求示例-创建商品券 |
+| 567 | [产品介绍](pages/4016438787.md) | `4016438787` | 2026-11-26 06:41:03 | 商品券（多次优惠） |
+| 568 | [开发指引](pages/4016438816.md) | `4016438816` | 2026-06-10 07:28:08 | 商品券（多次优惠） |
+| 569 | [常见问题](pages/4016950439.md) | `4016950439` | 2025-12-23 02:29:27 | 商品券（多次优惠） |
+| 570 | [图片上传](pages/4016435731.md) | `4016435731` | 2025-11-07 06:33:45 | 商品券（多次优惠） > API列表 |
+| 571 | [创建商品券](pages/4016434630.md) | `4016434630` | 2025-12-31 07:51:33 | 商品券（多次优惠） > API列表 > 商品券管理 |
+| 572 | [修改商品券](pages/4016434633.md) | `4016434633` | 2025-11-07 03:42:29 | 商品券（多次优惠） > API列表 > 商品券管理 |
+| 573 | [查询商品券](pages/4016434632.md) | `4016434632` | 2025-11-07 03:42:29 | 商品券（多次优惠） > API列表 > 商品券管理 |
+| 574 | [失效商品券](pages/4016434631.md) | `4016434631` | 2025-11-07 03:42:29 | 商品券（多次优惠） > API列表 > 商品券管理 |
+| 575 | [添加商品券批次组](pages/4016280622.md) | `4016280622` | 2025-11-20 03:00:43 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
+| 576 | [查询商品券批次列表](pages/4016434641.md) | `4016434641` | 2025-11-07 03:50:02 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
+| 577 | [查询商品券指定批次](pages/4016434649.md) | `4016434649` | 2025-11-07 03:50:02 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
+| 578 | [修改商品券批次组](pages/4016280633.md) | `4016280633` | 2025-11-20 03:00:41 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
+| 579 | [修改商品券批次组发放预算](pages/4016280642.md) | `4016280642` | 2025-11-20 03:00:40 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
+| 580 | [批次组批量关联门店](pages/4016280620.md) | `4016280620` | 2025-11-20 03:00:37 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
+| 581 | [批次组批量取消关联门店](pages/4016280629.md) | `4016280629` | 2025-11-20 03:00:33 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
+| 582 | [查询批次关联门店列表](pages/4016434665.md) | `4016434665` | 2025-11-07 03:50:02 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
+| 583 | [预上传券Code](pages/4016434668.md) | `4016434668` | 2025-11-07 03:50:02 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
+| 584 | [向用户发放商品券批次组](pages/4016280664.md) | `4016280664` | 2026-12-18 08:31:55 | 商品券（多次优惠） > API列表 > 商品券发放 |
+| 585 | [确认发放用户商品券](pages/4016435562.md) | `4016435562` | 2026-12-18 08:31:45 | 商品券（多次优惠） > API列表 > 商品券发放 |
+| 586 | [向用户预发放商品券批次组](pages/4016280670.md) | `4016280670` | 2026-12-02 07:49:33 | 商品券（多次优惠） > API列表 > 商品券发放 > 小程序发券组件 |
+| 587 | [调起小程序发券组件](pages/4016435568.md) | `4016435568` | 2025-12-23 08:54:20 | 商品券（多次优惠） > API列表 > 商品券发放 > 小程序发券组件 |
+| 588 | [核销用户商品券](pages/4016435636.md) | `4016435636` | 2026-12-18 08:31:52 | 商品券（多次优惠） > API列表 > 商品券核销 |
+| 589 | [调起小程序核销组件](pages/4016435640.md) | `4016435640` | 2025-11-07 08:58:05 | 商品券（多次优惠） > API列表 > 商品券核销 |
+| 590 | [查询用户商品券详情](pages/4016435702.md) | `4016435702` | 2026-12-18 08:31:49 | 商品券（多次优惠） > API列表 > 商品券查询 |
+| 591 | [指定券状态查询用户商品券列表](pages/4016435703.md) | `4016435703` | 2026-12-18 08:31:52 | 商品券（多次优惠） > API列表 > 商品券查询 |
+| 592 | [失效用户商品券组](pages/4016280658.md) | `4016280658` | 2026-12-18 08:31:55 | 商品券（多次优惠） > API列表 > 商品券失效与退券 |
+| 593 | [退券](pages/4016435674.md) | `4016435674` | 2026-12-18 08:31:48 | 商品券（多次优惠） > API列表 > 商品券失效与退券 |
+| 594 | [获取商品券事件通知地址](pages/4016435718.md) | `4016435718` | 2025-11-07 06:32:46 | 商品券（多次优惠） > API列表 > 商品券回调通知 |
+| 595 | [设置商品券事件通知地址](pages/4016435719.md) | `4016435719` | 2025-11-07 06:32:46 | 商品券（多次优惠） > API列表 > 商品券回调通知 |
+| 596 | [商品券回调通知](pages/4016435717.md) | `4016435717` | 2026-12-18 06:55:49 | 商品券（多次优惠） > API列表 > 商品券回调通知 |
+| 597 | [提交图片生成任务](pages/4017327752.md) | `4017327752` | 2026-01-26 03:27:42 | 商品券（多次优惠） > API列表 > 生成商品券头图 |
+| 598 | [查询图片生成任务执行结果](pages/4017327753.md) | `4017327753` | 2026-01-26 03:27:42 | 商品券（多次优惠） > API列表 > 生成商品券头图 |
+| 599 | [图片生成回调通知](pages/4017327759.md) | `4017327759` | 2026-01-26 03:27:42 | 商品券（多次优惠） > API列表 > 生成商品券头图 |
+| 600 | [小程序发券组件开发指引](pages/4016435566.md) | `4016435566` | 2026-11-26 08:24:20 | 商品券（多次优惠） > 附录 |
+| 601 | [小程序核销组件开发指引](pages/4016435642.md) | `4016435642` | 2026-04-02 14:46:11 | 商品券（多次优惠） > 附录 |
+| 602 | [品牌、服务商、appid关联关系](pages/4018984192.md) | `4018984192` | 2026-03-26 06:44:07 | 商品券（多次优惠） > 附录 |
+| 603 | [商品券可核销时间规则说明（coupon_available_period）](pages/4016676012.md) | `4016676012` | 2025-11-25 11:47:16 | 商品券（多次优惠） > 附录 |
+| 604 | [商品券客户端消息推送页面](pages/4019005741.md) | `4019005741` | 2026-03-27 06:57:49 | 商品券（多次优惠） > 附录 |
+| 605 | [商品券结构及修改说明](pages/4018984437.md) | `4018984437` | 2026-03-27 02:47:05 | 商品券（多次优惠） > 附录 |
+| 606 | [品类券头图设计规范](pages/4043213651.md) | `4043213651` | 2026-09-21 09:21:25 | 商品券（多次优惠） > 附录 |
+| 607 | [【多次优惠-全场-折扣券】API请求示例](pages/4016756283.md) | `4016756283` | 2025-12-04 07:57:31 | 商品券（多次优惠） > 附录 > API请求示例-创建商品券 |
+| 608 | [【多次优惠-全场-满减券】API请求示例](pages/4016756284.md) | `4016756284` | 2025-12-04 07:59:00 | 商品券（多次优惠） > 附录 > API请求示例-创建商品券 |
+| 609 | [【多次优惠-单品-折扣券】API请求示例](pages/4016756285.md) | `4016756285` | 2025-12-04 08:00:48 | 商品券（多次优惠） > 附录 > API请求示例-创建商品券 |
+| 610 | [【多次优惠-单品-满减券】API请求示例](pages/4016756286.md) | `4016756286` | 2025-12-04 08:01:18 | 商品券（多次优惠） > 附录 > API请求示例-创建商品券 |
+| 611 | [【多次优惠-单品-兑换券】API请求示例](pages/4016756287.md) | `4016756287` | 2025-12-04 08:01:50 | 商品券（多次优惠） > 附录 > API请求示例-创建商品券 |
+| 612 | [产品介绍](pages/4016628074.md) | `4016628074` | 2025-11-19 02:54:10 | 品牌门店 |
+| 613 | [开发指引](pages/4016628135.md) | `4016628135` | 2026-11-11 03:58:05 | 品牌门店 |
+| 614 | [常见问题](pages/4016705104.md) | `4016705104` | 2025-11-27 04:06:48 | 品牌门店 |
+| 615 | [创建品牌门店](pages/4015783183.md) | `4015783183` | 2025-12-02 11:35:44 | 品牌门店 > API列表 |
+| 616 | [查询品牌门店](pages/4015783153.md) | `4015783153` | 2025-12-02 11:35:44 | 品牌门店 > API列表 |
+| 617 | [查询品牌门店列表](pages/4016756674.md) | `4016756674` | 2025-12-16 02:56:33 | 品牌门店 > API列表 |
+| 618 | [更新品牌门店](pages/4015783158.md) | `4015783158` | 2025-12-02 11:35:44 | 品牌门店 > API列表 |
+| 619 | [删除品牌门店](pages/4015783113.md) | `4015783113` | 2025-12-02 11:35:44 | 品牌门店 > API列表 |
+| 620 | [暂停门店营业](pages/4016756671.md) | `4016756671` | 2025-12-16 02:56:33 | 品牌门店 > API列表 |
+| 621 | [恢复门店营业](pages/4016756672.md) | `4016756672` | 2025-12-16 02:56:33 | 品牌门店 > API列表 |
+| 622 | [品牌经营平台管理品牌门店](pages/4016689827.md) | `4016689827` | 2025-11-25 10:04:14 | 品牌门店 > 附录 |
+| 623 | [获得品牌已授权且在生效中的产品权限信息](pages/4017410365.md) | `4017410365` | 2026-01-29 09:12:34 | 品牌服务商授权 > API列表 |
+| 624 | [产品介绍](pages/4012072620.md) | `4012072620` | 2024-07-23 08:51:32 | 连锁品牌分账 |
+| 625 | [开发接入准备](pages/4012072625.md) | `4012072625` | 2026-05-19 09:30:42 | 连锁品牌分账 |
+| 626 | [开发指引](pages/4012072637.md) | `4012072637` | 2026-06-09 09:46:07 | 连锁品牌分账 |
+| 627 | [业务示例代码](pages/4015871675.md) | `4015871675` | 2026-06-09 09:46:50 | 连锁品牌分账 |
+| 628 | [常见问题](pages/4015981574.md) | `4015981574` | 2026-02-06 03:12:47 | 连锁品牌分账 |
+| 629 | [请求分账](pages/4012692975.md) | `4012692975` | 2025-09-29 03:46:37 | 连锁品牌分账 > API列表 |
+| 630 | [查询分账结果](pages/4012467002.md) | `4012467002` | 2025-09-29 03:45:52 | 连锁品牌分账 > API列表 |
+| 631 | [请求分账回退](pages/4012467097.md) | `4012467097` | 2025-09-29 03:43:29 | 连锁品牌分账 > API列表 |
+| 632 | [查询分账回退结果](pages/4012467011.md) | `4012467011` | 2025-09-29 03:43:57 | 连锁品牌分账 > API列表 |
+| 633 | [解冻剩余资金](pages/4012467016.md) | `4012467016` | 2025-09-29 03:43:07 | 连锁品牌分账 > API列表 |
+| 634 | [查询订单剩余待分金额](pages/4012467021.md) | `4012467021` | 2025-09-29 03:42:34 | 连锁品牌分账 > API列表 |
+| 635 | [查询最大分账比例](pages/4012467022.md) | `4012467022` | 2025-09-29 03:42:11 | 连锁品牌分账 > API列表 |
+| 636 | [添加分账接收方](pages/4012467100.md) | `4012467100` | 2025-09-29 03:41:51 | 连锁品牌分账 > API列表 |
+| 637 | [删除分账接收方](pages/4012467103.md) | `4012467103` | 2025-09-29 02:38:34 | 连锁品牌分账 > API列表 |
+| 638 | [分账动账通知](pages/4012075400.md) | `4012075400` | 2025-02-19 03:56:03 | 连锁品牌分账 > API列表 |
+| 639 | [申请分账账单](pages/4012715572.md) | `4012715572` | 2025-09-29 02:37:48 | 连锁品牌分账 > API列表 |
+| 640 | [下载账单](pages/4012076073.md) | `4012076073` | 2024-10-30 06:42:53 | 连锁品牌分账 > API列表 |
+| 641 | [分账失败处理指引](pages/4015504918.md) | `4015504918` | 2025-07-04 03:08:09 | 连锁品牌分账 > 附录 |
+| 642 | [清关报关（V2）](pages/4012851220.md) | `4012851220` | 2025-04-25 07:53:42 | 清关报关（V2） |
+| 643 | [产品介绍](pages/4012072827.md) | `4012072827` | 2025-08-25 10:00:14 | 消费者投诉2.0 |
+| 644 | [开发接入准备](pages/4012072844.md) | `4012072844` | 2026-05-19 09:30:57 | 消费者投诉2.0 |
+| 645 | [开发指引](pages/4012072858.md) | `4012072858` | 2026-10-20 03:51:53 | 消费者投诉2.0 |
+| 646 | [业务示例代码](pages/4015933338.md) | `4015933338` | 2026-06-09 09:46:01 | 消费者投诉2.0 |
+| 647 | [接入易错点](pages/4054257738.md) | `4054257738` | 2026-10-30 14:13:17 | 消费者投诉2.0 |
+| 648 | [常见问题](pages/4016111688.md) | `4016111688` | 2026-11-05 09:31:00 | 消费者投诉2.0 |
+| 649 | [查询投诉单列表](pages/4012691285.md) | `4012691285` | 2025-09-02 02:28:31 | 消费者投诉2.0 > API列表 > 主动查询投诉信息 |
+| 650 | [查询投诉单详情](pages/4012691648.md) | `4012691648` | 2025-08-28 02:43:42 | 消费者投诉2.0 > API列表 > 主动查询投诉信息 |
+| 651 | [查询投诉单协商历史](pages/4012691802.md) | `4012691802` | 2025-08-28 02:43:30 | 消费者投诉2.0 > API列表 > 主动查询投诉信息 |
+| 652 | [投诉通知回调](pages/4012076174.md) | `4012076174` | 2025-02-19 03:56:03 | 消费者投诉2.0 > API列表 > 实时获取投诉信息 |
+| 653 | [创建投诉通知回调地址](pages/4012458106.md) | `4012458106` | 2025-08-28 02:43:28 | 消费者投诉2.0 > API列表 > 实时获取投诉信息 |
+| 654 | [查询投诉通知回调地址](pages/4012459065.md) | `4012459065` | 2025-08-28 02:43:23 | 消费者投诉2.0 > API列表 > 实时获取投诉信息 |
+| 655 | [更新投诉通知回调地址](pages/4012459287.md) | `4012459287` | 2025-08-28 02:43:25 | 消费者投诉2.0 > API列表 > 实时获取投诉信息 |
+| 656 | [删除投诉通知回调地址](pages/4012460474.md) | `4012460474` | 2025-08-28 02:43:21 | 消费者投诉2.0 > API列表 > 实时获取投诉信息 |
+| 657 | [回复用户](pages/4012467213.md) | `4012467213` | 2025-09-01 02:27:29 | 消费者投诉2.0 > API列表 > 商户处理用户投诉 |
+| 658 | [反馈处理完成](pages/4012467217.md) | `4012467217` | 2025-09-01 02:25:00 | 消费者投诉2.0 > API列表 > 商户处理用户投诉 |
+| 659 | [更新退款审批结果](pages/4012467218.md) | `4012467218` | 2025-09-01 02:24:26 | 消费者投诉2.0 > API列表 > 商户处理用户投诉 |
+| 660 | [回复需要即时服务的投诉单](pages/4017151726.md) | `4017151726` | 2026-01-22 08:02:14 | 消费者投诉2.0 > API列表 > 商户处理用户投诉 |
+| 661 | [图片上传接口](pages/4012467222.md) | `4012467222` | 2025-09-01 02:10:00 | 消费者投诉2.0 > API列表 > 商户反馈图片 |
+| 662 | [图片请求接口](pages/4012467223.md) | `4012467223` | 2025-09-02 02:43:19 | 消费者投诉2.0 > API列表 > 商户反馈图片 |
+| 663 | [产品介绍](pages/4015792553.md) | `4015792553` | 2025-11-28 08:19:11 | 微信电子发票 |
+| 664 | [开发接入准备](pages/4015792554.md) | `4015792554` | 2026-10-20 10:23:12 | 微信电子发票 |
+| 665 | [开发指引](pages/4015792556.md) | `4015792556` | 2026-07-27 08:21:58 | 微信电子发票 |
+| 666 | [业务示例代码](pages/4016078358.md) | `4016078358` | 2026-06-10 07:28:02 | 微信电子发票 |
+| 667 | [常见问题](pages/4016960715.md) | `4016960715` | 2026-08-05 06:11:58 | 微信电子发票 |
+| 668 | [获取开通服务商电子发票能力邀请链接](pages/4015941495.md) | `4015941495` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 669 | [获取邀请开通的商户信息](pages/4015941524.md) | `4015941524` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 670 | [检查子商户开票功能状态](pages/4015792561.md) | `4015792561` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 671 | [创建电子发票卡券模板](pages/4015792562.md) | `4015792562` | 2026-12-07 06:26:29 | 微信电子发票 > API列表 |
+| 672 | [配置开发选项](pages/4015792563.md) | `4015792563` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 673 | [获取用户抬头填写链接](pages/4015770776.md) | `4015770776` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 674 | [获取用户填写抬头信息](pages/4015784260.md) | `4015784260` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 675 | [开具通用行业电子发票](pages/4015792574.md) | `4015792574` | 2026-12-02 07:06:06 | 微信电子发票 > API列表 |
+| 676 | [开具不动产租赁行业电子发票](pages/4015941740.md) | `4015941740` | 2026-12-02 07:06:04 | 微信电子发票 > API列表 |
+| 677 | [开具成品油行业电子发票](pages/4016760559.md) | `4016760559` | 2026-12-02 07:06:06 | 微信电子发票 > API列表 |
+| 678 | [开具旅客运输行业电子发票](pages/4025863376.md) | `4025863376` | 2026-12-02 07:06:07 | 微信电子发票 > API列表 |
+| 679 | [冲红电子发票](pages/4015792575.md) | `4015792575` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 680 | [查询电子发票](pages/4015792567.md) | `4015792567` | 2026-11-05 12:26:55 | 微信电子发票 > API列表 |
+| 681 | [获取发票下载信息](pages/4015792576.md) | `4015792576` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 682 | [下载发票文件](pages/4015792569.md) | `4015792569` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 683 | [上传电子发票文件](pages/4015792580.md) | `4015792580` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 684 | [将电子发票插入微信用户卡包](pages/4015792579.md) | `4015792579` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 685 | [用户发票抬头填写完成通知](pages/4015792559.md) | `4015792559` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 686 | [发票开具结果通知](pages/4015792570.md) | `4015792570` | 2026-12-15 07:24:01 | 微信电子发票 > API列表 |
+| 687 | [发票插入用户卡包成功通知](pages/4015792578.md) | `4015792578` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 688 | [发票冲红结果通知](pages/4015792571.md) | `4015792571` | 2026-12-15 07:24:01 | 微信电子发票 > API列表 |
+| 689 | [发票卡券作废通知](pages/4015792560.md) | `4015792560` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 690 | [成品油单位转换公式](pages/4016730844.md) | `4016730844` | 2026-07-27 06:19:53 | 微信电子发票 > 附录 |
+| 691 | [产品介绍](pages/4012062365.md) | `4012062365` | 2024-10-16 07:11:49 | 特约商户进件 |
+| 692 | [开发接入准备](pages/4012062375.md) | `4012062375` | 2026-10-20 10:21:17 | 特约商户进件 |
+| 693 | [开发指引](pages/4012062379.md) | `4012062379` | 2026-06-09 09:45:48 | 特约商户进件 |
+| 694 | [常见问题](pages/4016058480.md) | `4016058480` | 2026-08-05 06:17:02 | 特约商户进件 |
+| 695 | [提交申请单](pages/4012719997.md) | `4012719997` | 2025-03-26 06:58:27 | 特约商户进件 > API列表 |
+| 696 | [申请单号查询申请状态](pages/4012697052.md) | `4012697052` | 2025-03-24 04:07:15 | 特约商户进件 > API列表 |
+| 697 | [业务申请编号查询申请状态](pages/4012697168.md) | `4012697168` | 2025-03-24 04:07:17 | 特约商户进件 > API列表 |
+| 698 | [修改结算账户](pages/4012761102.md) | `4012761102` | 2025-01-22 01:35:52 | 特约商户进件 > API列表 |
+| 699 | [查询结算账户](pages/4012761113.md) | `4012761113` | 2025-01-21 03:41:29 | 特约商户进件 > API列表 |
+| 700 | [查询结算账户修改申请状态](pages/4012761120.md) | `4012761120` | 2025-01-21 03:41:31 | 特约商户进件 > API列表 |
+| 701 | [文件上传](pages/4012760490.md) | `4012760490` | 2026-05-09 07:01:44 | 特约商户进件 > API列表 |
+| 702 | [视频上传](pages/4012761084.md) | `4012761084` | 2024-11-18 09:25:56 | 特约商户进件 > API列表 |
+| 703 | [产品介绍](pages/4012064820.md) | `4012064820` | 2024-10-24 08:22:24 | 商户开户意愿确认 |
+| 704 | [开发接入准备](pages/4012064824.md) | `4012064824` | 2026-10-22 11:09:03 | 商户开户意愿确认 |
+| 705 | [开发指引](pages/4012064832.md) | `4012064832` | 2026-10-20 07:56:31 | 商户开户意愿确认 |
+| 706 | [常见问题](pages/4016644196.md) | `4016644196` | 2026-01-16 03:48:52 | 商户开户意愿确认 |
+| 707 | [提交申请单](pages/4012722388.md) | `4012722388` | 2026-12-14 02:10:11 | 商户开户意愿确认 > API列表 |
+| 708 | [撤销申请单](pages/4012697627.md) | `4012697627` | 2024-12-04 02:03:31 | 商户开户意愿确认 > API列表 |
+| 709 | [查询申请单审核结果](pages/4012697715.md) | `4012697715` | 2024-11-04 07:59:30 | 商户开户意愿确认 > API列表 |
+| 710 | [获取商户开户意愿确认状态](pages/4012467549.md) | `4012467549` | 2024-10-24 09:20:46 | 商户开户意愿确认 > API列表 |
+| 711 | [图片上传](pages/4012760509.md) | `4012760509` | 2024-11-18 09:25:43 | 商户开户意愿确认 > API列表 |
+| 712 | [产品介绍](pages/4016022264.md) | `4016022264` | 2025-09-17 04:03:07 | 合作伙伴订阅 |
+| 713 | [开发指引](pages/4016022266.md) | `4016022266` | 2025-09-16 03:35:57 | 合作伙伴订阅 |
+| 714 | [常见问题](pages/4016550707.md) | `4016550707` | 2026-08-05 06:17:27 | 合作伙伴订阅 |
+| 715 | [产品介绍](pages/4012165270.md) | `4012165270` | 2026-10-20 08:13:40 | 商户被管控能力及原因查询 |
+| 716 | [查询子商户管控情况](pages/4012803072.md) | `4012803072` | 2026-11-30 09:27:52 | 商户被管控能力及原因查询 > API列表 |
+| 717 | [产品介绍](pages/4012064898.md) | `4012064898` | 2026-05-25 07:06:33 | 不活跃商户身份核实 |
+| 718 | [开发接入准备](pages/4012064902.md) | `4012064902` | 2026-05-19 09:33:57 | 不活跃商户身份核实 |
+| 719 | [开发指引](pages/4012064909.md) | `4012064909` | 2026-06-09 09:45:41 | 不活跃商户身份核实 |
+| 720 | [常见问题](pages/4012064915.md) | `4012064915` | 2024-07-24 08:05:05 | 不活跃商户身份核实 |
+| 721 | [发起不活跃商户身份核实](pages/4012471357.md) | `4012471357` | 2025-08-08 07:33:04 | 不活跃商户身份核实 > API列表 |
+| 722 | [查询不活跃商户身份核实结果](pages/4012471359.md) | `4012471359` | 2025-08-08 08:00:48 | 不活跃商户身份核实 > API列表 |
+| 723 | [关键概念](pages/4012064904.md) | `4012064904` | 2024-10-25 02:37:34 | 不活跃商户身份核实 > 附录 |
+| 724 | [产品介绍](pages/4012064844.md) | `4012064844` | 2026-03-10 07:23:55 | 商户平台处置通知（下线中） |
+| 725 | [开发接入准备](pages/4012064851.md) | `4012064851` | 2026-05-19 09:33:15 | 商户平台处置通知（下线中） |
+| 726 | [开发指引](pages/4012064853.md) | `4012064853` | 2026-10-20 08:03:31 | 商户平台处置通知（下线中） |
+| 727 | [业务示例代码](pages/4015949382.md) | `4015949382` | 2025-09-03 03:01:42 | 商户平台处置通知（下线中） |
+| 728 | [查询商户违规通知回调地址](pages/4012471327.md) | `4012471327` | 2025-08-28 09:27:26 | 商户平台处置通知（下线中） > API列表 > 商户违规通知回调 |
+| 729 | [修改商户违规通知回调地址](pages/4012471330.md) | `4012471330` | 2026-11-30 02:50:55 | 商户平台处置通知（下线中） > API列表 > 商户违规通知回调 |
+| 730 | [创建商户违规通知回调地址](pages/4012471333.md) | `4012471333` | 2026-11-30 02:50:56 | 商户平台处置通知（下线中） > API列表 > 商户违规通知回调 |
+| 731 | [删除商户违规通知回调地址](pages/4012471334.md) | `4012471334` | 2025-08-28 09:27:05 | 商户平台处置通知（下线中） > API列表 > 商户违规通知回调 |
+| 732 | [商户平台处置记录回调通知](pages/4012079216.md) | `4012079216` | 2025-02-19 03:56:03 | 商户平台处置通知（下线中） > API列表 > 商户违规通知回调 |
+| 733 | [证书密钥概览](pages/4025464285.md) | `4025464285` | 2026-07-21 04:03:55 | 证书密钥概览 |
+| 734 | [产品介绍](pages/4057926576.md) | `4057926576` | 2026-11-09 10:05:28 | 商户API证书 |
+| 735 | [常见问题](pages/4058384718.md) | `4058384718` | 2026-11-10 03:03:30 | 商户API证书 |
+| 736 | [产品介绍](pages/4012925323.md) | `4012925323` | 2026-05-20 03:21:30 | 微信支付公钥 |
+| 737 | [接入易错点](pages/4054257740.md) | `4054257740` | 2026-10-30 13:18:21 | 微信支付公钥 |
+| 738 | [常见问题](pages/4013038589.md) | `4013038589` | 2025-03-04 07:15:22 | 微信支付公钥 |
+| 739 | [商户签名验签／加解密测试](pages/4015139289.md) | `4015139289` | 2026-04-08 03:50:21 | 微信支付公钥 > API列表 |
+| 740 | [回调接口](pages/4019605946.md) | `4019605946` | 2026-04-10 08:15:23 | 微信支付公钥 > API列表 |
+| 741 | [如何从平台证书切换成微信支付公钥](pages/4012925289.md) | `4012925289` | 2024-12-12 02:59:29 | 微信支付公钥 > 附录 |
+| 742 | [如何从微信支付公钥切换成平台证书](pages/4015419376.md) | `4015419376` | 2026-03-17 09:45:27 | 微信支付公钥 > 附录 |
+| 743 | [产品介绍](pages/4012073044.md) | `4012073044` | 2026-05-21 07:25:38 | 平台证书 |
+| 744 | [接入易错点](pages/4054257739.md) | `4054257739` | 2026-11-05 08:10:05 | 平台证书 |
+| 745 | [常见问题](pages/4012073263.md) | `4012073263` | 2024-11-29 09:45:35 | 平台证书 |
+| 746 | [下载平台证书](pages/4012715700.md) | `4012715700` | 2024-10-15 08:45:31 | 平台证书 > API列表 |
+| 747 | [平台证书更换操作指引](pages/4012073146.md) | `4012073146` | 2024-12-04 06:35:09 | 平台证书 > 附录 |
+| 748 | [产品介绍](pages/4057926638.md) | `4057926638` | 2026-11-09 10:05:53 | APIv3密钥 |
+| 749 | [产品介绍](pages/4012086891.md) | `4012086891` | 2026-10-20 10:21:01 | 平台收付通-电商交易解决方案 |
+| 750 | [开发接入准备](pages/4012086921.md) | `4012086921` | 2026-10-20 10:20:57 | 平台收付通-电商交易解决方案 |
+| 751 | [消费者投诉2.0](pages/4016312079.md) | `4016312079` | 2026-07-16 03:40:54 | 平台收付通-电商交易解决方案 |
+| 752 | [开发指引](pages/4012087137.md) | `4012087137` | 2026-06-16 07:46:00 | 平台收付通-电商交易解决方案 > 商户进件 |
+| 753 | [常见问题](pages/4012525423.md) | `4012525423` | 2026-05-26 08:53:06 | 平台收付通-电商交易解决方案 > 商户进件 |
+| 754 | [提交申请单](pages/4012713017.md) | `4012713017` | 2025-02-28 12:07:34 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
+| 755 | [通过业务申请编号查询申请状态](pages/4012691376.md) | `4012691376` | 2024-11-28 06:22:29 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
+| 756 | [通过申请单ID查询申请状态](pages/4012691469.md) | `4012691469` | 2024-11-28 06:22:27 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
+| 757 | [撤销申请单-使用业务申请编号](pages/4015616721.md) | `4015616721` | 2026-11-30 08:12:33 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
+| 758 | [撤销申请单-使用申请单号](pages/4015616720.md) | `4015616720` | 2026-11-30 08:12:33 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
+| 759 | [修改结算账户](pages/4012761138.md) | `4012761138` | 2026-01-14 06:27:19 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
+| 760 | [查询结算账户](pages/4012761142.md) | `4012761142` | 2026-01-14 06:27:41 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
+| 761 | [查询结算账户修改申请状态](pages/4012761169.md) | `4012761169` | 2025-01-21 03:41:31 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
+| 762 | [文件上传](pages/4012760432.md) | `4012760432` | 2026-05-09 07:02:14 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
+| 763 | [产品介绍](pages/4018153750.md) | `4018153750` | 2026-06-11 07:25:17 | 平台收付通-电商交易解决方案 > 商户注销 |
+| 764 | [商户注销资格校验](pages/4016420099.md) | `4016420099` | 2025-11-05 09:41:04 | 平台收付通-电商交易解决方案 > 商户注销 > 注销预校验 > API列表 |
+| 765 | [提交注销提现申请](pages/4013892756.md) | `4013892756` | 2026-12-14 02:10:11 | 平台收付通-电商交易解决方案 > 商户注销 > 注销提现（新流程） > API列表 |
+| 766 | [商户申请单号查询申请单状态](pages/4013892759.md) | `4013892759` | 2025-09-26 02:25:46 | 平台收付通-电商交易解决方案 > 商户注销 > 注销提现（新流程） > API列表 |
+| 767 | [微信支付申请单号查询申请单状态](pages/4013892765.md) | `4013892765` | 2025-09-26 02:25:56 | 平台收付通-电商交易解决方案 > 商户注销 > 注销提现（新流程） > API列表 |
+| 768 | [常见问题](pages/4015943239.md) | `4015943239` | 2025-11-07 06:48:10 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） |
+| 769 | [提交注销申请单](pages/4012476217.md) | `4012476217` | 2025-02-17 10:16:34 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销申请 > 注销申请单 |
+| 770 | [查询注销单状态](pages/4012476223.md) | `4012476223` | 2024-11-05 02:04:20 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销申请 > 注销申请单 |
+| 771 | [图片上传](pages/4012691710.md) | `4012691710` | 2024-11-05 02:05:52 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销申请 > 图片上传 |
+| 772 | [提交已注销商户号可用余额提现申请单](pages/4012488950.md) | `4012488950` | 2025-01-09 03:10:34 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销后提现 > API列表 |
+| 773 | [商户提现申请单号查询提现申请单状态](pages/4012476164.md) | `4012476164` | 2024-11-05 02:15:27 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销后提现 > API列表 |
+| 774 | [微信支付提现申请单号查询提现申请单状态](pages/4012778400.md) | `4012778400` | 2024-11-05 02:16:19 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销后提现 > API列表 |
+| 775 | [查询指定主体子商户列表](pages/4033742105.md) | `4033742105` | 2026-08-19 02:04:07 | 平台收付通-电商交易解决方案 > 商户注销 > 商户查询 > API列表 |
+| 776 | [开发指引](pages/4012088031.md) | `4012088031` | 2026-06-10 07:28:44 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 |
+| 777 | [常见问题](pages/4012525474.md) | `4012525474` | 2026-05-09 08:54:23 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 |
+| 778 | [APP下单](pages/4012714669.md) | `4012714669` | 2024-10-24 03:39:28 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > APP支付 |
+| 779 | [APP调起支付](pages/4012090168.md) | `4012090168` | 2025-02-20 03:00:52 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > APP支付 |
+| 780 | [JSAPI下单](pages/4012714678.md) | `4012714678` | 2024-10-24 03:49:34 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > JSAPI支付 |
+| 781 | [JSAPI调起支付](pages/4012090156.md) | `4012090156` | 2025-02-26 07:08:25 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > JSAPI支付 |
+| 782 | [Native下单](pages/4012714902.md) | `4012714902` | 2024-10-24 06:18:18 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > Native支付 |
+| 783 | [Native调起支付](pages/4012090180.md) | `4012090180` | 2025-03-21 07:41:33 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > Native支付 |
+| 784 | [小程序下单](pages/4012714911.md) | `4012714911` | 2024-10-24 03:49:34 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 小程序支付 |
+| 785 | [小程序调起支付](pages/4012090181.md) | `4012090181` | 2025-02-26 07:10:30 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 小程序支付 |
+| 786 | [H5下单](pages/4012714759.md) | `4012714759` | 2024-10-24 06:27:02 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > H5支付 |
+| 787 | [H5调起支付](pages/4012090177.md) | `4012090177` | 2024-12-23 02:14:31 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > H5支付 |
+| 788 | [微信支付订单号查询订单](pages/4012760565.md) | `4012760565` | 2025-04-07 01:51:41 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 公共API |
+| 789 | [微信支付商户订单号查询订单](pages/4012760568.md) | `4012760568` | 2025-04-07 01:51:51 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 公共API |
+| 790 | [关闭订单](pages/4012760574.md) | `4012760574` | 2025-04-07 01:51:49 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 公共API |
+| 791 | [支付结果通知](pages/4012090195.md) | `4012090195` | 2025-04-07 01:52:18 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 公共API |
+| 792 | [开发指引](pages/4012089542.md) | `4012089542` | 2026-06-10 07:28:43 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 |
+| 793 | [常见问题](pages/4012525491.md) | `4012525491` | 2026-05-09 08:54:07 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 |
+| 794 | [合单下单-JSAPI](pages/4012760615.md) | `4012760615` | 2024-11-14 08:12:09 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > JSAPI合单支付 |
+| 795 | [JSAPI调起支付](pages/4012090843.md) | `4012090843` | 2025-02-19 03:55:15 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > JSAPI合单支付 |
+| 796 | [合单下单-APP](pages/4012760622.md) | `4012760622` | 2024-11-14 08:12:11 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > APP合单支付 |
+| 797 | [APP调起支付](pages/4012090949.md) | `4012090949` | 2025-03-28 10:57:37 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > APP合单支付 |
+| 798 | [合单下单-H5](pages/4012760626.md) | `4012760626` | 2024-11-14 08:12:10 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > H5合单支付 |
+| 799 | [H5调起支付](pages/4012091014.md) | `4012091014` | 2024-10-28 02:58:30 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > H5合单支付 |
+| 800 | [合单下单-NATIVE](pages/4012760629.md) | `4012760629` | 2024-11-14 08:12:12 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > Native合单支付 |
+| 801 | [Native调起支付](pages/4012091224.md) | `4012091224` | 2024-10-28 02:54:47 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > Native合单支付 |
+| 802 | [合单下单-小程序](pages/4012760633.md) | `4012760633` | 2024-11-14 08:12:09 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 小程序合单支付 |
+| 803 | [小程序调起支付](pages/4012091236.md) | `4012091236` | 2025-02-18 11:41:37 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 小程序合单支付 |
+| 804 | [合单查询订单](pages/4012761049.md) | `4012761049` | 2024-10-24 07:08:30 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 公共API |
+| 805 | [合单关闭订单](pages/4012761093.md) | `4012761093` | 2024-10-24 07:09:52 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 公共API |
+| 806 | [支付通知](pages/4012237246.md) | `4012237246` | 2024-11-18 09:25:58 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 公共API |
+| 807 | [开发指引](pages/4012087888.md) | `4012087888` | 2026-06-10 07:27:51 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 |
+| 808 | [业务示例代码](pages/4015870957.md) | `4015870957` | 2026-06-09 09:46:47 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 |
+| 809 | [常见问题](pages/4012525463.md) | `4012525463` | 2026-05-21 07:43:02 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 |
+| 810 | [请求分账](pages/4012691594.md) | `4012691594` | 2025-09-29 06:45:52 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
+| 811 | [查询分账结果](pages/4012477734.md) | `4012477734` | 2025-09-29 02:09:30 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
+| 812 | [请求分账回退](pages/4012477737.md) | `4012477737` | 2025-09-29 02:06:15 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
+| 813 | [查询分账回退结果](pages/4012477740.md) | `4012477740` | 2025-09-29 02:04:34 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
+| 814 | [解冻剩余资金](pages/4012477745.md) | `4012477745` | 2025-09-29 02:03:23 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
+| 815 | [查询订单剩余待分金额](pages/4012477751.md) | `4012477751` | 2025-09-29 02:02:25 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
+| 816 | [添加分账接收方](pages/4012477758.md) | `4012477758` | 2025-09-29 02:01:53 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
+| 817 | [删除分账接收方](pages/4012477759.md) | `4012477759` | 2025-09-29 02:00:58 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
+| 818 | [分账动账通知](pages/4012116672.md) | `4012116672` | 2025-02-19 03:56:03 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
+| 819 | [分账失败处理指引](pages/4015504955.md) | `4015504955` | 2025-07-04 03:08:08 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > 附录 |
+| 820 | [业务示例代码](pages/4015593692.md) | `4015593692` | 2026-06-10 07:27:50 | 平台收付通-电商交易解决方案 > 补差与分账 > 补差 |
+| 821 | [常见问题](pages/4015942503.md) | `4015942503` | 2026-01-22 06:48:53 | 平台收付通-电商交易解决方案 > 补差与分账 > 补差 |
+| 822 | [请求补差](pages/4012477631.md) | `4012477631` | 2024-11-04 11:30:10 | 平台收付通-电商交易解决方案 > 补差与分账 > 补差 > API列表 |
+| 823 | [请求补差回退](pages/4012477636.md) | `4012477636` | 2024-11-04 11:30:36 | 平台收付通-电商交易解决方案 > 补差与分账 > 补差 > API列表 |
+| 824 | [取消补差](pages/4012477639.md) | `4012477639` | 2024-10-24 08:47:04 | 平台收付通-电商交易解决方案 > 补差与分账 > 补差 > API列表 |
+| 825 | [业务示例代码](pages/4015217874.md) | `4015217874` | 2026-06-10 07:27:49 | 平台收付通-电商交易解决方案 > 交易退款 |
+| 826 | [申请退款](pages/4012476892.md) | `4012476892` | 2024-11-04 11:33:40 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
+| 827 | [查询单笔退款（按微信支付退款单号）](pages/4012476908.md) | `4012476908` | 2024-11-04 11:36:44 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
+| 828 | [查询单笔退款（按商户退款单号）](pages/4012476911.md) | `4012476911` | 2024-11-04 11:36:11 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
+| 829 | [退款结果通知](pages/4012124635.md) | `4012124635` | 2024-11-18 09:25:58 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
+| 830 | [查询垫付回补结果](pages/4012476916.md) | `4012476916` | 2024-11-04 11:40:17 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
+| 831 | [垫付退款回补](pages/4012476927.md) | `4012476927` | 2024-11-04 11:41:31 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
+| 832 | [发起异常退款](pages/4015181616.md) | `4015181616` | 2025-06-06 08:23:46 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
+| 833 | [开发集成接入用例](pages/4061594120.md) | `4061594120` | 2026-12-01 08:47:17 | 平台收付通-电商交易解决方案 > 交易退款 > 附录 |
+| 834 | [常见问题](pages/4016644075.md) | `4016644075` | 2025-11-21 03:07:14 | 平台收付通-电商交易解决方案 > 账户资金管理 > 余额查询 |
+| 835 | [查询二级商户账户实时余额](pages/4012476690.md) | `4012476690` | 2024-11-04 11:47:34 | 平台收付通-电商交易解决方案 > 账户资金管理 > 余额查询 > API列表 |
+| 836 | [查询二级商户账户日终余额](pages/4012476693.md) | `4012476693` | 2024-11-04 11:47:25 | 平台收付通-电商交易解决方案 > 账户资金管理 > 余额查询 > API列表 |
+| 837 | [查询平台账户实时余额](pages/4012476700.md) | `4012476700` | 2024-11-04 11:46:09 | 平台收付通-电商交易解决方案 > 账户资金管理 > 余额查询 > API列表 |
+| 838 | [查询平台账户日终余额](pages/4012476702.md) | `4012476702` | 2024-11-04 11:46:15 | 平台收付通-电商交易解决方案 > 账户资金管理 > 余额查询 > API列表 |
+| 839 | [业务示例代码](pages/4019899593.md) | `4019899593` | 2026-06-10 07:27:45 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 |
+| 840 | [常见问题](pages/4014075940.md) | `4014075940` | 2026-06-29 01:57:55 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 |
+| 841 | [二级商户预约提现](pages/4012476652.md) | `4012476652` | 2024-12-19 07:33:30 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 842 | [二级商户查询预约提现状态（根据商户预约提现单号查询）](pages/4012476656.md) | `4012476656` | 2024-12-19 07:33:26 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 843 | [二级商户查询预约提现状态（根据微信支付预约提现单号查询）](pages/4012476665.md) | `4012476665` | 2024-12-19 07:33:24 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 844 | [平台预约提现](pages/4012476670.md) | `4012476670` | 2024-12-19 07:33:21 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 845 | [平台查询预约提现状态（根据商户预约提现单号查询）](pages/4012476672.md) | `4012476672` | 2024-12-19 07:33:18 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 846 | [平台查询预约提现状态（根据微信支付预约提现单号查询）](pages/4012476674.md) | `4012476674` | 2024-12-19 07:33:16 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 847 | [二级商户按日终余额预约提现](pages/4013328143.md) | `4013328143` | 2024-12-19 08:08:05 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 848 | [查询二级商户按日终余额预约提现状态](pages/4013328163.md) | `4013328163` | 2024-12-19 08:08:05 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 849 | [按日下载提现异常文件](pages/4012476678.md) | `4012476678` | 2024-12-19 07:11:13 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 850 | [商户提现状态变更通知](pages/4013049135.md) | `4013049135` | 2026-12-15 07:23:32 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 851 | [业务示例代码](pages/4016062108.md) | `4016062108` | 2025-12-04 01:55:05 | 平台收付通-电商交易解决方案 > 账单下载 |
+| 852 | [申请交易账单](pages/4012760667.md) | `4012760667` | 2025-04-07 01:51:03 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
+| 853 | [申请资金账单](pages/4012760672.md) | `4012760672` | 2025-04-07 01:50:55 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
+| 854 | [申请分账账单](pages/4012761131.md) | `4012761131` | 2025-01-20 08:06:16 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
+| 855 | [下载账单](pages/4012124894.md) | `4012124894` | 2025-04-16 09:44:14 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
+| 856 | [申请二级商户资金账单](pages/4012760697.md) | `4012760697` | 2024-10-23 08:14:36 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
+| 857 | [下载单个子商户/二级商户资金账单](pages/4014314390.md) | `4014314390` | 2025-04-16 03:21:56 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
+| 858 | [开发集成接入用例](pages/4061594121.md) | `4061594121` | 2026-12-01 08:47:17 | 平台收付通-电商交易解决方案 > 账单下载 > 附录 |
+| 859 | [业务示例代码](pages/4015593257.md) | `4015593257` | 2026-06-10 07:27:44 | 平台收付通-电商交易解决方案 > 跨境付款 |
+| 860 | [查询订单剩余可出境余额](pages/4012476109.md) | `4012476109` | 2024-11-05 02:17:34 | 平台收付通-电商交易解决方案 > 跨境付款 > API列表 |
+| 861 | [申请资金出境](pages/4012476113.md) | `4012476113` | 2024-11-05 02:22:26 | 平台收付通-电商交易解决方案 > 跨境付款 > API列表 |
+| 862 | [查询出境结果](pages/4012476127.md) | `4012476127` | 2024-11-05 02:23:59 | 平台收付通-电商交易解决方案 > 跨境付款 > API列表 |
+| 863 | [获取购付汇账单文件下载链接](pages/4012476132.md) | `4012476132` | 2024-11-05 02:32:27 | 平台收付通-电商交易解决方案 > 跨境付款 > API列表 |
+| 864 | [提交申请单](pages/4014090649.md) | `4014090649` | 2026-12-11 07:57:11 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
+| 865 | [撤销申请单](pages/4014090672.md) | `4014090672` | 2025-03-31 06:45:49 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
+| 866 | [查询申请单状态-使用业务单号](pages/4014090667.md) | `4014090667` | 2025-03-31 06:45:50 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
+| 867 | [查询申请单状态-使用申请单号](pages/4014090655.md) | `4014090655` | 2025-03-31 06:45:51 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
+| 868 | [APIv3概述](pages/4012081673.md) | `4012081673` | 2024-11-21 08:19:57 | Optional > 开发须知 |
+| 869 | [总述-APIv3如何签名和验签](pages/4012365870.md) | `4012365870` | 2024-11-21 10:50:08 | Optional > 开发须知 |
+| 870 | [基本规则](pages/4012081726.md) | `4012081726` | 2024-07-25 02:06:07 | Optional > 开发须知 > 接口规则说明 |
+| 871 | [HTTP状态码](pages/4012081727.md) | `4012081727` | 2024-07-25 02:07:36 | Optional > 开发须知 > 接口规则说明 |
+| 872 | [开发必要参数说明](pages/4013080340.md) | `4013080340` | 2026-10-13 03:52:59 | Optional > 开发须知 > 开发参数申请和配置 |
+| 873 | [mchid与appid申请](pages/4012081990.md) | `4012081990` | 2025-10-28 03:00:48 | Optional > 开发须知 > 开发参数申请和配置 |
+| 874 | [管理商户号绑定的APPID账号](pages/4016329059.md) | `4016329059` | 2026-11-20 02:33:32 | Optional > 开发须知 > 开发参数申请和配置 |
+| 875 | [配置APIv3密钥](pages/4012081991.md) | `4012081991` | 2025-10-28 03:00:48 | Optional > 开发须知 > 开发参数申请和配置 |
+| 876 | [品牌经营API开发必要参数说明](pages/4015981654.md) | `4015981654` | 2025-12-15 01:50:19 | Optional > 开发须知 > 开发参数申请和配置 |
+| 877 | [平台员工权限管理](pages/4013080349.md) | `4013080349` | 2025-09-19 01:36:32 | Optional > 开发须知 > 开发参数申请和配置 |
+| 878 | [申请商户API证书](pages/4012081992.md) | `4012081992` | 2025-10-28 03:01:36 | Optional > 开发须知 > 开发参数申请和配置 > 商户API证书管理 |
+| 879 | [如何更换商户API证书？](pages/4013058943.md) | `4013058943` | 2024-11-20 03:18:41 | Optional > 开发须知 > 开发参数申请和配置 > 商户API证书管理 |
+| 880 | [请求参数里带Path参数（路径参数），如何计算签名](pages/4012365862.md) | `4012365862` | 2025-02-18 08:09:32 | Optional > 开发须知 > 如何签名 > 如何构造接口请求签名 |
+| 881 | [请求参数里带Body参数(包体参数），如何计算签名](pages/4012365864.md) | `4012365864` | 2025-02-18 09:53:43 | Optional > 开发须知 > 如何签名 > 如何构造接口请求签名 |
+| 882 | [请求参数里有Query（查询参数），如何计算签名](pages/4012365865.md) | `4012365865` | 2025-02-18 09:53:41 | Optional > 开发须知 > 如何签名 > 如何构造接口请求签名 |
+| 883 | [图片上传接口，如何计算签名](pages/4012365863.md) | `4012365863` | 2025-03-25 03:03:49 | Optional > 开发须知 > 如何签名 > 如何构造接口请求签名 |
+| 884 | [APP调起支付签名](pages/4012365868.md) | `4012365868` | 2025-03-26 09:28:08 | Optional > 开发须知 > 如何签名 > 如何构造调起支付签名 |
+| 885 | [JSAPI调起支付签名](pages/4012365867.md) | `4012365867` | 2025-03-26 09:28:07 | Optional > 开发须知 > 如何签名 > 如何构造调起支付签名 |
+| 886 | [小程序调起支付签名](pages/4012365869.md) | `4012365869` | 2025-03-26 09:28:05 | Optional > 开发须知 > 如何签名 > 如何构造调起支付签名 |
+| 887 | [如何使用微信支付公钥验签](pages/4013059017.md) | `4013059017` | 2024-11-20 06:55:05 | Optional > 开发须知 > 如何验签 |
+| 888 | [如何使用平台证书验签名](pages/4013059030.md) | `4013059030` | 2024-11-29 09:43:48 | Optional > 开发须知 > 如何验签 > 如何使用平台证书验签 |
+| 889 | [如何使用签名/验签工具](pages/4012365880.md) | `4012365880` | 2024-12-27 04:05:13 | Optional > 开发须知 > 如何验签 > 如何使用平台证书验签 |
+| 890 | [如何使用微信支付公钥加密敏感字段](pages/4013059044.md) | `4013059044` | 2025-03-19 08:49:11 | Optional > 开发须知 > 如何加解密敏感字段 |
+| 891 | [如何使用平台证书加密敏感字段](pages/4013059053.md) | `4013059053` | 2025-03-19 08:49:03 | Optional > 开发须知 > 如何加解密敏感字段 |
+| 892 | [如何使用API证书解密敏感字段](pages/4013059060.md) | `4013059060` | 2024-11-20 03:29:55 | Optional > 开发须知 > 如何加解密敏感字段 |
+| 893 | [如何解密回调报文和平台证书](pages/4012082320.md) | `4012082320` | 2024-11-29 08:22:52 | Optional > 开发须知 > 如何解密微信支付回调报文 |
+| 894 | [报错：HTTP header缺少微信支付平台证书序列号(Wechatpay-Serial)](pages/4012365874.md) | `4012365874` | 2024-11-19 09:07:14 | Optional > 开发须知 > 常见问题 |
+| 895 | [报错：Http头Authorization值格式错误，请参考《微信支付商户REST API签名规则》或者“Authorization不合法”](pages/4012365872.md) | `4012365872` | 2026-01-23 03:31:55 | Optional > 开发须知 > 常见问题 |
+| 896 | [报错：商户证书序列号有误。请使用签名私钥匹配的证书序列号](pages/4012365873.md) | `4012365873` | 2024-12-12 03:12:16 | Optional > 开发须知 > 常见问题 |
+| 897 | [报错：状态码401或者“错误的签名，验签失败”或者“签名错误，请检查后再试”](pages/4012365875.md) | `4012365875` | 2024-12-12 03:12:14 | Optional > 开发须知 > 常见问题 |
+| 898 | [调起支付报错：支付验证签名失败](pages/4012365876.md) | `4012365876` | 2025-03-26 09:28:04 | Optional > 开发须知 > 常见问题 |
+| 899 | [使用Java加载密钥时，抛出异常InvalidKeyException: Illegal key size](pages/4013059103.md) | `4013059103` | 2024-11-20 03:37:11 | Optional > 开发须知 > 常见问题 |
+| 900 | [使用Java解密时，抛出异常AEADBadTagException: Tag mismatch](pages/4013059153.md) | `4013059153` | 2024-11-20 03:38:02 | Optional > 开发须知 > 常见问题 |
+| 901 | [请求返回{"code":"PARAM_ERROR","message":"平台证书序列号Wechatpay-Serial错误"}](pages/4013059161.md) | `4013059161` | 2024-11-20 03:38:49 | Optional > 开发须知 > 常见问题 |
+| 902 | [为什么微信支付的回调缺少签名的几个HTTP头？](pages/4013059166.md) | `4013059166` | 2024-11-20 03:39:20 | Optional > 开发须知 > 常见问题 |
+| 903 | [如何在程序中加载商户API证书私钥](pages/4013059175.md) | `4013059175` | 2025-12-25 06:37:41 | Optional > 开发须知 > 常见问题 |
+| 904 | [为什么请求返回401 Unauthorized？](pages/4012082324.md) | `4012082324` | 2024-11-25 08:53:06 | Optional > 开发须知 > 常见问题 |
+| 905 | [验证微信支付响应的签名报错：签名验证失败](pages/4016241895.md) | `4016241895` | 2025-10-14 06:39:36 | Optional > 开发须知 > 常见问题 |
+| 906 | [调用接口报错：“平台私钥解密失败”](pages/4016913182.md) | `4016913182` | 2025-12-19 02:59:24 | Optional > 开发须知 > 常见问题 |
+| 907 | [跨城冗灾升级指引](pages/4012082567.md) | `4012082567` | 2025-03-21 07:37:49 | Optional > 最佳实践 |
+| 908 | [支付回调和查单实现指引](pages/4012082568.md) | `4012082568` | 2026-10-13 09:08:37 | Optional > 最佳实践 |
+| 909 | [专线商户Notify升级指引](pages/4012082569.md) | `4012082569` | 2024-07-25 03:04:49 | Optional > 最佳实践 |
+| 910 | [回调通知注意事项](pages/4012082570.md) | `4012082570` | 2024-07-25 03:04:49 | Optional > 最佳实践 |
+| 911 | [最佳安全实践](pages/4012082456.md) | `4012082456` | 2024-11-27 09:15:00 | Optional > 最佳实践 > API安全最佳实践 |
+| 912 | [安全漏洞checklist](pages/4013059657.md) | `4013059657` | 2024-11-27 09:14:52 | Optional > 最佳实践 > API安全最佳实践 |
+| 913 | [系统漏洞检测及修复](pages/4013059668.md) | `4013059668` | 2025-03-21 07:40:38 | Optional > 最佳实践 > API安全最佳实践 |
+| 914 | [Web漏洞检测及修复](pages/4013059740.md) | `4013059740` | 2025-03-21 08:53:52 | Optional > 最佳实践 > API安全最佳实践 |
+| 915 | [最新安全漏洞及修复](pages/4013059970.md) | `4013059970` | 2024-11-27 09:14:33 | Optional > 最佳实践 > API安全最佳实践 |
+| 916 | [密钥泄漏修复指引](pages/4012082455.md) | `4012082455` | 2024-12-24 01:54:38 | Optional > 最佳实践 > API安全最佳实践 |
+| 917 | [国家商用密码简介](pages/4012082627.md) | `4012082627` | 2024-07-25 03:09:50 | Optional > 国家商用密码接入指南 |
+| 918 | [获取国家商用密码证书和密钥](pages/4012082628.md) | `4012082628` | 2024-07-25 03:09:50 | Optional > 国家商用密码接入指南 |
+| 919 | [APIv3接口使用国家商用密码指引](pages/4012082629.md) | `4012082629` | 2024-07-25 03:09:50 | Optional > 国家商用密码接入指南 |
+| 920 | [开户银行全称对照表](pages/4012082812.md) | `4012082812` | 2024-07-25 03:24:06 | Optional > 对照表 |
+| 921 | [开户银行对照表](pages/4012082813.md) | `4012082813` | 2025-02-19 07:30:19 | Optional > 对照表 |
+| 922 | [银行类型对照表](pages/4012082814.md) | `4012082814` | 2024-07-25 03:24:06 | Optional > 对照表 |
+| 923 | [省市区编号对照表](pages/4012082815.md) | `4012082815` | 2024-07-25 03:24:06 | Optional > 对照表 |
+| 924 | [优惠费率活动对照表](pages/4012082816.md) | `4012082816` | 2024-12-26 08:48:22 | Optional > 对照表 |
+| 925 | [跨境电商二级商户费率对照表](pages/4012082817.md) | `4012082817` | 2024-07-25 03:24:06 | Optional > 对照表 |
+| 926 | [商户行业编码](pages/4012082818.md) | `4012082818` | 2024-07-25 03:24:06 | Optional > 对照表 |
+| 927 | [特殊行业ID对照表](pages/4012082819.md) | `4012082819` | 2024-07-25 03:24:06 | Optional > 对照表 |
+| 928 | [接入模式](pages/4012081931.md) | `4012081931` | 2026-06-01 06:16:40 | Optional > 名词表 |
+| 929 | [支付产品](pages/4012081932.md) | `4012081932` | 2024-07-25 02:23:51 | Optional > 名词表 |
+| 930 | [业务平台](pages/4012081933.md) | `4012081933` | 2024-07-25 02:23:51 | Optional > 名词表 |
+| 931 | [业务系统](pages/4012081934.md) | `4012081934` | 2024-07-25 02:23:51 | Optional > 名词表 |
+| 932 | [参数说明](pages/4012081935.md) | `4012081935` | 2026-10-13 09:47:01 | Optional > 名词表 |
+| 933 | [常见问题](pages/4016183684.md) | `4016183684` | 2026-08-05 06:15:10 | Optional > 名词表 |
+| 934 | [微信支付链路界面与交互规范](pages/4020527499.md) | `4020527499` | 2026-05-19 02:15:32 | Optional > 服务运营规范 |
+| 935 | [Postman调试工具](pages/4012083114.md) | `4012083114` | 2024-11-29 09:45:15 | Optional > 开发工具 |
+| 936 | [平台证书下载工具](pages/4012083115.md) | `4012083115` | 2024-11-27 09:13:57 | Optional > 开发工具 |
+| 937 | [验签工具](pages/4012083116.md) | `4012083116` | 2025-01-03 07:02:48 | Optional > 开发工具 |
+| 938 | [产品介绍](pages/4012083118.md) | `4012083118` | 2025-03-21 07:39:41 | Optional > 网络云排查 |
+| 939 | [网络问题排查指南](pages/4012083119.md) | `4012083119` | 2025-03-21 07:39:03 | Optional > 网络云排查 |
+| 940 | [常见问题](pages/4012083120.md) | `4012083120` | 2024-07-25 03:43:58 | Optional > 网络云排查 |
+| 941 | [产品介绍](pages/4012083122.md) | `4012083122` | 2024-07-25 03:43:58 | Optional > 安全医生 |
+| 942 | [诊断链接绑定指引](pages/4012083123.md) | `4012083123` | 2024-07-25 03:43:58 | Optional > 安全医生 |
+| 943 | [安全联系人设置指引](pages/4012083124.md) | `4012083124` | 2024-07-25 03:43:58 | Optional > 安全医生 |
+| 944 | [SDK概述](pages/4012083109.md) | `4012083109` | 2026-04-24 09:22:07 | Optional > SDK |
+| 945 | [使用 Java SDK](pages/4012083111.md) | `4012083111` | 2025-05-29 03:32:06 | Optional > SDK |
+| 946 | [使用 PHP SDK](pages/4012083112.md) | `4012083112` | 2025-05-29 03:32:04 | Optional > SDK |
+| 947 | [使用 Go SDK](pages/4012083113.md) | `4012083113` | 2025-05-29 03:36:58 | Optional > SDK |
 
 </details>
