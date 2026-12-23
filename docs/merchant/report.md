@@ -1,16 +1,16 @@
 # 微信支付文档更新报告 - 直连商户
 
 **文档类型**: 直连商户 (merchant)
-**生成时间**: 20261219_054744
+**生成时间**: 20261223_064054
 **文档总数**: 592
 **数据来源**: https://pay.weixin.qq.com/doc/v3/merchant/llms.txt
 
 ## 变更概览
 
-- 新增: 15 个页面
+- 新增: 0 个页面
 - 删除: 0 个页面
 - 修改: 0 个页面
-- 成功拉取: 15 个页面
+- 成功拉取: 0 个页面
 - 拉取失败: 0 个页面
 - llms.txt 变更: 是
 
@@ -20,143 +20,12 @@
 --- llms_old.txt
 +++ llms.txt
 @@ -1,4 +1,4 @@
-->更新时间：2026.12.09
-+>更新时间：2026.12.18
+->更新时间：2026.12.18
++>更新时间：2026.12.22
  
  # 微信支付商户平台文档中心
  
-@@ -375,6 +375,23 @@
- - [下载账单](https://pay.weixin.qq.com/doc/v3/merchant/4012289690.md)
- ### 附录
- - [分账失败处理指引](https://pay.weixin.qq.com/doc/v3/merchant/4015505684.md)
-+## 高速手机+免密支付
-+- [产品介绍](https://pay.weixin.qq.com/doc/v3/merchant/4070001454.md)
-+- [开发接入准备](https://pay.weixin.qq.com/doc/v3/merchant/4070001464.md)
-+- [开发指引](https://pay.weixin.qq.com/doc/v3/merchant/4070001490.md)
-+### API列表
-+- [预签约](https://pay.weixin.qq.com/doc/v3/merchant/4070039012.md)
-+- [通过签约协议号查询签约信息](https://pay.weixin.qq.com/doc/v3/merchant/4070039016.md)
-+- [通过商户签约号查询签约信息](https://pay.weixin.qq.com/doc/v3/merchant/4070039034.md)
-+- [解约](https://pay.weixin.qq.com/doc/v3/merchant/4070039052.md)
-+- [签解约通知](https://pay.weixin.qq.com/doc/v3/merchant/4070042543.md)
-+- [创建代扣订单](https://pay.weixin.qq.com/doc/v3/merchant/4070039068.md)
-+- [支付结果通知](https://pay.weixin.qq.com/doc/v3/merchant/4070042569.md)
-+- [查询订单详情](https://pay.weixin.qq.com/doc/v3/merchant/4070042584.md)
-+- [拉起签约小程序](https://pay.weixin.qq.com/doc/v3/merchant/4071038582.md)
-+- [申请退款](https://pay.weixin.qq.com/doc/v3/merchant/4071039135.md)
-+- [查询退款](https://pay.weixin.qq.com/doc/v3/merchant/4071039243.md)
-+- [退款回调](https://pay.weixin.qq.com/doc/v3/merchant/4071039297.md)
- ## 商家转账
- > 商家转账是微信支付面向商户推出的免费转账产品，仅支持商户向用户微信零钱转账，资金实时到账且成功后不可退回。需用户在微信官方页面确认收款，支持营销奖励、佣金、赔付、货款、报销等多场景，可实名验权、查询记录并获取电子回单，安全高效。
- 
 ```
-
-## 新增页面
-
-### 产品介绍
-- ID: `4070001454`
-- 路径: 高速手机+免密支付
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4070001454.md
-- 更新时间: 2026-12-08 09:48:21
-- 本地文件: `pages/4070001454.md`
-
-### 开发接入准备
-- ID: `4070001464`
-- 路径: 高速手机+免密支付
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4070001464.md
-- 更新时间: 2026-12-16 09:40:43
-- 本地文件: `pages/4070001464.md`
-
-### 开发指引
-- ID: `4070001490`
-- 路径: 高速手机+免密支付
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4070001490.md
-- 更新时间: 2026-12-17 08:03:39
-- 本地文件: `pages/4070001490.md`
-
-### 预签约
-- ID: `4070039012`
-- 路径: 高速手机+免密支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4070039012.md
-- 更新时间: 2026-12-17 03:14:49
-- 本地文件: `pages/4070039012.md`
-
-### 通过签约协议号查询签约信息
-- ID: `4070039016`
-- 路径: 高速手机+免密支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4070039016.md
-- 更新时间: 2026-12-17 02:27:43
-- 本地文件: `pages/4070039016.md`
-
-### 通过商户签约号查询签约信息
-- ID: `4070039034`
-- 路径: 高速手机+免密支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4070039034.md
-- 更新时间: 2026-12-17 02:27:43
-- 本地文件: `pages/4070039034.md`
-
-### 解约
-- ID: `4070039052`
-- 路径: 高速手机+免密支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4070039052.md
-- 更新时间: 2026-12-14 13:02:05
-- 本地文件: `pages/4070039052.md`
-
-### 签解约通知
-- ID: `4070042543`
-- 路径: 高速手机+免密支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4070042543.md
-- 更新时间: 2026-12-17 10:07:35
-- 本地文件: `pages/4070042543.md`
-
-### 创建代扣订单
-- ID: `4070039068`
-- 路径: 高速手机+免密支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4070039068.md
-- 更新时间: 2026-12-16 11:56:53
-- 本地文件: `pages/4070039068.md`
-
-### 支付结果通知
-- ID: `4070042569`
-- 路径: 高速手机+免密支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4070042569.md
-- 更新时间: 2026-12-17 08:05:22
-- 本地文件: `pages/4070042569.md`
-
-### 查询订单详情
-- ID: `4070042584`
-- 路径: 高速手机+免密支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4070042584.md
-- 更新时间: 2026-12-16 11:56:54
-- 本地文件: `pages/4070042584.md`
-
-### 拉起签约小程序
-- ID: `4071038582`
-- 路径: 高速手机+免密支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4071038582.md
-- 更新时间: 2026-12-10 02:26:46
-- 本地文件: `pages/4071038582.md`
-
-### 申请退款
-- ID: `4071039135`
-- 路径: 高速手机+免密支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4071039135.md
-- 更新时间: 2026-12-10 02:26:46
-- 本地文件: `pages/4071039135.md`
-
-### 查询退款
-- ID: `4071039243`
-- 路径: 高速手机+免密支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4071039243.md
-- 更新时间: 2026-12-10 02:26:46
-- 本地文件: `pages/4071039243.md`
-
-### 退款回调
-- ID: `4071039297`
-- 路径: 高速手机+免密支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/merchant/4071039297.md
-- 更新时间: 2026-12-10 02:26:46
-- 本地文件: `pages/4071039297.md`
 
 ## 附录：所有页面清单
 
