@@ -1,4 +1,4 @@
->更新时间：2026.12.23
+>更新时间：2026.12.24
 
 # 微信支付合作伙伴平台文档中心
 
@@ -700,22 +700,22 @@
 - [开发接入准备](https://pay.weixin.qq.com/doc/v3/partner/4016060552.md)
 - [开发指引](https://pay.weixin.qq.com/doc/v3/partner/4016110225.md)
 - [接入易错点](https://pay.weixin.qq.com/doc/v3/partner/4056988153.md)
+### 附录
+- [投放计划功能介绍](https://pay.weixin.qq.com/doc/v3/partner/4016402231.md)
+- [品牌信息用户端展示规则](https://pay.weixin.qq.com/doc/v3/partner/4016110939.md)
+- [权限申请](https://pay.weixin.qq.com/doc/v3/partner/4015788437.md)
+- [运营规则](https://pay.weixin.qq.com/doc/v3/partner/4017294537.md)
+## 投放计划
+- [产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4016111064.md)
+- [开发指引](https://pay.weixin.qq.com/doc/v3/partner/4071591111.md)
 - [常见问题](https://pay.weixin.qq.com/doc/v3/partner/4017418618.md)
 ### API列表
-#### 投放计划
 - [创建投放计划](https://pay.weixin.qq.com/doc/v3/partner/4016184554.md)
 - [分页查询投放计划列表](https://pay.weixin.qq.com/doc/v3/partner/4016184563.md)
 - [更新投放计划](https://pay.weixin.qq.com/doc/v3/partner/4016184594.md)
 - [终止投放计划](https://pay.weixin.qq.com/doc/v3/partner/4016184572.md)
 - [设置投放计划回调地址](https://pay.weixin.qq.com/doc/v3/partner/4016184598.md)
 - [投放计划状态变更通知](https://pay.weixin.qq.com/doc/v3/partner/4016168699.md)
-### 附录
-- [投放计划功能介绍](https://pay.weixin.qq.com/doc/v3/partner/4016402231.md)
-- [投放计划配置指引](https://pay.weixin.qq.com/doc/v3/partner/4016111064.md)
-- [品牌信息用户端展示规则](https://pay.weixin.qq.com/doc/v3/partner/4016110939.md)
-- [权限申请](https://pay.weixin.qq.com/doc/v3/partner/4015788437.md)
-- [运营规则](https://pay.weixin.qq.com/doc/v3/partner/4017294537.md)
-- [投放计划开发指引](https://pay.weixin.qq.com/doc/v3/partner/4071591111.md)
 ## 商品券（单券）
 > 商品券（单券）为单次使用的优惠券，每次发放只会发放一张券，支持满减、折扣、兑换等类型，可设置全场或单品可用，适合短期促销、新人礼、单品特惠等场景。
 
