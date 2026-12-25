@@ -1,4 +1,4 @@
->更新时间：2026.12.24
+>更新时间：2026.12.25
 
 # 微信支付合作伙伴平台文档中心
 
@@ -772,6 +772,7 @@
 - [商品券结构及修改说明](https://pay.weixin.qq.com/doc/v3/partner/4018984452.md)
 - [品类券头图设计规范](https://pay.weixin.qq.com/doc/v3/partner/4043213639.md)
 - [券类型选型](https://pay.weixin.qq.com/doc/v3/partner/4043817598.md)
+- [商品券单券字段梳理](https://pay.weixin.qq.com/doc/v3/partner/4071876424.md)
 #### API请求示例-创建商品券
 - [【单券-全场-折扣券】API请求示例](https://pay.weixin.qq.com/doc/v3/partner/4016756270.md)
 - [【单券-全场-满减券】API请求示例](https://pay.weixin.qq.com/doc/v3/partner/4016756271.md)
@@ -832,6 +833,7 @@
 - [商品券客户端消息推送页面](https://pay.weixin.qq.com/doc/v3/partner/4019005741.md)
 - [商品券结构及修改说明](https://pay.weixin.qq.com/doc/v3/partner/4018984437.md)
 - [品类券头图设计规范](https://pay.weixin.qq.com/doc/v3/partner/4043213651.md)
+- [商品券多次优惠字段梳理](https://pay.weixin.qq.com/doc/v3/partner/4071876469.md)
 #### API请求示例-创建商品券
 - [【多次优惠-全场-折扣券】API请求示例](https://pay.weixin.qq.com/doc/v3/partner/4016756283.md)
 - [【多次优惠-全场-满减券】API请求示例](https://pay.weixin.qq.com/doc/v3/partner/4016756284.md)
@@ -938,8 +940,6 @@
 - [查询电子发票](https://pay.weixin.qq.com/doc/v3/partner/4015792567.md)
 - [获取发票下载信息](https://pay.weixin.qq.com/doc/v3/partner/4015792576.md)
 - [下载发票文件](https://pay.weixin.qq.com/doc/v3/partner/4015792569.md)
-- [上传电子发票文件](https://pay.weixin.qq.com/doc/v3/partner/4015792580.md)
-- [将电子发票插入微信用户卡包](https://pay.weixin.qq.com/doc/v3/partner/4015792579.md)
 - [用户发票抬头填写完成通知](https://pay.weixin.qq.com/doc/v3/partner/4015792559.md)
 - [发票开具结果通知](https://pay.weixin.qq.com/doc/v3/partner/4015792570.md)
 - [发票插入用户卡包成功通知](https://pay.weixin.qq.com/doc/v3/partner/4015792578.md)
@@ -947,6 +947,7 @@
 - [发票卡券作废通知](https://pay.weixin.qq.com/doc/v3/partner/4015792560.md)
 ### 附录
 - [成品油单位转换公式](https://pay.weixin.qq.com/doc/v3/partner/4016730844.md)
+- [错误信息目录](https://pay.weixin.qq.com/doc/v3/partner/4071389955.md)
 ## 特约商户进件
 > 面向普通服务商的高效进件接口，支持个体户、企业、机关事业单位及其他组织快速接入，可对接自有系统提升效率，入驻后自动绑定 AppID 快速交易，支持优惠费率与快捷验证，还可协助修改结算账户，大幅降低人工录入成本，规范商户准入流程。
 
@@ -1239,6 +1240,7 @@
 - [开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md)
 - [mchid与appid申请](https://pay.weixin.qq.com/doc/v3/partner/4012081990.md)
 - [管理商户号绑定的APPID账号](https://pay.weixin.qq.com/doc/v3/partner/4016329059.md)
+- [管理经营场景](https://pay.weixin.qq.com/doc/v3/partner/4058535594.md)
 - [配置APIv3密钥](https://pay.weixin.qq.com/doc/v3/partner/4012081991.md)
 - [品牌经营API开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4015981654.md)
 - [平台员工权限管理](https://pay.weixin.qq.com/doc/v3/partner/4013080349.md)

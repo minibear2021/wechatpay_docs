@@ -1,5 +1,5 @@
 {
-  "totalNodes": 947,
+  "totalNodes": 949,
   "docType": "partner",
   "docTypeName": "合作伙伴",
   "nodes": [
@@ -7,7 +7,7 @@
       "docId": "4019636341",
       "title": "微信支付接入Skill",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4019636341.md",
-      "updateTime": "1789721871",
+      "updateTime": "1798101023",
       "fullPath": "Skills"
     },
     {
@@ -3931,6 +3931,13 @@
       "fullPath": "商品券（单券） > 附录"
     },
     {
+      "docId": "4071876424",
+      "title": "商品券单券字段梳理",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4071876424.md",
+      "updateTime": "1798165796",
+      "fullPath": "商品券（单券） > 附录"
+    },
+    {
       "docId": "4016756270",
       "title": "【单券-全场-折扣券】API请求示例",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4016756270.md",
@@ -4243,6 +4250,13 @@
       "title": "品类券头图设计规范",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4043213651.md",
       "updateTime": "1789982485",
+      "fullPath": "商品券（多次优惠） > 附录"
+    },
+    {
+      "docId": "4071876469",
+      "title": "商品券多次优惠字段梳理",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4071876469.md",
+      "updateTime": "1798165936",
       "fullPath": "商品券（多次优惠） > 附录"
     },
     {
@@ -4655,14 +4669,14 @@
       "docId": "4015792556",
       "title": "开发指引",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015792556.md",
-      "updateTime": "1785140518",
+      "updateTime": "1798095667",
       "fullPath": "微信电子发票"
     },
     {
       "docId": "4016078358",
       "title": "业务示例代码",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4016078358.md",
-      "updateTime": "1781076482",
+      "updateTime": "1798007896",
       "fullPath": "微信电子发票"
     },
     {
@@ -4676,7 +4690,7 @@
       "docId": "4015941495",
       "title": "获取开通服务商电子发票能力邀请链接",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015941495.md",
-      "updateTime": "1764727793",
+      "updateTime": "1798105157",
       "fullPath": "微信电子发票 > API列表"
     },
     {
@@ -4760,7 +4774,7 @@
       "docId": "4015792567",
       "title": "查询电子发票",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015792567.md",
-      "updateTime": "1793881615",
+      "updateTime": "1798105156",
       "fullPath": "微信电子发票 > API列表"
     },
     {
@@ -4774,20 +4788,6 @@
       "docId": "4015792569",
       "title": "下载发票文件",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015792569.md",
-      "updateTime": "1764727793",
-      "fullPath": "微信电子发票 > API列表"
-    },
-    {
-      "docId": "4015792580",
-      "title": "上传电子发票文件",
-      "url": "https://pay.weixin.qq.com/doc/v3/partner/4015792580.md",
-      "updateTime": "1764727793",
-      "fullPath": "微信电子发票 > API列表"
-    },
-    {
-      "docId": "4015792579",
-      "title": "将电子发票插入微信用户卡包",
-      "url": "https://pay.weixin.qq.com/doc/v3/partner/4015792579.md",
       "updateTime": "1764727793",
       "fullPath": "微信电子发票 > API列表"
     },
@@ -4831,6 +4831,13 @@
       "title": "成品油单位转换公式",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4016730844.md",
       "updateTime": "1785133193",
+      "fullPath": "微信电子发票 > 附录"
+    },
+    {
+      "docId": "4071389955",
+      "title": "错误信息目录",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4071389955.md",
+      "updateTime": "1797995882",
       "fullPath": "微信电子发票 > 附录"
     },
     {
@@ -5285,14 +5292,14 @@
       "docId": "4012691376",
       "title": "通过业务申请编号查询申请状态",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012691376.md",
-      "updateTime": "1732774949",
+      "updateTime": "1798180270",
       "fullPath": "平台收付通-电商交易解决方案 > 商户进件 > API列表"
     },
     {
       "docId": "4012691469",
       "title": "通过申请单ID查询申请状态",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012691469.md",
-      "updateTime": "1732774947",
+      "updateTime": "1798180270",
       "fullPath": "平台收付通-电商交易解决方案 > 商户进件 > API列表"
     },
     {
@@ -6119,6 +6126,13 @@
       "title": "管理商户号绑定的APPID账号",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4016329059.md",
       "updateTime": "1795142012",
+      "fullPath": "Optional > 开发须知 > 开发参数申请和配置"
+    },
+    {
+      "docId": "4058535594",
+      "title": "管理经营场景",
+      "url": "https://pay.weixin.qq.com/doc/v3/partner/4058535594.md",
+      "updateTime": "1798165924",
       "fullPath": "Optional > 开发须知 > 开发参数申请和配置"
     },
     {

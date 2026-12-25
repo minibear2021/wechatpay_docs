@@ -1,16 +1,16 @@
 # 微信支付文档更新报告 - 合作伙伴
 
 **文档类型**: 合作伙伴 (partner)
-**生成时间**: 20261224_065219
-**文档总数**: 947
+**生成时间**: 20261225_070917
+**文档总数**: 949
 **数据来源**: https://pay.weixin.qq.com/doc/v3/partner/llms.txt
 
 ## 变更概览
 
-- 新增: 0 个页面
-- 删除: 0 个页面
-- 修改: 35 个页面
-- 成功拉取: 35 个页面
+- 新增: 4 个页面
+- 删除: 2 个页面
+- 修改: 7 个页面
+- 成功拉取: 11 个页面
 - 拉取失败: 0 个页面
 - llms.txt 变更: 是
 
@@ -20,2545 +20,843 @@
 --- llms_old.txt
 +++ llms.txt
 @@ -1,4 +1,4 @@
-->更新时间：2026.12.23
-+>更新时间：2026.12.24
+->更新时间：2026.12.24
++>更新时间：2026.12.25
  
  # 微信支付合作伙伴平台文档中心
  
-@@ -700,22 +700,22 @@
- - [开发接入准备](https://pay.weixin.qq.com/doc/v3/partner/4016060552.md)
- - [开发指引](https://pay.weixin.qq.com/doc/v3/partner/4016110225.md)
- - [接入易错点](https://pay.weixin.qq.com/doc/v3/partner/4056988153.md)
-+### 附录
-+- [投放计划功能介绍](https://pay.weixin.qq.com/doc/v3/partner/4016402231.md)
-+- [品牌信息用户端展示规则](https://pay.weixin.qq.com/doc/v3/partner/4016110939.md)
-+- [权限申请](https://pay.weixin.qq.com/doc/v3/partner/4015788437.md)
-+- [运营规则](https://pay.weixin.qq.com/doc/v3/partner/4017294537.md)
-+## 投放计划
-+- [产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4016111064.md)
-+- [开发指引](https://pay.weixin.qq.com/doc/v3/partner/4071591111.md)
- - [常见问题](https://pay.weixin.qq.com/doc/v3/partner/4017418618.md)
- ### API列表
--#### 投放计划
- - [创建投放计划](https://pay.weixin.qq.com/doc/v3/partner/4016184554.md)
- - [分页查询投放计划列表](https://pay.weixin.qq.com/doc/v3/partner/4016184563.md)
- - [更新投放计划](https://pay.weixin.qq.com/doc/v3/partner/4016184594.md)
- - [终止投放计划](https://pay.weixin.qq.com/doc/v3/partner/4016184572.md)
- - [设置投放计划回调地址](https://pay.weixin.qq.com/doc/v3/partner/4016184598.md)
- - [投放计划状态变更通知](https://pay.weixin.qq.com/doc/v3/partner/4016168699.md)
--### 附录
--- [投放计划功能介绍](https://pay.weixin.qq.com/doc/v3/partner/4016402231.md)
--- [投放计划配置指引](https://pay.weixin.qq.com/doc/v3/partner/4016111064.md)
--- [品牌信息用户端展示规则](https://pay.weixin.qq.com/doc/v3/partner/4016110939.md)
--- [权限申请](https://pay.weixin.qq.com/doc/v3/partner/4015788437.md)
--- [运营规则](https://pay.weixin.qq.com/doc/v3/partner/4017294537.md)
--- [投放计划开发指引](https://pay.weixin.qq.com/doc/v3/partner/4071591111.md)
- ## 商品券（单券）
- > 商品券（单券）为单次使用的优惠券，每次发放只会发放一张券，支持满减、折扣、兑换等类型，可设置全场或单品可用，适合短期促销、新人礼、单品特惠等场景。
+@@ -772,6 +772,7 @@
+ - [商品券结构及修改说明](https://pay.weixin.qq.com/doc/v3/partner/4018984452.md)
+ - [品类券头图设计规范](https://pay.weixin.qq.com/doc/v3/partner/4043213639.md)
+ - [券类型选型](https://pay.weixin.qq.com/doc/v3/partner/4043817598.md)
++- [商品券单券字段梳理](https://pay.weixin.qq.com/doc/v3/partner/4071876424.md)
+ #### API请求示例-创建商品券
+ - [【单券-全场-折扣券】API请求示例](https://pay.weixin.qq.com/doc/v3/partner/4016756270.md)
+ - [【单券-全场-满减券】API请求示例](https://pay.weixin.qq.com/doc/v3/partner/4016756271.md)
+@@ -832,6 +833,7 @@
+ - [商品券客户端消息推送页面](https://pay.weixin.qq.com/doc/v3/partner/4019005741.md)
+ - [商品券结构及修改说明](https://pay.weixin.qq.com/doc/v3/partner/4018984437.md)
+ - [品类券头图设计规范](https://pay.weixin.qq.com/doc/v3/partner/4043213651.md)
++- [商品券多次优惠字段梳理](https://pay.weixin.qq.com/doc/v3/partner/4071876469.md)
+ #### API请求示例-创建商品券
+ - [【多次优惠-全场-折扣券】API请求示例](https://pay.weixin.qq.com/doc/v3/partner/4016756283.md)
+ - [【多次优惠-全场-满减券】API请求示例](https://pay.weixin.qq.com/doc/v3/partner/4016756284.md)
+@@ -938,8 +940,6 @@
+ - [查询电子发票](https://pay.weixin.qq.com/doc/v3/partner/4015792567.md)
+ - [获取发票下载信息](https://pay.weixin.qq.com/doc/v3/partner/4015792576.md)
+ - [下载发票文件](https://pay.weixin.qq.com/doc/v3/partner/4015792569.md)
+-- [上传电子发票文件](https://pay.weixin.qq.com/doc/v3/partner/4015792580.md)
+-- [将电子发票插入微信用户卡包](https://pay.weixin.qq.com/doc/v3/partner/4015792579.md)
+ - [用户发票抬头填写完成通知](https://pay.weixin.qq.com/doc/v3/partner/4015792559.md)
+ - [发票开具结果通知](https://pay.weixin.qq.com/doc/v3/partner/4015792570.md)
+ - [发票插入用户卡包成功通知](https://pay.weixin.qq.com/doc/v3/partner/4015792578.md)
+@@ -947,6 +947,7 @@
+ - [发票卡券作废通知](https://pay.weixin.qq.com/doc/v3/partner/4015792560.md)
+ ### 附录
+ - [成品油单位转换公式](https://pay.weixin.qq.com/doc/v3/partner/4016730844.md)
++- [错误信息目录](https://pay.weixin.qq.com/doc/v3/partner/4071389955.md)
+ ## 特约商户进件
+ > 面向普通服务商的高效进件接口，支持个体户、企业、机关事业单位及其他组织快速接入，可对接自有系统提升效率，入驻后自动绑定 AppID 快速交易，支持优惠费率与快捷验证，还可协助修改结算账户，大幅降低人工录入成本，规范商户准入流程。
  
+@@ -1239,6 +1240,7 @@
+ - [开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md)
+ - [mchid与appid申请](https://pay.weixin.qq.com/doc/v3/partner/4012081990.md)
+ - [管理商户号绑定的APPID账号](https://pay.weixin.qq.com/doc/v3/partner/4016329059.md)
++- [管理经营场景](https://pay.weixin.qq.com/doc/v3/partner/4058535594.md)
+ - [配置APIv3密钥](https://pay.weixin.qq.com/doc/v3/partner/4012081991.md)
+ - [品牌经营API开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4015981654.md)
+ - [平台员工权限管理](https://pay.weixin.qq.com/doc/v3/partner/4013080349.md)
 ```
+
+## 新增页面
+
+### 商品券单券字段梳理
+- ID: `4071876424`
+- 路径: 商品券（单券） > 附录
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4071876424.md
+- 更新时间: 2026-12-25 02:29:56
+- 本地文件: `pages/4071876424.md`
+
+### 商品券多次优惠字段梳理
+- ID: `4071876469`
+- 路径: 商品券（多次优惠） > 附录
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4071876469.md
+- 更新时间: 2026-12-25 02:32:16
+- 本地文件: `pages/4071876469.md`
+
+### 错误信息目录
+- ID: `4071389955`
+- 路径: 微信电子发票 > 附录
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4071389955.md
+- 更新时间: 2026-12-23 03:18:02
+- 本地文件: `pages/4071389955.md`
+
+### 管理经营场景
+- ID: `4058535594`
+- 路径: Optional > 开发须知 > 开发参数申请和配置
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4058535594.md
+- 更新时间: 2026-12-25 02:32:04
+- 本地文件: `pages/4058535594.md`
+
+## 删除页面
+
+- **上传电子发票文件** (`4015792580`)
+  - 原路径: 微信电子发票 > API列表
+  - 原 URL: https://pay.weixin.qq.com/doc/v3/partner/4015792580.md
+  - 原更新时间: 2025-12-03 02:09:53
+
+- **将电子发票插入微信用户卡包** (`4015792579`)
+  - 原路径: 微信电子发票 > API列表
+  - 原 URL: https://pay.weixin.qq.com/doc/v3/partner/4015792579.md
+  - 原更新时间: 2025-12-03 02:09:53
 
 ## 修改页面
 
-### 申请退款
-- ID: `4012739034`
-- 路径: JSAPI支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4012739034.md
-- 更新时间变更: 2025-01-16 07:08:56 -> 2026-12-23 08:08:17
-- 本地文件: `pages/4012739034.md`
+### 微信支付接入Skill
+- ID: `4019636341`
+- 路径: Skills
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4019636341.md
+- 更新时间变更: 2026-09-18 08:57:51 -> 2026-12-24 08:30:23
+- 本地文件: `pages/4019636341.md`
 
 ```diff
 --- old.md
 +++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.23
- 
- 在交易完成后的一年内（以支付成功时间为起点+365天计算），若因用户或子商户（也叫特约商户）方面导致需进行订单退款，服务商可通过此接口将支付金额的全部或部分原路退还至用户。详细介绍参考：[订单退款-产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md)。
- 
-@@ -38,13 +38,13 @@
- ### Body 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub\_mchid。 |
--| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母\_-&#124;\*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
-+| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub_mchid。 |
-+| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母_-&#124;*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
- | reason | string(80) | false | 【退款原因】 若商户传入，会在下发给用户的退款消息中体现退款原因，不可超过80个字节长度。<br>注意：若订单退款金额≤1元，且属于部分退款，则不会在退款消息中体现退款原因。参考 [退款通知UI示意图](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md#1%E3%80%81%E4%BA%A7%E5%93%81%E6%A6%82%E8%BF%B0) |
--| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify\_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify\_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
--| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li></ul> |
-+| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
-+| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li><li>`PREPAID`: 仅对预付订单退款适用，指定从未结算资金出资。</li></ul> |
- | amount | object | true | 【金额信息】订单金额信息 |
- | amount.refund | integer | true | 【退款金额】 退款金额，币种的最小单位，只能为整数，不能超过原订单支付金额。 |
- | amount.from | array[object] | false | 【退款出资账户及金额】退款需从指定账户出资时，可传递该参数以指定出资金额（币种最小单位，仅限整数）。<br>多账户出资退款需满足：1、未开通退款支出分离功能；2、订单为待分账或分账中的分账订单。<br>传递参数需确保：1、基本账户可用与不可用余额之和等于退款金额；2、账户类型不重复。不符条件将返回错误。 |
-@@ -107,23 +107,23 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 403 | NOT\_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
--| 403 | USER\_ACCOUNT\_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
--| 429 | FREQUENCY\_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 403 | NOT_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
-+| 403 | USER_ACCOUNT_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
-+| 429 | FREQUENCY_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 查询单笔退款（按商户退款单号）
-- ID: `4012739043`
-- 路径: JSAPI支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4012739043.md
-- 更新时间变更: 2025-01-16 07:08:57 -> 2026-12-24 02:46:41
-- 本地文件: `pages/4012739043.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,10 +1,10 @@
-->更新时间：2025.01.16
+@@ -1,17 +1,17 @@
+->更新时间：2026.09.18
 +>更新时间：2026.12.24
  
- 提交退款申请后，推荐每间隔1分钟调用该接口查询一次退款状态，若超过5分钟仍是退款处理中状态，建议开始逐步衰减查询频率(比如之后间隔5分钟、10分钟、20分钟、30分钟……查询一次)。
+ 快速安装
  
- 1. 退款有一定延时，零钱支付的订单退款一般5分钟内到账，银行卡支付的订单退款一般1-3个工作日到账。
+ 通过npx命令安装：
  
--2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY\_LIMITED频率限制报错可间隔1分钟再重试查询。
-+2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY_LIMITED频率限制报错可间隔1分钟再重试查询。
+ ```
+-npx skills add https://github.com/wechatpay-apiv3/wechatpay-skills --yes
++npx skills add https://pay.weixin.qq.com --yes
+ ```
  
+ 通过Agent对话形式安装：
  
+ ```
+-使用 npx skills add --yes 安装https://github.com/wechatpay-apiv3/wechatpay-skills，加载 wechatpay-payment-integration 技能
++使用 npx skills add --yes 安装 https://pay.weixin.qq.com，加载 wechatpay-payment-integration 技能
+ ```
  
-@@ -14,7 +14,7 @@
- 
- 支持商户：【普通服务商】
- 
--请求方式：【GET】/v3/refund/domestic/refunds/{out\_refund\_no}
-+请求方式：【GET】/v3/refund/domestic/refunds/{out_refund_no}
- 
- 请求域名：【主域名】https://api.mch.weixin.qq.com 使用该域名将访问就近的接入点
- 
-@@ -34,7 +34,7 @@
- ### Query 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub\_mchid。 |
-+| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub_mchid。 |
- ## 应答参数
- 
- 200 OK
-@@ -83,19 +83,19 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 申请退款
-- ID: `4013080238`
-- 路径: APP支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4013080238.md
-- 更新时间变更: 2025-01-16 07:08:56 -> 2026-12-23 08:08:17
-- 本地文件: `pages/4013080238.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.23
- 
- 在交易完成后的一年内（以支付成功时间为起点+365天计算），若因用户或子商户（也叫特约商户）方面导致需进行订单退款，服务商可通过此接口将支付金额的全部或部分原路退还至用户。详细介绍参考：[订单退款-产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md)。
- 
-@@ -38,13 +38,13 @@
- ### Body 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub\_mchid。 |
--| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母\_-&#124;\*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
-+| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub_mchid。 |
-+| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母_-&#124;*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
- | reason | string(80) | false | 【退款原因】 若商户传入，会在下发给用户的退款消息中体现退款原因，不可超过80个字节长度。<br>注意：若订单退款金额≤1元，且属于部分退款，则不会在退款消息中体现退款原因。参考 [退款通知UI示意图](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md#1%E3%80%81%E4%BA%A7%E5%93%81%E6%A6%82%E8%BF%B0) |
--| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify\_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify\_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
--| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li></ul> |
-+| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
-+| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li><li>`PREPAID`: 仅对预付订单退款适用，指定从未结算资金出资。</li></ul> |
- | amount | object | true | 【金额信息】订单金额信息 |
- | amount.refund | integer | true | 【退款金额】 退款金额，币种的最小单位，只能为整数，不能超过原订单支付金额。 |
- | amount.from | array[object] | false | 【退款出资账户及金额】退款需从指定账户出资时，可传递该参数以指定出资金额（币种最小单位，仅限整数）。<br>多账户出资退款需满足：1、未开通退款支出分离功能；2、订单为待分账或分账中的分账订单。<br>传递参数需确保：1、基本账户可用与不可用余额之和等于退款金额；2、账户类型不重复。不符条件将返回错误。 |
-@@ -107,23 +107,23 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 403 | NOT\_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
--| 403 | USER\_ACCOUNT\_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
--| 429 | FREQUENCY\_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 403 | NOT_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
-+| 403 | USER_ACCOUNT_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
-+| 429 | FREQUENCY_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 查询单笔退款（按商户退款单号）
-- ID: `4013080239`
-- 路径: APP支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4013080239.md
-- 更新时间变更: 2025-01-16 07:08:57 -> 2026-12-24 02:46:41
-- 本地文件: `pages/4013080239.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,10 +1,10 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.24
- 
- 提交退款申请后，推荐每间隔1分钟调用该接口查询一次退款状态，若超过5分钟仍是退款处理中状态，建议开始逐步衰减查询频率(比如之后间隔5分钟、10分钟、20分钟、30分钟……查询一次)。
- 
- 1. 退款有一定延时，零钱支付的订单退款一般5分钟内到账，银行卡支付的订单退款一般1-3个工作日到账。
- 
--2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY\_LIMITED频率限制报错可间隔1分钟再重试查询。
-+2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY_LIMITED频率限制报错可间隔1分钟再重试查询。
- 
- 
- 
-@@ -14,7 +14,7 @@
- 
- 支持商户：【普通服务商】
- 
--请求方式：【GET】/v3/refund/domestic/refunds/{out\_refund\_no}
-+请求方式：【GET】/v3/refund/domestic/refunds/{out_refund_no}
- 
- 请求域名：【主域名】https://api.mch.weixin.qq.com 使用该域名将访问就近的接入点
- 
-@@ -34,7 +34,7 @@
- ### Query 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub\_mchid。 |
-+| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub_mchid。 |
- ## 应答参数
- 
- 200 OK
-@@ -83,19 +83,19 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 申请退款
-- ID: `4012759673`
-- 路径: H5支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4012759673.md
-- 更新时间变更: 2025-01-16 07:08:56 -> 2026-12-23 08:08:17
-- 本地文件: `pages/4012759673.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.23
- 
- 在交易完成后的一年内（以支付成功时间为起点+365天计算），若因用户或子商户（也叫特约商户）方面导致需进行订单退款，服务商可通过此接口将支付金额的全部或部分原路退还至用户。详细介绍参考：[订单退款-产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md)。
- 
-@@ -38,13 +38,13 @@
- ### Body 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub\_mchid。 |
--| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母\_-&#124;\*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
-+| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub_mchid。 |
-+| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母_-&#124;*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
- | reason | string(80) | false | 【退款原因】 若商户传入，会在下发给用户的退款消息中体现退款原因，不可超过80个字节长度。<br>注意：若订单退款金额≤1元，且属于部分退款，则不会在退款消息中体现退款原因。参考 [退款通知UI示意图](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md#1%E3%80%81%E4%BA%A7%E5%93%81%E6%A6%82%E8%BF%B0) |
--| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify\_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify\_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
--| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li></ul> |
-+| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
-+| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li><li>`PREPAID`: 仅对预付订单退款适用，指定从未结算资金出资。</li></ul> |
- | amount | object | true | 【金额信息】订单金额信息 |
- | amount.refund | integer | true | 【退款金额】 退款金额，币种的最小单位，只能为整数，不能超过原订单支付金额。 |
- | amount.from | array[object] | false | 【退款出资账户及金额】退款需从指定账户出资时，可传递该参数以指定出资金额（币种最小单位，仅限整数）。<br>多账户出资退款需满足：1、未开通退款支出分离功能；2、订单为待分账或分账中的分账订单。<br>传递参数需确保：1、基本账户可用与不可用余额之和等于退款金额；2、账户类型不重复。不符条件将返回错误。 |
-@@ -107,23 +107,23 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 403 | NOT\_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
--| 403 | USER\_ACCOUNT\_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
--| 429 | FREQUENCY\_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 403 | NOT_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
-+| 403 | USER_ACCOUNT_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
-+| 429 | FREQUENCY_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 查询单笔退款（通过商户退款单号）
-- ID: `4012759680`
-- 路径: H5支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4012759680.md
-- 更新时间变更: 2025-01-16 07:08:57 -> 2026-12-24 02:46:41
-- 本地文件: `pages/4012759680.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,10 +1,10 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.24
- 
- 提交退款申请后，推荐每间隔1分钟调用该接口查询一次退款状态，若超过5分钟仍是退款处理中状态，建议开始逐步衰减查询频率(比如之后间隔5分钟、10分钟、20分钟、30分钟……查询一次)。
- 
- 1. 退款有一定延时，零钱支付的订单退款一般5分钟内到账，银行卡支付的订单退款一般1-3个工作日到账。
- 
--2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY\_LIMITED频率限制报错可间隔1分钟再重试查询。
-+2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY_LIMITED频率限制报错可间隔1分钟再重试查询。
- 
- 
- 
-@@ -14,7 +14,7 @@
- 
- 支持商户：【普通服务商】
- 
--请求方式：【GET】/v3/refund/domestic/refunds/{out\_refund\_no}
-+请求方式：【GET】/v3/refund/domestic/refunds/{out_refund_no}
- 
- 请求域名：【主域名】https://api.mch.weixin.qq.com 使用该域名将访问就近的接入点
- 
-@@ -34,7 +34,7 @@
- ### Query 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub\_mchid。 |
-+| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub_mchid。 |
- ## 应答参数
- 
- 200 OK
-@@ -83,19 +83,19 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 申请退款
-- ID: `4012759727`
-- 路径: Native支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4012759727.md
-- 更新时间变更: 2025-01-16 07:08:56 -> 2026-12-23 08:08:17
-- 本地文件: `pages/4012759727.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.23
- 
- 在交易完成后的一年内（以支付成功时间为起点+365天计算），若因用户或子商户（也叫特约商户）方面导致需进行订单退款，服务商可通过此接口将支付金额的全部或部分原路退还至用户。详细介绍参考：[订单退款-产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md)。
- 
-@@ -38,13 +38,13 @@
- ### Body 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub\_mchid。 |
--| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母\_-&#124;\*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
-+| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub_mchid。 |
-+| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母_-&#124;*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
- | reason | string(80) | false | 【退款原因】 若商户传入，会在下发给用户的退款消息中体现退款原因，不可超过80个字节长度。<br>注意：若订单退款金额≤1元，且属于部分退款，则不会在退款消息中体现退款原因。参考 [退款通知UI示意图](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md#1%E3%80%81%E4%BA%A7%E5%93%81%E6%A6%82%E8%BF%B0) |
--| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify\_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify\_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
--| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li></ul> |
-+| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
-+| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li><li>`PREPAID`: 仅对预付订单退款适用，指定从未结算资金出资。</li></ul> |
- | amount | object | true | 【金额信息】订单金额信息 |
- | amount.refund | integer | true | 【退款金额】 退款金额，币种的最小单位，只能为整数，不能超过原订单支付金额。 |
- | amount.from | array[object] | false | 【退款出资账户及金额】退款需从指定账户出资时，可传递该参数以指定出资金额（币种最小单位，仅限整数）。<br>多账户出资退款需满足：1、未开通退款支出分离功能；2、订单为待分账或分账中的分账订单。<br>传递参数需确保：1、基本账户可用与不可用余额之和等于退款金额；2、账户类型不重复。不符条件将返回错误。 |
-@@ -107,23 +107,23 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 403 | NOT\_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
--| 403 | USER\_ACCOUNT\_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
--| 429 | FREQUENCY\_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 403 | NOT_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
-+| 403 | USER_ACCOUNT_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
-+| 429 | FREQUENCY_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 查询单笔退款（通过商户退款单号）
-- ID: `4012759733`
-- 路径: Native支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4012759733.md
-- 更新时间变更: 2025-01-16 07:08:57 -> 2026-12-24 02:46:41
-- 本地文件: `pages/4012759733.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,10 +1,10 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.24
- 
- 提交退款申请后，推荐每间隔1分钟调用该接口查询一次退款状态，若超过5分钟仍是退款处理中状态，建议开始逐步衰减查询频率(比如之后间隔5分钟、10分钟、20分钟、30分钟……查询一次)。
- 
- 1. 退款有一定延时，零钱支付的订单退款一般5分钟内到账，银行卡支付的订单退款一般1-3个工作日到账。
- 
--2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY\_LIMITED频率限制报错可间隔1分钟再重试查询。
-+2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY_LIMITED频率限制报错可间隔1分钟再重试查询。
- 
- 
- 
-@@ -14,7 +14,7 @@
- 
- 支持商户：【普通服务商】
- 
--请求方式：【GET】/v3/refund/domestic/refunds/{out\_refund\_no}
-+请求方式：【GET】/v3/refund/domestic/refunds/{out_refund_no}
- 
- 请求域名：【主域名】https://api.mch.weixin.qq.com 使用该域名将访问就近的接入点
- 
-@@ -34,7 +34,7 @@
- ### Query 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub\_mchid。 |
-+| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub_mchid。 |
- ## 应答参数
- 
- 200 OK
-@@ -83,19 +83,19 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 申请退款
-- ID: `4012760121`
-- 路径: 小程序支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4012760121.md
-- 更新时间变更: 2025-01-16 07:08:56 -> 2026-12-23 08:08:17
-- 本地文件: `pages/4012760121.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.23
- 
- 在交易完成后的一年内（以支付成功时间为起点+365天计算），若因用户或子商户（也叫特约商户）方面导致需进行订单退款，服务商可通过此接口将支付金额的全部或部分原路退还至用户。详细介绍参考：[订单退款-产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md)。
- 
-@@ -38,13 +38,13 @@
- ### Body 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub\_mchid。 |
--| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母\_-&#124;\*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
-+| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub_mchid。 |
-+| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母_-&#124;*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
- | reason | string(80) | false | 【退款原因】 若商户传入，会在下发给用户的退款消息中体现退款原因，不可超过80个字节长度。<br>注意：若订单退款金额≤1元，且属于部分退款，则不会在退款消息中体现退款原因。参考 [退款通知UI示意图](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md#1%E3%80%81%E4%BA%A7%E5%93%81%E6%A6%82%E8%BF%B0) |
--| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify\_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify\_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
--| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li></ul> |
-+| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
-+| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li><li>`PREPAID`: 仅对预付订单退款适用，指定从未结算资金出资。</li></ul> |
- | amount | object | true | 【金额信息】订单金额信息 |
- | amount.refund | integer | true | 【退款金额】 退款金额，币种的最小单位，只能为整数，不能超过原订单支付金额。 |
- | amount.from | array[object] | false | 【退款出资账户及金额】退款需从指定账户出资时，可传递该参数以指定出资金额（币种最小单位，仅限整数）。<br>多账户出资退款需满足：1、未开通退款支出分离功能；2、订单为待分账或分账中的分账订单。<br>传递参数需确保：1、基本账户可用与不可用余额之和等于退款金额；2、账户类型不重复。不符条件将返回错误。 |
-@@ -107,23 +107,23 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 403 | NOT\_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
--| 403 | USER\_ACCOUNT\_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
--| 429 | FREQUENCY\_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 403 | NOT_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
-+| 403 | USER_ACCOUNT_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
-+| 429 | FREQUENCY_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 查询单笔退款（通过商户退款单号）
-- ID: `4012760128`
-- 路径: 小程序支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4012760128.md
-- 更新时间变更: 2025-01-16 07:08:57 -> 2026-12-24 02:46:41
-- 本地文件: `pages/4012760128.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,10 +1,10 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.24
- 
- 提交退款申请后，推荐每间隔1分钟调用该接口查询一次退款状态，若超过5分钟仍是退款处理中状态，建议开始逐步衰减查询频率(比如之后间隔5分钟、10分钟、20分钟、30分钟……查询一次)。
- 
- 1. 退款有一定延时，零钱支付的订单退款一般5分钟内到账，银行卡支付的订单退款一般1-3个工作日到账。
- 
--2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY\_LIMITED频率限制报错可间隔1分钟再重试查询。
-+2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY_LIMITED频率限制报错可间隔1分钟再重试查询。
- 
- 
- 
-@@ -14,7 +14,7 @@
- 
- 支持商户：【普通服务商】
- 
--请求方式：【GET】/v3/refund/domestic/refunds/{out\_refund\_no}
-+请求方式：【GET】/v3/refund/domestic/refunds/{out_refund_no}
- 
- 请求域名：【主域名】https://api.mch.weixin.qq.com 使用该域名将访问就近的接入点
- 
-@@ -34,7 +34,7 @@
- ### Query 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub\_mchid。 |
-+| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub_mchid。 |
- ## 应答参数
- 
- 200 OK
-@@ -83,19 +83,19 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 申请退款
-- ID: `4013462183`
-- 路径: JSAPI合单支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4013462183.md
-- 更新时间变更: 2025-01-16 07:08:56 -> 2026-12-23 08:08:17
-- 本地文件: `pages/4013462183.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.23
- 
- 在交易完成后的一年内（以支付成功时间为起点+365天计算），若因用户或子商户（也叫特约商户）方面导致需进行订单退款，服务商可通过此接口将支付金额的全部或部分原路退还至用户。详细介绍参考：[订单退款-产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md)。
- 
-@@ -38,13 +38,13 @@
- ### Body 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub\_mchid。 |
--| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母\_-&#124;\*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
-+| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub_mchid。 |
-+| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母_-&#124;*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
- | reason | string(80) | false | 【退款原因】 若商户传入，会在下发给用户的退款消息中体现退款原因，不可超过80个字节长度。<br>注意：若订单退款金额≤1元，且属于部分退款，则不会在退款消息中体现退款原因。参考 [退款通知UI示意图](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md#1%E3%80%81%E4%BA%A7%E5%93%81%E6%A6%82%E8%BF%B0) |
--| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify\_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify\_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
--| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li></ul> |
-+| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
-+| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li><li>`PREPAID`: 仅对预付订单退款适用，指定从未结算资金出资。</li></ul> |
- | amount | object | true | 【金额信息】订单金额信息 |
- | amount.refund | integer | true | 【退款金额】 退款金额，币种的最小单位，只能为整数，不能超过原订单支付金额。 |
- | amount.from | array[object] | false | 【退款出资账户及金额】退款需从指定账户出资时，可传递该参数以指定出资金额（币种最小单位，仅限整数）。<br>多账户出资退款需满足：1、未开通退款支出分离功能；2、订单为待分账或分账中的分账订单。<br>传递参数需确保：1、基本账户可用与不可用余额之和等于退款金额；2、账户类型不重复。不符条件将返回错误。 |
-@@ -107,23 +107,23 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 403 | NOT\_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
--| 403 | USER\_ACCOUNT\_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
--| 429 | FREQUENCY\_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 403 | NOT_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
-+| 403 | USER_ACCOUNT_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
-+| 429 | FREQUENCY_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 查询单笔退款（按商户退款单号）
-- ID: `4013462188`
-- 路径: JSAPI合单支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4013462188.md
-- 更新时间变更: 2025-01-16 07:08:57 -> 2026-12-24 02:46:41
-- 本地文件: `pages/4013462188.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,10 +1,10 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.24
- 
- 提交退款申请后，推荐每间隔1分钟调用该接口查询一次退款状态，若超过5分钟仍是退款处理中状态，建议开始逐步衰减查询频率(比如之后间隔5分钟、10分钟、20分钟、30分钟……查询一次)。
- 
- 1. 退款有一定延时，零钱支付的订单退款一般5分钟内到账，银行卡支付的订单退款一般1-3个工作日到账。
- 
--2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY\_LIMITED频率限制报错可间隔1分钟再重试查询。
-+2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY_LIMITED频率限制报错可间隔1分钟再重试查询。
- 
- 
- 
-@@ -14,7 +14,7 @@
- 
- 支持商户：【普通服务商】
- 
--请求方式：【GET】/v3/refund/domestic/refunds/{out\_refund\_no}
-+请求方式：【GET】/v3/refund/domestic/refunds/{out_refund_no}
- 
- 请求域名：【主域名】https://api.mch.weixin.qq.com 使用该域名将访问就近的接入点
- 
-@@ -34,7 +34,7 @@
- ### Query 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub\_mchid。 |
-+| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub_mchid。 |
- ## 应答参数
- 
- 200 OK
-@@ -83,19 +83,19 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 申请退款
-- ID: `4012760207`
-- 路径: APP合单支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4012760207.md
-- 更新时间变更: 2025-01-16 07:08:56 -> 2026-12-23 08:08:17
-- 本地文件: `pages/4012760207.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.23
- 
- 在交易完成后的一年内（以支付成功时间为起点+365天计算），若因用户或子商户（也叫特约商户）方面导致需进行订单退款，服务商可通过此接口将支付金额的全部或部分原路退还至用户。详细介绍参考：[订单退款-产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md)。
- 
-@@ -38,13 +38,13 @@
- ### Body 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub\_mchid。 |
--| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母\_-&#124;\*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
-+| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub_mchid。 |
-+| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母_-&#124;*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
- | reason | string(80) | false | 【退款原因】 若商户传入，会在下发给用户的退款消息中体现退款原因，不可超过80个字节长度。<br>注意：若订单退款金额≤1元，且属于部分退款，则不会在退款消息中体现退款原因。参考 [退款通知UI示意图](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md#1%E3%80%81%E4%BA%A7%E5%93%81%E6%A6%82%E8%BF%B0) |
--| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify\_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify\_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
--| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li></ul> |
-+| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
-+| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li><li>`PREPAID`: 仅对预付订单退款适用，指定从未结算资金出资。</li></ul> |
- | amount | object | true | 【金额信息】订单金额信息 |
- | amount.refund | integer | true | 【退款金额】 退款金额，币种的最小单位，只能为整数，不能超过原订单支付金额。 |
- | amount.from | array[object] | false | 【退款出资账户及金额】退款需从指定账户出资时，可传递该参数以指定出资金额（币种最小单位，仅限整数）。<br>多账户出资退款需满足：1、未开通退款支出分离功能；2、订单为待分账或分账中的分账订单。<br>传递参数需确保：1、基本账户可用与不可用余额之和等于退款金额；2、账户类型不重复。不符条件将返回错误。 |
-@@ -107,23 +107,23 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 403 | NOT\_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
--| 403 | USER\_ACCOUNT\_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
--| 429 | FREQUENCY\_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 403 | NOT_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
-+| 403 | USER_ACCOUNT_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
-+| 429 | FREQUENCY_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 查询单笔退款（通过商户退款单号）
-- ID: `4012760226`
-- 路径: APP合单支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4012760226.md
-- 更新时间变更: 2025-01-16 07:08:57 -> 2026-12-24 02:46:41
-- 本地文件: `pages/4012760226.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,10 +1,10 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.24
- 
- 提交退款申请后，推荐每间隔1分钟调用该接口查询一次退款状态，若超过5分钟仍是退款处理中状态，建议开始逐步衰减查询频率(比如之后间隔5分钟、10分钟、20分钟、30分钟……查询一次)。
- 
- 1. 退款有一定延时，零钱支付的订单退款一般5分钟内到账，银行卡支付的订单退款一般1-3个工作日到账。
- 
--2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY\_LIMITED频率限制报错可间隔1分钟再重试查询。
-+2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY_LIMITED频率限制报错可间隔1分钟再重试查询。
- 
- 
- 
-@@ -14,7 +14,7 @@
- 
- 支持商户：【普通服务商】
- 
--请求方式：【GET】/v3/refund/domestic/refunds/{out\_refund\_no}
-+请求方式：【GET】/v3/refund/domestic/refunds/{out_refund_no}
- 
- 请求域名：【主域名】https://api.mch.weixin.qq.com 使用该域名将访问就近的接入点
- 
-@@ -34,7 +34,7 @@
- ### Query 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub\_mchid。 |
-+| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub_mchid。 |
- ## 应答参数
- 
- 200 OK
-@@ -83,19 +83,19 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 申请退款
-- ID: `4013462113`
-- 路径: H5合单支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4013462113.md
-- 更新时间变更: 2025-01-16 07:08:56 -> 2026-12-23 08:08:17
-- 本地文件: `pages/4013462113.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.23
- 
- 在交易完成后的一年内（以支付成功时间为起点+365天计算），若因用户或子商户（也叫特约商户）方面导致需进行订单退款，服务商可通过此接口将支付金额的全部或部分原路退还至用户。详细介绍参考：[订单退款-产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md)。
- 
-@@ -38,13 +38,13 @@
- ### Body 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub\_mchid。 |
--| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母\_-&#124;\*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
-+| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub_mchid。 |
-+| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母_-&#124;*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
- | reason | string(80) | false | 【退款原因】 若商户传入，会在下发给用户的退款消息中体现退款原因，不可超过80个字节长度。<br>注意：若订单退款金额≤1元，且属于部分退款，则不会在退款消息中体现退款原因。参考 [退款通知UI示意图](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md#1%E3%80%81%E4%BA%A7%E5%93%81%E6%A6%82%E8%BF%B0) |
--| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify\_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify\_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
--| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li></ul> |
-+| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
-+| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li><li>`PREPAID`: 仅对预付订单退款适用，指定从未结算资金出资。</li></ul> |
- | amount | object | true | 【金额信息】订单金额信息 |
- | amount.refund | integer | true | 【退款金额】 退款金额，币种的最小单位，只能为整数，不能超过原订单支付金额。 |
- | amount.from | array[object] | false | 【退款出资账户及金额】退款需从指定账户出资时，可传递该参数以指定出资金额（币种最小单位，仅限整数）。<br>多账户出资退款需满足：1、未开通退款支出分离功能；2、订单为待分账或分账中的分账订单。<br>传递参数需确保：1、基本账户可用与不可用余额之和等于退款金额；2、账户类型不重复。不符条件将返回错误。 |
-@@ -107,23 +107,23 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 403 | NOT\_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
--| 403 | USER\_ACCOUNT\_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
--| 429 | FREQUENCY\_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 403 | NOT_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
-+| 403 | USER_ACCOUNT_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
-+| 429 | FREQUENCY_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 查询单笔退款（按商户退款单号）
-- ID: `4013462116`
-- 路径: H5合单支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4013462116.md
-- 更新时间变更: 2025-01-16 07:08:57 -> 2026-12-24 02:46:41
-- 本地文件: `pages/4013462116.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,10 +1,10 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.24
- 
- 提交退款申请后，推荐每间隔1分钟调用该接口查询一次退款状态，若超过5分钟仍是退款处理中状态，建议开始逐步衰减查询频率(比如之后间隔5分钟、10分钟、20分钟、30分钟……查询一次)。
- 
- 1. 退款有一定延时，零钱支付的订单退款一般5分钟内到账，银行卡支付的订单退款一般1-3个工作日到账。
- 
--2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY\_LIMITED频率限制报错可间隔1分钟再重试查询。
-+2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY_LIMITED频率限制报错可间隔1分钟再重试查询。
- 
- 
- 
-@@ -14,7 +14,7 @@
- 
- 支持商户：【普通服务商】
- 
--请求方式：【GET】/v3/refund/domestic/refunds/{out\_refund\_no}
-+请求方式：【GET】/v3/refund/domestic/refunds/{out_refund_no}
- 
- 请求域名：【主域名】https://api.mch.weixin.qq.com 使用该域名将访问就近的接入点
- 
-@@ -34,7 +34,7 @@
- ### Query 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub\_mchid。 |
-+| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub_mchid。 |
- ## 应答参数
- 
- 200 OK
-@@ -83,19 +83,19 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 申请退款
-- ID: `4013462256`
-- 路径: Native合单支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4013462256.md
-- 更新时间变更: 2025-01-16 07:08:56 -> 2026-12-23 08:08:17
-- 本地文件: `pages/4013462256.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.23
- 
- 在交易完成后的一年内（以支付成功时间为起点+365天计算），若因用户或子商户（也叫特约商户）方面导致需进行订单退款，服务商可通过此接口将支付金额的全部或部分原路退还至用户。详细介绍参考：[订单退款-产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md)。
- 
-@@ -38,13 +38,13 @@
- ### Body 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub\_mchid。 |
--| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母\_-&#124;\*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
-+| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub_mchid。 |
-+| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母_-&#124;*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
- | reason | string(80) | false | 【退款原因】 若商户传入，会在下发给用户的退款消息中体现退款原因，不可超过80个字节长度。<br>注意：若订单退款金额≤1元，且属于部分退款，则不会在退款消息中体现退款原因。参考 [退款通知UI示意图](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md#1%E3%80%81%E4%BA%A7%E5%93%81%E6%A6%82%E8%BF%B0) |
--| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify\_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify\_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
--| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li></ul> |
-+| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
-+| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li><li>`PREPAID`: 仅对预付订单退款适用，指定从未结算资金出资。</li></ul> |
- | amount | object | true | 【金额信息】订单金额信息 |
- | amount.refund | integer | true | 【退款金额】 退款金额，币种的最小单位，只能为整数，不能超过原订单支付金额。 |
- | amount.from | array[object] | false | 【退款出资账户及金额】退款需从指定账户出资时，可传递该参数以指定出资金额（币种最小单位，仅限整数）。<br>多账户出资退款需满足：1、未开通退款支出分离功能；2、订单为待分账或分账中的分账订单。<br>传递参数需确保：1、基本账户可用与不可用余额之和等于退款金额；2、账户类型不重复。不符条件将返回错误。 |
-@@ -107,23 +107,23 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 403 | NOT\_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
--| 403 | USER\_ACCOUNT\_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
--| 429 | FREQUENCY\_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 403 | NOT_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
-+| 403 | USER_ACCOUNT_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
-+| 429 | FREQUENCY_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 查询单笔退款（按商户退款单号）
-- ID: `4013462260`
-- 路径: Native合单支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4013462260.md
-- 更新时间变更: 2025-01-16 07:08:57 -> 2026-12-24 02:46:41
-- 本地文件: `pages/4013462260.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,10 +1,10 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.24
- 
- 提交退款申请后，推荐每间隔1分钟调用该接口查询一次退款状态，若超过5分钟仍是退款处理中状态，建议开始逐步衰减查询频率(比如之后间隔5分钟、10分钟、20分钟、30分钟……查询一次)。
- 
- 1. 退款有一定延时，零钱支付的订单退款一般5分钟内到账，银行卡支付的订单退款一般1-3个工作日到账。
- 
--2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY\_LIMITED频率限制报错可间隔1分钟再重试查询。
-+2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY_LIMITED频率限制报错可间隔1分钟再重试查询。
- 
- 
- 
-@@ -14,7 +14,7 @@
- 
- 支持商户：【普通服务商】
- 
--请求方式：【GET】/v3/refund/domestic/refunds/{out\_refund\_no}
-+请求方式：【GET】/v3/refund/domestic/refunds/{out_refund_no}
- 
- 请求域名：【主域名】https://api.mch.weixin.qq.com 使用该域名将访问就近的接入点
- 
-@@ -34,7 +34,7 @@
- ### Query 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub\_mchid。 |
-+| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub_mchid。 |
- ## 应答参数
- 
- 200 OK
-@@ -83,19 +83,19 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 申请退款
-- ID: `4013462579`
-- 路径: 小程序合单支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4013462579.md
-- 更新时间变更: 2025-01-16 07:08:56 -> 2026-12-23 08:08:17
-- 本地文件: `pages/4013462579.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.23
- 
- 在交易完成后的一年内（以支付成功时间为起点+365天计算），若因用户或子商户（也叫特约商户）方面导致需进行订单退款，服务商可通过此接口将支付金额的全部或部分原路退还至用户。详细介绍参考：[订单退款-产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md)。
- 
-@@ -38,13 +38,13 @@
- ### Body 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub\_mchid。 |
--| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母\_-&#124;\*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
-+| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub_mchid。 |
-+| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母_-&#124;*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
- | reason | string(80) | false | 【退款原因】 若商户传入，会在下发给用户的退款消息中体现退款原因，不可超过80个字节长度。<br>注意：若订单退款金额≤1元，且属于部分退款，则不会在退款消息中体现退款原因。参考 [退款通知UI示意图](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md#1%E3%80%81%E4%BA%A7%E5%93%81%E6%A6%82%E8%BF%B0) |
--| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify\_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify\_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
--| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li></ul> |
-+| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
-+| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li><li>`PREPAID`: 仅对预付订单退款适用，指定从未结算资金出资。</li></ul> |
- | amount | object | true | 【金额信息】订单金额信息 |
- | amount.refund | integer | true | 【退款金额】 退款金额，币种的最小单位，只能为整数，不能超过原订单支付金额。 |
- | amount.from | array[object] | false | 【退款出资账户及金额】退款需从指定账户出资时，可传递该参数以指定出资金额（币种最小单位，仅限整数）。<br>多账户出资退款需满足：1、未开通退款支出分离功能；2、订单为待分账或分账中的分账订单。<br>传递参数需确保：1、基本账户可用与不可用余额之和等于退款金额；2、账户类型不重复。不符条件将返回错误。 |
-@@ -107,23 +107,23 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 403 | NOT\_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
--| 403 | USER\_ACCOUNT\_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
--| 429 | FREQUENCY\_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 403 | NOT_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
-+| 403 | USER_ACCOUNT_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
-+| 429 | FREQUENCY_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 查询单笔退款（按商户退款单号）
-- ID: `4013462581`
-- 路径: 小程序合单支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4013462581.md
-- 更新时间变更: 2025-01-16 07:08:57 -> 2026-12-24 02:46:41
-- 本地文件: `pages/4013462581.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,10 +1,10 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.24
- 
- 提交退款申请后，推荐每间隔1分钟调用该接口查询一次退款状态，若超过5分钟仍是退款处理中状态，建议开始逐步衰减查询频率(比如之后间隔5分钟、10分钟、20分钟、30分钟……查询一次)。
- 
- 1. 退款有一定延时，零钱支付的订单退款一般5分钟内到账，银行卡支付的订单退款一般1-3个工作日到账。
- 
--2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY\_LIMITED频率限制报错可间隔1分钟再重试查询。
-+2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY_LIMITED频率限制报错可间隔1分钟再重试查询。
- 
- 
- 
-@@ -14,7 +14,7 @@
- 
- 支持商户：【普通服务商】
- 
--请求方式：【GET】/v3/refund/domestic/refunds/{out\_refund\_no}
-+请求方式：【GET】/v3/refund/domestic/refunds/{out_refund_no}
- 
- 请求域名：【主域名】https://api.mch.weixin.qq.com 使用该域名将访问就近的接入点
- 
-@@ -34,7 +34,7 @@
- ### Query 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub\_mchid。 |
-+| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub_mchid。 |
- ## 应答参数
- 
- 200 OK
-@@ -83,19 +83,19 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 申请退款
-- ID: `4013080625`
-- 路径: 订单退款 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4013080625.md
-- 更新时间变更: 2025-01-16 07:08:56 -> 2026-12-23 08:08:17
-- 本地文件: `pages/4013080625.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.23
- 
- 在交易完成后的一年内（以支付成功时间为起点+365天计算），若因用户或子商户（也叫特约商户）方面导致需进行订单退款，服务商可通过此接口将支付金额的全部或部分原路退还至用户。详细介绍参考：[订单退款-产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md)。
- 
-@@ -38,13 +38,13 @@
- ### Body 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub\_mchid。 |
--| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母\_-&#124;\*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
-+| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub_mchid。 |
-+| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母_-&#124;*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
- | reason | string(80) | false | 【退款原因】 若商户传入，会在下发给用户的退款消息中体现退款原因，不可超过80个字节长度。<br>注意：若订单退款金额≤1元，且属于部分退款，则不会在退款消息中体现退款原因。参考 [退款通知UI示意图](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md#1%E3%80%81%E4%BA%A7%E5%93%81%E6%A6%82%E8%BF%B0) |
--| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify\_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify\_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
--| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li></ul> |
-+| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
-+| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li><li>`PREPAID`: 仅对预付订单退款适用，指定从未结算资金出资。</li></ul> |
- | amount | object | true | 【金额信息】订单金额信息 |
- | amount.refund | integer | true | 【退款金额】 退款金额，币种的最小单位，只能为整数，不能超过原订单支付金额。 |
- | amount.from | array[object] | false | 【退款出资账户及金额】退款需从指定账户出资时，可传递该参数以指定出资金额（币种最小单位，仅限整数）。<br>多账户出资退款需满足：1、未开通退款支出分离功能；2、订单为待分账或分账中的分账订单。<br>传递参数需确保：1、基本账户可用与不可用余额之和等于退款金额；2、账户类型不重复。不符条件将返回错误。 |
-@@ -107,23 +107,23 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 403 | NOT\_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
--| 403 | USER\_ACCOUNT\_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
--| 429 | FREQUENCY\_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 403 | NOT_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
-+| 403 | USER_ACCOUNT_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
-+| 429 | FREQUENCY_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 查询单笔退款（通过商户退款单号）
-- ID: `4013080626`
-- 路径: 订单退款 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4013080626.md
-- 更新时间变更: 2025-01-16 07:08:57 -> 2026-12-24 02:46:41
-- 本地文件: `pages/4013080626.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,10 +1,10 @@
-->更新时间：2025.01.16
-+>更新时间：2026.12.24
- 
- 提交退款申请后，推荐每间隔1分钟调用该接口查询一次退款状态，若超过5分钟仍是退款处理中状态，建议开始逐步衰减查询频率(比如之后间隔5分钟、10分钟、20分钟、30分钟……查询一次)。
- 
- 1. 退款有一定延时，零钱支付的订单退款一般5分钟内到账，银行卡支付的订单退款一般1-3个工作日到账。
- 
--2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY\_LIMITED频率限制报错可间隔1分钟再重试查询。
-+2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY_LIMITED频率限制报错可间隔1分钟再重试查询。
- 
- 
- 
-@@ -14,7 +14,7 @@
- 
- 支持商户：【普通服务商】
- 
--请求方式：【GET】/v3/refund/domestic/refunds/{out\_refund\_no}
-+请求方式：【GET】/v3/refund/domestic/refunds/{out_refund_no}
- 
- 请求域名：【主域名】https://api.mch.weixin.qq.com 使用该域名将访问就近的接入点
- 
-@@ -34,7 +34,7 @@
- ### Query 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub\_mchid。 |
-+| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub_mchid。 |
- ## 应答参数
- 
- 200 OK
-@@ -83,19 +83,19 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 申请退款
-- ID: `4071039590`
-- 路径: 高速手机+免密支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4071039590.md
-- 更新时间变更: 2026-12-10 02:26:46 -> 2026-12-23 08:08:17
-- 本地文件: `pages/4071039590.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.12.10
-+>更新时间：2026.12.23
- 
- 在交易完成后的一年内（以支付成功时间为起点+365天计算），若因用户或子商户（也叫特约商户）方面导致需进行订单退款，服务商可通过此接口将支付金额的全部或部分原路退还至用户。详细介绍参考：[订单退款-产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md)。
- 
-```
-
-### 查询退款
-- ID: `4071039633`
-- 路径: 高速手机+免密支付 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4071039633.md
-- 更新时间变更: 2026-12-10 02:26:46 -> 2026-12-24 02:46:41
-- 本地文件: `pages/4071039633.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.12.10
-+>更新时间：2026.12.24
- 
- 提交退款申请后，推荐每间隔1分钟调用该接口查询一次退款状态，若超过5分钟仍是退款处理中状态，建议开始逐步衰减查询频率(比如之后间隔5分钟、10分钟、20分钟、30分钟……查询一次)。
- 
-```
-
-### 查询支付分订单
-- ID: `4013138559`
-- 路径: 微信支付分 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4013138559.md
-- 更新时间变更: 2024-12-06 08:29:26 -> 2026-12-23 07:12:19
-- 本地文件: `pages/4013138559.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2024.12.06
-+>更新时间：2026.12.23
- 
- 当商户创建支付分订单成功后，可以通过该接口查询订单状态，可具体可参考[支付分订单状态流转图](https://pay.weixin.qq.com/doc/v3/partner/4012586134.md#2.3%E3%80%81%E8%AE%A2%E5%8D%95%E7%8A%B6%E6%80%81%E6%B5%81%E8%BD%AC%E5%9B%BE)。
- 
-@@ -27,27 +27,27 @@
- | --- |  --- | --- | --- |
- | service_id | string(32) | false | 【服务ID】 商户支付分服务的唯一标识，由32位数字组成。支付分产品权限审核通过后，微信支付运营会向商户提供该ID。 |
- | sub_mchid | string(32) | true | 【子商户号】服务商下的子商户商户号，普通服务商使用 [特约商户进件](https://pay.weixin.qq.com/doc/v3/partner/4012719997.md) 生成，平台收付通服务商使用 [二级商户进件](https://pay.weixin.qq.com/doc/v3/partner/4012713017.md) 生成。 |
--| out_order_no | string(32) | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124;\* 且在同一个商户号下唯一。需要开发者特别注意，该参数不可用于申请退款接口中的 out\_trade\_no 参数。 |
--| query_id | string(512) | false | 【查单ID】 商户 [调起支付分小程序确认订单页](https://pay.weixin.qq.com/doc/v3/partner/4012607507.md) 后，用户回到商户前端时会返回query\_id参数。调用支付分查单接口时out\_order\_no字段和query\_id字段必填一个(不允许都填写或都不填写)。 |
-+| out_order_no | string(32) | false | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124;* 且在同一个商户号下唯一。需要开发者特别注意，该参数不可用于申请退款接口中的 out_trade_no 参数。 |
-+| query_id | string(512) | false | 【查单ID】 商户 [调起支付分小程序确认订单页](https://pay.weixin.qq.com/doc/v3/partner/4012607507.md) 后，用户回到商户前端时会返回query_id参数。调用支付分查单接口时out_order_no字段和query_id字段必填一个(不允许都填写或都不填写)。 |
- ## 应答参数
- 
- 200 OK
- 
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| out_order_no | string(32) | true | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母\_-&#124;\* 且在同一个商户号下唯一。需要开发者特别注意，该参数不可用于申请退款接口中的 out\_trade\_no 参数。 |
-+| out_order_no | string(32) | true | 【商户服务订单号】 商户系统内部服务订单号，要求32个字符内，只能是数字、大小写字母_-&#124;* 且在同一个商户号下唯一。需要开发者特别注意，该参数不可用于申请退款接口中的 out_trade_no 参数。 |
- | service_id | string(32) | true | 【服务ID】 商户支付分服务的唯一标识，由32位数字组成。支付分产品权限审核通过后，微信支付运营会向商户提供该ID。 |
- | appid | string(32) | true | 【公众账号ID】公众账号ID也称APPID，是(微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。 开发者需要先在微信开放平台或微信公众平台中申请ID，然后在服务商平台中绑定，详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)。完结订单和取消订单需要和创单传入的appid保持一致。 |
- | mchid | string(32) | true | 【服务商商户号】 调用支付分创单接口提交的服务商商户号，商户号需开通支付分产品权限，且与appid有绑定关系，详见 [服务商商户号与AppID账号关联管理](https://kf.qq.com/faq/200520fueQrI200520aQf6Rr.html)。 |
--| sub_appid | string(32) | false | 【子商户公众账号ID】 公众账号ID也称APPID，是(微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。需要登录 [服务商平台](https://pay.weixin.qq.com/index.php/partner/public/home) 操作绑定，具体参考 [服务商为特约商户配置AppID（即sub\_appid）操作方法](https://kf.qq.com/faq/190715yaYnYv1907153mmIbA.html)。 |
-+| sub_appid | string(32) | false | 【子商户公众账号ID】 公众账号ID也称APPID，是(微信开放平台、微信公众平台）为开发者提供的一个唯一标识，用于识别开发者的应用程序(APP、小程序、公众号)。需要登录 [服务商平台](https://pay.weixin.qq.com/index.php/partner/public/home) 操作绑定，具体参考 [服务商为特约商户配置AppID（即sub_appid）操作方法](https://kf.qq.com/faq/190715yaYnYv1907153mmIbA.html)。 |
- | sub_mchid | string(32) | false | 【子商户号】服务商下的子商户商户号，普通服务商使用 [特约商户进件](https://pay.weixin.qq.com/doc/v3/partner/4012719997.md) 生成，平台收付通服务商使用 [二级商户进件](https://pay.weixin.qq.com/doc/v3/partner/4012713017.md) 生成。 |
- | service_introduction | string(20) | true | 【服务信息】 用于介绍本订单所提供的服务 ，长度不能超过20个字符(汉字、数字、字母、特殊符号都按照1个字符计算)。 |
--| state | string(32) | true | 【服务订单状态】 表示支付分订单状态<br>`CREATED`:商户已创建服务订单<br>`DOING`:服务订单进行中<br>`DONE`:服务订单完成(终态)<br>`REVOKED`:商户取消服务订单(终态)<br>`EXPIRED`:服务订单已失效，"商户已创建服务订单"状态超过30天未变动，则订单失效(终态)<br>该状态需结合collection.state字段和state\_description字段一起判断，具体可参考[支付分订单状态流转图](https://pay.weixin.qq.com/doc/v3/partner/4012586134.md#2.3%E3%80%81%E8%AE%A2%E5%8D%95%E7%8A%B6%E6%80%81%E6%B5%81%E8%BD%AC%E5%9B%BE)。 |
-+| state | string(32) | true | 【服务订单状态】 表示支付分订单状态<br>`CREATED`:商户已创建服务订单<br>`DOING`:服务订单进行中<br>`DONE`:服务订单完成(终态)<br>`REVOKED`:商户取消服务订单(终态)<br>`EXPIRED`:服务订单已失效，"商户已创建服务订单"状态超过30天未变动，则订单失效(终态)<br>该状态需结合collection.state字段和state_description字段一起判断，具体可参考[支付分订单状态流转图](https://pay.weixin.qq.com/doc/v3/partner/4012586134.md#2.3%E3%80%81%E8%AE%A2%E5%8D%95%E7%8A%B6%E6%80%81%E6%B5%81%E8%BD%AC%E5%9B%BE)。 |
- | state_description | string(32) | false | 【订单状态说明】此参数用于对服务订单处于DOING状态时的附加说明，非DOIING状态将不会返回该参数。具体状态如下：<br>`USER_CONFIRM`：用户已确认状态，表示用户成功确认订单后所处状态。<br>`MCH_COMPLETE`：商户已完结状态，指商户调用完结接口成功后至扣款成功前的状态。<br>该状态需结合collection.state字段和state字段一起判断，具体可参考[支付分订单状态流转图](https://pay.weixin.qq.com/doc/v3/partner/4012586134.md#2.3%E3%80%81%E8%AE%A2%E5%8D%95%E7%8A%B6%E6%80%81%E6%B5%81%E8%BD%AC%E5%9B%BE)。 |
--| post_payments | array[object] | false | 【后付费项目】 用于展示订单后付费项目明细，商户需要按照所属行业规程传参，详见 [post\_payments(后付费项目)字段传参说明](https://pay.weixin.qq.com/doc/v3/partner/4013163663.md)。 |
--| post_payments.name | string(20) | false | 【付费名称】 不能超过20个字符，需严格按照[post\_payments(后付费项目)字段传参说明](https://pay.weixin.qq.com/doc/v3/partner/4013163663.md)传参。 |
--| post_payments.amount | integer | false | 【付费金额】 付费项目金额，整型，大于等于0(等于0时表示不需要扣费)，单位为分，需严格按照[post\_payments(后付费项目)字段传参说明](https://pay.weixin.qq.com/doc/v3/partner/4013163663.md)传参。 |
--| post_payments.description | string(30) | false | 【付费说明】 对付费项目的详细说明，不超过30个字符，需严格按照[post\_payments(后付费项目)字段传参说明](https://pay.weixin.qq.com/doc/v3/partner/4013163663.md)传参。 |
-+| post_payments | array[object] | false | 【后付费项目】 用于展示订单后付费项目明细，商户需要按照所属行业规程传参，详见 [post_payments(后付费项目)字段传参说明](https://pay.weixin.qq.com/doc/v3/partner/4013163663.md)。 |
-+| post_payments.name | string(20) | false | 【付费名称】 不能超过20个字符，需严格按照[post_payments(后付费项目)字段传参说明](https://pay.weixin.qq.com/doc/v3/partner/4013163663.md)传参。 |
-+| post_payments.amount | integer | false | 【付费金额】 付费项目金额，整型，大于等于0(等于0时表示不需要扣费)，单位为分，需严格按照[post_payments(后付费项目)字段传参说明](https://pay.weixin.qq.com/doc/v3/partner/4013163663.md)传参。 |
-+| post_payments.description | string(30) | false | 【付费说明】 对付费项目的详细说明，不超过30个字符，需严格按照[post_payments(后付费项目)字段传参说明](https://pay.weixin.qq.com/doc/v3/partner/4013163663.md)传参。 |
- | post_payments.count | integer | false | 【付费数量】 后付费项目的数量，为整型。相同的后付费项目建议合并计算amount和count。 |
- | post_discounts | array[object] | false | 【商户优惠】 用于展示订单优惠项目明细，最多30条，完结订单时传的收款总金额需满足计算条件(收款总金额=后付费项目amount和-优惠项目amount和) |
- | post_discounts.name | string(20) | false | 【优惠名称】 用于描述优惠项目，不超过20个字符，同一单多个优惠项目名称不可重复。 |
-@@ -56,21 +56,21 @@
- | post_discounts.count | integer | false | 【优惠数量】 整型，用于描述优惠项目使用数量，例如用户使用了两张同一活动优惠券，则count填2。 |
- | risk_fund | object | false | 【服务风险金】 本笔订单的风险金额描述 |
- | risk_fund.name | string(30) | true | 【风险名称】<br>(1)、在先免模式下：只能传以下枚举值：<br>`DEPOSIT`：代表押金<br>`ADVANCE`：代表预付款<br>`CASH_DEPOSIT`：代表保证金<br>示例：若在充电宝场景传入"DEPOSIT"，当用户确认订单后，UI界面会显示“租借充电宝免押金XX元”。<br>(2)、先享模式：只能传“ `ESTIMATE_ORDER_COST`"，代表订单预估费用。<br>详细说明参考[产品介绍-先免模式和先享模式](https://pay.weixin.qq.com/doc/v3/partner/4012586132.md)。 |
--| risk_fund.amount | integer | true | 【风险金额】 这笔订单的风险金额，风险金额大小会影响评估，理论上金额越高评估通过率越低，商户按照实际场景传入即可，评估不通过是正常风控拦截。<br>1、该值为整型，必须>0，单位为分。<br>2、该金额必须小于等于“服务ID风险金额”，“服务ID风险金额”上限具体请与微信支付运营确认。<br>3、在先免模式下，服务订单结束后，订单的total\_amount（真实收款金额）必须小于等于此处的风险金额；在先享模式下，服务订单结束后，订单的total\_amount（真实收款金额）只需小于等于“服务ID风险金额”即可。 |
-+| risk_fund.amount | integer | true | 【风险金额】 这笔订单的风险金额，风险金额大小会影响评估，理论上金额越高评估通过率越低，商户按照实际场景传入即可，评估不通过是正常风控拦截。<br>1、该值为整型，必须>0，单位为分。<br>2、该金额必须小于等于“服务ID风险金额”，“服务ID风险金额”上限具体请与微信支付运营确认。<br>3、在先免模式下，服务订单结束后，订单的total_amount（真实收款金额）必须小于等于此处的风险金额；在先享模式下，服务订单结束后，订单的total_amount（真实收款金额）只需小于等于“服务ID风险金额”即可。 |
- | risk_fund.description | string(30) | false | 【风险说明】 用于描述说明该风险金，不能超过30字符。 |
--| total_amount | integer | false | 【总金额】<br>订单最终收款总金额，整型，单位为分，商户调用完结订单接口和修改订单金额接口传入，受服务ID风险金额上限影响，服务ID风险金额上限具体请与BD确认。<br>先免模式：total\_amount<=创单risk\_fund.amount(押金金额)<=服务ID风险金额上限。<br>先享模式：total\_amount<=服务ID风险金额上限。<br>需满足计算条件：total\_amount = 后付费项目金额(post\_payments.amount总和) - 优惠项目金额(post\_discounts.amount总和)，例如商户后付费项目金额总和为10元，优惠项目金额总和为2元，则订单收款总金额为8元。 |
-+| total_amount | integer | false | 【总金额】<br>订单最终收款总金额，整型，单位为分，商户调用完结订单接口和修改订单金额接口传入，受服务ID风险金额上限影响，服务ID风险金额上限具体请与BD确认。<br>先免模式：total_amount<=创单risk_fund.amount(押金金额)<=服务ID风险金额上限。<br>先享模式：total_amount<=服务ID风险金额上限。<br>需满足计算条件：total_amount = 后付费项目金额(post_payments.amount总和) - 优惠项目金额(post_discounts.amount总和)，例如商户后付费项目金额总和为10元，优惠项目金额总和为2元，则订单收款总金额为8元。 |
- | need_collection | boolean | false | 【是否需要收款】 订单是否需要收款，固定返回true需收款。 |
--| collection | object | false | 【收款信息】 订单收款信息，仅在调用 [完结支付分订单](https://pay.weixin.qq.com/doc/v3/partner/4013138598.md) 后返回(若完结订单 total\_amount 等于 0 元，则不返回此字段)。 |
--| collection.state | string(32) | true | 【收款状态】<br>`USER_PAYING`：待支付<br>`USER_PAID`：已支付<br>该状态需结合state字段和state\_description字段一起判断，具体可参考 [支付分订单状态流转图](https://pay.weixin.qq.com/doc/v3/partner/4012586134.md#2.3%E3%80%81%E8%AE%A2%E5%8D%95%E7%8A%B6%E6%80%81%E6%B5%81%E8%BD%AC%E5%9B%BE)。 |
--| collection.total_amount | integer | false | 【总收款金额】<br>订单最终收款总金额，整型，单位为分，商户调用完结订单接口和修改订单金额接口传入，受服务ID风险金额上限影响，服务ID风险金额上限具体请与BD确认。<br>先免模式：total\_amount<=创单risk\_fund.amount(押金金额)<=服务ID风险金额上限。<br>先享模式：total\_amount<=服务ID风险金额上限。<br>需满足计算条件：total\_amount = 后付费项目金额(post\_payments.amount总和) - 优惠项目金额(post\_discounts.amount总和)，例如商户后付费项目金额总和为10元，优惠项目金额总和为2元，则订单收款总金额为8元。 |
--| collection.paying_amount | integer | false | 【待收金额】 用户待支付金额，完结成功后收款成功前，等于订单收款总金额total\_amount。收款成功后为0。 |
--| collection.paid_amount | integer | false | 【已收金额】 用户已支付金额，完结成功后收款成功前为0，收款成功后等于订单收款总金额total\_amount。 |
-+| collection | object | false | 【收款信息】 订单收款信息，仅在调用 [完结支付分订单](https://pay.weixin.qq.com/doc/v3/partner/4013138598.md) 后返回(若完结订单 total_amount 等于 0 元，则不返回此字段)。 |
-+| collection.state | string(32) | true | 【收款状态】<br>`USER_PAYING`：待支付<br>`USER_PAID`：已支付<br>该状态需结合state字段和state_description字段一起判断，具体可参考 [支付分订单状态流转图](https://pay.weixin.qq.com/doc/v3/partner/4012586134.md#2.3%E3%80%81%E8%AE%A2%E5%8D%95%E7%8A%B6%E6%80%81%E6%B5%81%E8%BD%AC%E5%9B%BE)。 |
-+| collection.total_amount | integer | false | 【总收款金额】<br>订单最终收款总金额，整型，单位为分，商户调用完结订单接口和修改订单金额接口传入，受服务ID风险金额上限影响，服务ID风险金额上限具体请与BD确认。<br>先免模式：total_amount<=创单risk_fund.amount(押金金额)<=服务ID风险金额上限。<br>先享模式：total_amount<=服务ID风险金额上限。<br>需满足计算条件：total_amount = 后付费项目金额(post_payments.amount总和) - 优惠项目金额(post_discounts.amount总和)，例如商户后付费项目金额总和为10元，优惠项目金额总和为2元，则订单收款总金额为8元。 |
-+| collection.paying_amount | integer | false | 【待收金额】 用户待支付金额，完结成功后收款成功前，等于订单收款总金额total_amount。收款成功后为0。 |
-+| collection.paid_amount | integer | false | 【已收金额】 用户已支付金额，完结成功后收款成功前为0，收款成功后等于订单收款总金额total_amount。 |
- | collection.details | array[object] | false | 【收款明细列表】 收款明细列表 |
- | collection.details.seq | integer | false | 【收款序号】 收款明细编号，从1开始递增。 |
- | collection.details.amount | integer | false | 【单笔收款金额】 本次实际收款金额。 |
- | collection.details.paid_type | string(32) | false | 【收款成功渠道】<br>`NEWTON`：微信支付分渠道，通过微信支付分渠道自动扣款或用户在支付分订单页主动支付后返回。<br>`MCH`：商户渠道，用户通过其他渠道支付后，商户调用[同步服务订单状态](https://pay.weixin.qq.com/doc/v3/partner/4013138975.md)接口成功后返回。<br>该状态需结合state字段和collection.state字段一起判断，具体可参考 [支付分订单状态流转图](https://pay.weixin.qq.com/doc/v3/partner/4012586134.md#2.3%E3%80%81%E8%AE%A2%E5%8D%95%E7%8A%B6%E6%80%81%E6%B5%81%E8%BD%AC%E5%9B%BE)。 |
- | collection.details.paid_time | string(32) | false | 【收款成功时间】 支付分订单支付成功时间，yyyyMMddHHmmss格式。 |
--| collection.details.transaction_id | string(64) | false | 【微信支付交易单号】 通过支付分渠道收款成功后返回的微信支付订单号(通过微信支付分渠道自动扣款或用户在支付分订单页主动支付后返回)，等于普通支付接口中的transaction\_id， [申请退款](https://pay.weixin.qq.com/doc/v3/partner/4013138987.md) 需使用该单号。 |
-+| collection.details.transaction_id | string(64) | false | 【微信支付交易单号】 通过支付分渠道收款成功后返回的微信支付订单号(通过微信支付分渠道自动扣款或用户在支付分订单页主动支付后返回)，等于普通支付接口中的transaction_id， [申请退款](https://pay.weixin.qq.com/doc/v3/partner/4013138987.md) 需使用该单号。 |
- | collection.details.promotion_detail | array[object] | false | 【优惠功能】 代金券信息，当订单支付时，有使用代金券时，该字段将返回所使用的代金券信息。 |
- | collection.details.promotion_detail.coupon_id | string(32) | true | 【券ID】 代金券id，单张代金券的编号。 |
- | collection.details.promotion_detail.name | string(64) | false | 【优惠名称】代金券名称，代金券活动的名称。 |
-@@ -78,9 +78,9 @@
- | collection.details.promotion_detail.type | string(32) | false | 【优惠类型】 代金券资金类型，优惠活动中代金券的结算资金类型，分为两种类型：<br>1、CASH：预充值-带有结算资金的代金券，会随订单结算给订单收款商户；<br>2、NOCASH：免充值-不带有结算资金的代金券，无资金结算给订单收款商户。 |
- | collection.details.promotion_detail.amount | integer | true | 【优惠券面额】 代金券优惠的金额。 |
- | collection.details.promotion_detail.stock_id | string(32) | false | 【活动ID】 单张代金券所对应的批次号。 |
--| collection.details.promotion_detail.wechatpay_contribute | integer | false | 【微信出资】 代金券有三种出资类型：微信出资、商户出资和其他出资。本参数将返回选择“微信出资类型”时的优惠券面额。<br> 1、创建代金券后默认为商户出资类型。如需使用其他两种类型，请与相关行业运营进行沟通。<br>2、在 wechatpay\_contribute、merchant\_contribute 和 other\_contribute 这三个字段中，仅有一个字段会返回出资金额。具体返回哪个字段取决于代金券批次的配置。 |
--| collection.details.promotion_detail.merchant_contribute | integer | false | 【商户出资】 代金券有三种出资类型：微信出资、商户出资和其他出资。本参数将返回选择“商户出资类型”时的优惠券面额。<br>1、创建代金券后默认为商户出资类型。如需使用其他两种类型，请与相关行业运营进行沟通。<br>2、在 wechatpay\_contribute、merchant\_contribute 和 other\_contribute 这三个字段中，仅有一个字段会返回出资金额。具体返回哪个字段取决于代金券批次的配置。 |
--| collection.details.promotion_detail.other_contribute | integer | false | 【其他出资】 代金券有三种出资类型：微信出资、商户出资和其他出资。本参数将返回选择“其他出资类型”时的优惠券面额。<br>1、创建代金券后默认为商户出资类型。如需使用其他两种类型，请与相关行业运营进行沟通。<br>2、在 wechatpay\_contribute、merchant\_contribute 和 other\_contribute 这三个字段中，仅有一个字段会返回出资金额。具体返回哪个字段取决于代金券批次的配置。 |
-+| collection.details.promotion_detail.wechatpay_contribute | integer | false | 【微信出资】 代金券有三种出资类型：微信出资、商户出资和其他出资。本参数将返回选择“微信出资类型”时的优惠券面额。<br> 1、创建代金券后默认为商户出资类型。如需使用其他两种类型，请与相关行业运营进行沟通。<br>2、在 wechatpay_contribute、merchant_contribute 和 other_contribute 这三个字段中，仅有一个字段会返回出资金额。具体返回哪个字段取决于代金券批次的配置。 |
-+| collection.details.promotion_detail.merchant_contribute | integer | false | 【商户出资】 代金券有三种出资类型：微信出资、商户出资和其他出资。本参数将返回选择“商户出资类型”时的优惠券面额。<br>1、创建代金券后默认为商户出资类型。如需使用其他两种类型，请与相关行业运营进行沟通。<br>2、在 wechatpay_contribute、merchant_contribute 和 other_contribute 这三个字段中，仅有一个字段会返回出资金额。具体返回哪个字段取决于代金券批次的配置。 |
-+| collection.details.promotion_detail.other_contribute | integer | false | 【其他出资】 代金券有三种出资类型：微信出资、商户出资和其他出资。本参数将返回选择“其他出资类型”时的优惠券面额。<br>1、创建代金券后默认为商户出资类型。如需使用其他两种类型，请与相关行业运营进行沟通。<br>2、在 wechatpay_contribute、merchant_contribute 和 other_contribute 这三个字段中，仅有一个字段会返回出资金额。具体返回哪个字段取决于代金券批次的配置。 |
- | collection.details.promotion_detail.currency | string(32) | false | 【优惠币种】 代金券金额所对应的货币种类：CNY：人民币，境内商户号仅支持人民币。 |
- | collection.details.promotion_detail.goods_detail | array[object] | false | 【单品列表】 单品列表 |
- | collection.details.promotion_detail.goods_detail.goods_id | string(32) | true | 【商品编码】 商品编码 |
-@@ -89,8 +89,8 @@
- | collection.details.promotion_detail.goods_detail.discount_amount | integer | false | 【商品优惠金额】 商品优惠金额 |
- | collection.details.promotion_detail.goods_detail.goods_remark | string(128) | false | 【商品备注】 商品备注 |
- | time_range | object | false | 【服务时间】 用于描述订单的服务开始和结束时间。 |
--| time_range.start_time | string(14) | false | 【服务开始时间】<br>1、商户提供服务的开始时间。例如，用户今天下单，商户明天提供服务，这里的时间指的是明天。<br>2、支持格式："yyyyMMddHHmmss"、"yyyyMMdd" 和 "OnAccept"。<br>传入 20091225091010 表示 2009 年 12 月 25 日 9 点 10 分 10 秒。<br>传入 20091225 表示 2009 年 12 月 25 日 0 点 0 分 0 秒。<br>传入 OnAccept 表示用户确认订单成功时间为服务开始时间。<br>3、微信支付会根据传入时间的精度进行校验：<br>如果是 yyyyMMdd 格式，校验精确到日：start\_time 必须晚于或等于商户调用创建订单接口的时间。<br>如果是 yyyyMMddHHmmss 格式，校验精确到秒：start\_time 必须晚于调用创建订单接口的时间（考虑系统时差，建议预留一定误差）。 |
--| time_range.end_time | string(14) | false | 【服务结束时间】<br>1、商户提供服务的结束时间。例如，商户明天提供服务，3天后结束服务，这里的时间指的是3天后的时间。<br>2、支持格式："yyyyMMddHHmmss"和"yyyyMMdd"。<br>传入 20091225091010 表示 2009 年 12 月 25 日 9 点 10 分 10 秒。<br>传入 20091225 表示 2009 年 12 月 25 日 0 点 0 分 0 秒。<br>3、微信支付会根据传入时间的精度进行校验：<br>如果是 yyyyMMddHH 格式，校验精确到日：end\_time 必须晚于或等于 start\_time。<br>如果是 yyyyMMddHHmmss 格式，校验精确到秒：end\_time 必须晚于 start\_time。<br>4、end\_time必须和start\_time时间格式一致，如果start\_time使用OnAccept格式则end\_time必须使用yyyyMMddHHmmss格式。 |
-+| time_range.start_time | string(14) | false | 【服务开始时间】<br>1、商户提供服务的开始时间。例如，用户今天下单，商户明天提供服务，这里的时间指的是明天。<br>2、支持格式："yyyyMMddHHmmss"、"yyyyMMdd" 和 "OnAccept"。<br>传入 20091225091010 表示 2009 年 12 月 25 日 9 点 10 分 10 秒。<br>传入 20091225 表示 2009 年 12 月 25 日 0 点 0 分 0 秒。<br>传入 OnAccept 表示用户确认订单成功时间为服务开始时间。<br>3、微信支付会根据传入时间的精度进行校验：<br>如果是 yyyyMMdd 格式，校验精确到日：start_time 必须晚于或等于商户调用创建订单接口的时间。<br>如果是 yyyyMMddHHmmss 格式，校验精确到秒：start_time 必须晚于调用创建订单接口的时间（考虑系统时差，建议预留一定误差）。 |
-+| time_range.end_time | string(14) | false | 【服务结束时间】<br>1、商户提供服务的结束时间。例如，商户明天提供服务，3天后结束服务，这里的时间指的是3天后的时间。<br>2、支持格式："yyyyMMddHHmmss"和"yyyyMMdd"。<br>传入 20091225091010 表示 2009 年 12 月 25 日 9 点 10 分 10 秒。<br>传入 20091225 表示 2009 年 12 月 25 日 0 点 0 分 0 秒。<br>3、微信支付会根据传入时间的精度进行校验：<br>如果是 yyyyMMddHH 格式，校验精确到日：end_time 必须晚于或等于 start_time。<br>如果是 yyyyMMddHHmmss 格式，校验精确到秒：end_time 必须晚于 start_time。<br>4、end_time必须和start_time时间格式一致，如果start_time使用OnAccept格式则end_time必须使用yyyyMMddHHmmss格式。 |
- | time_range.start_time_remark | string(20) | false | 【服务开始时间备注】 当有传入服务开始时间时，可添加备注说明，不超过20个字符。 |
- | time_range.end_time_remark | string(20) | false | 【服务结束时间备注】 当有传入服务结束时间时，可添加备注说明，不超过20个字符。 |
- | location | object | false | 【服务位置】 用于描述用户使用服务的地理位置 |
-@@ -98,8 +98,8 @@
- | location.end_location | string(20) | false | 【服务结束地点】用户结束使用服务的地点，不超过20个字符。 |
- | attach | string(256) | false | 【商户数据包】 商户在创建订单时传入的自定义数据包，用户不可见。用于存放订单的商户自定义数据，需要先进行urlencode编码，总长度不超过256字符。 [确认订单回调通知](https://pay.weixin.qq.com/doc/v3/partner/4012586137.md) 和 [支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4012586136.md) 时会回传该字段给商户。 |
- | notify_url | string(256) | false | 【商户回调地址】 商户接收 [确认订单回调通知](https://pay.weixin.qq.com/doc/v3/partner/4012586137.md) 和 [支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4012586136.md) 的地址，创单时传入，需按照 [notify-url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 |
--| openid | string(128) | false | 【用户标识】用户在服务商appid下的唯一标识(不传sub\_appid的情况下返回)。 |
--| sub_openid | string(128) | false | 【用户标识】用户在子商户sub\_appid下的唯一标识(传了sub\_appid的情况下返回)。 |
-+| openid | string(128) | false | 【用户标识】用户在服务商appid下的唯一标识(不传sub_appid的情况下返回)。 |
-+| sub_openid | string(128) | false | 【用户标识】用户在子商户sub_appid下的唯一标识(传了sub_appid的情况下返回)。 |
- | order_id | string(64) | false | 【微信支付服务订单号】 支付分订单在微信侧的唯一标识，31位数字，开头由1000000000+年月日组成。 |
- ## 错误码
- 
-@@ -107,23 +107,23 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012082324.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012082324.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | INVALID\_ORDER\_STATE | 单据状态错误 | 确认操作是否符合流程 |
--| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 请确认相同单号是否使用了不同的参数 |
--| 400 | ORDER\_CANCELED | 单据已取消 | 当前状态无需操作 |
--| 400 | ORDER\_DONE | 订单已完成 | 当前状态无需操作 |
--| 403 | NO\_AUTH | 商户信息不合法 | 登录服务商平台核对，传入正确信息 |
--| 404 | ORDER\_NOT\_ EXIST | 订单不存在 | 确认入参，传入正确单据 |
--| 429 | FREQUENCY\_LIMITED | 频率超限 | 请求量不要超过接口调用频率限制 |
--| 500 | SYSTEM\_ERROR | 系统错误 | 5开头的状态码都为系统问题，请使用相同参数稍后重新调用 |
-+| 400 | INVALID_ORDER_STATE | 单据状态错误 | 确认操作是否符合流程 |
-+| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 请确认相同单号是否使用了不同的参数 |
-+| 400 | ORDER_CANCELED | 单据已取消 | 当前状态无需操作 |
-+| 400 | ORDER_DONE | 订单已完成 | 当前状态无需操作 |
-+| 403 | NO_AUTH | 商户信息不合法 | 登录服务商平台核对，传入正确信息 |
-+| 404 | ORDER_NOT_ EXIST | 订单不存在 | 确认入参，传入正确单据 |
-+| 429 | FREQUENCY_LIMITED | 频率超限 | 请求量不要超过接口调用频率限制 |
-+| 500 | SYSTEM_ERROR | 系统错误 | 5开头的状态码都为系统问题，请使用相同参数稍后重新调用 |
- 
- 请求示例
- 
-@@ -147,12 +147,14 @@
-   "service_introduction" : "XX充电宝",
-   "state" : "CREATED",
-   "state_description" : "MCH_COMPLETE",
--  "post_payments" : {
--    "name" : "就餐费用",
--    "amount" : 40000,
--    "description" : "就餐人均100元",
--    "count" : 4
--  },
-+  "post_payments" : [
-+    {
-+      "name" : "就餐费用",
-+      "amount" : 40000,
-+      "description" : "就餐人均100元",
-+      "count" : 4
-+    }
-+  ],
-   "post_discounts" : [
-     {
-       "name" : "满20减1元",
-```
-
-### 申请退款
-- ID: `4013138987`
-- 路径: 微信支付分 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4013138987.md
-- 更新时间变更: 2024-12-06 08:29:26 -> 2026-12-23 08:17:59
-- 本地文件: `pages/4013138987.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2024.12.06
-+>更新时间：2026.12.23
- 
- 在交易完成后的一年内（以支付成功时间为起点+365天计算），若因用户或子商户（也叫特约商户）方面导致需进行订单退款，服务商可通过此接口将支付金额的全部或部分原路退还至用户。
- 
-@@ -40,10 +40,10 @@
- | --- |  --- | --- | --- |
- | sub_mchid | string(32) | true | 【子商户号】服务商下的子商户商户号，普通服务商使用 [特约商户进件](https://pay.weixin.qq.com/doc/v3/partner/4012719997.md) 生成，平台收付通服务商使用 [二级商户进件](https://pay.weixin.qq.com/doc/v3/partner/4012713017.md) 生成。 |
- | transaction_id | string(32) | true | 【微信交易订单号】 微信支付分扣款单的唯一标识，非0元结单且支付分渠道扣款成功后[支付成功回调](https://pay.weixin.qq.com/doc/v3/partner/4012586136.md)和[查询支付分订单](https://pay.weixin.qq.com/doc/v3/partner/4013138559.md)返回的收款信息明细collection.details中包含该字段。 |
--| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母\_-&#124;\*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
-+| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母_-&#124;*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
- | reason | string(80) | false | 【退款原因】 若商户传入了退款原因，该字段将显示在用户接收到的退款消息通知中。<br>注意：若订单部分退款且退款金额≤1元，则不会在退款消息中体现退款原因。 |
--| notify_url | string(256) | false | 【退款结果回调url】<br>商户异步接收 [退款结果通知](https://pay.weixin.qq.com/doc/v3/partner/4012586138.md) 的回调地址，通知url必须为外网可访问的url，不能携带参数，如果申请退款参数中传了notify\_url，则服务商平台上配置的退款回调地址将不会生效，优先回调当前传的这个地址。需按照 [notify-url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 |
--| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li></ul> |
-+| notify_url | string(256) | false | 【退款结果回调url】<br>商户异步接收 [退款结果通知](https://pay.weixin.qq.com/doc/v3/partner/4012586138.md) 的回调地址，通知url必须为外网可访问的url，不能携带参数，如果申请退款参数中传了notify_url，则服务商平台上配置的退款回调地址将不会生效，优先回调当前传的这个地址。需按照 [notify-url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 |
-+| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li><li>`PREPAID`: 仅对预付订单退款适用，指定从未结算资金出资。</li></ul> |
- | amount | object | true | 【金额信息】 订单金额信息 |
- | amount.refund | integer | true | 【退款金额】 退款金额，币种的最小单位，只能为整数，不能超过原订单支付金额。 |
- | amount.from | array[object] | false | 【退款出资账户及金额】申请退款时传的出资账户类型及出资金额。 |
-@@ -66,7 +66,7 @@
- | --- |  --- | --- | --- |
- | refund_id | string(32) | true | 【微信支付退款订单号】申请退款受理成功时，该笔退款单在微信支付侧生成的唯一标识，由数字组成，50或52开头。 |
- | out_refund_no | string(64) | true | 【商户退款单号】 服务商申请退款时传的服务商系统内部退款单号。 |
--| transaction_id | string(32) | true | 【微信交易订单号】 微信支付分扣款单的唯一标识，非0元结单且支付分渠道扣款成功后[支付成功回调](https://pay.weixin.qq.com/doc/v3/partner/4012586136.md)和[查询支付分订单](https://pay.weixin.qq.com/doc/v3/partner/4013138559.md)返回的收款信息明细collection.details中包含该字段。<br>transaction\_id和out\_trade\_no二选一填写，建议商户都通过transaction\_id申请退款。 |
-+| transaction_id | string(32) | true | 【微信交易订单号】 微信支付分扣款单的唯一标识，非0元结单且支付分渠道扣款成功后[支付成功回调](https://pay.weixin.qq.com/doc/v3/partner/4012586136.md)和[查询支付分订单](https://pay.weixin.qq.com/doc/v3/partner/4013138559.md)返回的收款信息明细collection.details中包含该字段。<br>transaction_id和out_trade_no二选一填写，建议商户都通过transaction_id申请退款。 |
- | out_trade_no | string(32) | true | 【商户订单号】 支付分轮询扣款时生成的商户订单号。 |
- | channel | string | true | 【退款渠道】 订单退款渠道<br>以下枚举：<br><ul><li>`ORIGINAL`: 原路退款</li><li>`BALANCE`: 退回到余额</li><li>`OTHER_BALANCE`: 原账户异常退到其他余额账户</li><li>`OTHER_BANKCARD`: 原银行卡异常退到其他银行卡(发起异常退款成功后返回)</li></ul> |
- | user_received_account | string(64) | true | 【退款入账账户】 取当前退款单的退款入账方，有以下几种情况：<br>1）退回银行卡：{银行名称}{卡类型}<br>2）退回支付用户零钱:支付用户零钱<br>3）退还商户:商户基本账户商户结算银行账户<br>4）退回支付用户零钱通:支付用户零钱通<br>5）退回支付用户银行电子账户:支付用户银行电子账户<br>6）退回支付用户零花钱:支付用户零花钱<br>7）退回用户经营账户:用户经营账户<br>8）退回支付用户来华零钱包:支付用户来华零钱包<br>9）退回企业支付商户:企业支付商户<br>10）退回支付用户小金罐:支付用户小金罐<br>11）退回支付用户分付:支付用户分付<br>12）退回微银通:{银行名称}微银通 |
-@@ -106,23 +106,23 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012082324.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012082324.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 403 | NOT\_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
--| 403 | USER\_ACCOUNT\_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
--| 429 | FREQUENCY\_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 403 | NOT_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
-+| 403 | USER_ACCOUNT_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
-+| 429 | FREQUENCY_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-@@ -169,7 +169,7 @@
-     {
-       "promotion_id" : "109519",
-       "scope" : "SINGLE",
--      "type" : "DISCOUNT",
-+      "type" : "CASH",
-       "amount" : 5,
-       "refund_amount" : 100,
-       "goods_detail" : [
-```
-
-### 查询退款
-- ID: `4013139077`
-- 路径: 微信支付分 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4013139077.md
-- 更新时间变更: 2024-12-06 08:29:26 -> 2026-12-23 08:22:28
-- 本地文件: `pages/4013139077.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2024.12.06
-+>更新时间：2026.12.23
- 
- 提交退款申请后，推荐间隔1分钟调用该接口轮询一次退款状态，若超过5分钟仍是退款处理中状态，建议开始逐步衰减轮询频率(比如之后间隔5分钟、10分钟、20分钟、30分钟……轮询一次)。
- 
-@@ -6,7 +6,7 @@
- 
- 1、退款有一定延时，零钱支付的订单退款一般5分钟内到账，银行卡支付的订单退款一般1-3个工作日到账。
- 
--2、同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY\_LIMITED频率限制报错可间隔1分钟再重试查询。
-+2、同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY_LIMITED频率限制报错可间隔1分钟再重试查询。
- 
- 
- 
-@@ -15,7 +15,7 @@
- 
- 支持商户：【普通服务商】
- 
--请求方式：【GET】/v3/refund/domestic/refunds/{out\_refund\_no}
-+请求方式：【GET】/v3/refund/domestic/refunds/{out_refund_no}
- 
- 请求域名：【主域名】https://api.mch.weixin.qq.com 使用该域名将访问就近的接入点
- 
-@@ -85,19 +85,19 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012082324.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012082324.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 退款单查询失败 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 退款单查询失败 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 退款申请
-- ID: `4012760545`
-- 路径: 微信支付分停车服务 > API列表 > 退款
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4012760545.md
-- 更新时间变更: 2025-04-07 01:50:02 -> 2026-12-23 08:08:17
-- 本地文件: `pages/4012760545.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2025.04.07
-+>更新时间：2026.12.23
- 
- 在交易完成后的一年内（以支付成功时间为起点+365天计算），若因用户或子商户（也叫特约商户）方面导致需进行订单退款，服务商可通过此接口将支付金额的全部或部分原路退还至用户。详细介绍参考：[订单退款-产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md)。
- 
-@@ -38,13 +38,13 @@
- ### Body 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub\_mchid。 |
--| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction\_id和out\_trade\_no必须二选一进行传参。 |
--| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母\_-&#124;\*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
-+| sub_mchid | string(32) | true | 【子商户号】服务商下单时传入的子商户号sub_mchid。 |
-+| transaction_id | string(32) | false | 【微信支付订单号】微信支付侧订单的唯一标识，订单支付成功后，[查询订单](https://pay.weixin.qq.com/doc/v3/partner/4013080235.md)和[支付成功回调通知](https://pay.weixin.qq.com/doc/v3/partner/4013080237.md)会返回该参数。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_trade_no | string(32) | false | 【商户订单号】 服务商下单时传入的服务商系统内部订单号。<br>transaction_id和out_trade_no必须二选一进行传参。 |
-+| out_refund_no | string(64) | true | 【商户退款单号】 服务商系统内部的退款单号，服务商系统内部唯一，只能是数字、大小写字母_-&#124;*@ ，同一商户退款单号多次请求只退一笔。不可超过64个字节数。 |
- | reason | string(80) | false | 【退款原因】 若商户传入，会在下发给用户的退款消息中体现退款原因，不可超过80个字节长度。<br>注意：若订单退款金额≤1元，且属于部分退款，则不会在退款消息中体现退款原因。参考 [退款通知UI示意图](https://pay.weixin.qq.com/doc/v3/partner/4013080622.md#1%E3%80%81%E4%BA%A7%E5%93%81%E6%A6%82%E8%BF%B0) |
--| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify\_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify\_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
--| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li></ul> |
-+| notify_url | string(256) | false | 【退款结果回调url】异步接收微信支付退款结果通知的回调地址，需按照 [notify_url填写注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md) 规范填写。 如果参数中传了notify_url，则服务商平台上配置的回调地址（服务商平台-交易中心-退款管理-退款配置）将不会生效，优先回调当前传的这个地址。 |
-+| funds_account | string | false | 【退款资金来源】 若传递此参数则使用对应的资金账户退款。<br>可选取值：<br><ul><li>`AVAILABLE`: 仅对旧资金流商户适用(请参考 [旧资金流介绍](https://kf.qq.com/faq/161223N7fi2E161223EvY3Ir.html) 区分)，传此枚举指定从可用余额账户出资，否则默认使用未结算资金退款。</li><li>`UNSETTLED`: 仅对出行预付押金退款适用，指定从未结算资金出资。</li><li>`PREPAID`: 仅对预付订单退款适用，指定从未结算资金出资。</li></ul> |
- | amount | object | true | 【金额信息】订单金额信息 |
- | amount.refund | integer | true | 【退款金额】 退款金额，币种的最小单位，只能为整数，不能超过原订单支付金额。 |
- | amount.from | array[object] | false | 【退款出资账户及金额】退款需从指定账户出资时，可传递该参数以指定出资金额（币种最小单位，仅限整数）。<br>多账户出资退款需满足：1、未开通退款支出分离功能；2、订单为待分账或分账中的分账订单。<br>传递参数需确保：1、基本账户可用与不可用余额之和等于退款金额；2、账户类型不重复。不符条件将返回错误。 |
-@@ -107,23 +107,23 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 403 | NOT\_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
--| 403 | USER\_ACCOUNT\_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
--| 429 | FREQUENCY\_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 此状态代表退款申请失败，商户可根据具体的错误提示做相应的处理。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 403 | NOT_ENOUGH | 余额不足 | 此状态代表退款申请失败，商户账户余额不足。 |
-+| 403 | USER_ACCOUNT_ABNORMAL | 退款请求失败 | 此状态代表退款申请失败，商户可自行处理退款。 |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 订单号不存在 | 请检查你的订单号是否正确且是否已支付，未支付的订单不能发起退款 |
-+| 429 | FREQUENCY_LIMITED | 频率限制 | 该笔退款为受理中，请调用查单接口确认或降低频率原单重试，重试请勿更换单号 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 查询单笔退款（通过商户退款单号）
-- ID: `4012760554`
-- 路径: 微信支付分停车服务 > API列表 > 退款
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4012760554.md
-- 更新时间变更: 2025-04-07 01:49:56 -> 2026-12-24 02:46:41
-- 本地文件: `pages/4012760554.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,10 +1,10 @@
-->更新时间：2025.04.07
-+>更新时间：2026.12.24
- 
- 提交退款申请后，推荐每间隔1分钟调用该接口查询一次退款状态，若超过5分钟仍是退款处理中状态，建议开始逐步衰减查询频率(比如之后间隔5分钟、10分钟、20分钟、30分钟……查询一次)。
- 
- 1. 退款有一定延时，零钱支付的订单退款一般5分钟内到账，银行卡支付的订单退款一般1-3个工作日到账。
- 
--2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY\_LIMITED频率限制报错可间隔1分钟再重试查询。
-+2. 同一服务商商户号查询退款频率限制为300qps，如返回FREQUENCY_LIMITED频率限制报错可间隔1分钟再重试查询。
- 
- 
- 
-@@ -14,7 +14,7 @@
- 
- 支持商户：【普通服务商】
- 
--请求方式：【GET】/v3/refund/domestic/refunds/{out\_refund\_no}
-+请求方式：【GET】/v3/refund/domestic/refunds/{out_refund_no}
- 
- 请求域名：【主域名】https://api.mch.weixin.qq.com 使用该域名将访问就近的接入点
- 
-@@ -34,7 +34,7 @@
- ### Query 参数
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
--| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub\_mchid。 |
-+| sub_mchid | string(32) | true | 【子商户号（也叫特约商户号）】服务商下单时传入的子商户号sub_mchid。 |
- ## 应答参数
- 
- 200 OK
-@@ -83,19 +83,19 @@
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
--| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
--| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
--| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
-+| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
-+| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
-+| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012365875.md) |
-+| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
- 
- ### 业务错误码
- 
- | 状态码 | 错误码 | 描述 | 解决方案 |
- | --- | --- | --- | --- |
--| 401 | SIGN\_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
--| 404 | MCH\_NOT\_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
--| 404 | RESOURCE\_NOT\_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
--| 500 | SYSTEM\_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
-+| 401 | SIGN_ERROR | 签名错误 | 请检查签名参数和方法是否都符合签名算法要求，参考：[如何生成签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#1.1-%E8%AF%B7%E6%B1%82%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E6%8E%A5%E5%8F%A3) |
-+| 404 | MCH_NOT_EXISTS | MCHID不存在 | 请检查商户号是否正确，商户号获取方式请参考[服务商模式开发必要参数说明](https://pay.weixin.qq.com/doc/v3/partner/4013080340.md) |
-+| 404 | RESOURCE_NOT_EXISTS | 退款单不存在 | 请检查商户退款单号是否有误以及订单状态是否正确，如：未支付 |
-+| 500 | SYSTEM_ERROR | 系统超时 | 请不要更换商户退款单号，请使用相同参数再次调用API。 |
- 
- 请求示例
- 
-```
-
-### 产品介绍
-- ID: `4016111064`
-- 路径: 投放计划
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4016111064.md
-- 更新时间变更: 2026-11-10 07:21:18 -> 2026-12-23 07:02:30
-- 本地文件: `pages/4016111064.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.11.10
-+>更新时间：2026.12.23
- 
- 针对服务商模式可通过以下三种方式进行投放计划的配置
  
 ```
 
 ### 开发指引
-- ID: `4071591111`
-- 路径: 投放计划
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4071591111.md
-- 更新时间变更: 2026-12-17 08:42:57 -> 2026-12-23 07:00:59
-- 本地文件: `pages/4071591111.md`
+- ID: `4015792556`
+- 路径: 微信电子发票
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4015792556.md
+- 更新时间变更: 2026-07-27 08:21:58 -> 2026-12-24 07:01:07
+- 本地文件: `pages/4015792556.md`
 
 ```diff
 --- old.md
 +++ new.md
 @@ -1,4 +1,4 @@
-->更新时间：2026.12.17
-+>更新时间：2026.12.23
- 
- ## 1、开发前准备
- 
-@@ -88,7 +88,7 @@
- 
- 2、支持选择复用商品券/批次配置或自定义投放规则：选择复用时，系统将自动同步商品券的名称、投放时间、库存及限领配置，且投放中批次库存变化会自动同步；选择自定义时，由商户按需配置投放时间、库存及限领规则。
- 
--3、关联的商品券/批次、是否复用配置及投放开始时间等核心属性创建后均不可修改，请在提交前确认准确，部分字段创建后不可修改，具体支持修改的字段及限制请参考 [更新投放计划](https://pay.weixin.qq.com/doc/brand/4018381209.md) 接口文档。
-+3、关联的商品券/批次、是否复用配置及投放开始时间等核心属性创建后均不可修改，请在提交前确认准确，部分字段创建后不可修改，具体支持修改的字段及限制请参考 [更新投放计划](https://pay.weixin.qq.com/doc/v3/partner/4016184594.md) 接口文档。
- 
- 4、创建成功后投放计划将进入平台审核，审核通过且到达投放开始时间后自动开始投放。
- 
-@@ -209,12 +209,15 @@
-   state "AUDIT_PROCESSING" as S0
-   state "AUDIT_PASSED" as S1
-   state "AUDIT_REJECTED" as S2
--  [*] --> S0 : 创建并提交审核
-+  state "AUDIT_INITIAL" as S3
-   S0 --> S2 : 审批拒绝
-   S1 --> S0 : 修改 plan_name 或券变更重审
-   S2 --> S0 : 更新后重新提交审核
-   S2 --> S1
-   S0 --> S1 : 审批通过
-+  S3 --> S0 : 提交审核
-+  [*] --> S0 : 创建并提交审核
-+  [*] --> S3 : 创建并保存草稿
- ```
- 
- 1、服务商调用「 [创建投放计划](https://pay.weixin.qq.com/doc/v3/partner/4016184554.md)」接口提交审核后，审批状态流转为"审批中"（audit_state：AUDIT_PROCESSING）。
-```
-
-### 分页查询投放计划列表
-- ID: `4016184563`
-- 路径: 投放计划 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4016184563.md
-- 更新时间变更: 2026-12-11 07:35:14 -> 2026-12-23 06:50:17
-- 本地文件: `pages/4016184563.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.12.11
-+>更新时间：2026.12.23
- 
- 分页查询投放计划列表
- 
-@@ -34,7 +34,7 @@
- | page_size | integer | false | 【分页大小】 批量查询下每页的数量，最大不超过50。不填默认为10。 |
- | offset | integer | false | 【offset】 该次请求资源的起始位置。第一页从0开始 |
- | plan_state | string | false | 【投放计划状态】 不填写表示查询所有状态的投放计划，填写表示查询特定状态的投放计划。已终止、已过期是终态。<br>可选取值<br><ul><li>`CREATED`:  创建成功</li><li>`TERMINATED`:  已终止</li><li>`EXPIRED`:  已过期</li><li>`DELIVERING`:  投放中</li><li>`PAUSED`:  已暂停</li></ul> |
--| audit_state | string | false | 【投放计划审核状态】 不填写表示查询所有审核状态的投放计划，填写则表示查询特定状态的投放计划。<br>可选取值<br><ul><li>`AUDIT_INITIAL`:  初始化</li><li>`AUDIT_PROCESSING`:  审批中</li><li>`AUDIT_PASSED`:  审批通过</li><li>`AUDIT_REJECTED`:  审批拒绝</li></ul> |
-+| audit_state | string | false | 【投放计划审核状态】 不填写表示查询所有审核状态的投放计划，填写则表示查询特定状态的投放计划。<br>可选取值<br><ul><li>`AUDIT_INITIAL`:  待提审</li><li>`AUDIT_PROCESSING`:  审批中</li><li>`AUDIT_PASSED`:  审批通过</li><li>`AUDIT_REJECTED`:  审批拒绝</li></ul> |
- | plan_id | string | false | 【投放计划ID】 投放计划ID，如果填入该字段，则只返回该ID对应的投放计划 |
- ## 应答参数
- 
-```
-
-### 投放计划状态变更通知
-- ID: `4016168699`
-- 路径: 投放计划 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4016168699.md
-- 更新时间变更: 2026-03-23 07:44:52 -> 2026-12-23 06:51:46
-- 本地文件: `pages/4016168699.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,8 +1,8 @@
-->更新时间：2026.03.23
-+>更新时间：2026.12.23
- 
- ## 一、回调描述
- 
--投放计划创建后，如果设置了回调地址，当投放计划的状态 plan\_state 或者审批状态 audit\_state 发生变更时，会回调给服务商。
-+投放计划创建后，如果设置了回调地址，当投放计划的状态 plan_state 或者审批状态 audit_state 发生变更时，会回调给服务商。
- 
- 回调地址设置方式： 回调地址通过【[设置投放计划回调地址](https://pay.weixin.qq.com/doc/v3/partner/4016184598.md)】接口中的 `notify_url` 参数设置，回调地址的设置规范请参考文档：[回调通知注意事项](https://pay.weixin.qq.com/doc/v3/partner/4012082570.md)。
- 
-@@ -25,13 +25,13 @@
- | --- |  --- | --- | --- |
- | id | string(36) | true | 【通知ID】通知的唯一ID。 |
- | create_time | string(32) | true | 【通知创建时间】通知创建的时间，遵循 [RFC3339](https://datatracker.ietf.org/doc/html/rfc3339) 标准格式(如：2015-05-20T13:29:35+08:00)。 |
--| event_type | string(32) | true | 【通知类型】投放计划回调通知类型，枚举值：<br>DELIVERY\_PLAN.CHANGE：投放计划变更 |
-+| event_type | string(32) | true | 【通知类型】投放计划回调通知类型，枚举值：<br>DELIVERY_PLAN.CHANGE：投放计划变更 |
- | resource_type | string(32) | true | 【通知数据类型】通知的资源数据类型，为encrypt-resource。 |
- | resource | object | true | 【通知资源数据】通知资源数据。 |
--| resource.algorithm | string(32) | true | 【加密算法类型】对开启结果数据进行加密的加密算法，目前只支持AEAD\_AES\_256\_GCM。 |
-+| resource.algorithm | string(32) | true | 【加密算法类型】对开启结果数据进行加密的加密算法，目前只支持AEAD_AES_256_GCM。 |
- | resource.ciphertext | string | true | 【数据密文】Base64编码后的开启/停用结果数据密文。 |
- | resource.associated_data | string(16) | false | 【附加数据】附加数据。 |
--| resource.original_type | string(16) | true | 【原始回调类型】原始回调类型，为delivery\_plan。 |
-+| resource.original_type | string(16) | true | 【原始回调类型】原始回调类型，为delivery_plan。 |
- | resource.nonce | string(16) | true | 【随机串】加密使用的随机串。 |
- | summary | string(64) | true | 【回调摘要】回调摘要 |
- 
-@@ -71,7 +71,7 @@
- 
- 验签需使用请求头中的【Wechatpay-Timestamp】、【Wechatpay-Nonce】以及请求主体中JSON格式的通知参数构建出验签串，然后使用【Wechatpay-Serial】对应的[微信支付平台证书](https://pay.weixin.qq.com/doc/v3/partner/4012073044.md)/[微信支付公钥](https://pay.weixin.qq.com/doc/v3/partner/4012925323.md)对验签串和【Wechatpay-Signature】进行验签，确保接收的回调内容是来自微信支付。
- 
--商户可通过HTTP头"Wechatpay-Serial"中的证书序列号判断选择对应的证书验签，微信支付公钥的序列号固定采用"PUB\_KEY\_ID\_数字串"格式（例如：PUB\_KEY\_ID\_3000000001），若请求头中的序列号不符合该格式，则应使用平台证书进行验签。
-+商户可通过HTTP头"Wechatpay-Serial"中的证书序列号判断选择对应的证书验签，微信支付公钥的序列号固定采用"PUB_KEY_ID_数字串"格式（例如：PUB_KEY_ID_3000000001），若请求头中的序列号不符合该格式，则应使用平台证书进行验签。
- 
- 详细验签步骤请参考：[如何验证签名](https://pay.weixin.qq.com/doc/v3/partner/4012365870.md#2.-%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E9%9C%80%E8%A6%81%E9%AA%8C%E7%AD%BE%EF%BC%9F%E5%A6%82%E4%BD%95%E9%AA%8C%E7%AD%BE%EF%BC%9F)
- 
-@@ -149,9 +149,9 @@
- 
- 1. 获取服务商平台上设置的APIv3密钥，设置APIv3密钥可参考文档：[APIv3密钥设置方法](https://kf.qq.com/faq/180830E36vyQ180830AZFZvu.html)；
- 
--2. 通过回调通知参数resource.algorithm确认加密算法（目前仅支持AEAD\_AES\_256\_GCM，算法的接口细节，请参考：[rfc5116](https://datatracker.ietf.org/doc/html/rfc5116)）。
-+2. 通过回调通知参数resource.algorithm确认加密算法（目前仅支持AEAD_AES_256_GCM，算法的接口细节，请参考：[rfc5116](https://datatracker.ietf.org/doc/html/rfc5116)）。
- 
--3. 使用APIv3密钥与回调通知参数resource.nonce和resource.associated\_data，对数据密文resource.ciphertext进行解密，最终可得到JSON格式的业务信息。
-+3. 使用APIv3密钥与回调通知参数resource.nonce和resource.associated_data，对数据密文resource.ciphertext进行解密，最终可得到JSON格式的业务信息。
- 
- 
- 解密示例代码可参考文档：[如何解密回调报文](https://pay.weixin.qq.com/doc/v3/partner/4012082320.md)
-@@ -167,7 +167,7 @@
- | --- |  --- | --- | --- |
- | plan_id | string(40) | true | 【投放计划ID】 投放计划的唯一标识，由微信支付生成 |
- | plan_state | string(40) | true | 【投放计划当前状态】 投放计划当前的状态<br>可选取值<br><ul><li>`CREATED`: 创建成功</li><li>`DELIVERING`: 投放中</li><li>`PAUSED`: 已暂停</li><li>`TERMINATED`: 已终止</li><li>`EXPIRED`: 已过期</li></ul> |
--| audit_state | string(40) | true | 【投放计划当前审核状态】投放计划当前的审核状态<br>可选取值<br><ul><li>`PROCESSING`: 审核中</li><li>`PASSED`: 审核通过</li><li>`REJECTED`: 审核驳回</li></ul> |
-+| audit_state | string(40) | true | 【投放计划当前审核状态】投放计划当前的审核状态<br>可选取值<br><ul><li>`INITIAL`: 待提审</li><li>`PROCESSING`: 审核中</li><li>`PASSED`: 审核通过</li><li>`REJECTED`: 审核驳回</li></ul> |
- | change_reason | string | true | 【变更原因】投放计划状态变更的原因 |
- | modify_time | string | true | 【修改时间】投放计划当前状态的修改时间，遵循[rfc3339](https://datatracker.ietf.org/doc/html/rfc3339)标准格式，格式为YYYY-MM-DDTHH:mm:ss+TIMEZONE，YYYY-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
- 
-```
-
-### 创建商品券
-- ID: `4016434630`
-- 路径: 商品券（多次优惠） > API列表 > 商品券管理
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4016434630.md
-- 更新时间变更: 2025-12-31 07:51:33 -> 2026-12-23 09:29:39
-- 本地文件: `pages/4016434630.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2025.12.31
-+>更新时间：2026.12.23
- 
- 服务商可以通过该接口为品牌创建商品券和批次组。微信支付创建成功后，会返回此次创建的商品券、批次组。品牌方可在【经营平台】上配置【活动】对商品券进行投放。
- 
-@@ -31,26 +31,26 @@
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
- | out_request_no | string(40) | true | 【创建请求单号】 品牌创建商品券的请求流水号，品牌侧需保持唯一性，可使用 数字、大小写字母、下划线 `_`、短横线 `-` 组成，长度在6-40个字符之间 |
--| scope | string | true | 【优惠范围】 商品券的优惠范围<br>可选取值<br><ul><li>`ALL`:  全场商品可用券，此时券类型 `type` 仅可配置为 `NORMAL` 或 `DISCOUNT`</li><li>`SINGLE`:  部分商品可用券，此时券类型 `type` 配置不受限制，即可配置为 `NORMAL`、 `DISCOUNT` 或 `EXCHANGE`</li></ul> |
-+| scope | string | true | 【优惠范围】 商品券的优惠范围<br>可选取值<br><ul><li>`ALL`:  全场商品可用券，此时券类型 `type` 仅可配置为 `NORMAL` 或 `DISCOUNT`</li><li>`SINGLE`:  部分商品可用券，此时券类型 `type` 配置不受限制，即可配置为 `NORMAL`、 `DISCOUNT` 或 `EXCHANGE`</li><li>`CATEGORY`:  品类券。适用于商户对某一品类商品提供优惠的场景；系统侧不维护商品/品类清单，具体可用商品范围由商户在 `display_info` 描述、图片等字段中向用户告知，并在核销时由商户自行判定。此时券类型 `type` 仅可配置为 `NORMAL` 或 `DISCOUNT`</li></ul> |
- | type | string | true | 【商品券类型】 商品券的优惠类型<br>可选取值<br><ul><li>`NORMAL`:  满减券</li><li>`DISCOUNT`:  折扣券</li><li>`EXCHANGE`:  兑换券， `scope` 优惠范围为 `SINGLE` 时可选</li></ul> |
- | usage_mode | string | true | 【使用模式】 商品券使用模式<br><ul><li>`PROGRESSIVE_BUNDLE`:  多次优惠，由一组批次组成，每阶梯次序对应一个批次。用户按顺序使用，每次核销后发放下一张券，直到用完为止</li></ul> |
- | progressive_bundle_usage_info | object | true | 【多次优惠模式信息】 多次优惠模式配置信息 |
- | progressive_bundle_usage_info.count | integer | true | 【可使用次数】 多次优惠领取后用户可使用次数，最少3次，最多15次 |
- | progressive_bundle_usage_info.interval_days | integer | false | 【多次优惠使用间隔天数】 多次优惠多次使用之间需要间隔的天数，最高7天。例如：<br><ul><li>间隔 `0` 天表示不限制，使用后当天仍然可以继续使用下一次优惠</li><li>间隔 `1` 天表示使用后当天不再可用，下一次优惠需要等到次日 00:00:00 才能使用</li><li>间隔 `2` 天表示使用后当天和次日不再可用，下一次优惠需要等到第三天 00:00:00 才能使用</li><li>依此类推……</li></ul><br>默认情况下为 `0` 天，即不限制，使用后当天仍然可以继续使用下一次优惠 |
- | display_info | object | true | 【展示信息】 商品券展示信息，展示结果可参考 [商品券示意图(多次优惠模式)](https://pay.weixin.qq.com/doc/v3/partner/4016438787.md#2.1%E3%80%81%E5%95%86%E5%93%81%E5%88%B8%E6%A8%A1%E5%BC%8F) |
--| display_info.name | string(15) | true | 【商品券名称】 商品券名称，长度为3-15个UTF-8字符 |
--| display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
--| display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
--| display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
--| display_info.original_price | integer | false | 【商品原价】单位为分，用于对外展示，默认为 0，最大为 10000000。不填写时默认为 0 |
-+| display_info.name | string(25) | true | 【商品券名称】 商品券名称，长度为3-25个UTF-8字符 |
-+| display_info.image_url | string | false | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br>不填时，平台将根据商品券信息同步生成图片，并在应答中返回：<br><ul><li>`scope` 为 `ALL` 或 `CATEGORY` 时，以品牌元素与优惠信息拼接生成</li><li>`scope` 为 `SINGLE` 时，根据单品信息生成</li></ul><br>图片生成失败时本次创建失败，可稍后重试或自行上传图片。<br>自行上传图片时：<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
-+| display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
-+| display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
-+| display_info.original_price | integer | false | 【商品原价】 单位为分，用于对外展示，最大为 10000000。不填写时默认为 0 |
- | display_info.combo_package_list | array[object] | false | 【适用商品组合】 当 `scope` 为 `SINGLE` 必填，用于对外展示，其他优惠范围选填。最多配置 50 个组合 |
--| display_info.combo_package_list.name | string(15) | true | 【适用商品名】 长度不超过15个UTF-8字符 |
-+| display_info.combo_package_list.name | string(25) | true | 【适用商品名】 长度不超过25个UTF-8字符 |
- | display_info.combo_package_list.pick_count | integer | true | 【可选单品数量】 用户可以从 `choice_list` 中选择的选项数量，例如 10 选 3，则这里填 3 |
--| display_info.combo_package_list.choice_list | array[object] | true | 【单品列表】 套餐内包含的选项列表，记录每个单品的信息，最多99个单品 |
--| display_info.combo_package_list.choice_list.name | string(15) | true | 【单品名称】 长度不超过15个UTF-8字符 |
--| display_info.combo_package_list.choice_list.price | integer | true | 【单品价格】 单位为分 |
-+| display_info.combo_package_list.choice_list | array[object] | true | 【单品列表】 套餐内包含的选项列表，记录每个单品的信息，最多99个单品，且不能少于设置的 `pick_count` 数量 |
-+| display_info.combo_package_list.choice_list.name | string(25) | true | 【单品名称】 长度不超过25个UTF-8字符 |
-+| display_info.combo_package_list.choice_list.price | integer | true | 【单品价格】 单位为分，必须大于0。 |
- | display_info.combo_package_list.choice_list.count | integer | true | 【单品数量】 最多99个 |
--| display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
-+| display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
- | display_info.combo_package_list.choice_list.mini_program_appid | string | false | 【单品跳转小程序AppID】 品牌方或服务商可展示单品的小程序AppID，小程序需与品牌方或服务商存在绑定关系，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_path` 一同填写。 |
- | display_info.combo_package_list.choice_list.mini_program_path | string | false | 【单品跳转小程序路径】 单品展示信息在小程序内的跳转路径，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_appid` 一同填写。 |
- | out_product_no | string(40) | false | 【外部商品ID】 品牌侧的商品标识，品牌可自行选择传入，长度不超过40个字符。<br>注：微信支付不校验此参数的唯一性，即允许多个商品券共享外部商品ID。 |
-@@ -63,30 +63,30 @@
- | stock_bundle.stock_send_rule.max_count_per_user | integer | true | 【每个用户领取批次组次数上限】 每个用户最多可领取本批次组的次数，最多 100 次。批次组内的所有批次会继承此上限。 |
- | stock_bundle.progressive_bundle_usage_rule | object | true | 【多次优惠批次组使用规则】 包含组合内部每一个批次的优惠规则，会根据内部的优惠规则列表依次创建批次放入批次组，当且仅当 `usage_mode` 为 `PROGRESSIVE_BUNDLE` 时必填。<br>多次优惠的批次组下各轮次，需要保证每一轮次 “优惠力度”大于等于前一轮次。但是首轮除外，即首轮的“优惠力度”可以小于/大于/等于其他任意轮次。<br>具体定义：<br><ul><li>当满减券时：各轮次中“减免金额”数值，每轮次需大于等于前一轮次，首轮除外</li><li>当折扣券时：各轮次中“减免百分比”数值，每轮次需大于等于前一轮次，首轮除外</li><li>当兑换券时：各轮次中“兑换价”数值，每轮次需小于等于前一轮次，首轮除外</li></ul><br>举例：考虑一组折扣券5次优惠<br><ul><li>8折、7折、6折、5折、4折：允许</li><li>8折、8折、8折、8折、8折：允许</li><li>6折、7折、6折、5折、4折：允许</li><li>6折、7折、7折、7折、7折：允许</li><li>6折、7折、8折、7折、7折：不允许，因为第三轮的“优惠力度”小于第二轮</li><li>8折、7折、6折、7折、4折：不允许，因为第四轮的“优惠力度”小于第三轮</li></ul> |
- | stock_bundle.progressive_bundle_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
--| stock_bundle.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天，摇优惠场景建议设置批次时间大于等于5天。 |
--| stock_bundle.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
-+| stock_bundle.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
-+| stock_bundle.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
- | stock_bundle.progressive_bundle_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
- | stock_bundle.progressive_bundle_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
- | stock_bundle.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
--| stock_bundle.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | false | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。配置 `day_period_list` 时此字段必填<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
--| stock_bundle.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。配置此字段后 `day_list` 字段必填 |
--| stock_bundle.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
--| stock_bundle.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
-+| stock_bundle.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
-+| stock_bundle.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
-+| stock_bundle.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
-+| stock_bundle.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
- | stock_bundle.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
- | stock_bundle.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
- | stock_bundle.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
- | stock_bundle.progressive_bundle_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。取值范围为 3600~86400，且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
--| stock_bundle.progressive_bundle_usage_rule.normal_coupon_list | array[object] | false | 【满减券使用规则】 `type` 为 `NORMAL` 时必填，其他类型不应填写 |
--| stock_bundle.progressive_bundle_usage_rule.normal_coupon_list.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
--| stock_bundle.progressive_bundle_usage_rule.normal_coupon_list.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分。 |
--| stock_bundle.progressive_bundle_usage_rule.discount_coupon_list | array[object] | false | 【折扣券使用规则】 `type` 为 `DISCOUNT` 时必填，其他类型不应填写\` |
--| stock_bundle.progressive_bundle_usage_rule.discount_coupon_list.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
--| stock_bundle.progressive_bundle_usage_rule.discount_coupon_list.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比。例如：填入 `30` 表示减免 30%，即打 7 折 |
--| stock_bundle.progressive_bundle_usage_rule.exchange_coupon_list | array[object] | false | 【兑换券使用规则】 `type` 为 `EXCHANGE` 时必填，其他类型不应填写 |
--| stock_bundle.progressive_bundle_usage_rule.exchange_coupon_list.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，即无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
--| stock_bundle.progressive_bundle_usage_rule.exchange_coupon_list.exchange_price | integer | true | 【固定兑换价格】 单位为分 |
-+| stock_bundle.progressive_bundle_usage_rule.normal_coupon_list | array[object] | false | 【满减券使用规则】 当且仅当 `type` 为 `NORMAL` 时必填，其他类型不应填写 |
-+| stock_bundle.progressive_bundle_usage_rule.normal_coupon_list.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
-+| stock_bundle.progressive_bundle_usage_rule.normal_coupon_list.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
-+| stock_bundle.progressive_bundle_usage_rule.discount_coupon_list | array[object] | false | 【折扣券使用规则】 当且仅当 `type` 为 `DISCOUNT` 时必填，其他类型不应填写` |
-+| stock_bundle.progressive_bundle_usage_rule.discount_coupon_list.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
-+| stock_bundle.progressive_bundle_usage_rule.discount_coupon_list.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
-+| stock_bundle.progressive_bundle_usage_rule.exchange_coupon_list | array[object] | false | 【兑换券使用规则】 当且仅当 `type` 为 `EXCHANGE` 时必填，其他类型不应填写 |
-+| stock_bundle.progressive_bundle_usage_rule.exchange_coupon_list.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可进行兑换。门槛可以为0，0元和0.01元都为无门槛兑换。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
-+| stock_bundle.progressive_bundle_usage_rule.exchange_coupon_list.exchange_price | integer | true | 【固定兑换价格】 单位为分，必须大于或等于0。 |
- | stock_bundle.usage_rule_display_info | object | true | 【券使用规则展示信息】 券使用规则展示信息，批次组内每一个批次都会设置为此值 |
--| stock_bundle.usage_rule_display_info.coupon_usage_method_list | array[string] | true | 【券使用方式列表】 可以配置多种使用方式<br>可选取值<br><ul><li>`OFFLINE`:  线下滴码核销，点击券“立即使用”跳转展示券二维码详情（投放计划暂不支持此核销方式）</li><li>`MINI_PROGRAM`:  线上小程序核销，点击券“立即使用”跳转至配置的商家小程序（需要添加小程序AppID和Path）</li><li>`APP`:  APP核销，在商家APP内核销</li><li>`PAYMENT_CODE`:  微信支付付款码核销，点击券“立即使用”将跳转至微信支付钱包付款码，服务商可扫码核销用户券后再扫付款码发起下单，适合线下支付场景</li></ul> |
-+| stock_bundle.usage_rule_display_info.coupon_usage_method_list | array[string] | true | 【券使用方式列表】 可以配置多种使用方式<br>可选取值<br><ul><li>`OFFLINE`:  线下滴码核销，点击券“立即使用”跳转展示券二维码详情（投放计划暂不支持此核销方式）</li><li>`MINI_PROGRAM`:  线上小程序核销，点击券“立即使用”跳转至配置的商家小程序（需要添加小程序AppID和Path）</li><li>`APP`:  APP核销，在商家APP内核销</li><li>`PAYMENT_CODE`:  微信支付付款码核销，用户点击券“立即使用”将跳转至微信支付钱包付款码，服务商扫描付款码后可通过付款码获取到用户openid，通过openid查询并核销用户券，核销后再发起下单，适合线下支付场景</li></ul> |
- | stock_bundle.usage_rule_display_info.mini_program_appid | string | false | 【小程序AppID】 品牌方或服务商小程序AppID，可在微信公众平台查看，该小程序与品牌或服务商存在绑定关系。<br>在 `coupon_usage_method_list` 中包含 `MINI_PROGRAM` 时必填，需和 `mini_program_path` 一同填写。 |
- | stock_bundle.usage_rule_display_info.mini_program_path | string | false | 【小程序跳转路径】 品牌方或服务商小程序内部跳转路径。<br>在 `coupon_usage_method_list` 中包含 `MINI_PROGRAM` 时必填，需和 `mini_program_appid` 一同填写。 |
- | stock_bundle.usage_rule_display_info.app_path | string | false | 【APP的H5跳转路径】 品牌方或服务商APP的H5跳转路径。在 `app_jump_type` 为 `H5` 时必填。 |
-@@ -101,20 +101,18 @@
- | stock_bundle.coupon_display_info.code_display_mode | string | true | 【用户商品券Code展示模式】 决定用户商品券Code在卡包中的展示形态<br>可选取值<br><ul><li>`INVISIBLE`:  不展示Code</li><li>`BARCODE`:  条形码</li><li>`QRCODE`:  二维码</li></ul> |
- | stock_bundle.coupon_display_info.background_color | string | false | 【背景颜色】 券的背景颜色，可设置10种颜色，色值请参考下方说明。颜色取值为颜色图中的颜色名称，不填默认为 `Color020` 。<br>![](https://gtimg.wechatpay.cn/resource/xres/mmpaydoc/static/img/be0dc4f4366fa18064e45fcadb9c7520.png) |
- | stock_bundle.coupon_display_info.entrance_mini_program | object | false | 【小程序入口】 展示跳转小程序的入口 |
--| stock_bundle.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方小程序的AppID，可在微信公众平台查看，该小程序与品牌存在绑定关系 |
--| stock_bundle.coupon_display_info.entrance_mini_program.path | string | true | 【小程序跳转路径】 品牌方小程序内部跳转路径 |
-+| stock_bundle.coupon_display_info.entrance_mini_program.appid | string | true | 【小程序AppID】 品牌方或服务商小程序的AppID，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该小程序与品牌或服务商存在绑定关系 |
-+| stock_bundle.coupon_display_info.entrance_mini_program.path | string | true | 【小程序跳转路径】 品牌方或服务商小程序内部跳转路径 |
- | stock_bundle.coupon_display_info.entrance_mini_program.entrance_wording | string(5) | true | 【入口文案】 小程序入口文案，长度不超过5个UTF-8字符 |
- | stock_bundle.coupon_display_info.entrance_mini_program.guidance_wording | string(6) | true | 【引导文案】 小程序入口引导文案，长度不超过6个UTF-8字符 |
- | stock_bundle.coupon_display_info.entrance_official_account | object | false | 【公众号入口】 展示跳转公众号的入口 |
--| stock_bundle.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在微信公众平台查看，该公众号应与品牌方存在绑定关系 |
--| stock_bundle.coupon_display_info.entrance_finder | object | false | 【视频号入口】 展示跳转视频号的入口 |
--| stock_bundle.coupon_display_info.entrance_finder.finder_id | string | true | 【视频号ID】 关联视频号将展示在优惠券详情的顶部右侧，该视频号应与品牌方存在绑定关系 |
--| stock_bundle.coupon_display_info.entrance_finder.finder_video_id | string | true | 【视频号视频ID】 券详情视频内容，支持配置关联视频号下的具体视频内容 |
--| stock_bundle.coupon_display_info.entrance_finder.finder_video_cover_image_url | string | true | 【视频号封面图】 截取的视频号图片将在券到期提醒消息、券详情中展示，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>图片尺寸：716像素（宽）\*402像素（高）</li><li>图片大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
-+| stock_bundle.coupon_display_info.entrance_official_account.appid | string | true | 【公众号AppID】 微信公众号唯一标识，可在 [微信公众平台](https://mp.weixin.qq.com/) 查看，该公众号应与品牌方或服务商存在绑定关系 |
- | stock_bundle.notify_config | object | true | 【事件通知配置】 发生券相关事件时，微信支付会向品牌方发送通知，需要提供通知相关配置，批次组内每一个批次都会设置为此值 |
- | stock_bundle.notify_config.notify_appid | string | true | 【事件通知AppID】 服务商或者品牌的AppID，支持小程序、服务号、公众号、APP类型的AppID，可在微信公众平台查看，用于券事件通知时计算用户的OpenID，需要与服务商或者品牌存在绑定关系 |
- | stock_bundle.store_scope | string | true | 【可用门店范围】 控制该批次可以在品牌下哪些门店使用，批次组内每一个批次都会设置为此值<br>可选取值<br><ul><li>`NONE`:  无关联门店，该批次对外不展示可用门店信息</li><li>`ALL`:  所有门店可用，该批次在品牌下的所有门店可用，品牌无需为该批次关联门店列表</li><li>`SPECIFIC`:  特定门店可用，品牌需调用关联门店接口关联门店，关联后该批次在关联的门店可用</li></ul> |
- | brand_id | string | true | 【品牌ID】 微信支付为品牌方分配的唯一标识，该品牌应与服务商存在授权关系 |
-+| available_product_no_list | array[string(20)] | false | 【可用商品编码列表】 本券允许核销的商品编码，商户可自行选择传入，最多100个，可使用数字、大小写字母组成，长度不超过20个字符。仅优惠范围为单品或品类时可填写，全场不可填写。 |
-+| business_mode | string | false | 【业务模式】 商品券的业务模式，不填时默认为 `FREE`。创建后不可修改。<br>可选取值<br><ul><li>`FREE`: 普通券，用户可直接领取，此时批次与批次组均不配置 `trade_info`。</li></ul> |
- ## 应答参数
- 
- 200 OK
-@@ -122,26 +120,26 @@
- | 参数名 | 类型 | 必填 | 描述 |
- | --- |  --- | --- | --- |
- | product_coupon_id | string(40) | true | 【商品券ID】 商品券的唯一标识，本接口成功时由微信支付生成 |
--| scope | string | true | 【优惠范围】 商品券优惠范围<br>可选取值<br><ul><li>`ALL`:  全场商品可用券，此时券类型 `type` 仅可配置为 `NORMAL` 或 `DISCOUNT`</li><li>`SINGLE`:  部分商品可用券，此时券类型 `type` 配置不受限制，即可配置为 `NORMAL`、 `DISCOUNT` 或 `EXCHANGE`</li></ul> |
-+| scope | string | true | 【优惠范围】 商品券优惠范围<br>可选取值<br><ul><li>`ALL`:  全场商品可用券，此时券类型 `type` 仅可配置为 `NORMAL` 或 `DISCOUNT`</li><li>`SINGLE`:  部分商品可用券，此时券类型 `type` 配置不受限制，即可配置为 `NORMAL`、 `DISCOUNT` 或 `EXCHANGE`</li><li>`CATEGORY`:  品类券。适用于商户对某一品类商品提供优惠的场景；系统侧不维护商品/品类清单，具体可用商品范围由商户在 `display_info` 描述、图片等字段中向用户告知，并在核销时由商户自行判定。此时券类型 `type` 仅可配置为 `NORMAL` 或 `DISCOUNT`</li></ul> |
- | type | string | true | 【商品券类型】 商品券的优惠类型<br>可选取值<br><ul><li>`NORMAL`:  满减券</li><li>`DISCOUNT`:  折扣券</li><li>`EXCHANGE`:  兑换券，仅在 `scope` 为 `SINGLE` 时可配置</li></ul> |
- | usage_mode | string | true | 【使用模式】 商品券使用模式<br><ul><li>`PROGRESSIVE_BUNDLE`:  多次优惠，由一组批次组成，每阶梯次序对应一个批次。用户按顺序使用，每次核销后发放下一张券，直到用完为止</li></ul> |
- | progressive_bundle_usage_info | object | true | 【多次优惠模式信息】 多次优惠模式配置信息 |
- | progressive_bundle_usage_info.count | integer | true | 【可使用次数】 多次优惠领取后用户可使用次数，最少3次，最多15次 |
- | progressive_bundle_usage_info.interval_days | integer | false | 【多次优惠使用间隔天数】 多次优惠多次使用之间需要间隔的天数，最高7天。例如：<br><ul><li>间隔 `0` 天表示不限制，使用后当天仍然可以继续使用下一次优惠</li><li>间隔 `1` 天表示使用后当天不再可用，下一次优惠需要等到次日 00:00:00 才能使用</li><li>间隔 `2` 天表示使用后当天和次日不再可用，下一次优惠需要等到第三天 00:00:00 才能使用</li><li>依此类推……</li></ul><br>默认情况下为 `0` 天，即不限制，使用后当天仍然可以继续使用下一次优惠 |
- | display_info | object | true | 【展示信息】 商品券展示信息 |
--| display_info.name | string(15) | true | 【商品券名称】 商品券名称，长度为3-15个UTF-8字符 |
--| display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
--| display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
--| display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170\*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
--| display_info.original_price | integer | false | 【商品原价】 单位为分， `scope` 为 `SINGLE` 必填，用于对外展示，其他优惠范围不应填写。 |
-+| display_info.name | string(25) | true | 【商品券名称】 商品券名称，长度为3-25个UTF-8字符 |
-+| display_info.image_url | string | true | 【商品券图片】 商品图片的链接地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>请参考 [商品券图片设计规范](https://docs.qq.com/doc/DQ2VkYmVUYWpIY2VQ) 进行设计</li><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
-+| display_info.background_url | string | true | 【商品券背景图】 商品背景图片的URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li><li>需要注意保留「商品名称」与「商品图」的安全区域</li></ul> |
-+| display_info.detail_image_url_list | array[string] | false | 【商品券详情图列表】 商品详情图URL地址列表，用于最多可上传8张图片，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址。<br><ul><li>要求图片宽高比65:77，建议尺寸1170*1326</li><li>大小不超过2M</li><li>建议图片格式：JPG/PNG格式</li></ul> |
-+| display_info.original_price | integer | false | 【商品原价】 单位为分，用于对外展示，最大为 10000000。不填写时默认为 0 |
- | display_info.combo_package_list | array[object] | false | 【适用商品组合】 当 `scope` 为 `SINGLE` 必填，用于对外展示，其他优惠范围选填。最多配置 50 个组合 |
--| display_info.combo_package_list.name | string(15) | true | 【适用商品名】 长度不超过15个UTF-8字符 |
-+| display_info.combo_package_list.name | string(25) | true | 【适用商品名】 长度不超过25个UTF-8字符 |
- | display_info.combo_package_list.pick_count | integer | true | 【可选单品数量】 用户可以从 `choice_list` 中选择的选项数量，例如 10 选 3，则这里填 3 |
--| display_info.combo_package_list.choice_list | array[object] | true | 【单品列表】 套餐内包含的选项列表，记录每个单品的信息，最多99个单品 |
--| display_info.combo_package_list.choice_list.name | string(15) | true | 【单品名称】 长度不超过15个UTF-8字符 |
--| display_info.combo_package_list.choice_list.price | integer | true | 【单品价格】 单位为分 |
-+| display_info.combo_package_list.choice_list | array[object] | true | 【单品列表】 套餐内包含的选项列表，记录每个单品的信息，最多99个单品，且不能少于设置的 `pick_count` 数量 |
-+| display_info.combo_package_list.choice_list.name | string(25) | true | 【单品名称】 长度不超过25个UTF-8字符 |
-+| display_info.combo_package_list.choice_list.price | integer | true | 【单品价格】 单位为分，必须大于0。 |
- | display_info.combo_package_list.choice_list.count | integer | true | 【单品数量】 最多99个 |
--| display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080\*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
-+| display_info.combo_package_list.choice_list.image_url | string | false | 【单品图片】 单品图片URL地址，仅支持通过【 [图片上传API](https://pay.weixin.qq.com/doc/v3/partner/4015781275.md)】获取的图片URL地址，接入领券组件和核销组件的品牌方建议填写。<br><ul><li>要求图片宽高比1:1，建议尺寸1080*1080</li><li>大小不超过2M</li><li>建议图片格式：透明PNG格式</li><li>需要注意保留透明边距（上下左右各120px）</li></ul> |
- | display_info.combo_package_list.choice_list.mini_program_appid | string | false | 【单品跳转小程序AppID】 品牌方或服务商可展示单品的小程序AppID，小程序需与品牌方或服务商存在绑定关系，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_path` 一同填写。 |
- | display_info.combo_package_list.choice_list.mini_program_path | string | false | 【单品跳转小程序路径】 单品展示信息在小程序内的跳转路径，接入领券组件和核销组件的品牌方或服务商建议填写。需和 `mini_program_appid` 一同填写。 |
- | out_product_no | string | false | 【外部商品ID】 商户创建商品券时主动传入的外部商品ID，原样返回 |
-@@ -153,7 +151,7 @@
- | stock_bundle.stock_list.stock_id | string(40) | true | 【批次ID】 商品券批次的唯一标识，由微信支付生成 |
- | stock_bundle.stock_list.remark | string(20) | false | 【备注】 仅配置品牌可见，用于自定义信息 |
- | stock_bundle.stock_list.coupon_code_mode | string | true | 【券Code分配模式】 决定发券时用户商品券Code如何产生<br>可选取值<br><ul><li>`WECHATPAY`:  微信支付随机生成，发券时由微信支付系统自动随机生成券码，品牌方无需干预，微信支付随机生成的券Code长度限制为40个字符以内</li><li>`UPLOAD`:  品牌方预上传Code，品牌方需先使用【 [预上传券Code API(多次优惠)](https://pay.weixin.qq.com/doc/v3/partner/4016434668.md)】上传自定义Code，微信支付系统发券时从中随机选取，当预存Code不足时可能影响发券，品牌应及时补充</li></ul> |
--| stock_bundle.stock_list.coupon_code_count_info | object | false | 【品牌方预上传的券Code数量信息】 `coupon_code_mode` 为 `UPLOAD` 时存在此字段 |
-+| stock_bundle.stock_list.coupon_code_count_info | object | false | 【品牌方预上传的券Code数量信息】 当且仅当 `coupon_code_mode` 为 `UPLOAD` 时存在此字段 |
- | stock_bundle.stock_list.coupon_code_count_info.total_count | integer | true | 【已上传的Code总数】 品牌方为此批次已经上传过的券Code总数量 |
- | stock_bundle.stock_list.coupon_code_count_info.available_count | integer | true | 【当前可用的Code数】 品牌方为此批次已经上传过的券Code中，当前剩余可用的券Code数量 |
- | stock_bundle.stock_list.stock_send_rule | object | true | 【发放规则】 发放规则 |
-@@ -162,33 +160,33 @@
- | stock_bundle.stock_list.stock_send_rule.max_count_per_user | integer | true | 【每个用户领取次数上限】 每个用户最多可领取本批次的次数，最多 100 次。 |
- | stock_bundle.stock_list.progressive_bundle_usage_rule | object | true | 【多次优惠使用规则】 本批次属于某个多次优惠批次组，这里记录的是本批次的使用规则 |
- | stock_bundle.stock_list.progressive_bundle_usage_rule.coupon_available_period | object | true | 【券可核销时间】 确定用户领券后在什么时间段内可以核销 |
--| stock_bundle.stock_list.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
--| stock_bundle.stock_list.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过365天 |
-+| stock_bundle.stock_list.progressive_bundle_usage_rule.coupon_available_period.available_begin_time | string | true | 【批次开始时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>距离当前创建批次的时间不能超过90天，批次有效期最长不超过366天，摇优惠场景建议设置批次时间大于等于5天 |
-+| stock_bundle.stock_list.progressive_bundle_usage_rule.coupon_available_period.available_end_time | string | true | 【批次结束时间】 遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。<br>批次有效期最长不超过366天 |
- | stock_bundle.stock_list.progressive_bundle_usage_rule.coupon_available_period.available_days | integer | false | 【券生效后N天内可用】 日期区间内，券生效后 N 天内有效，最多365天。例如：<br><ul><li>生效当天内有效填 1</li><li>生效后2天内有效填 2</li><li>依此类推……</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数，无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>可配合 `wait_days_after_receive` 一同填写，也可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
- | stock_bundle.stock_list.progressive_bundle_usage_rule.coupon_available_period.wait_days_after_receive | integer | false | 【领券后需等待N天才生效】 日期区间内，用户领券后需等待 N 天才开始生效，最多30天。例如：<br><ul><li>领券后当天开始生效则无需填写</li><li>领券后第二天开始生效则填写 1</li></ul><br>用户在有效期开始前领取商品券，则从有效期第1天开始计算天数，用户在有效期内领取商品券，则从领取当天开始计算天数。无论用户何时领取商品券，商品券在活动有效期结束后均不可用。<br>需配合 `available_days` 一同填写，不可单独填写。<br>注：不可与 `irregular_available_period_list` 同时配置 |
- | stock_bundle.stock_list.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period | object | false | 【每周固定可用时间】日期区间内，每周固定时间可以使用。可与 `available_days` 和 `wait_days_after_receive` 一同配置，一同配置时条件需同时满足券才可用（时间范围取交集）。<br>注：不可与 `irregular_available_period_list` 同时配置 |
--| stock_bundle.stock_list.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | false | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。配置 `day_period_list` 时此字段必填<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
--| stock_bundle.stock_list.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。配置此字段后 `day_list` 字段必填 |
--| stock_bundle.stock_list.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 \[0,86399\] 且必须小于 `end_time` |
--| stock_bundle.stock_list.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 \[0,86399\] 且必须大于 `begin_time` |
-+| stock_bundle.stock_list.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_list | array[string] | true | 【每周可用星期数】 每周特定星期X可用，在日期区间内每周循环有效。例如 配置 `["MONDAY", "FRIDAY"]` 表示每周一和周五可用。<br>可选取值<br><ul><li>`MONDAY`:  周一可用</li><li>`TUESDAY`:  周二可用</li><li>`WEDNESDAY`:  周三可用</li><li>`THURSDAY`:  周四可用</li><li>`FRIDAY`:  周五可用</li><li>`SATURDAY`:  周六可用</li><li>`SUNDAY`:  周日可用</li></ul> |
-+| stock_bundle.stock_list.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list | array[object] | false | 【当天可用时间段】 生效当天特定时间段内有效，可以配置多个时间段。最多可以配置 3 个时间段。不配置则全天可用。 |
-+| stock_bundle.stock_list.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.begin_time | integer | true | 【当天可用开始时间】 当天可用时间距离当天 00:00:00 的秒数，如 `60` 表示当天 00:01:00 开始可用。取值范围 [0,86399] 且必须小于 `end_time` |
-+| stock_bundle.stock_list.progressive_bundle_usage_rule.coupon_available_period.weekly_available_period.day_period_list.end_time | integer | true | 【当天可用结束时间】 当天结束可用时间距离当天 00:00:00 的秒数，如 `86399` 表示当天 23:59:59 结束可用。取值范围 [0,86399] 且必须大于 `begin_time` |
- | stock_bundle.stock_list.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list | array[object] | false | 【指定可用时间段】 可以配置多个无规律时间段，不同区间内请勿重叠，最多可配置2个区间。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period` 同时配置 |
- | stock_bundle.stock_list.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.begin_time | string | true | 【开始时间】 区间开始时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
- | stock_bundle.stock_list.progressive_bundle_usage_rule.coupon_available_period.irregular_available_period_list.end_time | string | true | 【结束时间】 区间结束时间，遵循 [rfc3339标准格式](https://www.rfc-editor.org/rfc/rfc3339.html)，格式为yyyy-MM-DDTHH:mm:ss+TIMEZONE，yyyy-MM-DD表示年月日，T出现在字符串中，表示time元素的开头，HH:mm:ss表示时分秒，TIMEZONE表示时区（+08:00表示东八区时间，领先UTC 8小时，即北京时间）。例如：2015-05-20T13:29:35+08:00表示，北京时间2015年5月20日 13点29分35秒。 |
- | stock_bundle.stock_list.progressive_bundle_usage_rule.coupon_available_period.available_seconds | integer | false | 【领取后N秒内有效】 日期区间内，用户领券后立即生效，自领取时刻起 N 秒内可用，不与自然日对齐。取值范围为 3600~86400，且仅支持 3600 的整数倍。<br>注：不可与 `available_days`、 `wait_days_after_receive`、 `weekly_available_period`、 `irregular_available_period_list` 同时配置 |
- | stock_bundle.stock_list.progressive_bundle_usage_rule.normal_coupon | object | false | 【满减券使用规则】 `type` 为 `NORMAL` 时必填，其他类型不应填写 |
--| stock_bundle.stock_list.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
--| stock_bundle.stock_list.progressive_bundle_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分。 |
--| stock_bundle.stock_list.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 `type` 为 `DISCOUNT` 时必填，其他类型不应填写\` |
--| stock_bundle.stock_list.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，即无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
--| stock_bundle.stock_list.progressive_bundle_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比。例如：填入 `30` 表示减免 30%，即打 7 折 |
-+| stock_bundle.stock_list.progressive_bundle_usage_rule.normal_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受满减优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
-+| stock_bundle.stock_list.progressive_bundle_usage_rule.normal_coupon.discount_amount | integer | true | 【固定减免金额】 固定减免金额，单位为分，必须大于0。 |
-+| stock_bundle.stock_list.progressive_bundle_usage_rule.discount_coupon | object | false | 【折扣券使用规则】 `type` 为 `DISCOUNT` 时必填，其他类型不应填写` |
-+| stock_bundle.stock_list.progressive_bundle_usage_rule.discount_coupon.threshold | integer | true | 【门槛金额】 使用门槛金额，单位为分，达到该门槛后可享受折扣优惠。门槛可以为0，0元和0.01元都为无门槛。例如：<br><ul><li>满 100 元可用填 `10000`</li><li>满 0.01 元可用填 `1`</li></ul> |
-+| stock_bundle.stock_list.progressive_bundle_usage_rule.discount_coupon.percent_off | integer | true | 【固定减免百分比】 表示减免金额为总金额的百分比，必须大于0。例如：填入 `30` 表示减免 30%，即打 7 折 |
-... 已截断其余 119 行 diff
-```
-
-### 提交申请单
-- ID: `4012722388`
-- 路径: 商户开户意愿确认 > API列表
-- URL: https://pay.weixin.qq.com/doc/v3/partner/4012722388.md
-- 更新时间变更: 2026-12-14 02:10:11 -> 2026-12-24 03:27:40
-- 本地文件: `pages/4012722388.md`
-
-```diff
---- old.md
-+++ new.md
-@@ -1,4 +1,4 @@
-->更新时间：2026.12.14
+->更新时间：2026.07.27
 +>更新时间：2026.12.24
  
- 渠道商可以通过该接口向微信支付提交商户的联系人、主体等信息，根据指引完成商户开户意愿确认。
+ 本开发指引对微信支付电子发票的标准流程、关键场景的开发思路和最佳实践展开介绍。你可以阅读开发指引，并结合【API文档】完成微信支付电子发票的接入流程。
+ 
+@@ -21,80 +21,55 @@
+ 
+ ```mermaid
+ sequenceDiagram
+-    rect rgb(255,255,255)
+-    autonumber ea
+-    actor 用户
+-    actor 商户超管/法人
+-    actor 服务商人员
+-    participant 服务商业务系统
+-    participant 微信支付发票系统
+-
+-    %% 配置流程
+-    服务商人员->>服务商业务系统: 邀请商户开通
+-    服务商业务系统->>微信支付发票系统: 获取开通服务商电子发票能力邀请链接
+-    商户超管/法人->>微信支付发票系统: 授权开通服务商电子发票
+-
+-    服务商人员->>服务商业务系统: 查询邀请商户信息
+-    服务商业务系统->>微信支付发票系统: 批量查询邀请商户信息
+-    服务商业务系统->>微信支付发票系统: 检查子商户开通状态
+-
+-    服务商人员->>服务商业务系统: 创建卡券模板
+-    服务商业务系统->>微信支付发票系统: 创建卡券模板
+-
+-    服务商人员->>服务商业务系统: 配置开发选项
+-    服务商业务系统->>微信支付发票系统: 配置开发选项
+-
+-    %% 开票场景分支
+-    opt 开票场景
+-    	alt 支付账单开票
+-          用户->>微信支付发票系统: 通过支付账单页点击开发票
+-          微信支付发票系统->>微信支付发票系统: 用户填写开票申请
+-          用户->>微信支付发票系统: 填写抬头信息
+-          微信支付发票系统->>服务商业务系统: 用户填写抬头完成通知
+-          服务商业务系统->>微信支付发票系统: 获取用户填写抬头信息
+-        else 扫码/小程序开票
+-          用户->>服务商业务系统: 用户申请开票
+-          服务商业务系统->>微信支付发票系统: 获取用户填写抬头链接
+-          微信支付发票系统->>服务商业务系统: 用户填写抬头完成通知
+-          服务商业务系统->>微信支付发票系统: 获取用户填写抬头信息
+-        end
++  autonumber
++  actor p0 as 用户
++  actor p1 as 商户超管/法人
++  actor p2 as 服务商人员
++  participant p3 as 服务商业务系统
++  participant p4 as 微信支付发票系统
++  p2->>p3: 邀请商户开通
++  p3->>p4: 获取开通服务商电子发票能力邀请链接
++  p1->>p4: 授权开通服务商电子发票
++  p2->>p3: 查询邀请商户信息
++  p3->>p4: 批量查询邀请商户信息
++  p3->>p4: 检查子商户开通状态
++  p2->>p3: 创建卡券模板
++  p3->>p4: 创建卡券模板
++  p2->>p3: 配置开发选项
++  p3->>p4: 配置开发选项
++  opt 开票场景
++    alt 开票： 支付账单开票
++      p0->>p4: 通过支付账单页点击开发票
++      p4->>p4: 用户填写开票申请
++      p0->>p4: 填写抬头信息
++      p4->>p3: 用户填写抬头完成通知
++      p3->>p4: 获取用户填写抬头信息
++    else 扫码/小程序开票
++      p0->>p3: 用户申请开票
++      p3->>p4: 获取用户填写抬头链接
++      p4->>p3: 用户填写抬头完成通知
++      p3->>p4: 获取用户填写抬头信息
+     end
+-
+-    服务商业务系统->>服务商业务系统: 匹配订单并填写开票信息
+-
+-    %% 开票模式分支
+-    alt 开票模式（腾讯数电发票模式）
+-
+-        服务商业务系统->>微信支付发票系统: 开具电子发票
+-        微信支付发票系统->>用户: 发票插入卡包通知
+-        微信支付发票系统->>服务商业务系统: 发票插入用户卡包成功通知
+-
+-        opt 冲红发票
+-            服务商人员->>服务商业务系统: 冲红发票
+-            服务商业务系统->>微信支付发票系统: 冲红电子发票
+-            微信支付发票系统->>用户: 通知用户发票被冲红
+-            微信支付发票系统->>服务商业务系统: 发票核销成功通知
+-        end
+-
+-        opt 查询下载发票信息
+-            服务商人员->>服务商业务系统: 查询电子发票信息
+-            服务商业务系统->>微信支付发票系统: 查询电子发票信息
+-
+-            服务商人员->>服务商业务系统: 下载电子发票
+-            服务商业务系统->>微信支付发票系统: 获取发票下载信息
+-            服务商业务系统->>微信支付发票系统: 下载发票文件
+-        end
+-
+-        else（自建/第三方模式）
+-
+-        服务商业务系统->>服务商业务系统: 自行开具发票
+-        服务商业务系统->>微信支付发票系统: 上传电子发票文件
+-        服务商业务系统->>微信支付发票系统: 将电子发票插入微信用户卡包
+-        微信支付发票系统->>用户: 发票插入卡包通知
+-        微信支付发票系统->>服务商业务系统: 发票插入用户卡包成功通知
+-        服务商业务系统->>微信支付发票系统: 查询电子发票信息
++  end
++  p3->>p3: 匹配订单并填写开票信息
++  alt 开票模式：腾讯数电发票模式
++    p3->>p4: 开具电子发票
++    p4->>p0: 发票插入卡包通知
++    p4->>p3: 发票插入用户卡包成功通知
++    opt 冲红发票
++      p2->>p3: 冲红发票
++      p3->>p4: 冲红电子发票
++      p4->>p0: 通知用户发票被冲红
++      p4->>p3: 发票核销成功通知
+     end
++    opt 查询下载发票信息
++      p2->>p3: 查询电子发票信息
++      p3->>p4: 查询电子发票信息
++      p2->>p3: 下载电子发票
++      p3->>p4: 获取发票下载信息
++      p3->>p4: 下载发票文件
+     end
++  end
+ ```
+ 
+ ### 步骤一 邀请商户开通
+@@ -131,10 +106,6 @@
+ 
+ ### 步骤四 开具发票
+ 
+-可根据自身情况，选择以下模式之一进行开票：
+-
+-#### 模式一【腾讯数电发票模式】
+-
+ 为了便于服务商开发，腾讯提供了全国数电发票能力，可实现发票的开具生成、查询、下载等（腾讯生成电子发票文件）；
+ 
+ 1、开具发票：根据订单号匹配相关订单信息，然后调用《[开具通用行业电子发票](https://pay.weixin.qq.com/doc/v3/partner/4015792574.md)》/《[开具不动产租赁行业电子发票](https://pay.weixin.qq.com/doc/v3/partner/4015941740.md)》/《[开具成品油行业电子发票](https://pay.weixin.qq.com/doc/v3/partner/4016760559.md)》/[《开具旅客运输电子发票》](https://pay.weixin.qq.com/doc/v3/partner/4025863376.md)为用户开具电子发票，会收到[发票开具成功通知](https://pay.weixin.qq.com/doc/v3/partner/4015792570.md)。
+@@ -149,22 +120,10 @@
+ 
+ 4、下载发票：如需下载电子发票，可先通过《[查询电子发票](https://pay.weixin.qq.com/doc/v3/partner/4015792567.md)》获取电子发票相关参数信息，然后通过《[获取发票下载信息](https://pay.weixin.qq.com/doc/v3/partner/4015792576.md)》，获取发票信息，调用《[下载发票文件](https://pay.weixin.qq.com/doc/v3/partner/4015792569.md)》，下载发票版式文件。
+ 
+-#### 模式二【自建/第三方平台模式】
+-
+-如果商户/服务商已经自建或者选择了其他发票平台，且具备发票的开具、生成等能力，通过此模式将发票插入微信卡包等；
+-
+-1、开具发票：获取用户提交的开票信息后，根据订单号匹配相关订单信息，然后调用自建/第三方开票平台发起开票申请；
+-
+-2、发票插卡：开票完成后，调用《[上传电子发票文件](https://pay.weixin.qq.com/doc/v3/partner/4015792580.md)》接口和《[将电子发票插入微信用户卡包](https://pay.weixin.qq.com/doc/v3/partner/4015792579.md)》（非微信支付交易单号且未通过《[获取用户抬头填写链接](https://pay.weixin.qq.com/doc/v3/partner/4015770776.md)》提交信息的无法插卡），交付消费者卡包，并收到[发票插入用户卡包成功通知](https://pay.weixin.qq.com/doc/v3/partner/4015792578.md)；
+-
+-3、查询插卡：可调用《[查询电子发票](https://pay.weixin.qq.com/doc/v3/partner/4015792567.md)》接口，获取发票的插卡信息。
+-
+ 名词解释：
+ 
+ 1、【腾讯数电发票模式】：为了便于服务商开发，腾讯提供了数电发票能力，可实现发票的开具生成、查询、下载等（腾讯生成电子发票文件）；
+ 
+-2、【自建/第三方模式】：如果商户/服务商已经自建或者选择了其他发票平台，且具备发票的开具、生成等能力，可通过「自建/第三方平台模式」自行开具发票，并通过微信卡包交付发票等；
+-
+-3、【电子发票插卡】：即将电子发票插入用户微信卡包，可在我-小店与卡包-卡包-票证-发票中查看，也可搜索【微信发票助手】小程序查看；
++2、【电子发票插卡】：即将电子发票插入用户微信卡包，可在我-小店与卡包-卡包-票证-发票中查看，也可搜索【微信发票助手】小程序查看；
+ 
+ 其他问题详见[常见问题](https://pay.weixin.qq.com/doc/v3/partner/4016960715.md)。
+```
+
+### 业务示例代码
+- ID: `4016078358`
+- 路径: 微信电子发票
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4016078358.md
+- 更新时间变更: 2026-06-10 07:28:02 -> 2026-12-23 06:38:16
+- 本地文件: `pages/4016078358.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2026.06.10
++>更新时间：2026.12.23
+ 
+ ## 1. 目标
+ 
+@@ -11,8 +11,6 @@
+ - 让用户通过该商户的支付凭证开具微信支付电子发票
+ 
+ - 通过用户主动授权，使商户开具微信支付电子发票
+-
+-- 将自建/第三方电子发票平台的发票，通过卡包交付给用户电子发票
+ 
+ - 开具或冲红数电发票，并下载微信支付电子发票文件
+ 
+@@ -239,40 +237,35 @@
+ 数电发票接入状态状态机：
+ 
+ ```mermaid
+-%%{init: {'themeVariables':{'edgeLabelBackground':'#ffffff'}}}%%
+ stateDiagram-v2
+-    direction LR
+-    state "state:ACCESS_CONFIRMED_PENDING(请商户法定代表人/财务负责人登陆电子税局或者国家税务总局乐企数字开放平台进行确认)" as S2
+-    state "state:ABILITY_ CONFIRMED_PENDING(请商户法定代表人/财务负责人登录电子税局进行能力授权确认)" as S3
+-    state "State:BILLING_PERSON_ CONFIRMED_PENDING(请<br/>开票员登陆电子税局-乐企进行授权)" as S4
+-    state "State:BILLING_PERSON_REGISTER_PENDING(请商户法定代表人/财务负责人登陆电子税局进行开票员设置)" as S5
+-    state "state:SECURITY_SETTING_PENDING(请商户法定代表人/财务负责人登陆电子税局进行设置开票安全验证有效期)" as S6
+-    state "state:ENABLED(商户数电开票能力，税局接入完成)" as S7
+-    state "state:RESOURCE_EXPIRED(商户使用的数电服务商资源过期，请联系数电服务商)" as S8
+-    state "state:DISABLED(未接入或商户解除授权，请重新发起力邀请商户确认授权)" as S9
+-    state "state:APPROVAL_PENDING(请等待当地税务机关审批)" as S10
+-    state "state:APPLY_FAILED(税局申请不通过，请查看接入失败原因)" as S11
+-
+-    [*] --> S2: 邀请成功税局校验通过
+-    [*] --> S10: 邀请成功税局校验不通过
+-    S2 --> S3: 商户税局乐企确认
+-    S10 --> S2: 税局审批通过
+-    S10 --> S11: 税局审批不通过
+-    S3 --> S4: 能力授权确认
+-    S3 --> S9: 超时未完成
+-    S11 --> S10: 重新邀请
+-    S4 --> S9: 超时未完成
+-    S4 --> S5: 开票员设置完成
+-    S9 --> S7: 商户重新申请接入
+-    S5 --> S9: 超时未完成
+-    S5 --> S6: 开票员确认
+-
+-    S7 --> S9: 商户税局乐企解除授权
+-    S7 --> S8: 资源过期
+-    S6 --> S9: 超时未完成
+-
+-    S8 --> S7: 付费续期
+-    S6 --> S7: 安全过期时间设置
++  state "state:ACCESS_CONFIRMED_PENDING (请商户法定代表人/财务负责人登陆电子税局 或者国家税务总局乐企数字开放平台进行确认)" as S0
++  state "state:ABILITY_ CONFIRMED_PENDING (请商户法定代表人/财务负责人登录电子税局进行能力授权确认)" as S1
++  state "State:BILLING_PERSON_ CONFIRMED_PENDING (请开票员登陆电子税局-乐企进行授权)" as S2
++  state "State:BILLING_PERSON_REGISTER_PENDING (请商户法定代表人/财务负责人登陆电子税局进行开票员设置)" as S3
++  state "state:SECURITY_SETTING_PENDING (请商户法定代表人/财务负责人登陆电子税局进行设置开票安全验证有效期)" as S4
++  state "state:ENABLED (商户数电开票能力，税局接入完成)" as S5
++  state "state:RESOURCE_EXPIRED (商户使用的数电服务商资源过期，请联系数电服务商)" as S6
++  state "state:DISABLED (未接入或商户解除授权，请重新发起力邀请商户确认授权)" as S7
++  state "state:APPROVAL_PENDING (请等待当地税务机关审批)" as S8
++  state "state:APPLY_FAILED (税局申请不通过，请查看接入失败原因)" as S9
++  S0 --> S1 : 商户税局乐企确认
++  S1 --> S2 : 能力授权确认
++  S2 --> S3 : 开票员设置完成
++  S3 --> S4 : 开票员确认
++  S4 --> S5 : 安全过期时间设置
++  S5 --> S6 : 资源过期
++  S5 --> S7 : 商户税局乐企解除授权
++  S8 --> S9 : 税局审批不通过
++  S9 --> S8 : 重新邀请
++  S6 --> S5 : 付费续期
++  [*] --> S0 : 邀请成功税局校验不通过
++  S8 --> S0 : 税局审批通过
++  S7 --> S5 : 商户重新申请接入
++  S4 --> S7 : 超时未完成
++  S3 --> S7 : 超时未完成
++  S2 --> S7 : 超时未完成
++  S0 --> S8
++  S1 --> S7 : 超时未完成
+ ```
+ 
+ ### 2.2 设置商户开票配置
+@@ -409,28 +402,24 @@
+ ### 2.3 电子发票状态状态机
+ 
+ ```mermaid
+-%%{init: {'themeVariables':{'edgeLabelBackground':'#ffffff'}}}%%
+ stateDiagram-v2
+-    direction LR
+-    state "state:ISSUE_ACCEPTED(发票开具中)" as S2
+-    state "state:lSSUED(发票开具成功)" as S3
+-    state "state:REVERSE_ACCEPTED(冲红申请中)" as S4
+-    state "state:REVERSED(冲红成功)" as S5
+-    state "state:ISSUE_FAILED(发票开具失败)" as S7
+-    state "state:REVERSED_FAILED(冲红失败)" as S8
+-
+-    [*] --> S2: 申请开具发票
+-    S2 --> S3: 发票开具成功
+-    S2 --> S7: 发票开具失败
+-    S3 --> S4: 申请红冲发票
+-    S7 --> S3: 换fapiao_id开票成功
+-
+-
+-
+-    S4 --> S5: 发票冲红成功
+-    S4 --> S8: 冲红失败
+-    S5 --> [*]
+-    S8 --> S5: 重试成功
++  state "state:ISSUE_ACCEPTED(发票开具中)" as S0
++  state "state:lSSUED(发票开具成功)" as S1
++  state "state:REVERSE_ACCEPTED(冲红申请中)" as S2
++  state "state:REVERSED(冲红成功)" as S3
++  state "state:ISSUE_FAILED(发票开具失败)" as S4
++  state "state:REVERSED_FAILED(冲红失败)" as S5
++  [*] --> S0 : 申请开具发票
++  S0 --> S1 : 发票开具成功
++  S1 --> S2 : 申请红冲发票
++  S2 --> S3 : 发票冲红成功
++  S3 --> [*]
++  S0 --> S4 : 发票开具失败
++  S2 --> S5 : 冲红失败
++  S4 --> S4 : 换fapiao_id重试失败
++  S4 --> S1 : 换fapiao_id开票成功
++  S5 --> S5 : 重试失败
++  S5 --> S3 : 重试成功
+ ```
+ 
+ ### 2.4 通过微信支付交易凭证开票
+@@ -1262,317 +1251,13 @@
+ 
+ 用户完成操作后，即可通过2.3.3处理用户填写抬头完成通知，然后获取到用户填写的对应的抬头信息。
+ 
+-### 2.6 第三方/自建模式插卡
++### 2.6 开具/冲红电子发票
+ 
+ #### 2.6.1 业务描述
+ 
+-商户通过【[获取用户填写抬头链接](https://pay.weixin.qq.com/doc/v3/partner/4015770776.md)】的方式或者通过自建发票系统收集用户抬头信息，在第三方、自建的发票平台上，成功开具发票。可以通过微信支付，将该发票交付到用户的微信卡包中。如果是微信支付的交易订单开票场景，无需用户授权，即可插卡。
++申请对商户在微信支付电子发票系统申请开具并且已经开具成功的电子发票进行冲红，然后自动作废已经插入用户卡包的发票。
+ 
+ #### 2.6.2 业务示例代码
+-
+-```
+-package com.java.partner;
+-
+-import com.java.demo.InsertCards;  // https://pay.weixin.qq.com/doc/v3/partner/4015792579
+-import com.java.demo.InsertCards.BuyerType;
+-import com.java.demo.InsertCards.ExtraInfo;
+-import com.java.demo.InsertCards.FapiaoCardInfo;
+-import com.java.demo.InsertCards.FapiaoItem;
+-import com.java.demo.InsertCards.InsertCardsRequest;
+-import com.java.demo.InsertCards.Scene;
+-import com.java.demo.InsertCards.SellerInfo;
+-import com.java.demo.InsertCards.TaxPreferMark;
+-import com.java.demo.InsertCards.UserTitleEntity;
+-import com.java.demo.UploadFapiaoFile;  // https://pay.weixin.qq.com/doc/v3/partner/4015792580
+-import com.java.demo.UploadFapiaoFile.DigestType;
+-import com.java.demo.UploadFapiaoFile.FapiaoFileType;
+-import com.java.demo.UploadFapiaoFile.FileMeta;
+-import com.java.demo.UploadFapiaoFile.UploadFapiaoFileRequest;
+-import com.java.demo.UploadFapiaoFile.UploadFapiaoFileResponse;
+-import com.java.utils.WXPayUtility;
+-import java.util.ArrayList;
+-
+-public class InsertInvoiceCardDemo {
+-
+-    public static void main(String[] args) {
+-        // TODO: 请准备商户开发必要参数，参考：https://pay.weixin.qq.com/doc/v3/partner/4013080340
+-        UploadFapiaoFile uploadFapiaoFile = new UploadFapiaoFile(
+-                "19xxxxxxxx",
+-                // 商户号，是由微信支付系统生成并分配给每个商户的唯一标识符，商户号获取方式参考 https://pay.weixin.qq.com/doc/v3/partner/4013080340
+-                "1DDE55AD98Exxxxxxxxxx",
+-                // 商户API证书序列号，如何获取请参考 https://pay.weixin.qq.com/doc/v3/partner/4013058924
+-                "/path/to/apiclient_key.pem",     // 商户API证书私钥文件路径，本地文件路径
+-                "PUB_KEY_ID_xxxxxxxxxxxxx",      // 微信支付公钥ID，如何获取请参考 https://pay.weixin.qq.com/doc/v3/partner/4013038589
+-                "/path/to/wxp_pub.pem"           // 微信支付公钥文件路径，本地文件路径
+-        );
+-
+-        InsertCards insertCards = new InsertCards(
+-                "19xxxxxxxx",
+-                // 商户号，是由微信支付系统生成并分配给每个商户的唯一标识符，商户号获取方式参考 https://pay.weixin.qq.com/doc/v3/partner/4013080340
+-                "1DDE55AD98Exxxxxxxxxx",
+-                // 商户API证书序列号，如何获取请参考 https://pay.weixin.qq.com/doc/v3/partner/4013058924
+-                "/path/to/apiclient_key.pem",     // 商户API证书私钥文件路径，本地文件路径
+-                "PUB_KEY_ID_xxxxxxxxxxxxx",      // 微信支付公钥ID，如何获取请参考 https://pay.weixin.qq.com/doc/v3/partner/4013038589
+-                "/path/to/wxp_pub.pem"           // 微信支付公钥文件路径，本地文件路径
+-        );
+-
+-        UploadFapiaoFileRequest uploadFapiaoFileRequest = new UploadFapiaoFileRequest();
+-        uploadFapiaoFileRequest.file = "file_bytes".getBytes();
+-        uploadFapiaoFileRequest.meta = new FileMeta();
+-        uploadFapiaoFileRequest.meta.subMchid = "1900000109";
+-        uploadFapiaoFileRequest.meta.fileType = FapiaoFileType.PDF;
+-        uploadFapiaoFileRequest.meta.digestAlogrithm = DigestType.SM3;
+-        uploadFapiaoFileRequest.meta.digest = "addca90a6a290b9642dbaccffdf01e8c22aa348940b2e96754169ba08c19e5db";
+-
+... 已截断其余 270 行 diff
+```
+
+### 获取开通服务商电子发票能力邀请链接
+- ID: `4015941495`
+- 路径: 微信电子发票 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4015941495.md
+- 更新时间变更: 2025-12-03 02:09:53 -> 2026-12-24 09:39:17
+- 本地文件: `pages/4015941495.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2025.12.03
++>更新时间：2026.12.24
+ 
+ 服务商可通过此接口创建并获取开通服务商电子发票邀请链接，商户使用微信扫码/点击链接进行授权开通。
+ 
+@@ -27,11 +27,11 @@
+ | 参数名 | 类型 | 必填 | 描述 |
+ | --- |  --- | --- | --- |
+ | operation_type | string | true | 【操作类型】 商户接受请求后的操作类型<br>可选取值<br><ul><li>`AUTH_BINDING`:  授权绑定</li></ul> |
+-| fapiao_mode | array[string] | true | 【开票模式】 邀请商户开通服务商电子发票的可选开票模式<br>可选取值<br><ul><li>`THIRD_OR_SELF_FAPIAO`:  第三方/自建发票，即使用自有或其他第三方发票系统生成发票</li><li>`TENCENT_DIGITAL_TAX`:  腾讯数电发票，即使用腾讯数电发票系统生成发票</li></ul> |
+-| fapiao_ability_type_list | array[string] | false | 【发票能力类型】 邀请商户开通的腾讯数电发票能力类型，可以选择多个。当开票模式为TENCENT\_DIGITAL\_TAX时必填<br>可选取值<br><ul><li>`BASE_ABILITY`:  基础开票能力（适合餐饮、酒店等）</li><li>`REAL_ESTATE_ABILITY`:  不动产租赁能力（适合停车场等）</li><li>`PASSENGER_TRANSPORT_ABILITY`:  旅客运输能力（适合公共交通等行业）</li><li>`REFINED_OIL_ABILITY`:  成品油能力（适合石油石化等行业）</li></ul> |
++| fapiao_mode | array[string] | true | 【开票模式】 邀请商户开通服务商电子发票的可选开票模式<br>可选取值<br><ul><li>`TENCENT_DIGITAL_TAX`:  腾讯数电发票，即使用腾讯数电发票系统生成发票</li></ul> |
++| fapiao_ability_type_list | array[string] | false | 【发票能力类型】 邀请商户开通的腾讯数电发票能力类型，可以选择多个。当开票模式为TENCENT_DIGITAL_TAX时必填<br>可选取值<br><ul><li>`BASE_ABILITY`:  基础开票能力（适合餐饮、酒店等）</li><li>`REAL_ESTATE_ABILITY`:  不动产租赁能力（适合停车场等）</li><li>`PASSENGER_TRANSPORT_ABILITY`:  旅客运输能力（适合公共交通等行业）</li><li>`REFINED_OIL_ABILITY`:  成品油能力（适合石油石化等行业）</li></ul> |
+ | invite_channel | string(128) | false | 【服务商邀请渠道】 服务商自定义的渠道信息，用于标识该邀请从哪个渠道发起 |
+ | operate_user | string | false | 【操作人员】 服务商邀请操作人员信息，用于标识该邀请是哪个人员发起。<br>注意：该字段为密文字段，需要使用微信支付公钥加密（推荐），参考[获取微信支付公钥ID说明](https://pay.weixin.qq.com/doc/v3/merchant/4013038816.md#Q:-%E5%A6%82%E4%BD%95%E8%8E%B7%E5%8F%96%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98%E5%85%AC%E9%92%A5ID?)以及[微信支付公钥加密敏感信息指引](https://pay.weixin.qq.com/doc/v3/merchant/4013053257.md)；也可以使用微信支付平台证书公钥加密，参考[获取平台证书序列号](https://pay.weixin.qq.com/doc/v3/merchant/4013053294.md)、[平台证书加密敏感信息指引](https://pay.weixin.qq.com/doc/v3/merchant/4013053264.md) |
+-| invite_code | string(128) | true | 【服务商邀请code】 服务商邀请的唯一标识，由服务商生成，可根据邀请code查询邀请开通情况 |
++| invite_code | string(64) | true | 【服务商邀请code】 服务商邀请的唯一标识，由服务商生成，可根据邀请code查询邀请开通情况 |
+ | sub_mchid | string(32) | false | 【受邀请商户号】 受服务商邀请开通电子发票能力的商户号，受邀商户号和受邀税号不能同时填 |
+ | taxpayer_id | string(20) | false | 【受邀请商户税号】 受服务商邀请开通电子发票能力的税号，保证受邀请商户提交的商户信息与提交邀请的税号保持一致，受邀商户号和受邀税号不能同时填 |
+ ## 应答参数
+@@ -41,21 +41,21 @@
+ | 参数名 | 类型 | 必填 | 描述 |
+ | --- |  --- | --- | --- |
+ | invite_url | string(1024) | true | 【邀请开通二维码链接】 用于生成邀请二维码，商户使用微信扫描二维码进行授权开通电子发票能力 |
+-| miniprogram_appid | string(32) | true | 【开通小程序AppID】 商户授权的小程序 AppID。与miniprogram\_path 共同作为小程序跳转插件的参数，用于商户点击跳转授权小程序，开通服务商电子发票发票能力。参考： [wx.navigateToMiniProgram](https://developers.weixin.qq.com/miniprogram/dev/api/navigate/wx.navigateToMiniProgram.html) |
+-| miniprogram_path | string(1024) | true | 【开通小程序跳转路径】 商户开通服务商电子发票小程序的页面路径，与 miniprogram\_appid 共同作为小程序跳转插件的参数，用于商户点击跳转授权小程序，开通服务商电子发票发票能力。参考： [wx.navigateToMiniProgram](https://developers.weixin.qq.com/miniprogram/dev/api/navigate/wx.navigateToMiniProgram.html) |
++| miniprogram_appid | string(32) | true | 【开通小程序AppID】 商户授权的小程序 AppID。与miniprogram_path 共同作为小程序跳转插件的参数，用于商户点击跳转授权小程序，开通服务商电子发票发票能力。参考： [wx.navigateToMiniProgram](https://developers.weixin.qq.com/miniprogram/dev/api/navigate/wx.navigateToMiniProgram.html) |
++| miniprogram_path | string(1024) | true | 【开通小程序跳转路径】 商户开通服务商电子发票小程序的页面路径，与 miniprogram_appid 共同作为小程序跳转插件的参数，用于商户点击跳转授权小程序，开通服务商电子发票发票能力。参考： [wx.navigateToMiniProgram](https://developers.weixin.qq.com/miniprogram/dev/api/navigate/wx.navigateToMiniProgram.html) |
+ ## 错误码
+ 
+ 以下是本接口返回的错误码列表。详细错误码规则，请参考[微信支付接口规则-错误码和错误提示](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md#%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E9%94%99%E8%AF%AF%E6%8F%90%E7%A4%BA)
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+-| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
+-| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
+-| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
+-| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 请使用正确的参数重新调用 |
+-| 403 | NO\_AUTH | 商户无权限 | 请检查是否已经开通电子发票产品相关功能权限，并检查子商户是否接受了服务商的邀请 |
+-| 429 | FREQUENCY\_LIMITED | 频率超限 | 请降低请求接口频率 |
++| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
++| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
++| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
++| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
++| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 请使用正确的参数重新调用 |
++| 403 | NO_AUTH | 商户无权限 | 请检查是否已经开通电子发票产品相关功能权限，并检查子商户是否接受了服务商的邀请 |
++| 429 | FREQUENCY_LIMITED | 频率超限 | 请降低请求接口频率 |
+ 
+ 请求示例
+ 
+```
+
+### 查询电子发票
+- ID: `4015792567`
+- 路径: 微信电子发票 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4015792567.md
+- 更新时间变更: 2026-11-05 12:26:55 -> 2026-12-24 09:39:16
+- 本地文件: `pages/4015792567.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2026.11.05
++>更新时间：2026.12.24
+ 
+ 商户调用[【开具电子发票】](https://pay.weixin.qq.com/doc/v3/partner/4015792574.md)接口或[【冲红电子发票】](https://pay.weixin.qq.com/doc/v3/partner/4015792575.md)接口或[【将电子发票插入微信用户卡包】](https://pay.weixin.qq.com/doc/v3/partner/4015792579.md)接口成功后，应调用本接口查询电子发票开具/冲红/插卡结果，并获取已开具/冲红/插卡的电子发票信息。
+ 
+@@ -41,7 +41,7 @@
+ | fapiao_information | array[object] | false | 【发票信息】 发票信息 |
+ | fapiao_information.fapiao_id | string(32) | true | 【商户发票单号】 商户发票单号，唯一标识一张发票 |
+ | fapiao_information.status | string | true | 【发票状态】 发票状态<br>可选取值<br><ul><li>`ISSUE_ACCEPTED`:  开票申请已受理</li><li>`ISSUED`:  发票已开具</li><li>`REVERSE_ACCEPTED`:  冲红申请已受理</li><li>`REVERSED`:  发票已冲红</li><li>`ISSUE_FAILED`:  发票开具已失败，数电发票模式特有字段</li><li>`REVERSE_FAILED`:  发票冲红已失败，数电发票模式特有字段</li></ul> |
+-| fapiao_information.blue_fapiao | object | false | 【蓝字发票信息】 蓝字发票信息，当发票状态不为ISSUE\_ACCEPTED时存在 |
++| fapiao_information.blue_fapiao | object | false | 【蓝字发票信息】 蓝字发票信息，当发票状态不为ISSUE_ACCEPTED时存在 |
+ | fapiao_information.blue_fapiao.fapiao_code | string(12) | false | 【发票代码】 发票代码，非数电发票必填 |
+ | fapiao_information.blue_fapiao.fapiao_number | string(20) | true | 【发票号码】 发票号码 |
+ | fapiao_information.blue_fapiao.check_code | string(20) | false | 【校验码】 校验码，非数电发票必填 |
+@@ -56,8 +56,8 @@
+ | fapiao_information.card_information | object | false | 【电子发票卡券信息】 电子发票卡券信息，蓝字发票插入用户卡包成功时返回 |
+ | fapiao_information.card_information.card_appid | string(32) | true | 【插卡公众号AppID】 插入用户卡包的公众号AppID |
+ | fapiao_information.card_information.card_openid | string(32) | true | 【用户在插卡公众号下的OpenID】 接收发票的用户在插卡公众号下的OpenID |
+-| fapiao_information.card_information.card_id | string(32) | false | 【电子发票卡券模板ID】 电子发票卡券模板ID，当发票卡券状态不为INSERT\_ACCEPTED时存在 |
+-| fapiao_information.card_information.card_code | string(32) | false | 【电子发票在卡包中的编码】 电子发票在卡包中的编码，当发票卡券状态不为INSERT\_ACCEPTED时存在 |
++| fapiao_information.card_information.card_id | string(32) | false | 【电子发票卡券模板ID】 电子发票卡券模板ID，当发票卡券状态不为INSERT_ACCEPTED时存在 |
++| fapiao_information.card_information.card_code | string(32) | false | 【电子发票在卡包中的编码】 电子发票在卡包中的编码，当发票卡券状态不为INSERT_ACCEPTED时存在 |
+ | fapiao_information.card_information.card_status | string | true | 【发票卡券状态】 发票卡券状态<br>可选取值<br><ul><li>`INSERT_ACCEPTED`:  插卡申请已受理</li><li>`INSERTED`:  已插入用户卡包</li><li>`DISCARD_ACCEPTED`:  作废申请已受理</li><li>`DISCARDED`:  发票卡券已作废</li></ul> |
+ | fapiao_information.total_amount | integer | true | 【总价税合计】 总价税合计，所有发票行单行金额合计的累加，单位：分 |
+ | fapiao_information.tax_amount | integer | true | 【总税额】 总税额，所有发票行单行税额的累加，单位：分 |
+@@ -84,7 +84,7 @@
+ | fapiao_information.buyer_information.fapiao_bill_type | string | false | 【开具的发票类型】 用户选择提交开具发票的类型<br>可选取值<br><ul><li>`COMM_FAPIAO`:  增值税普通发票</li><li>`VAT_FAPIAO`:  增值税专用发票</li></ul> |
+ | fapiao_information.buyer_information.user_apply_message | string(100) | false | 【留言信息】 用户申请开票时提交的留言信息 |
+ | fapiao_information.extra_information | object | true | 【附加信息】 附加信息 |
+-| fapiao_information.extra_information.drawer | string | true | 【开票人】 数电发票模式下，为脱敏后的开票人名称，格式为：除最后一个字外其它字用\*填充的姓名+空格+身份证后四位 |
++| fapiao_information.extra_information.drawer | string | true | 【开票人】 数电发票模式下，为脱敏后的开票人名称，格式为：除最后一个字外其它字用*填充的姓名+空格+身份证后四位 |
+ | fapiao_information.items | array[object] | false | 【发票行信息】 发票行信息 |
+ | fapiao_information.items.tax_code | string(32) | true | 【税局侧规定的货物或应税劳务、服务税收分类编码】 税局侧规定的货物或应税劳务、服务税收分类编码 |
+ | fapiao_information.items.goods_name | string(128) | true | 【货物或应税劳务、服务名称】 由商户自定义的货物或应税劳务、服务名称 |
+@@ -99,24 +99,24 @@
+ | fapiao_information.items.tax_prefer_mark | string | false | 【税收优惠政策标识】 税收优惠政策标识<br>可选取值<br><ul><li>`NO_FAVORABLE`:  无优惠</li><li>`OUTSIDE_VAT`:  不征税</li><li>`VAT_EXEMPT`:  免税</li><li>`NORMAL_ZERO_RATED`:  普通零税率</li><li>`EXPORT_ZERO_RATED`:  出口零税率</li></ul> |
+ | fapiao_information.items.discount | boolean | true | 【是否折扣行】 指定该发票行是否折扣行，折扣行必须是被折扣行的下一行 |
+ | fapiao_information.remark | string | false | 【备注信息】 备注信息 |
+-| fapiao_information.fapiao_error_code | string(32) | false | 【开票失败错误码】 开票失败时存在：<br>业务异常(BIZ\_ERROR) - 需要根据错误提示解决处理后，重新申请开票<br>参数异常(PARAM\_ERROR) - 需要根据错误提示修改请求参数后，重新申请开票 |
+-| fapiao_information.fapiao_error_message | string(256) | false | 【开票失败原因】 开票失败时存在 |
++| fapiao_information.fapiao_error_code | string(32) | false | 【开票失败错误码】 开票失败时存在：<br>业务异常(BIZ_ERROR) - 需要根据错误提示解决处理后，重新申请开票<br>参数异常(PARAM_ERROR) - 需要根据错误提示修改请求参数后，重新申请开票 |
++| fapiao_information.fapiao_error_message | string(256) | false | 【开票失败原因】 开票失败时存在。常见错误信息以及解决方案指引请参考 [错误信息目录](https://iwiki.woa.com/approval/detail/244992) |
+ ## 错误码
+ 
+ 以下是本接口返回的错误码列表。详细错误码规则，请参考[微信支付接口规则-错误码和错误提示](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md#%E9%94%99%E8%AF%AF%E7%A0%81%E5%92%8C%E9%94%99%E8%AF%AF%E6%8F%90%E7%A4%BA)
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+-| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
+-| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
+-| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
+-| 400 | INVALID\_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 请使用正确的参数重新调用 |
+-| 403 | NO\_AUTH | 商户无权限 | 请检查是否已经开通电子发票产品相关功能权限，并检查子商户是否接受了服务商的邀请 |
+-| 403 | NO\_AUTH | 服务商无权限 | 请检查发票申请单是否属于服务商 |
+-| 404 | RESOURCE\_NOT\_EXISTS | 发票申请单不存在 | 请检查发票申请单号是否正确 |
+-| 404 | RESOURCE\_NOT\_EXISTS | 商户发票单号对应的发票不存在 | 请检查商户发票单号是否正确 |
+-| 429 | FREQUENCY\_LIMITED | 频率超限 | 请降低请求接口频率 |
++| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
++| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/merchant/4012081709.md) |
++| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4012072670.md) |
++| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
++| 400 | INVALID_REQUEST | 请求参数符合参数格式，但不符合业务规则 | 请使用正确的参数重新调用 |
++| 403 | NO_AUTH | 商户无权限 | 请检查是否已经开通电子发票产品相关功能权限，并检查子商户是否接受了服务商的邀请 |
++| 403 | NO_AUTH | 服务商无权限 | 请检查发票申请单是否属于服务商 |
++| 404 | RESOURCE_NOT_EXISTS | 发票申请单不存在 | 请检查发票申请单号是否正确 |
++| 404 | RESOURCE_NOT_EXISTS | 商户发票单号对应的发票不存在 | 请检查商户发票单号是否正确 |
++| 429 | FREQUENCY_LIMITED | 频率超限 | 请降低请求接口频率 |
+ 
+ 请求示例
+ 
+@@ -204,7 +204,7 @@
+       ],
+       "remark" : "备注",
+       "fapiao_error_code" : "BIZ_ERROR",
+-      "fapiao_error_message" : "企业不适用此税收分类编码[ 1030201000000000000 ]。请更换为与企业行业性质相符合的税收分类编码后重新开票。"
++      "fapiao_error_message" : "开票预扣成品油库存失败"
+     }
+   ]
+ }
+```
+
+### 通过业务申请编号查询申请状态
+- ID: `4012691376`
+- 路径: 平台收付通-电商交易解决方案 > 商户进件 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4012691376.md
+- 更新时间变更: 2024-11-28 06:22:29 -> 2026-12-25 06:31:10
+- 本地文件: `pages/4012691376.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2024.11.28
++>更新时间：2026.12.25
+ 
+ 接口适用场景：当服务商提交申请单后，需要定期调用此接口查询申请单的审核状态。
+ 
+@@ -32,13 +32,13 @@
+ 
+ | 参数名 | 类型 | 必填 | 描述 |
+ | --- |  --- | --- | --- |
+-| applyment_state | string(32) | true | 【申请状态】枚举值：<br>CHECKING：资料校验中<br>ACCOUNT\_NEED\_VERIFY：待账户验证<br>AUDITING：审核中<br>REJECTED：已驳回<br>NEED\_SIGN：待签约<br>FINISH：完成<br>FROZEN：已冻结<br>CANCELED：已作废 |
++| applyment_state | string(32) | true | 【申请状态】枚举值：<br>CHECKING：资料校验中<br>ACCOUNT_NEED_VERIFY：待账户验证<br>AUDITING：审核中<br>REJECTED：已驳回<br>NEED_SIGN：待签约<br>FINISH：完成<br>FROZEN：已冻结<br>CANCELED：已作废 |
+ | applyment_state_desc | string(1024) | true | 【申请状态描述】申请状态描述, 示例："审核中" |
+-| sign_url | string(256) | false | 【签约链接】1、当申请状态为NEED\_SIGN时才返回（特殊情况说明：平台代理签约模式下进件，当申请状态为REJECTED时也有可能返回，具体操作说明见字段“是否要求走微信支付签约模式”的描述）。<br>2、建议将链接转为二维码展示，需让申请单的管理员用微信扫码打开，完成签约。 |
+-| sub_mchid | string(32) | false | 【电商平台二级商户号】当申请状态为NEED\_SIGN或FINISH时才返回。 |
+-| account_validation | object | false | 【汇款账户验证信息】当申请状态为ACCOUNT\_NEED\_VERIFY 时有返回，可根据指引汇款，完成账户验证 |
++| sign_url | string(256) | false | 【签约链接】1、当申请状态为NEED_SIGN时才返回（特殊情况说明：平台代理签约模式下进件，当申请状态为REJECTED时也有可能返回，具体操作说明见字段“是否要求走微信支付签约模式”的描述）。<br>2、建议将链接转为二维码展示，需让申请单的管理员用微信扫码打开，完成签约。 |
++| sub_mchid | string(32) | false | 【电商平台二级商户号】当申请状态为NEED_SIGN或FINISH时才返回。 |
++| account_validation | object | false | 【汇款账户验证信息】当申请状态为ACCOUNT_NEED_VERIFY 时有返回，可根据指引汇款，完成账户验证 |
+ | account_validation.account_name | string(1024) | true | 【付款户名】需商户使用该户名的账户进行汇款。<br>该字段需进行解密处理，解密方法详见[如何使用API证书解密敏感字段](https://pay.weixin.qq.com/doc/v3/partner/4013059060.md)。 |
+-| account_validation.account_no | string(1024) | false | 【付款卡号】结算账户为对私时会返回，商户需使用该付款卡号进行汇款。<br>该字段需进行解密处理，解密方法详见[如何使用API证书解密敏感字段](https://pay.weixin.qq.com/doc/v3/partner/4013059060.md)。 |
++| account_validation.account_no | string(1024) | false | 【付款卡号】商户汇款时需使用的卡号，如返回该字段，请使用该卡号完成汇款。<br>该字段需进行解密处理，解密方法详见[如何使用API证书解密敏感字段](https://pay.weixin.qq.com/doc/v3/partner/4013059060.md)。 |
+ | account_validation.pay_amount | integer | true | 【汇款金额】需要汇款的金额(单位：分)。 |
+ | account_validation.destination_account_number | string(128) | true | 【收款卡号】收款账户的卡号 |
+ | account_validation.destination_account_name | string(128) | true | 【收款户名】收款账户名 |
+@@ -49,10 +49,10 @@
+ | audit_detail | array[object] | false | 【驳回原因详情】各项资料的审核情况。当申请状态为REJECTED或 FROZEN时才返回。 |
+ | audit_detail.param_name | string(32) | true | 【参数名称】提交申请单的资料项名称。 |
+ | audit_detail.reject_reason | string(1024) | true | 【驳回原因】提交资料项被驳回原因。 |
+-| legal_validation_url | string(256) | false | 【法人验证链接】1、当申请状态为<br>ACCOUNT\_NEED\_VERIFY，且通过系统校验的申请单，将返回链接。<br>2、建议将链接转为二维码展示，让商户法人用微信扫码打开，完成账户验证。 |
++| legal_validation_url | string(256) | false | 【法人验证链接】1、当申请状态为<br>ACCOUNT_NEED_VERIFY，且通过系统校验的申请单，将返回链接。<br>2、建议将链接转为二维码展示，让商户法人用微信扫码打开，完成账户验证。 |
+ | out_request_no | string(128) | true | 【业务申请编号】提交接口填写的业务申请编号 |
+ | applyment_id | integer | true | 【微信支付申请单号】微信支付分配的申请单号 |
+-| sign_state | string(32) | false | 【签约状态】1、未签约-UNSIGNED：该状态下，电商平台可查询获取签约链接，引导二级商户的超级管理员完成签约；<br>2、已签约-SIGNED ：指二级商户的超级管理员已完成签约。注意：若申请单被驳回，商户修改了商户主体名称、法人名称、超级管理员信息、主体类型等信息，则需重新签约。<br>3、不可签约-NOT\_SIGNABLE：该状态下，暂不支持超级管理员签约。一般为申请单处于已驳回、已冻结、机器校验中状态，无法签约。 |
++| sign_state | string(32) | false | 【签约状态】1、未签约-UNSIGNED：该状态下，电商平台可查询获取签约链接，引导二级商户的超级管理员完成签约；<br>2、已签约-SIGNED ：指二级商户的超级管理员已完成签约。注意：若申请单被驳回，商户修改了商户主体名称、法人名称、超级管理员信息、主体类型等信息，则需重新签约。<br>3、不可签约-NOT_SIGNABLE：该状态下，暂不支持超级管理员签约。一般为申请单处于已驳回、已冻结、机器校验中状态，无法签约。 |
+ | wxpay_sign_required | boolean | false | 【是否要求走微信支付签约模式】 1、平台代理签约模式下提交入驻申请资料后，微信支付会基于监管要求和业务风险判断情况，明确当前商户的申请单是否需要强制走微信支付签约模式，判断结果会通过本字段返回<br>2、该字段仅在申请状态为REJECTED时返回，如该字段返回TRUE时，请平台获取对应的签约链接，让申请单的管理员用微信扫码打开，完成签约。 |
+ ## 错误码
+ 
+@@ -60,19 +60,19 @@
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+-| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
+-| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012082324.md) |
+-| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
++| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
++| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
++| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012082324.md) |
++| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
+ 
+ ### 业务错误码
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | RESOURCE\_ALREADY\_EXISTS | 存在流程进行中的申请单，请检查是否重入 | 可通过查询申请状态查看此申请单的申请状态，或更换out\_request\_no提交新的申请单 |
+-| 403 | NO\_AUTH | 商户权限异常 | 请确认是否已经开通相关权限 |
+-| 404 | RESOURCE\_NOT\_EXISTS | 申请单不存在 | 确认入参，传入正确的申请单编号 |
+-| 500 | RATELIMIT\_EXCEEDED | 系统错误 | 系统异常，请使用相同参数稍后重新调用 |
++| 400 | RESOURCE_ALREADY_EXISTS | 存在流程进行中的申请单，请检查是否重入 | 可通过查询申请状态查看此申请单的申请状态，或更换out_request_no提交新的申请单 |
++| 403 | NO_AUTH | 商户权限异常 | 请确认是否已经开通相关权限 |
++| 404 | RESOURCE_NOT_EXISTS | 申请单不存在 | 确认入参，传入正确的申请单编号 |
++| 500 | RATELIMIT_EXCEEDED | 系统错误 | 系统异常，请使用相同参数稍后重新调用 |
+ 
+ 请求示例
+ 
+```
+
+### 通过申请单ID查询申请状态
+- ID: `4012691469`
+- 路径: 平台收付通-电商交易解决方案 > 商户进件 > API列表
+- URL: https://pay.weixin.qq.com/doc/v3/partner/4012691469.md
+- 更新时间变更: 2024-11-28 06:22:27 -> 2026-12-25 06:31:10
+- 本地文件: `pages/4012691469.md`
+
+```diff
+--- old.md
++++ new.md
+@@ -1,4 +1,4 @@
+->更新时间：2024.11.28
++>更新时间：2026.12.25
+ 
+ 接口适用场景：电商平台通过查询申请状态API查询二级商户入驻申请结果。
+ 
+@@ -32,13 +32,13 @@
+ 
+ | 参数名 | 类型 | 必填 | 描述 |
+ | --- |  --- | --- | --- |
+-| applyment_state | string(32) | true | 【申请状态】枚举值：<br>CHECKING：资料校验中<br>ACCOUNT\_NEED\_VERIFY：待账户验证<br>AUDITING：审核中<br>REJECTED：已驳回<br>NEED\_SIGN：待签约<br>FINISH：完成<br>FROZEN：已冻结<br>CANCELED：已作废 |
++| applyment_state | string(32) | true | 【申请状态】枚举值：<br>CHECKING：资料校验中<br>ACCOUNT_NEED_VERIFY：待账户验证<br>AUDITING：审核中<br>REJECTED：已驳回<br>NEED_SIGN：待签约<br>FINISH：完成<br>FROZEN：已冻结<br>CANCELED：已作废 |
+ | applyment_state_desc | string(1024) | true | 【申请状态描述】申请状态描述, 示例："审核中" |
+-| sign_url | string(256) | false | 【签约链接】1、当申请状态为NEED\_SIGN时才返回（特殊情况说明：平台代理签约模式下进件，当申请状态为REJECTED时也有可能返回，具体操作说明见字段“是否要求走微信支付签约模式”的描述）。<br>2、建议将链接转为二维码展示，需让申请单的管理员用微信扫码打开，完成签约。 |
+-| sub_mchid | string(32) | false | 【电商平台二级商户号】当申请状态为NEED\_SIGN或FINISH时才返回。 |
+-| account_validation | object | false | 【汇款账户验证信息】当申请状态为ACCOUNT\_NEED\_VERIFY 时有返回，可根据指引汇款，完成账户验证 |
++| sign_url | string(256) | false | 【签约链接】1、当申请状态为NEED_SIGN时才返回（特殊情况说明：平台代理签约模式下进件，当申请状态为REJECTED时也有可能返回，具体操作说明见字段“是否要求走微信支付签约模式”的描述）。<br>2、建议将链接转为二维码展示，需让申请单的管理员用微信扫码打开，完成签约。 |
++| sub_mchid | string(32) | false | 【电商平台二级商户号】当申请状态为NEED_SIGN或FINISH时才返回。 |
++| account_validation | object | false | 【汇款账户验证信息】当申请状态为ACCOUNT_NEED_VERIFY 时有返回，可根据指引汇款，完成账户验证 |
+ | account_validation.account_name | string(1024) | true | 【付款户名】需商户使用该户名的账户进行汇款。<br>该字段需进行解密处理，解密方法详见[如何使用API证书解密敏感字段](https://pay.weixin.qq.com/doc/v3/partner/4013059060.md)。 |
+-| account_validation.account_no | string(1024) | false | 【付款卡号】结算账户为对私时会返回，商户需使用该付款卡号进行汇款。<br>该字段需进行解密处理，解密方法详见[如何使用API证书解密敏感字段](https://pay.weixin.qq.com/doc/v3/partner/4013059060.md)。 |
++| account_validation.account_no | string(1024) | false | 【付款卡号】商户汇款时需使用的卡号，如返回该字段，请使用该卡号完成汇款。<br>该字段需进行解密处理，解密方法详见[如何使用API证书解密敏感字段](https://pay.weixin.qq.com/doc/v3/partner/4013059060.md)。 |
+ | account_validation.pay_amount | integer | true | 【汇款金额】需要汇款的金额(单位：分)。 |
+ | account_validation.destination_account_number | string(128) | true | 【收款卡号】收款账户的卡号 |
+ | account_validation.destination_account_name | string(128) | true | 【收款户名】收款账户名 |
+@@ -49,10 +49,10 @@
+ | audit_detail | array[object] | false | 【驳回原因详情】各项资料的审核情况。当申请状态为REJECTED或 FROZEN时才返回。 |
+ | audit_detail.param_name | string(32) | true | 【参数名称】提交申请单的资料项名称。 |
+ | audit_detail.reject_reason | string(1024) | true | 【驳回原因】提交资料项被驳回原因。 |
+-| legal_validation_url | string(256) | false | 【法人验证链接】1、当申请状态为<br>ACCOUNT\_NEED\_VERIFY，且通过系统校验的申请单，将返回链接。<br>2、建议将链接转为二维码展示，让商户法人用微信扫码打开，完成账户验证。 |
++| legal_validation_url | string(256) | false | 【法人验证链接】1、当申请状态为<br>ACCOUNT_NEED_VERIFY，且通过系统校验的申请单，将返回链接。<br>2、建议将链接转为二维码展示，让商户法人用微信扫码打开，完成账户验证。 |
+ | out_request_no | string(128) | true | 【业务申请编号】提交接口填写的业务申请编号 |
+ | applyment_id | integer | true | 【微信支付申请单号】微信支付分配的申请单号 |
+-| sign_state | string(32) | false | 【签约状态】1、未签约-UNSIGNED：该状态下，电商平台可查询获取签约链接，引导二级商户的超级管理员完成签约；<br>2、已签约-SIGNED ：指二级商户的超级管理员已完成签约。注意：若申请单被驳回，商户修改了商户主体名称、法人名称、超级管理员信息、主体类型等信息，则需重新签约。<br>3、不可签约-NOT\_SIGNABLE：该状态下，暂不支持超级管理员签约。一般为申请单处于已驳回、已冻结、机器校验中状态，无法签约。 |
++| sign_state | string(32) | false | 【签约状态】1、未签约-UNSIGNED：该状态下，电商平台可查询获取签约链接，引导二级商户的超级管理员完成签约；<br>2、已签约-SIGNED ：指二级商户的超级管理员已完成签约。注意：若申请单被驳回，商户修改了商户主体名称、法人名称、超级管理员信息、主体类型等信息，则需重新签约。<br>3、不可签约-NOT_SIGNABLE：该状态下，暂不支持超级管理员签约。一般为申请单处于已驳回、已冻结、机器校验中状态，无法签约。 |
+ | wxpay_sign_required | boolean | false | 【是否要求走微信支付签约模式】 1、平台代理签约模式下提交入驻申请资料后，微信支付会基于监管要求和业务风险判断情况，明确当前商户的申请单是否需要强制走微信支付签约模式，判断结果会通过本字段返回<br>2、该字段仅在申请状态为REJECTED时返回，如该字段返回TRUE时，请平台获取对应的签约链接，让申请单的管理员用微信扫码打开，完成签约。 |
+ ## 错误码
+ 
+@@ -60,19 +60,19 @@
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | PARAM\_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
+-| 400 | INVALID\_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
+-| 401 | SIGN\_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012082324.md) |
+-| 500 | SYSTEM\_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
++| 400 | PARAM_ERROR | 参数错误 | 请根据错误提示正确传入参数 |
++| 400 | INVALID_REQUEST | HTTP 请求不符合微信支付 APIv3 接口规则 | 请参阅 [接口规则](https://pay.weixin.qq.com/doc/v3/partner/4012081726.md) |
++| 401 | SIGN_ERROR | 验证不通过 | 请参阅 [签名常见问题](https://pay.weixin.qq.com/doc/v3/partner/4012082324.md) |
++| 500 | SYSTEM_ERROR | 系统异常，请稍后重试 | 请稍后重试 |
+ 
+ ### 业务错误码
+ 
+ | 状态码 | 错误码 | 描述 | 解决方案 |
+ | --- | --- | --- | --- |
+-| 400 | RESOURCE\_ALREADY\_EXISTS | 存在流程进行中的申请单，请检查是否重入 | 可通过查询申请状态查看此申请单的申请状态，或更换out\_request\_no提交新的申请单 |
+-| 403 | NO\_AUTH | 商户权限异常 | 请确认是否已经开通相关权限 |
+-| 404 | RESOURCE\_NOT\_EXISTS | 申请单不存在 | 确认入参，传入正确的申请单编号 |
+-| 500 | RATELIMIT\_EXCEEDED | 系统错误 | 系统异常，请使用相同参数稍后重新调用 |
++| 400 | RESOURCE_ALREADY_EXISTS | 存在流程进行中的申请单，请检查是否重入 | 可通过查询申请状态查看此申请单的申请状态，或更换out_request_no提交新的申请单 |
++| 403 | NO_AUTH | 商户权限异常 | 请确认是否已经开通相关权限 |
++| 404 | RESOURCE_NOT_EXISTS | 申请单不存在 | 确认入参，传入正确的申请单编号 |
++| 500 | RATELIMIT_EXCEEDED | 系统错误 | 系统异常，请使用相同参数稍后重新调用 |
+ 
+ 请求示例
  
 ```
 
 ## 附录：所有页面清单
 
 <details>
-<summary>点击查看全部 947 个页面</summary>
+<summary>点击查看全部 949 个页面</summary>
 
 | 序号 | 标题（链接） | ID | 更新时间 | 完整路径 |
 |------|-------------|----|----------|----------|
-| 1 | [微信支付接入Skill](pages/4019636341.md) | `4019636341` | 2026-09-18 08:57:51 | Skills |
+| 1 | [微信支付接入Skill](pages/4019636341.md) | `4019636341` | 2026-12-24 08:30:23 | Skills |
 | 2 | [Go](pages/4015119446.md) | `4015119446` | 2025-05-29 03:20:44 | 示例代码 |
 | 3 | [Java](pages/4014985777.md) | `4014985777` | 2025-05-27 08:03:58 | 示例代码 |
 | 4 | [付款码支付（V2）](pages/4012851192.md) | `4012851192` | 2025-04-25 07:54:10 | 付款码支付（V2） |
@@ -3119,391 +1417,393 @@
 | 559 | [商品券结构及修改说明](pages/4018984452.md) | `4018984452` | 2026-03-27 02:47:11 | 商品券（单券） > 附录 |
 | 560 | [品类券头图设计规范](pages/4043213639.md) | `4043213639` | 2026-09-21 09:21:27 | 商品券（单券） > 附录 |
 | 561 | [券类型选型](pages/4043817598.md) | `4043817598` | 2026-09-23 02:56:41 | 商品券（单券） > 附录 |
-| 562 | [【单券-全场-折扣券】API请求示例](pages/4016756270.md) | `4016756270` | 2025-12-02 13:12:50 | 商品券（单券） > 附录 > API请求示例-创建商品券 |
-| 563 | [【单券-全场-满减券】API请求示例](pages/4016756271.md) | `4016756271` | 2025-12-02 13:13:02 | 商品券（单券） > 附录 > API请求示例-创建商品券 |
-| 564 | [【单券-单品-折扣券】API请求示例](pages/4016756272.md) | `4016756272` | 2025-12-25 11:53:38 | 商品券（单券） > 附录 > API请求示例-创建商品券 |
-| 565 | [【单券-单品-满减券】API请求示例](pages/4016756273.md) | `4016756273` | 2025-12-25 11:54:13 | 商品券（单券） > 附录 > API请求示例-创建商品券 |
-| 566 | [【单券-单品-兑换券】API请求示例](pages/4016756274.md) | `4016756274` | 2025-12-25 11:55:51 | 商品券（单券） > 附录 > API请求示例-创建商品券 |
-| 567 | [产品介绍](pages/4016438787.md) | `4016438787` | 2026-11-26 06:41:03 | 商品券（多次优惠） |
-| 568 | [开发指引](pages/4016438816.md) | `4016438816` | 2026-06-10 07:28:08 | 商品券（多次优惠） |
-| 569 | [常见问题](pages/4016950439.md) | `4016950439` | 2025-12-23 02:29:27 | 商品券（多次优惠） |
-| 570 | [图片上传](pages/4016435731.md) | `4016435731` | 2025-11-07 06:33:45 | 商品券（多次优惠） > API列表 |
-| 571 | [创建商品券](pages/4016434630.md) | `4016434630` | 2026-12-23 09:29:39 | 商品券（多次优惠） > API列表 > 商品券管理 |
-| 572 | [修改商品券](pages/4016434633.md) | `4016434633` | 2025-11-07 03:42:29 | 商品券（多次优惠） > API列表 > 商品券管理 |
-| 573 | [查询商品券](pages/4016434632.md) | `4016434632` | 2025-11-07 03:42:29 | 商品券（多次优惠） > API列表 > 商品券管理 |
-| 574 | [失效商品券](pages/4016434631.md) | `4016434631` | 2025-11-07 03:42:29 | 商品券（多次优惠） > API列表 > 商品券管理 |
-| 575 | [添加商品券批次组](pages/4016280622.md) | `4016280622` | 2025-11-20 03:00:43 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
-| 576 | [查询商品券批次列表](pages/4016434641.md) | `4016434641` | 2025-11-07 03:50:02 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
-| 577 | [查询商品券指定批次](pages/4016434649.md) | `4016434649` | 2025-11-07 03:50:02 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
-| 578 | [修改商品券批次组](pages/4016280633.md) | `4016280633` | 2025-11-20 03:00:41 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
-| 579 | [修改商品券批次组发放预算](pages/4016280642.md) | `4016280642` | 2025-11-20 03:00:40 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
-| 580 | [批次组批量关联门店](pages/4016280620.md) | `4016280620` | 2025-11-20 03:00:37 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
-| 581 | [批次组批量取消关联门店](pages/4016280629.md) | `4016280629` | 2025-11-20 03:00:33 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
-| 582 | [查询批次关联门店列表](pages/4016434665.md) | `4016434665` | 2025-11-07 03:50:02 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
-| 583 | [预上传券Code](pages/4016434668.md) | `4016434668` | 2025-11-07 03:50:02 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
-| 584 | [向用户发放商品券批次组](pages/4016280664.md) | `4016280664` | 2026-12-18 08:31:55 | 商品券（多次优惠） > API列表 > 商品券发放 |
-| 585 | [确认发放用户商品券](pages/4016435562.md) | `4016435562` | 2026-12-18 08:31:45 | 商品券（多次优惠） > API列表 > 商品券发放 |
-| 586 | [向用户预发放商品券批次组](pages/4016280670.md) | `4016280670` | 2026-12-02 07:49:33 | 商品券（多次优惠） > API列表 > 商品券发放 > 小程序发券组件 |
-| 587 | [调起小程序发券组件](pages/4016435568.md) | `4016435568` | 2025-12-23 08:54:20 | 商品券（多次优惠） > API列表 > 商品券发放 > 小程序发券组件 |
-| 588 | [核销用户商品券](pages/4016435636.md) | `4016435636` | 2026-12-18 08:31:52 | 商品券（多次优惠） > API列表 > 商品券核销 |
-| 589 | [调起小程序核销组件](pages/4016435640.md) | `4016435640` | 2025-11-07 08:58:05 | 商品券（多次优惠） > API列表 > 商品券核销 |
-| 590 | [查询用户商品券详情](pages/4016435702.md) | `4016435702` | 2026-12-18 08:31:49 | 商品券（多次优惠） > API列表 > 商品券查询 |
-| 591 | [指定券状态查询用户商品券列表](pages/4016435703.md) | `4016435703` | 2026-12-18 08:31:52 | 商品券（多次优惠） > API列表 > 商品券查询 |
-| 592 | [失效用户商品券组](pages/4016280658.md) | `4016280658` | 2026-12-18 08:31:55 | 商品券（多次优惠） > API列表 > 商品券失效与退券 |
-| 593 | [退券](pages/4016435674.md) | `4016435674` | 2026-12-18 08:31:48 | 商品券（多次优惠） > API列表 > 商品券失效与退券 |
-| 594 | [获取商品券事件通知地址](pages/4016435718.md) | `4016435718` | 2025-11-07 06:32:46 | 商品券（多次优惠） > API列表 > 商品券回调通知 |
-| 595 | [设置商品券事件通知地址](pages/4016435719.md) | `4016435719` | 2025-11-07 06:32:46 | 商品券（多次优惠） > API列表 > 商品券回调通知 |
-| 596 | [商品券回调通知](pages/4016435717.md) | `4016435717` | 2026-12-18 06:55:49 | 商品券（多次优惠） > API列表 > 商品券回调通知 |
-| 597 | [提交图片生成任务](pages/4017327752.md) | `4017327752` | 2026-01-26 03:27:42 | 商品券（多次优惠） > API列表 > 生成商品券头图 |
-| 598 | [查询图片生成任务执行结果](pages/4017327753.md) | `4017327753` | 2026-01-26 03:27:42 | 商品券（多次优惠） > API列表 > 生成商品券头图 |
-| 599 | [图片生成回调通知](pages/4017327759.md) | `4017327759` | 2026-01-26 03:27:42 | 商品券（多次优惠） > API列表 > 生成商品券头图 |
-| 600 | [小程序发券组件开发指引](pages/4016435566.md) | `4016435566` | 2026-11-26 08:24:20 | 商品券（多次优惠） > 附录 |
-| 601 | [小程序核销组件开发指引](pages/4016435642.md) | `4016435642` | 2026-04-02 14:46:11 | 商品券（多次优惠） > 附录 |
-| 602 | [品牌、服务商、appid关联关系](pages/4018984192.md) | `4018984192` | 2026-03-26 06:44:07 | 商品券（多次优惠） > 附录 |
-| 603 | [商品券可核销时间规则说明（coupon_available_period）](pages/4016676012.md) | `4016676012` | 2025-11-25 11:47:16 | 商品券（多次优惠） > 附录 |
-| 604 | [商品券客户端消息推送页面](pages/4019005741.md) | `4019005741` | 2026-03-27 06:57:49 | 商品券（多次优惠） > 附录 |
-| 605 | [商品券结构及修改说明](pages/4018984437.md) | `4018984437` | 2026-03-27 02:47:05 | 商品券（多次优惠） > 附录 |
-| 606 | [品类券头图设计规范](pages/4043213651.md) | `4043213651` | 2026-09-21 09:21:25 | 商品券（多次优惠） > 附录 |
-| 607 | [【多次优惠-全场-折扣券】API请求示例](pages/4016756283.md) | `4016756283` | 2025-12-04 07:57:31 | 商品券（多次优惠） > 附录 > API请求示例-创建商品券 |
-| 608 | [【多次优惠-全场-满减券】API请求示例](pages/4016756284.md) | `4016756284` | 2025-12-04 07:59:00 | 商品券（多次优惠） > 附录 > API请求示例-创建商品券 |
-| 609 | [【多次优惠-单品-折扣券】API请求示例](pages/4016756285.md) | `4016756285` | 2025-12-04 08:00:48 | 商品券（多次优惠） > 附录 > API请求示例-创建商品券 |
-| 610 | [【多次优惠-单品-满减券】API请求示例](pages/4016756286.md) | `4016756286` | 2025-12-04 08:01:18 | 商品券（多次优惠） > 附录 > API请求示例-创建商品券 |
-| 611 | [【多次优惠-单品-兑换券】API请求示例](pages/4016756287.md) | `4016756287` | 2025-12-04 08:01:50 | 商品券（多次优惠） > 附录 > API请求示例-创建商品券 |
-| 612 | [产品介绍](pages/4016628074.md) | `4016628074` | 2025-11-19 02:54:10 | 品牌门店 |
-| 613 | [开发指引](pages/4016628135.md) | `4016628135` | 2026-11-11 03:58:05 | 品牌门店 |
-| 614 | [常见问题](pages/4016705104.md) | `4016705104` | 2025-11-27 04:06:48 | 品牌门店 |
-| 615 | [创建品牌门店](pages/4015783183.md) | `4015783183` | 2025-12-02 11:35:44 | 品牌门店 > API列表 |
-| 616 | [查询品牌门店](pages/4015783153.md) | `4015783153` | 2025-12-02 11:35:44 | 品牌门店 > API列表 |
-| 617 | [查询品牌门店列表](pages/4016756674.md) | `4016756674` | 2025-12-16 02:56:33 | 品牌门店 > API列表 |
-| 618 | [更新品牌门店](pages/4015783158.md) | `4015783158` | 2025-12-02 11:35:44 | 品牌门店 > API列表 |
-| 619 | [删除品牌门店](pages/4015783113.md) | `4015783113` | 2025-12-02 11:35:44 | 品牌门店 > API列表 |
-| 620 | [暂停门店营业](pages/4016756671.md) | `4016756671` | 2025-12-16 02:56:33 | 品牌门店 > API列表 |
-| 621 | [恢复门店营业](pages/4016756672.md) | `4016756672` | 2025-12-16 02:56:33 | 品牌门店 > API列表 |
-| 622 | [品牌经营平台管理品牌门店](pages/4016689827.md) | `4016689827` | 2025-11-25 10:04:14 | 品牌门店 > 附录 |
-| 623 | [获得品牌已授权且在生效中的产品权限信息](pages/4017410365.md) | `4017410365` | 2026-01-29 09:12:34 | 品牌服务商授权 > API列表 |
-| 624 | [产品介绍](pages/4012072620.md) | `4012072620` | 2024-07-23 08:51:32 | 连锁品牌分账 |
-| 625 | [开发接入准备](pages/4012072625.md) | `4012072625` | 2026-05-19 09:30:42 | 连锁品牌分账 |
-| 626 | [开发指引](pages/4012072637.md) | `4012072637` | 2026-06-09 09:46:07 | 连锁品牌分账 |
-| 627 | [业务示例代码](pages/4015871675.md) | `4015871675` | 2026-06-09 09:46:50 | 连锁品牌分账 |
-| 628 | [常见问题](pages/4015981574.md) | `4015981574` | 2026-02-06 03:12:47 | 连锁品牌分账 |
-| 629 | [请求分账](pages/4012692975.md) | `4012692975` | 2025-09-29 03:46:37 | 连锁品牌分账 > API列表 |
-| 630 | [查询分账结果](pages/4012467002.md) | `4012467002` | 2025-09-29 03:45:52 | 连锁品牌分账 > API列表 |
-| 631 | [请求分账回退](pages/4012467097.md) | `4012467097` | 2025-09-29 03:43:29 | 连锁品牌分账 > API列表 |
-| 632 | [查询分账回退结果](pages/4012467011.md) | `4012467011` | 2025-09-29 03:43:57 | 连锁品牌分账 > API列表 |
-| 633 | [解冻剩余资金](pages/4012467016.md) | `4012467016` | 2025-09-29 03:43:07 | 连锁品牌分账 > API列表 |
-| 634 | [查询订单剩余待分金额](pages/4012467021.md) | `4012467021` | 2025-09-29 03:42:34 | 连锁品牌分账 > API列表 |
-| 635 | [查询最大分账比例](pages/4012467022.md) | `4012467022` | 2025-09-29 03:42:11 | 连锁品牌分账 > API列表 |
-| 636 | [添加分账接收方](pages/4012467100.md) | `4012467100` | 2025-09-29 03:41:51 | 连锁品牌分账 > API列表 |
-| 637 | [删除分账接收方](pages/4012467103.md) | `4012467103` | 2025-09-29 02:38:34 | 连锁品牌分账 > API列表 |
-| 638 | [分账动账通知](pages/4012075400.md) | `4012075400` | 2025-02-19 03:56:03 | 连锁品牌分账 > API列表 |
-| 639 | [申请分账账单](pages/4012715572.md) | `4012715572` | 2025-09-29 02:37:48 | 连锁品牌分账 > API列表 |
-| 640 | [下载账单](pages/4012076073.md) | `4012076073` | 2024-10-30 06:42:53 | 连锁品牌分账 > API列表 |
-| 641 | [分账失败处理指引](pages/4015504918.md) | `4015504918` | 2025-07-04 03:08:09 | 连锁品牌分账 > 附录 |
-| 642 | [清关报关（V2）](pages/4012851220.md) | `4012851220` | 2025-04-25 07:53:42 | 清关报关（V2） |
-| 643 | [产品介绍](pages/4012072827.md) | `4012072827` | 2025-08-25 10:00:14 | 消费者投诉2.0 |
-| 644 | [开发接入准备](pages/4012072844.md) | `4012072844` | 2026-05-19 09:30:57 | 消费者投诉2.0 |
-| 645 | [开发指引](pages/4012072858.md) | `4012072858` | 2026-10-20 03:51:53 | 消费者投诉2.0 |
-| 646 | [业务示例代码](pages/4015933338.md) | `4015933338` | 2026-06-09 09:46:01 | 消费者投诉2.0 |
-| 647 | [接入易错点](pages/4054257738.md) | `4054257738` | 2026-10-30 14:13:17 | 消费者投诉2.0 |
-| 648 | [常见问题](pages/4016111688.md) | `4016111688` | 2026-11-05 09:31:00 | 消费者投诉2.0 |
-| 649 | [查询投诉单列表](pages/4012691285.md) | `4012691285` | 2025-09-02 02:28:31 | 消费者投诉2.0 > API列表 > 主动查询投诉信息 |
-| 650 | [查询投诉单详情](pages/4012691648.md) | `4012691648` | 2025-08-28 02:43:42 | 消费者投诉2.0 > API列表 > 主动查询投诉信息 |
-| 651 | [查询投诉单协商历史](pages/4012691802.md) | `4012691802` | 2025-08-28 02:43:30 | 消费者投诉2.0 > API列表 > 主动查询投诉信息 |
-| 652 | [投诉通知回调](pages/4012076174.md) | `4012076174` | 2025-02-19 03:56:03 | 消费者投诉2.0 > API列表 > 实时获取投诉信息 |
-| 653 | [创建投诉通知回调地址](pages/4012458106.md) | `4012458106` | 2025-08-28 02:43:28 | 消费者投诉2.0 > API列表 > 实时获取投诉信息 |
-| 654 | [查询投诉通知回调地址](pages/4012459065.md) | `4012459065` | 2025-08-28 02:43:23 | 消费者投诉2.0 > API列表 > 实时获取投诉信息 |
-| 655 | [更新投诉通知回调地址](pages/4012459287.md) | `4012459287` | 2025-08-28 02:43:25 | 消费者投诉2.0 > API列表 > 实时获取投诉信息 |
-| 656 | [删除投诉通知回调地址](pages/4012460474.md) | `4012460474` | 2025-08-28 02:43:21 | 消费者投诉2.0 > API列表 > 实时获取投诉信息 |
-| 657 | [回复用户](pages/4012467213.md) | `4012467213` | 2025-09-01 02:27:29 | 消费者投诉2.0 > API列表 > 商户处理用户投诉 |
-| 658 | [反馈处理完成](pages/4012467217.md) | `4012467217` | 2025-09-01 02:25:00 | 消费者投诉2.0 > API列表 > 商户处理用户投诉 |
-| 659 | [更新退款审批结果](pages/4012467218.md) | `4012467218` | 2025-09-01 02:24:26 | 消费者投诉2.0 > API列表 > 商户处理用户投诉 |
-| 660 | [回复需要即时服务的投诉单](pages/4017151726.md) | `4017151726` | 2026-01-22 08:02:14 | 消费者投诉2.0 > API列表 > 商户处理用户投诉 |
-| 661 | [图片上传接口](pages/4012467222.md) | `4012467222` | 2025-09-01 02:10:00 | 消费者投诉2.0 > API列表 > 商户反馈图片 |
-| 662 | [图片请求接口](pages/4012467223.md) | `4012467223` | 2025-09-02 02:43:19 | 消费者投诉2.0 > API列表 > 商户反馈图片 |
-| 663 | [产品介绍](pages/4015792553.md) | `4015792553` | 2025-11-28 08:19:11 | 微信电子发票 |
-| 664 | [开发接入准备](pages/4015792554.md) | `4015792554` | 2026-10-20 10:23:12 | 微信电子发票 |
-| 665 | [开发指引](pages/4015792556.md) | `4015792556` | 2026-07-27 08:21:58 | 微信电子发票 |
-| 666 | [业务示例代码](pages/4016078358.md) | `4016078358` | 2026-06-10 07:28:02 | 微信电子发票 |
-| 667 | [常见问题](pages/4016960715.md) | `4016960715` | 2026-08-05 06:11:58 | 微信电子发票 |
-| 668 | [获取开通服务商电子发票能力邀请链接](pages/4015941495.md) | `4015941495` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 669 | [获取邀请开通的商户信息](pages/4015941524.md) | `4015941524` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 670 | [检查子商户开票功能状态](pages/4015792561.md) | `4015792561` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 671 | [创建电子发票卡券模板](pages/4015792562.md) | `4015792562` | 2026-12-07 06:26:29 | 微信电子发票 > API列表 |
-| 672 | [配置开发选项](pages/4015792563.md) | `4015792563` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 673 | [获取用户抬头填写链接](pages/4015770776.md) | `4015770776` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 674 | [获取用户填写抬头信息](pages/4015784260.md) | `4015784260` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 675 | [开具通用行业电子发票](pages/4015792574.md) | `4015792574` | 2026-12-02 07:06:06 | 微信电子发票 > API列表 |
-| 676 | [开具不动产租赁行业电子发票](pages/4015941740.md) | `4015941740` | 2026-12-02 07:06:04 | 微信电子发票 > API列表 |
-| 677 | [开具成品油行业电子发票](pages/4016760559.md) | `4016760559` | 2026-12-02 07:06:06 | 微信电子发票 > API列表 |
-| 678 | [开具旅客运输行业电子发票](pages/4025863376.md) | `4025863376` | 2026-12-02 07:06:07 | 微信电子发票 > API列表 |
-| 679 | [冲红电子发票](pages/4015792575.md) | `4015792575` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 680 | [查询电子发票](pages/4015792567.md) | `4015792567` | 2026-11-05 12:26:55 | 微信电子发票 > API列表 |
-| 681 | [获取发票下载信息](pages/4015792576.md) | `4015792576` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 682 | [下载发票文件](pages/4015792569.md) | `4015792569` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 683 | [上传电子发票文件](pages/4015792580.md) | `4015792580` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
-| 684 | [将电子发票插入微信用户卡包](pages/4015792579.md) | `4015792579` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 562 | [商品券单券字段梳理](pages/4071876424.md) | `4071876424` | 2026-12-25 02:29:56 | 商品券（单券） > 附录 |
+| 563 | [【单券-全场-折扣券】API请求示例](pages/4016756270.md) | `4016756270` | 2025-12-02 13:12:50 | 商品券（单券） > 附录 > API请求示例-创建商品券 |
+| 564 | [【单券-全场-满减券】API请求示例](pages/4016756271.md) | `4016756271` | 2025-12-02 13:13:02 | 商品券（单券） > 附录 > API请求示例-创建商品券 |
+| 565 | [【单券-单品-折扣券】API请求示例](pages/4016756272.md) | `4016756272` | 2025-12-25 11:53:38 | 商品券（单券） > 附录 > API请求示例-创建商品券 |
+| 566 | [【单券-单品-满减券】API请求示例](pages/4016756273.md) | `4016756273` | 2025-12-25 11:54:13 | 商品券（单券） > 附录 > API请求示例-创建商品券 |
+| 567 | [【单券-单品-兑换券】API请求示例](pages/4016756274.md) | `4016756274` | 2025-12-25 11:55:51 | 商品券（单券） > 附录 > API请求示例-创建商品券 |
+| 568 | [产品介绍](pages/4016438787.md) | `4016438787` | 2026-11-26 06:41:03 | 商品券（多次优惠） |
+| 569 | [开发指引](pages/4016438816.md) | `4016438816` | 2026-06-10 07:28:08 | 商品券（多次优惠） |
+| 570 | [常见问题](pages/4016950439.md) | `4016950439` | 2025-12-23 02:29:27 | 商品券（多次优惠） |
+| 571 | [图片上传](pages/4016435731.md) | `4016435731` | 2025-11-07 06:33:45 | 商品券（多次优惠） > API列表 |
+| 572 | [创建商品券](pages/4016434630.md) | `4016434630` | 2026-12-23 09:29:39 | 商品券（多次优惠） > API列表 > 商品券管理 |
+| 573 | [修改商品券](pages/4016434633.md) | `4016434633` | 2025-11-07 03:42:29 | 商品券（多次优惠） > API列表 > 商品券管理 |
+| 574 | [查询商品券](pages/4016434632.md) | `4016434632` | 2025-11-07 03:42:29 | 商品券（多次优惠） > API列表 > 商品券管理 |
+| 575 | [失效商品券](pages/4016434631.md) | `4016434631` | 2025-11-07 03:42:29 | 商品券（多次优惠） > API列表 > 商品券管理 |
+| 576 | [添加商品券批次组](pages/4016280622.md) | `4016280622` | 2025-11-20 03:00:43 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
+| 577 | [查询商品券批次列表](pages/4016434641.md) | `4016434641` | 2025-11-07 03:50:02 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
+| 578 | [查询商品券指定批次](pages/4016434649.md) | `4016434649` | 2025-11-07 03:50:02 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
+| 579 | [修改商品券批次组](pages/4016280633.md) | `4016280633` | 2025-11-20 03:00:41 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
+| 580 | [修改商品券批次组发放预算](pages/4016280642.md) | `4016280642` | 2025-11-20 03:00:40 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
+| 581 | [批次组批量关联门店](pages/4016280620.md) | `4016280620` | 2025-11-20 03:00:37 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
+| 582 | [批次组批量取消关联门店](pages/4016280629.md) | `4016280629` | 2025-11-20 03:00:33 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
+| 583 | [查询批次关联门店列表](pages/4016434665.md) | `4016434665` | 2025-11-07 03:50:02 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
+| 584 | [预上传券Code](pages/4016434668.md) | `4016434668` | 2025-11-07 03:50:02 | 商品券（多次优惠） > API列表 > 商品券批次管理 |
+| 585 | [向用户发放商品券批次组](pages/4016280664.md) | `4016280664` | 2026-12-18 08:31:55 | 商品券（多次优惠） > API列表 > 商品券发放 |
+| 586 | [确认发放用户商品券](pages/4016435562.md) | `4016435562` | 2026-12-18 08:31:45 | 商品券（多次优惠） > API列表 > 商品券发放 |
+| 587 | [向用户预发放商品券批次组](pages/4016280670.md) | `4016280670` | 2026-12-02 07:49:33 | 商品券（多次优惠） > API列表 > 商品券发放 > 小程序发券组件 |
+| 588 | [调起小程序发券组件](pages/4016435568.md) | `4016435568` | 2025-12-23 08:54:20 | 商品券（多次优惠） > API列表 > 商品券发放 > 小程序发券组件 |
+| 589 | [核销用户商品券](pages/4016435636.md) | `4016435636` | 2026-12-18 08:31:52 | 商品券（多次优惠） > API列表 > 商品券核销 |
+| 590 | [调起小程序核销组件](pages/4016435640.md) | `4016435640` | 2025-11-07 08:58:05 | 商品券（多次优惠） > API列表 > 商品券核销 |
+| 591 | [查询用户商品券详情](pages/4016435702.md) | `4016435702` | 2026-12-18 08:31:49 | 商品券（多次优惠） > API列表 > 商品券查询 |
+| 592 | [指定券状态查询用户商品券列表](pages/4016435703.md) | `4016435703` | 2026-12-18 08:31:52 | 商品券（多次优惠） > API列表 > 商品券查询 |
+| 593 | [失效用户商品券组](pages/4016280658.md) | `4016280658` | 2026-12-18 08:31:55 | 商品券（多次优惠） > API列表 > 商品券失效与退券 |
+| 594 | [退券](pages/4016435674.md) | `4016435674` | 2026-12-18 08:31:48 | 商品券（多次优惠） > API列表 > 商品券失效与退券 |
+| 595 | [获取商品券事件通知地址](pages/4016435718.md) | `4016435718` | 2025-11-07 06:32:46 | 商品券（多次优惠） > API列表 > 商品券回调通知 |
+| 596 | [设置商品券事件通知地址](pages/4016435719.md) | `4016435719` | 2025-11-07 06:32:46 | 商品券（多次优惠） > API列表 > 商品券回调通知 |
+| 597 | [商品券回调通知](pages/4016435717.md) | `4016435717` | 2026-12-18 06:55:49 | 商品券（多次优惠） > API列表 > 商品券回调通知 |
+| 598 | [提交图片生成任务](pages/4017327752.md) | `4017327752` | 2026-01-26 03:27:42 | 商品券（多次优惠） > API列表 > 生成商品券头图 |
+| 599 | [查询图片生成任务执行结果](pages/4017327753.md) | `4017327753` | 2026-01-26 03:27:42 | 商品券（多次优惠） > API列表 > 生成商品券头图 |
+| 600 | [图片生成回调通知](pages/4017327759.md) | `4017327759` | 2026-01-26 03:27:42 | 商品券（多次优惠） > API列表 > 生成商品券头图 |
+| 601 | [小程序发券组件开发指引](pages/4016435566.md) | `4016435566` | 2026-11-26 08:24:20 | 商品券（多次优惠） > 附录 |
+| 602 | [小程序核销组件开发指引](pages/4016435642.md) | `4016435642` | 2026-04-02 14:46:11 | 商品券（多次优惠） > 附录 |
+| 603 | [品牌、服务商、appid关联关系](pages/4018984192.md) | `4018984192` | 2026-03-26 06:44:07 | 商品券（多次优惠） > 附录 |
+| 604 | [商品券可核销时间规则说明（coupon_available_period）](pages/4016676012.md) | `4016676012` | 2025-11-25 11:47:16 | 商品券（多次优惠） > 附录 |
+| 605 | [商品券客户端消息推送页面](pages/4019005741.md) | `4019005741` | 2026-03-27 06:57:49 | 商品券（多次优惠） > 附录 |
+| 606 | [商品券结构及修改说明](pages/4018984437.md) | `4018984437` | 2026-03-27 02:47:05 | 商品券（多次优惠） > 附录 |
+| 607 | [品类券头图设计规范](pages/4043213651.md) | `4043213651` | 2026-09-21 09:21:25 | 商品券（多次优惠） > 附录 |
+| 608 | [商品券多次优惠字段梳理](pages/4071876469.md) | `4071876469` | 2026-12-25 02:32:16 | 商品券（多次优惠） > 附录 |
+| 609 | [【多次优惠-全场-折扣券】API请求示例](pages/4016756283.md) | `4016756283` | 2025-12-04 07:57:31 | 商品券（多次优惠） > 附录 > API请求示例-创建商品券 |
+| 610 | [【多次优惠-全场-满减券】API请求示例](pages/4016756284.md) | `4016756284` | 2025-12-04 07:59:00 | 商品券（多次优惠） > 附录 > API请求示例-创建商品券 |
+| 611 | [【多次优惠-单品-折扣券】API请求示例](pages/4016756285.md) | `4016756285` | 2025-12-04 08:00:48 | 商品券（多次优惠） > 附录 > API请求示例-创建商品券 |
+| 612 | [【多次优惠-单品-满减券】API请求示例](pages/4016756286.md) | `4016756286` | 2025-12-04 08:01:18 | 商品券（多次优惠） > 附录 > API请求示例-创建商品券 |
+| 613 | [【多次优惠-单品-兑换券】API请求示例](pages/4016756287.md) | `4016756287` | 2025-12-04 08:01:50 | 商品券（多次优惠） > 附录 > API请求示例-创建商品券 |
+| 614 | [产品介绍](pages/4016628074.md) | `4016628074` | 2025-11-19 02:54:10 | 品牌门店 |
+| 615 | [开发指引](pages/4016628135.md) | `4016628135` | 2026-11-11 03:58:05 | 品牌门店 |
+| 616 | [常见问题](pages/4016705104.md) | `4016705104` | 2025-11-27 04:06:48 | 品牌门店 |
+| 617 | [创建品牌门店](pages/4015783183.md) | `4015783183` | 2025-12-02 11:35:44 | 品牌门店 > API列表 |
+| 618 | [查询品牌门店](pages/4015783153.md) | `4015783153` | 2025-12-02 11:35:44 | 品牌门店 > API列表 |
+| 619 | [查询品牌门店列表](pages/4016756674.md) | `4016756674` | 2025-12-16 02:56:33 | 品牌门店 > API列表 |
+| 620 | [更新品牌门店](pages/4015783158.md) | `4015783158` | 2025-12-02 11:35:44 | 品牌门店 > API列表 |
+| 621 | [删除品牌门店](pages/4015783113.md) | `4015783113` | 2025-12-02 11:35:44 | 品牌门店 > API列表 |
+| 622 | [暂停门店营业](pages/4016756671.md) | `4016756671` | 2025-12-16 02:56:33 | 品牌门店 > API列表 |
+| 623 | [恢复门店营业](pages/4016756672.md) | `4016756672` | 2025-12-16 02:56:33 | 品牌门店 > API列表 |
+| 624 | [品牌经营平台管理品牌门店](pages/4016689827.md) | `4016689827` | 2025-11-25 10:04:14 | 品牌门店 > 附录 |
+| 625 | [获得品牌已授权且在生效中的产品权限信息](pages/4017410365.md) | `4017410365` | 2026-01-29 09:12:34 | 品牌服务商授权 > API列表 |
+| 626 | [产品介绍](pages/4012072620.md) | `4012072620` | 2024-07-23 08:51:32 | 连锁品牌分账 |
+| 627 | [开发接入准备](pages/4012072625.md) | `4012072625` | 2026-05-19 09:30:42 | 连锁品牌分账 |
+| 628 | [开发指引](pages/4012072637.md) | `4012072637` | 2026-06-09 09:46:07 | 连锁品牌分账 |
+| 629 | [业务示例代码](pages/4015871675.md) | `4015871675` | 2026-06-09 09:46:50 | 连锁品牌分账 |
+| 630 | [常见问题](pages/4015981574.md) | `4015981574` | 2026-02-06 03:12:47 | 连锁品牌分账 |
+| 631 | [请求分账](pages/4012692975.md) | `4012692975` | 2025-09-29 03:46:37 | 连锁品牌分账 > API列表 |
+| 632 | [查询分账结果](pages/4012467002.md) | `4012467002` | 2025-09-29 03:45:52 | 连锁品牌分账 > API列表 |
+| 633 | [请求分账回退](pages/4012467097.md) | `4012467097` | 2025-09-29 03:43:29 | 连锁品牌分账 > API列表 |
+| 634 | [查询分账回退结果](pages/4012467011.md) | `4012467011` | 2025-09-29 03:43:57 | 连锁品牌分账 > API列表 |
+| 635 | [解冻剩余资金](pages/4012467016.md) | `4012467016` | 2025-09-29 03:43:07 | 连锁品牌分账 > API列表 |
+| 636 | [查询订单剩余待分金额](pages/4012467021.md) | `4012467021` | 2025-09-29 03:42:34 | 连锁品牌分账 > API列表 |
+| 637 | [查询最大分账比例](pages/4012467022.md) | `4012467022` | 2025-09-29 03:42:11 | 连锁品牌分账 > API列表 |
+| 638 | [添加分账接收方](pages/4012467100.md) | `4012467100` | 2025-09-29 03:41:51 | 连锁品牌分账 > API列表 |
+| 639 | [删除分账接收方](pages/4012467103.md) | `4012467103` | 2025-09-29 02:38:34 | 连锁品牌分账 > API列表 |
+| 640 | [分账动账通知](pages/4012075400.md) | `4012075400` | 2025-02-19 03:56:03 | 连锁品牌分账 > API列表 |
+| 641 | [申请分账账单](pages/4012715572.md) | `4012715572` | 2025-09-29 02:37:48 | 连锁品牌分账 > API列表 |
+| 642 | [下载账单](pages/4012076073.md) | `4012076073` | 2024-10-30 06:42:53 | 连锁品牌分账 > API列表 |
+| 643 | [分账失败处理指引](pages/4015504918.md) | `4015504918` | 2025-07-04 03:08:09 | 连锁品牌分账 > 附录 |
+| 644 | [清关报关（V2）](pages/4012851220.md) | `4012851220` | 2025-04-25 07:53:42 | 清关报关（V2） |
+| 645 | [产品介绍](pages/4012072827.md) | `4012072827` | 2025-08-25 10:00:14 | 消费者投诉2.0 |
+| 646 | [开发接入准备](pages/4012072844.md) | `4012072844` | 2026-05-19 09:30:57 | 消费者投诉2.0 |
+| 647 | [开发指引](pages/4012072858.md) | `4012072858` | 2026-10-20 03:51:53 | 消费者投诉2.0 |
+| 648 | [业务示例代码](pages/4015933338.md) | `4015933338` | 2026-06-09 09:46:01 | 消费者投诉2.0 |
+| 649 | [接入易错点](pages/4054257738.md) | `4054257738` | 2026-10-30 14:13:17 | 消费者投诉2.0 |
+| 650 | [常见问题](pages/4016111688.md) | `4016111688` | 2026-11-05 09:31:00 | 消费者投诉2.0 |
+| 651 | [查询投诉单列表](pages/4012691285.md) | `4012691285` | 2025-09-02 02:28:31 | 消费者投诉2.0 > API列表 > 主动查询投诉信息 |
+| 652 | [查询投诉单详情](pages/4012691648.md) | `4012691648` | 2025-08-28 02:43:42 | 消费者投诉2.0 > API列表 > 主动查询投诉信息 |
+| 653 | [查询投诉单协商历史](pages/4012691802.md) | `4012691802` | 2025-08-28 02:43:30 | 消费者投诉2.0 > API列表 > 主动查询投诉信息 |
+| 654 | [投诉通知回调](pages/4012076174.md) | `4012076174` | 2025-02-19 03:56:03 | 消费者投诉2.0 > API列表 > 实时获取投诉信息 |
+| 655 | [创建投诉通知回调地址](pages/4012458106.md) | `4012458106` | 2025-08-28 02:43:28 | 消费者投诉2.0 > API列表 > 实时获取投诉信息 |
+| 656 | [查询投诉通知回调地址](pages/4012459065.md) | `4012459065` | 2025-08-28 02:43:23 | 消费者投诉2.0 > API列表 > 实时获取投诉信息 |
+| 657 | [更新投诉通知回调地址](pages/4012459287.md) | `4012459287` | 2025-08-28 02:43:25 | 消费者投诉2.0 > API列表 > 实时获取投诉信息 |
+| 658 | [删除投诉通知回调地址](pages/4012460474.md) | `4012460474` | 2025-08-28 02:43:21 | 消费者投诉2.0 > API列表 > 实时获取投诉信息 |
+| 659 | [回复用户](pages/4012467213.md) | `4012467213` | 2025-09-01 02:27:29 | 消费者投诉2.0 > API列表 > 商户处理用户投诉 |
+| 660 | [反馈处理完成](pages/4012467217.md) | `4012467217` | 2025-09-01 02:25:00 | 消费者投诉2.0 > API列表 > 商户处理用户投诉 |
+| 661 | [更新退款审批结果](pages/4012467218.md) | `4012467218` | 2025-09-01 02:24:26 | 消费者投诉2.0 > API列表 > 商户处理用户投诉 |
+| 662 | [回复需要即时服务的投诉单](pages/4017151726.md) | `4017151726` | 2026-01-22 08:02:14 | 消费者投诉2.0 > API列表 > 商户处理用户投诉 |
+| 663 | [图片上传接口](pages/4012467222.md) | `4012467222` | 2025-09-01 02:10:00 | 消费者投诉2.0 > API列表 > 商户反馈图片 |
+| 664 | [图片请求接口](pages/4012467223.md) | `4012467223` | 2025-09-02 02:43:19 | 消费者投诉2.0 > API列表 > 商户反馈图片 |
+| 665 | [产品介绍](pages/4015792553.md) | `4015792553` | 2025-11-28 08:19:11 | 微信电子发票 |
+| 666 | [开发接入准备](pages/4015792554.md) | `4015792554` | 2026-10-20 10:23:12 | 微信电子发票 |
+| 667 | [开发指引](pages/4015792556.md) | `4015792556` | 2026-12-24 07:01:07 | 微信电子发票 |
+| 668 | [业务示例代码](pages/4016078358.md) | `4016078358` | 2026-12-23 06:38:16 | 微信电子发票 |
+| 669 | [常见问题](pages/4016960715.md) | `4016960715` | 2026-08-05 06:11:58 | 微信电子发票 |
+| 670 | [获取开通服务商电子发票能力邀请链接](pages/4015941495.md) | `4015941495` | 2026-12-24 09:39:17 | 微信电子发票 > API列表 |
+| 671 | [获取邀请开通的商户信息](pages/4015941524.md) | `4015941524` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 672 | [检查子商户开票功能状态](pages/4015792561.md) | `4015792561` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 673 | [创建电子发票卡券模板](pages/4015792562.md) | `4015792562` | 2026-12-07 06:26:29 | 微信电子发票 > API列表 |
+| 674 | [配置开发选项](pages/4015792563.md) | `4015792563` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 675 | [获取用户抬头填写链接](pages/4015770776.md) | `4015770776` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 676 | [获取用户填写抬头信息](pages/4015784260.md) | `4015784260` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 677 | [开具通用行业电子发票](pages/4015792574.md) | `4015792574` | 2026-12-02 07:06:06 | 微信电子发票 > API列表 |
+| 678 | [开具不动产租赁行业电子发票](pages/4015941740.md) | `4015941740` | 2026-12-02 07:06:04 | 微信电子发票 > API列表 |
+| 679 | [开具成品油行业电子发票](pages/4016760559.md) | `4016760559` | 2026-12-02 07:06:06 | 微信电子发票 > API列表 |
+| 680 | [开具旅客运输行业电子发票](pages/4025863376.md) | `4025863376` | 2026-12-02 07:06:07 | 微信电子发票 > API列表 |
+| 681 | [冲红电子发票](pages/4015792575.md) | `4015792575` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 682 | [查询电子发票](pages/4015792567.md) | `4015792567` | 2026-12-24 09:39:16 | 微信电子发票 > API列表 |
+| 683 | [获取发票下载信息](pages/4015792576.md) | `4015792576` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
+| 684 | [下载发票文件](pages/4015792569.md) | `4015792569` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
 | 685 | [用户发票抬头填写完成通知](pages/4015792559.md) | `4015792559` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
 | 686 | [发票开具结果通知](pages/4015792570.md) | `4015792570` | 2026-12-15 07:24:01 | 微信电子发票 > API列表 |
 | 687 | [发票插入用户卡包成功通知](pages/4015792578.md) | `4015792578` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
 | 688 | [发票冲红结果通知](pages/4015792571.md) | `4015792571` | 2026-12-15 07:24:01 | 微信电子发票 > API列表 |
 | 689 | [发票卡券作废通知](pages/4015792560.md) | `4015792560` | 2025-12-03 02:09:53 | 微信电子发票 > API列表 |
 | 690 | [成品油单位转换公式](pages/4016730844.md) | `4016730844` | 2026-07-27 06:19:53 | 微信电子发票 > 附录 |
-| 691 | [产品介绍](pages/4012062365.md) | `4012062365` | 2024-10-16 07:11:49 | 特约商户进件 |
-| 692 | [开发接入准备](pages/4012062375.md) | `4012062375` | 2026-10-20 10:21:17 | 特约商户进件 |
-| 693 | [开发指引](pages/4012062379.md) | `4012062379` | 2026-06-09 09:45:48 | 特约商户进件 |
-| 694 | [常见问题](pages/4016058480.md) | `4016058480` | 2026-08-05 06:17:02 | 特约商户进件 |
-| 695 | [提交申请单](pages/4012719997.md) | `4012719997` | 2025-03-26 06:58:27 | 特约商户进件 > API列表 |
-| 696 | [申请单号查询申请状态](pages/4012697052.md) | `4012697052` | 2025-03-24 04:07:15 | 特约商户进件 > API列表 |
-| 697 | [业务申请编号查询申请状态](pages/4012697168.md) | `4012697168` | 2025-03-24 04:07:17 | 特约商户进件 > API列表 |
-| 698 | [修改结算账户](pages/4012761102.md) | `4012761102` | 2025-01-22 01:35:52 | 特约商户进件 > API列表 |
-| 699 | [查询结算账户](pages/4012761113.md) | `4012761113` | 2025-01-21 03:41:29 | 特约商户进件 > API列表 |
-| 700 | [查询结算账户修改申请状态](pages/4012761120.md) | `4012761120` | 2025-01-21 03:41:31 | 特约商户进件 > API列表 |
-| 701 | [文件上传](pages/4012760490.md) | `4012760490` | 2026-05-09 07:01:44 | 特约商户进件 > API列表 |
-| 702 | [视频上传](pages/4012761084.md) | `4012761084` | 2024-11-18 09:25:56 | 特约商户进件 > API列表 |
-| 703 | [产品介绍](pages/4012064820.md) | `4012064820` | 2024-10-24 08:22:24 | 商户开户意愿确认 |
-| 704 | [开发接入准备](pages/4012064824.md) | `4012064824` | 2026-10-22 11:09:03 | 商户开户意愿确认 |
-| 705 | [开发指引](pages/4012064832.md) | `4012064832` | 2026-10-20 07:56:31 | 商户开户意愿确认 |
-| 706 | [常见问题](pages/4016644196.md) | `4016644196` | 2026-01-16 03:48:52 | 商户开户意愿确认 |
-| 707 | [提交申请单](pages/4012722388.md) | `4012722388` | 2026-12-24 03:27:40 | 商户开户意愿确认 > API列表 |
-| 708 | [撤销申请单](pages/4012697627.md) | `4012697627` | 2024-12-04 02:03:31 | 商户开户意愿确认 > API列表 |
-| 709 | [查询申请单审核结果](pages/4012697715.md) | `4012697715` | 2024-11-04 07:59:30 | 商户开户意愿确认 > API列表 |
-| 710 | [获取商户开户意愿确认状态](pages/4012467549.md) | `4012467549` | 2024-10-24 09:20:46 | 商户开户意愿确认 > API列表 |
-| 711 | [图片上传](pages/4012760509.md) | `4012760509` | 2024-11-18 09:25:43 | 商户开户意愿确认 > API列表 |
-| 712 | [产品介绍](pages/4016022264.md) | `4016022264` | 2025-09-17 04:03:07 | 合作伙伴订阅 |
-| 713 | [开发指引](pages/4016022266.md) | `4016022266` | 2025-09-16 03:35:57 | 合作伙伴订阅 |
-| 714 | [常见问题](pages/4016550707.md) | `4016550707` | 2026-08-05 06:17:27 | 合作伙伴订阅 |
-| 715 | [产品介绍](pages/4012165270.md) | `4012165270` | 2026-10-20 08:13:40 | 商户被管控能力及原因查询 |
-| 716 | [查询子商户管控情况](pages/4012803072.md) | `4012803072` | 2026-11-30 09:27:52 | 商户被管控能力及原因查询 > API列表 |
-| 717 | [产品介绍](pages/4012064898.md) | `4012064898` | 2026-05-25 07:06:33 | 不活跃商户身份核实 |
-| 718 | [开发接入准备](pages/4012064902.md) | `4012064902` | 2026-05-19 09:33:57 | 不活跃商户身份核实 |
-| 719 | [开发指引](pages/4012064909.md) | `4012064909` | 2026-06-09 09:45:41 | 不活跃商户身份核实 |
-| 720 | [常见问题](pages/4012064915.md) | `4012064915` | 2024-07-24 08:05:05 | 不活跃商户身份核实 |
-| 721 | [发起不活跃商户身份核实](pages/4012471357.md) | `4012471357` | 2025-08-08 07:33:04 | 不活跃商户身份核实 > API列表 |
-| 722 | [查询不活跃商户身份核实结果](pages/4012471359.md) | `4012471359` | 2025-08-08 08:00:48 | 不活跃商户身份核实 > API列表 |
-| 723 | [关键概念](pages/4012064904.md) | `4012064904` | 2024-10-25 02:37:34 | 不活跃商户身份核实 > 附录 |
-| 724 | [产品介绍](pages/4012064844.md) | `4012064844` | 2026-03-10 07:23:55 | 商户平台处置通知（下线中） |
-| 725 | [开发接入准备](pages/4012064851.md) | `4012064851` | 2026-05-19 09:33:15 | 商户平台处置通知（下线中） |
-| 726 | [开发指引](pages/4012064853.md) | `4012064853` | 2026-10-20 08:03:31 | 商户平台处置通知（下线中） |
-| 727 | [业务示例代码](pages/4015949382.md) | `4015949382` | 2025-09-03 03:01:42 | 商户平台处置通知（下线中） |
-| 728 | [查询商户违规通知回调地址](pages/4012471327.md) | `4012471327` | 2025-08-28 09:27:26 | 商户平台处置通知（下线中） > API列表 > 商户违规通知回调 |
-| 729 | [修改商户违规通知回调地址](pages/4012471330.md) | `4012471330` | 2026-11-30 02:50:55 | 商户平台处置通知（下线中） > API列表 > 商户违规通知回调 |
-| 730 | [创建商户违规通知回调地址](pages/4012471333.md) | `4012471333` | 2026-11-30 02:50:56 | 商户平台处置通知（下线中） > API列表 > 商户违规通知回调 |
-| 731 | [删除商户违规通知回调地址](pages/4012471334.md) | `4012471334` | 2025-08-28 09:27:05 | 商户平台处置通知（下线中） > API列表 > 商户违规通知回调 |
-| 732 | [商户平台处置记录回调通知](pages/4012079216.md) | `4012079216` | 2025-02-19 03:56:03 | 商户平台处置通知（下线中） > API列表 > 商户违规通知回调 |
-| 733 | [证书密钥概览](pages/4025464285.md) | `4025464285` | 2026-07-21 04:03:55 | 证书密钥概览 |
-| 734 | [产品介绍](pages/4057926576.md) | `4057926576` | 2026-11-09 10:05:28 | 商户API证书 |
-| 735 | [常见问题](pages/4058384718.md) | `4058384718` | 2026-11-10 03:03:30 | 商户API证书 |
-| 736 | [产品介绍](pages/4012925323.md) | `4012925323` | 2026-05-20 03:21:30 | 微信支付公钥 |
-| 737 | [接入易错点](pages/4054257740.md) | `4054257740` | 2026-10-30 13:18:21 | 微信支付公钥 |
-| 738 | [常见问题](pages/4013038589.md) | `4013038589` | 2025-03-04 07:15:22 | 微信支付公钥 |
-| 739 | [商户签名验签／加解密测试](pages/4015139289.md) | `4015139289` | 2026-04-08 03:50:21 | 微信支付公钥 > API列表 |
-| 740 | [回调接口](pages/4019605946.md) | `4019605946` | 2026-04-10 08:15:23 | 微信支付公钥 > API列表 |
-| 741 | [如何从平台证书切换成微信支付公钥](pages/4012925289.md) | `4012925289` | 2024-12-12 02:59:29 | 微信支付公钥 > 附录 |
-| 742 | [如何从微信支付公钥切换成平台证书](pages/4015419376.md) | `4015419376` | 2026-03-17 09:45:27 | 微信支付公钥 > 附录 |
-| 743 | [产品介绍](pages/4012073044.md) | `4012073044` | 2026-05-21 07:25:38 | 平台证书 |
-| 744 | [接入易错点](pages/4054257739.md) | `4054257739` | 2026-11-05 08:10:05 | 平台证书 |
-| 745 | [常见问题](pages/4012073263.md) | `4012073263` | 2024-11-29 09:45:35 | 平台证书 |
-| 746 | [下载平台证书](pages/4012715700.md) | `4012715700` | 2024-10-15 08:45:31 | 平台证书 > API列表 |
-| 747 | [平台证书更换操作指引](pages/4012073146.md) | `4012073146` | 2024-12-04 06:35:09 | 平台证书 > 附录 |
-| 748 | [产品介绍](pages/4057926638.md) | `4057926638` | 2026-11-09 10:05:53 | APIv3密钥 |
-| 749 | [产品介绍](pages/4012086891.md) | `4012086891` | 2026-10-20 10:21:01 | 平台收付通-电商交易解决方案 |
-| 750 | [开发接入准备](pages/4012086921.md) | `4012086921` | 2026-10-20 10:20:57 | 平台收付通-电商交易解决方案 |
-| 751 | [消费者投诉2.0](pages/4016312079.md) | `4016312079` | 2026-07-16 03:40:54 | 平台收付通-电商交易解决方案 |
-| 752 | [开发指引](pages/4012087137.md) | `4012087137` | 2026-06-16 07:46:00 | 平台收付通-电商交易解决方案 > 商户进件 |
-| 753 | [常见问题](pages/4012525423.md) | `4012525423` | 2026-05-26 08:53:06 | 平台收付通-电商交易解决方案 > 商户进件 |
-| 754 | [提交申请单](pages/4012713017.md) | `4012713017` | 2025-02-28 12:07:34 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
-| 755 | [通过业务申请编号查询申请状态](pages/4012691376.md) | `4012691376` | 2024-11-28 06:22:29 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
-| 756 | [通过申请单ID查询申请状态](pages/4012691469.md) | `4012691469` | 2024-11-28 06:22:27 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
-| 757 | [撤销申请单-使用业务申请编号](pages/4015616721.md) | `4015616721` | 2026-11-30 08:12:33 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
-| 758 | [撤销申请单-使用申请单号](pages/4015616720.md) | `4015616720` | 2026-11-30 08:12:33 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
-| 759 | [修改结算账户](pages/4012761138.md) | `4012761138` | 2026-01-14 06:27:19 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
-| 760 | [查询结算账户](pages/4012761142.md) | `4012761142` | 2026-01-14 06:27:41 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
-| 761 | [查询结算账户修改申请状态](pages/4012761169.md) | `4012761169` | 2025-01-21 03:41:31 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
-| 762 | [文件上传](pages/4012760432.md) | `4012760432` | 2026-05-09 07:02:14 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
-| 763 | [产品介绍](pages/4018153750.md) | `4018153750` | 2026-06-11 07:25:17 | 平台收付通-电商交易解决方案 > 商户注销 |
-| 764 | [商户注销资格校验](pages/4016420099.md) | `4016420099` | 2025-11-05 09:41:04 | 平台收付通-电商交易解决方案 > 商户注销 > 注销预校验 > API列表 |
-| 765 | [提交注销提现申请](pages/4013892756.md) | `4013892756` | 2026-12-14 02:10:11 | 平台收付通-电商交易解决方案 > 商户注销 > 注销提现（新流程） > API列表 |
-| 766 | [商户申请单号查询申请单状态](pages/4013892759.md) | `4013892759` | 2025-09-26 02:25:46 | 平台收付通-电商交易解决方案 > 商户注销 > 注销提现（新流程） > API列表 |
-| 767 | [微信支付申请单号查询申请单状态](pages/4013892765.md) | `4013892765` | 2025-09-26 02:25:56 | 平台收付通-电商交易解决方案 > 商户注销 > 注销提现（新流程） > API列表 |
-| 768 | [常见问题](pages/4015943239.md) | `4015943239` | 2025-11-07 06:48:10 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） |
-| 769 | [提交注销申请单](pages/4012476217.md) | `4012476217` | 2025-02-17 10:16:34 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销申请 > 注销申请单 |
-| 770 | [查询注销单状态](pages/4012476223.md) | `4012476223` | 2024-11-05 02:04:20 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销申请 > 注销申请单 |
-| 771 | [图片上传](pages/4012691710.md) | `4012691710` | 2024-11-05 02:05:52 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销申请 > 图片上传 |
-| 772 | [提交已注销商户号可用余额提现申请单](pages/4012488950.md) | `4012488950` | 2026-12-23 03:39:16 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销后提现 > API列表 |
-| 773 | [商户提现申请单号查询提现申请单状态](pages/4012476164.md) | `4012476164` | 2024-11-05 02:15:27 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销后提现 > API列表 |
-| 774 | [微信支付提现申请单号查询提现申请单状态](pages/4012778400.md) | `4012778400` | 2024-11-05 02:16:19 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销后提现 > API列表 |
-| 775 | [查询指定主体子商户列表](pages/4033742105.md) | `4033742105` | 2026-08-19 02:04:07 | 平台收付通-电商交易解决方案 > 商户注销 > 商户查询 > API列表 |
-| 776 | [开发指引](pages/4012088031.md) | `4012088031` | 2026-06-10 07:28:44 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 |
-| 777 | [常见问题](pages/4012525474.md) | `4012525474` | 2026-05-09 08:54:23 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 |
-| 778 | [APP下单](pages/4012714669.md) | `4012714669` | 2024-10-24 03:39:28 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > APP支付 |
-| 779 | [APP调起支付](pages/4012090168.md) | `4012090168` | 2025-02-20 03:00:52 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > APP支付 |
-| 780 | [JSAPI下单](pages/4012714678.md) | `4012714678` | 2024-10-24 03:49:34 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > JSAPI支付 |
-| 781 | [JSAPI调起支付](pages/4012090156.md) | `4012090156` | 2025-02-26 07:08:25 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > JSAPI支付 |
-| 782 | [Native下单](pages/4012714902.md) | `4012714902` | 2024-10-24 06:18:18 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > Native支付 |
-| 783 | [Native调起支付](pages/4012090180.md) | `4012090180` | 2025-03-21 07:41:33 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > Native支付 |
-| 784 | [小程序下单](pages/4012714911.md) | `4012714911` | 2024-10-24 03:49:34 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 小程序支付 |
-| 785 | [小程序调起支付](pages/4012090181.md) | `4012090181` | 2025-02-26 07:10:30 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 小程序支付 |
-| 786 | [H5下单](pages/4012714759.md) | `4012714759` | 2024-10-24 06:27:02 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > H5支付 |
-| 787 | [H5调起支付](pages/4012090177.md) | `4012090177` | 2024-12-23 02:14:31 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > H5支付 |
-| 788 | [微信支付订单号查询订单](pages/4012760565.md) | `4012760565` | 2025-04-07 01:51:41 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 公共API |
-| 789 | [微信支付商户订单号查询订单](pages/4012760568.md) | `4012760568` | 2025-04-07 01:51:51 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 公共API |
-| 790 | [关闭订单](pages/4012760574.md) | `4012760574` | 2025-04-07 01:51:49 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 公共API |
-| 791 | [支付结果通知](pages/4012090195.md) | `4012090195` | 2025-04-07 01:52:18 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 公共API |
-| 792 | [开发指引](pages/4012089542.md) | `4012089542` | 2026-06-10 07:28:43 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 |
-| 793 | [常见问题](pages/4012525491.md) | `4012525491` | 2026-05-09 08:54:07 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 |
-| 794 | [合单下单-JSAPI](pages/4012760615.md) | `4012760615` | 2024-11-14 08:12:09 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > JSAPI合单支付 |
-| 795 | [JSAPI调起支付](pages/4012090843.md) | `4012090843` | 2025-02-19 03:55:15 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > JSAPI合单支付 |
-| 796 | [合单下单-APP](pages/4012760622.md) | `4012760622` | 2024-11-14 08:12:11 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > APP合单支付 |
-| 797 | [APP调起支付](pages/4012090949.md) | `4012090949` | 2025-03-28 10:57:37 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > APP合单支付 |
-| 798 | [合单下单-H5](pages/4012760626.md) | `4012760626` | 2024-11-14 08:12:10 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > H5合单支付 |
-| 799 | [H5调起支付](pages/4012091014.md) | `4012091014` | 2024-10-28 02:58:30 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > H5合单支付 |
-| 800 | [合单下单-NATIVE](pages/4012760629.md) | `4012760629` | 2024-11-14 08:12:12 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > Native合单支付 |
-| 801 | [Native调起支付](pages/4012091224.md) | `4012091224` | 2024-10-28 02:54:47 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > Native合单支付 |
-| 802 | [合单下单-小程序](pages/4012760633.md) | `4012760633` | 2024-11-14 08:12:09 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 小程序合单支付 |
-| 803 | [小程序调起支付](pages/4012091236.md) | `4012091236` | 2025-02-18 11:41:37 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 小程序合单支付 |
-| 804 | [合单查询订单](pages/4012761049.md) | `4012761049` | 2024-10-24 07:08:30 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 公共API |
-| 805 | [合单关闭订单](pages/4012761093.md) | `4012761093` | 2024-10-24 07:09:52 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 公共API |
-| 806 | [支付通知](pages/4012237246.md) | `4012237246` | 2024-11-18 09:25:58 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 公共API |
-| 807 | [开发指引](pages/4012087888.md) | `4012087888` | 2026-06-10 07:27:51 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 |
-| 808 | [业务示例代码](pages/4015870957.md) | `4015870957` | 2026-06-09 09:46:47 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 |
-| 809 | [常见问题](pages/4012525463.md) | `4012525463` | 2026-05-21 07:43:02 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 |
-| 810 | [请求分账](pages/4012691594.md) | `4012691594` | 2025-09-29 06:45:52 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
-| 811 | [查询分账结果](pages/4012477734.md) | `4012477734` | 2025-09-29 02:09:30 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
-| 812 | [请求分账回退](pages/4012477737.md) | `4012477737` | 2025-09-29 02:06:15 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
-| 813 | [查询分账回退结果](pages/4012477740.md) | `4012477740` | 2025-09-29 02:04:34 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
-| 814 | [解冻剩余资金](pages/4012477745.md) | `4012477745` | 2025-09-29 02:03:23 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
-| 815 | [查询订单剩余待分金额](pages/4012477751.md) | `4012477751` | 2025-09-29 02:02:25 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
-| 816 | [添加分账接收方](pages/4012477758.md) | `4012477758` | 2025-09-29 02:01:53 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
-| 817 | [删除分账接收方](pages/4012477759.md) | `4012477759` | 2025-09-29 02:00:58 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
-| 818 | [分账动账通知](pages/4012116672.md) | `4012116672` | 2025-02-19 03:56:03 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
-| 819 | [分账失败处理指引](pages/4015504955.md) | `4015504955` | 2025-07-04 03:08:08 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > 附录 |
-| 820 | [业务示例代码](pages/4015593692.md) | `4015593692` | 2026-06-10 07:27:50 | 平台收付通-电商交易解决方案 > 补差与分账 > 补差 |
-| 821 | [常见问题](pages/4015942503.md) | `4015942503` | 2026-01-22 06:48:53 | 平台收付通-电商交易解决方案 > 补差与分账 > 补差 |
-| 822 | [请求补差](pages/4012477631.md) | `4012477631` | 2024-11-04 11:30:10 | 平台收付通-电商交易解决方案 > 补差与分账 > 补差 > API列表 |
-| 823 | [请求补差回退](pages/4012477636.md) | `4012477636` | 2024-11-04 11:30:36 | 平台收付通-电商交易解决方案 > 补差与分账 > 补差 > API列表 |
-| 824 | [取消补差](pages/4012477639.md) | `4012477639` | 2024-10-24 08:47:04 | 平台收付通-电商交易解决方案 > 补差与分账 > 补差 > API列表 |
-| 825 | [业务示例代码](pages/4015217874.md) | `4015217874` | 2026-06-10 07:27:49 | 平台收付通-电商交易解决方案 > 交易退款 |
-| 826 | [申请退款](pages/4012476892.md) | `4012476892` | 2024-11-04 11:33:40 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
-| 827 | [查询单笔退款（按微信支付退款单号）](pages/4012476908.md) | `4012476908` | 2024-11-04 11:36:44 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
-| 828 | [查询单笔退款（按商户退款单号）](pages/4012476911.md) | `4012476911` | 2024-11-04 11:36:11 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
-| 829 | [退款结果通知](pages/4012124635.md) | `4012124635` | 2024-11-18 09:25:58 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
-| 830 | [查询垫付回补结果](pages/4012476916.md) | `4012476916` | 2024-11-04 11:40:17 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
-| 831 | [垫付退款回补](pages/4012476927.md) | `4012476927` | 2024-11-04 11:41:31 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
-| 832 | [发起异常退款](pages/4015181616.md) | `4015181616` | 2025-06-06 08:23:46 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
-| 833 | [开发集成接入用例](pages/4061594120.md) | `4061594120` | 2026-12-01 08:47:17 | 平台收付通-电商交易解决方案 > 交易退款 > 附录 |
-| 834 | [常见问题](pages/4016644075.md) | `4016644075` | 2025-11-21 03:07:14 | 平台收付通-电商交易解决方案 > 账户资金管理 > 余额查询 |
-| 835 | [查询二级商户账户实时余额](pages/4012476690.md) | `4012476690` | 2024-11-04 11:47:34 | 平台收付通-电商交易解决方案 > 账户资金管理 > 余额查询 > API列表 |
-| 836 | [查询二级商户账户日终余额](pages/4012476693.md) | `4012476693` | 2024-11-04 11:47:25 | 平台收付通-电商交易解决方案 > 账户资金管理 > 余额查询 > API列表 |
-| 837 | [查询平台账户实时余额](pages/4012476700.md) | `4012476700` | 2024-11-04 11:46:09 | 平台收付通-电商交易解决方案 > 账户资金管理 > 余额查询 > API列表 |
-| 838 | [查询平台账户日终余额](pages/4012476702.md) | `4012476702` | 2024-11-04 11:46:15 | 平台收付通-电商交易解决方案 > 账户资金管理 > 余额查询 > API列表 |
-| 839 | [业务示例代码](pages/4019899593.md) | `4019899593` | 2026-06-10 07:27:45 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 |
-| 840 | [常见问题](pages/4014075940.md) | `4014075940` | 2026-06-29 01:57:55 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 |
-| 841 | [二级商户预约提现](pages/4012476652.md) | `4012476652` | 2024-12-19 07:33:30 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 842 | [二级商户查询预约提现状态（根据商户预约提现单号查询）](pages/4012476656.md) | `4012476656` | 2024-12-19 07:33:26 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 843 | [二级商户查询预约提现状态（根据微信支付预约提现单号查询）](pages/4012476665.md) | `4012476665` | 2024-12-19 07:33:24 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 844 | [平台预约提现](pages/4012476670.md) | `4012476670` | 2024-12-19 07:33:21 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 845 | [平台查询预约提现状态（根据商户预约提现单号查询）](pages/4012476672.md) | `4012476672` | 2024-12-19 07:33:18 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 846 | [平台查询预约提现状态（根据微信支付预约提现单号查询）](pages/4012476674.md) | `4012476674` | 2024-12-19 07:33:16 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 847 | [二级商户按日终余额预约提现](pages/4013328143.md) | `4013328143` | 2024-12-19 08:08:05 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 848 | [查询二级商户按日终余额预约提现状态](pages/4013328163.md) | `4013328163` | 2024-12-19 08:08:05 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 849 | [按日下载提现异常文件](pages/4012476678.md) | `4012476678` | 2024-12-19 07:11:13 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 850 | [商户提现状态变更通知](pages/4013049135.md) | `4013049135` | 2026-12-15 07:23:32 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
-| 851 | [业务示例代码](pages/4016062108.md) | `4016062108` | 2025-12-04 01:55:05 | 平台收付通-电商交易解决方案 > 账单下载 |
-| 852 | [申请交易账单](pages/4012760667.md) | `4012760667` | 2025-04-07 01:51:03 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
-| 853 | [申请资金账单](pages/4012760672.md) | `4012760672` | 2025-04-07 01:50:55 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
-| 854 | [申请分账账单](pages/4012761131.md) | `4012761131` | 2025-01-20 08:06:16 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
-| 855 | [下载账单](pages/4012124894.md) | `4012124894` | 2025-04-16 09:44:14 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
-| 856 | [申请二级商户资金账单](pages/4012760697.md) | `4012760697` | 2024-10-23 08:14:36 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
-| 857 | [下载单个子商户/二级商户资金账单](pages/4014314390.md) | `4014314390` | 2025-04-16 03:21:56 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
-| 858 | [开发集成接入用例](pages/4061594121.md) | `4061594121` | 2026-12-01 08:47:17 | 平台收付通-电商交易解决方案 > 账单下载 > 附录 |
-| 859 | [业务示例代码](pages/4015593257.md) | `4015593257` | 2026-06-10 07:27:44 | 平台收付通-电商交易解决方案 > 跨境付款 |
-| 860 | [查询订单剩余可出境余额](pages/4012476109.md) | `4012476109` | 2024-11-05 02:17:34 | 平台收付通-电商交易解决方案 > 跨境付款 > API列表 |
-| 861 | [申请资金出境](pages/4012476113.md) | `4012476113` | 2024-11-05 02:22:26 | 平台收付通-电商交易解决方案 > 跨境付款 > API列表 |
-| 862 | [查询出境结果](pages/4012476127.md) | `4012476127` | 2024-11-05 02:23:59 | 平台收付通-电商交易解决方案 > 跨境付款 > API列表 |
-| 863 | [获取购付汇账单文件下载链接](pages/4012476132.md) | `4012476132` | 2024-11-05 02:32:27 | 平台收付通-电商交易解决方案 > 跨境付款 > API列表 |
-| 864 | [提交申请单](pages/4014090649.md) | `4014090649` | 2026-12-11 07:57:11 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
-| 865 | [撤销申请单](pages/4014090672.md) | `4014090672` | 2025-03-31 06:45:49 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
-| 866 | [查询申请单状态-使用业务单号](pages/4014090667.md) | `4014090667` | 2025-03-31 06:45:50 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
-| 867 | [查询申请单状态-使用申请单号](pages/4014090655.md) | `4014090655` | 2025-03-31 06:45:51 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
-| 868 | [APIv3概述](pages/4012081673.md) | `4012081673` | 2024-11-21 08:19:57 | Optional > 开发须知 |
-| 869 | [总述-APIv3如何签名和验签](pages/4012365870.md) | `4012365870` | 2024-11-21 10:50:08 | Optional > 开发须知 |
-| 870 | [基本规则](pages/4012081726.md) | `4012081726` | 2024-07-25 02:06:07 | Optional > 开发须知 > 接口规则说明 |
-| 871 | [HTTP状态码](pages/4012081727.md) | `4012081727` | 2024-07-25 02:07:36 | Optional > 开发须知 > 接口规则说明 |
-| 872 | [开发必要参数说明](pages/4013080340.md) | `4013080340` | 2026-10-13 03:52:59 | Optional > 开发须知 > 开发参数申请和配置 |
-| 873 | [mchid与appid申请](pages/4012081990.md) | `4012081990` | 2025-10-28 03:00:48 | Optional > 开发须知 > 开发参数申请和配置 |
-| 874 | [管理商户号绑定的APPID账号](pages/4016329059.md) | `4016329059` | 2026-11-20 02:33:32 | Optional > 开发须知 > 开发参数申请和配置 |
-| 875 | [配置APIv3密钥](pages/4012081991.md) | `4012081991` | 2025-10-28 03:00:48 | Optional > 开发须知 > 开发参数申请和配置 |
-| 876 | [品牌经营API开发必要参数说明](pages/4015981654.md) | `4015981654` | 2025-12-15 01:50:19 | Optional > 开发须知 > 开发参数申请和配置 |
-| 877 | [平台员工权限管理](pages/4013080349.md) | `4013080349` | 2025-09-19 01:36:32 | Optional > 开发须知 > 开发参数申请和配置 |
-| 878 | [申请商户API证书](pages/4012081992.md) | `4012081992` | 2025-10-28 03:01:36 | Optional > 开发须知 > 开发参数申请和配置 > 商户API证书管理 |
-| 879 | [如何更换商户API证书？](pages/4013058943.md) | `4013058943` | 2024-11-20 03:18:41 | Optional > 开发须知 > 开发参数申请和配置 > 商户API证书管理 |
-| 880 | [请求参数里带Path参数（路径参数），如何计算签名](pages/4012365862.md) | `4012365862` | 2025-02-18 08:09:32 | Optional > 开发须知 > 如何签名 > 如何构造接口请求签名 |
-| 881 | [请求参数里带Body参数(包体参数），如何计算签名](pages/4012365864.md) | `4012365864` | 2025-02-18 09:53:43 | Optional > 开发须知 > 如何签名 > 如何构造接口请求签名 |
-| 882 | [请求参数里有Query（查询参数），如何计算签名](pages/4012365865.md) | `4012365865` | 2025-02-18 09:53:41 | Optional > 开发须知 > 如何签名 > 如何构造接口请求签名 |
-| 883 | [图片上传接口，如何计算签名](pages/4012365863.md) | `4012365863` | 2025-03-25 03:03:49 | Optional > 开发须知 > 如何签名 > 如何构造接口请求签名 |
-| 884 | [APP调起支付签名](pages/4012365868.md) | `4012365868` | 2025-03-26 09:28:08 | Optional > 开发须知 > 如何签名 > 如何构造调起支付签名 |
-| 885 | [JSAPI调起支付签名](pages/4012365867.md) | `4012365867` | 2025-03-26 09:28:07 | Optional > 开发须知 > 如何签名 > 如何构造调起支付签名 |
-| 886 | [小程序调起支付签名](pages/4012365869.md) | `4012365869` | 2025-03-26 09:28:05 | Optional > 开发须知 > 如何签名 > 如何构造调起支付签名 |
-| 887 | [如何使用微信支付公钥验签](pages/4013059017.md) | `4013059017` | 2024-11-20 06:55:05 | Optional > 开发须知 > 如何验签 |
-| 888 | [如何使用平台证书验签名](pages/4013059030.md) | `4013059030` | 2024-11-29 09:43:48 | Optional > 开发须知 > 如何验签 > 如何使用平台证书验签 |
-| 889 | [如何使用签名/验签工具](pages/4012365880.md) | `4012365880` | 2024-12-27 04:05:13 | Optional > 开发须知 > 如何验签 > 如何使用平台证书验签 |
-| 890 | [如何使用微信支付公钥加密敏感字段](pages/4013059044.md) | `4013059044` | 2025-03-19 08:49:11 | Optional > 开发须知 > 如何加解密敏感字段 |
-| 891 | [如何使用平台证书加密敏感字段](pages/4013059053.md) | `4013059053` | 2025-03-19 08:49:03 | Optional > 开发须知 > 如何加解密敏感字段 |
-| 892 | [如何使用API证书解密敏感字段](pages/4013059060.md) | `4013059060` | 2024-11-20 03:29:55 | Optional > 开发须知 > 如何加解密敏感字段 |
-| 893 | [如何解密回调报文和平台证书](pages/4012082320.md) | `4012082320` | 2024-11-29 08:22:52 | Optional > 开发须知 > 如何解密微信支付回调报文 |
-| 894 | [报错：HTTP header缺少微信支付平台证书序列号(Wechatpay-Serial)](pages/4012365874.md) | `4012365874` | 2024-11-19 09:07:14 | Optional > 开发须知 > 常见问题 |
-| 895 | [报错：Http头Authorization值格式错误，请参考《微信支付商户REST API签名规则》或者“Authorization不合法”](pages/4012365872.md) | `4012365872` | 2026-01-23 03:31:55 | Optional > 开发须知 > 常见问题 |
-| 896 | [报错：商户证书序列号有误。请使用签名私钥匹配的证书序列号](pages/4012365873.md) | `4012365873` | 2024-12-12 03:12:16 | Optional > 开发须知 > 常见问题 |
-| 897 | [报错：状态码401或者“错误的签名，验签失败”或者“签名错误，请检查后再试”](pages/4012365875.md) | `4012365875` | 2024-12-12 03:12:14 | Optional > 开发须知 > 常见问题 |
-| 898 | [调起支付报错：支付验证签名失败](pages/4012365876.md) | `4012365876` | 2025-03-26 09:28:04 | Optional > 开发须知 > 常见问题 |
-| 899 | [使用Java加载密钥时，抛出异常InvalidKeyException: Illegal key size](pages/4013059103.md) | `4013059103` | 2024-11-20 03:37:11 | Optional > 开发须知 > 常见问题 |
-| 900 | [使用Java解密时，抛出异常AEADBadTagException: Tag mismatch](pages/4013059153.md) | `4013059153` | 2024-11-20 03:38:02 | Optional > 开发须知 > 常见问题 |
-| 901 | [请求返回{"code":"PARAM_ERROR","message":"平台证书序列号Wechatpay-Serial错误"}](pages/4013059161.md) | `4013059161` | 2024-11-20 03:38:49 | Optional > 开发须知 > 常见问题 |
-| 902 | [为什么微信支付的回调缺少签名的几个HTTP头？](pages/4013059166.md) | `4013059166` | 2024-11-20 03:39:20 | Optional > 开发须知 > 常见问题 |
-| 903 | [如何在程序中加载商户API证书私钥](pages/4013059175.md) | `4013059175` | 2025-12-25 06:37:41 | Optional > 开发须知 > 常见问题 |
-| 904 | [为什么请求返回401 Unauthorized？](pages/4012082324.md) | `4012082324` | 2024-11-25 08:53:06 | Optional > 开发须知 > 常见问题 |
-| 905 | [验证微信支付响应的签名报错：签名验证失败](pages/4016241895.md) | `4016241895` | 2025-10-14 06:39:36 | Optional > 开发须知 > 常见问题 |
-| 906 | [调用接口报错：“平台私钥解密失败”](pages/4016913182.md) | `4016913182` | 2025-12-19 02:59:24 | Optional > 开发须知 > 常见问题 |
-| 907 | [跨城冗灾升级指引](pages/4012082567.md) | `4012082567` | 2025-03-21 07:37:49 | Optional > 最佳实践 |
-| 908 | [支付回调和查单实现指引](pages/4012082568.md) | `4012082568` | 2026-10-13 09:08:37 | Optional > 最佳实践 |
-| 909 | [专线商户Notify升级指引](pages/4012082569.md) | `4012082569` | 2024-07-25 03:04:49 | Optional > 最佳实践 |
-| 910 | [回调通知注意事项](pages/4012082570.md) | `4012082570` | 2024-07-25 03:04:49 | Optional > 最佳实践 |
-| 911 | [最佳安全实践](pages/4012082456.md) | `4012082456` | 2024-11-27 09:15:00 | Optional > 最佳实践 > API安全最佳实践 |
-| 912 | [安全漏洞checklist](pages/4013059657.md) | `4013059657` | 2024-11-27 09:14:52 | Optional > 最佳实践 > API安全最佳实践 |
-| 913 | [系统漏洞检测及修复](pages/4013059668.md) | `4013059668` | 2025-03-21 07:40:38 | Optional > 最佳实践 > API安全最佳实践 |
-| 914 | [Web漏洞检测及修复](pages/4013059740.md) | `4013059740` | 2025-03-21 08:53:52 | Optional > 最佳实践 > API安全最佳实践 |
-| 915 | [最新安全漏洞及修复](pages/4013059970.md) | `4013059970` | 2024-11-27 09:14:33 | Optional > 最佳实践 > API安全最佳实践 |
-| 916 | [密钥泄漏修复指引](pages/4012082455.md) | `4012082455` | 2024-12-24 01:54:38 | Optional > 最佳实践 > API安全最佳实践 |
-| 917 | [国家商用密码简介](pages/4012082627.md) | `4012082627` | 2024-07-25 03:09:50 | Optional > 国家商用密码接入指南 |
-| 918 | [获取国家商用密码证书和密钥](pages/4012082628.md) | `4012082628` | 2024-07-25 03:09:50 | Optional > 国家商用密码接入指南 |
-| 919 | [APIv3接口使用国家商用密码指引](pages/4012082629.md) | `4012082629` | 2024-07-25 03:09:50 | Optional > 国家商用密码接入指南 |
-| 920 | [开户银行全称对照表](pages/4012082812.md) | `4012082812` | 2024-07-25 03:24:06 | Optional > 对照表 |
-| 921 | [开户银行对照表](pages/4012082813.md) | `4012082813` | 2025-02-19 07:30:19 | Optional > 对照表 |
-| 922 | [银行类型对照表](pages/4012082814.md) | `4012082814` | 2024-07-25 03:24:06 | Optional > 对照表 |
-| 923 | [省市区编号对照表](pages/4012082815.md) | `4012082815` | 2024-07-25 03:24:06 | Optional > 对照表 |
-| 924 | [优惠费率活动对照表](pages/4012082816.md) | `4012082816` | 2024-12-26 08:48:22 | Optional > 对照表 |
-| 925 | [跨境电商二级商户费率对照表](pages/4012082817.md) | `4012082817` | 2024-07-25 03:24:06 | Optional > 对照表 |
-| 926 | [商户行业编码](pages/4012082818.md) | `4012082818` | 2024-07-25 03:24:06 | Optional > 对照表 |
-| 927 | [特殊行业ID对照表](pages/4012082819.md) | `4012082819` | 2024-07-25 03:24:06 | Optional > 对照表 |
-| 928 | [接入模式](pages/4012081931.md) | `4012081931` | 2026-06-01 06:16:40 | Optional > 名词表 |
-| 929 | [支付产品](pages/4012081932.md) | `4012081932` | 2024-07-25 02:23:51 | Optional > 名词表 |
-| 930 | [业务平台](pages/4012081933.md) | `4012081933` | 2024-07-25 02:23:51 | Optional > 名词表 |
-| 931 | [业务系统](pages/4012081934.md) | `4012081934` | 2024-07-25 02:23:51 | Optional > 名词表 |
-| 932 | [参数说明](pages/4012081935.md) | `4012081935` | 2026-10-13 09:47:01 | Optional > 名词表 |
-| 933 | [常见问题](pages/4016183684.md) | `4016183684` | 2026-08-05 06:15:10 | Optional > 名词表 |
-| 934 | [微信支付链路界面与交互规范](pages/4020527499.md) | `4020527499` | 2026-05-19 02:15:32 | Optional > 服务运营规范 |
-| 935 | [Postman调试工具](pages/4012083114.md) | `4012083114` | 2024-11-29 09:45:15 | Optional > 开发工具 |
-| 936 | [平台证书下载工具](pages/4012083115.md) | `4012083115` | 2024-11-27 09:13:57 | Optional > 开发工具 |
-| 937 | [验签工具](pages/4012083116.md) | `4012083116` | 2025-01-03 07:02:48 | Optional > 开发工具 |
-| 938 | [产品介绍](pages/4012083118.md) | `4012083118` | 2025-03-21 07:39:41 | Optional > 网络云排查 |
-| 939 | [网络问题排查指南](pages/4012083119.md) | `4012083119` | 2025-03-21 07:39:03 | Optional > 网络云排查 |
-| 940 | [常见问题](pages/4012083120.md) | `4012083120` | 2024-07-25 03:43:58 | Optional > 网络云排查 |
-| 941 | [产品介绍](pages/4012083122.md) | `4012083122` | 2024-07-25 03:43:58 | Optional > 安全医生 |
-| 942 | [诊断链接绑定指引](pages/4012083123.md) | `4012083123` | 2024-07-25 03:43:58 | Optional > 安全医生 |
-| 943 | [安全联系人设置指引](pages/4012083124.md) | `4012083124` | 2024-07-25 03:43:58 | Optional > 安全医生 |
-| 944 | [SDK概述](pages/4012083109.md) | `4012083109` | 2026-04-24 09:22:07 | Optional > SDK |
-| 945 | [使用 Java SDK](pages/4012083111.md) | `4012083111` | 2025-05-29 03:32:06 | Optional > SDK |
-| 946 | [使用 PHP SDK](pages/4012083112.md) | `4012083112` | 2025-05-29 03:32:04 | Optional > SDK |
-| 947 | [使用 Go SDK](pages/4012083113.md) | `4012083113` | 2025-05-29 03:36:58 | Optional > SDK |
+| 691 | [错误信息目录](pages/4071389955.md) | `4071389955` | 2026-12-23 03:18:02 | 微信电子发票 > 附录 |
+| 692 | [产品介绍](pages/4012062365.md) | `4012062365` | 2024-10-16 07:11:49 | 特约商户进件 |
+| 693 | [开发接入准备](pages/4012062375.md) | `4012062375` | 2026-10-20 10:21:17 | 特约商户进件 |
+| 694 | [开发指引](pages/4012062379.md) | `4012062379` | 2026-06-09 09:45:48 | 特约商户进件 |
+| 695 | [常见问题](pages/4016058480.md) | `4016058480` | 2026-08-05 06:17:02 | 特约商户进件 |
+| 696 | [提交申请单](pages/4012719997.md) | `4012719997` | 2025-03-26 06:58:27 | 特约商户进件 > API列表 |
+| 697 | [申请单号查询申请状态](pages/4012697052.md) | `4012697052` | 2025-03-24 04:07:15 | 特约商户进件 > API列表 |
+| 698 | [业务申请编号查询申请状态](pages/4012697168.md) | `4012697168` | 2025-03-24 04:07:17 | 特约商户进件 > API列表 |
+| 699 | [修改结算账户](pages/4012761102.md) | `4012761102` | 2025-01-22 01:35:52 | 特约商户进件 > API列表 |
+| 700 | [查询结算账户](pages/4012761113.md) | `4012761113` | 2025-01-21 03:41:29 | 特约商户进件 > API列表 |
+| 701 | [查询结算账户修改申请状态](pages/4012761120.md) | `4012761120` | 2025-01-21 03:41:31 | 特约商户进件 > API列表 |
+| 702 | [文件上传](pages/4012760490.md) | `4012760490` | 2026-05-09 07:01:44 | 特约商户进件 > API列表 |
+| 703 | [视频上传](pages/4012761084.md) | `4012761084` | 2024-11-18 09:25:56 | 特约商户进件 > API列表 |
+| 704 | [产品介绍](pages/4012064820.md) | `4012064820` | 2024-10-24 08:22:24 | 商户开户意愿确认 |
+| 705 | [开发接入准备](pages/4012064824.md) | `4012064824` | 2026-10-22 11:09:03 | 商户开户意愿确认 |
+| 706 | [开发指引](pages/4012064832.md) | `4012064832` | 2026-10-20 07:56:31 | 商户开户意愿确认 |
+| 707 | [常见问题](pages/4016644196.md) | `4016644196` | 2026-01-16 03:48:52 | 商户开户意愿确认 |
+| 708 | [提交申请单](pages/4012722388.md) | `4012722388` | 2026-12-24 03:27:40 | 商户开户意愿确认 > API列表 |
+| 709 | [撤销申请单](pages/4012697627.md) | `4012697627` | 2024-12-04 02:03:31 | 商户开户意愿确认 > API列表 |
+| 710 | [查询申请单审核结果](pages/4012697715.md) | `4012697715` | 2024-11-04 07:59:30 | 商户开户意愿确认 > API列表 |
+| 711 | [获取商户开户意愿确认状态](pages/4012467549.md) | `4012467549` | 2024-10-24 09:20:46 | 商户开户意愿确认 > API列表 |
+| 712 | [图片上传](pages/4012760509.md) | `4012760509` | 2024-11-18 09:25:43 | 商户开户意愿确认 > API列表 |
+| 713 | [产品介绍](pages/4016022264.md) | `4016022264` | 2025-09-17 04:03:07 | 合作伙伴订阅 |
+| 714 | [开发指引](pages/4016022266.md) | `4016022266` | 2025-09-16 03:35:57 | 合作伙伴订阅 |
+| 715 | [常见问题](pages/4016550707.md) | `4016550707` | 2026-08-05 06:17:27 | 合作伙伴订阅 |
+| 716 | [产品介绍](pages/4012165270.md) | `4012165270` | 2026-10-20 08:13:40 | 商户被管控能力及原因查询 |
+| 717 | [查询子商户管控情况](pages/4012803072.md) | `4012803072` | 2026-11-30 09:27:52 | 商户被管控能力及原因查询 > API列表 |
+| 718 | [产品介绍](pages/4012064898.md) | `4012064898` | 2026-05-25 07:06:33 | 不活跃商户身份核实 |
+| 719 | [开发接入准备](pages/4012064902.md) | `4012064902` | 2026-05-19 09:33:57 | 不活跃商户身份核实 |
+| 720 | [开发指引](pages/4012064909.md) | `4012064909` | 2026-06-09 09:45:41 | 不活跃商户身份核实 |
+| 721 | [常见问题](pages/4012064915.md) | `4012064915` | 2024-07-24 08:05:05 | 不活跃商户身份核实 |
+| 722 | [发起不活跃商户身份核实](pages/4012471357.md) | `4012471357` | 2025-08-08 07:33:04 | 不活跃商户身份核实 > API列表 |
+| 723 | [查询不活跃商户身份核实结果](pages/4012471359.md) | `4012471359` | 2025-08-08 08:00:48 | 不活跃商户身份核实 > API列表 |
+| 724 | [关键概念](pages/4012064904.md) | `4012064904` | 2024-10-25 02:37:34 | 不活跃商户身份核实 > 附录 |
+| 725 | [产品介绍](pages/4012064844.md) | `4012064844` | 2026-03-10 07:23:55 | 商户平台处置通知（下线中） |
+| 726 | [开发接入准备](pages/4012064851.md) | `4012064851` | 2026-05-19 09:33:15 | 商户平台处置通知（下线中） |
+| 727 | [开发指引](pages/4012064853.md) | `4012064853` | 2026-10-20 08:03:31 | 商户平台处置通知（下线中） |
+| 728 | [业务示例代码](pages/4015949382.md) | `4015949382` | 2025-09-03 03:01:42 | 商户平台处置通知（下线中） |
+| 729 | [查询商户违规通知回调地址](pages/4012471327.md) | `4012471327` | 2025-08-28 09:27:26 | 商户平台处置通知（下线中） > API列表 > 商户违规通知回调 |
+| 730 | [修改商户违规通知回调地址](pages/4012471330.md) | `4012471330` | 2026-11-30 02:50:55 | 商户平台处置通知（下线中） > API列表 > 商户违规通知回调 |
+| 731 | [创建商户违规通知回调地址](pages/4012471333.md) | `4012471333` | 2026-11-30 02:50:56 | 商户平台处置通知（下线中） > API列表 > 商户违规通知回调 |
+| 732 | [删除商户违规通知回调地址](pages/4012471334.md) | `4012471334` | 2025-08-28 09:27:05 | 商户平台处置通知（下线中） > API列表 > 商户违规通知回调 |
+| 733 | [商户平台处置记录回调通知](pages/4012079216.md) | `4012079216` | 2025-02-19 03:56:03 | 商户平台处置通知（下线中） > API列表 > 商户违规通知回调 |
+| 734 | [证书密钥概览](pages/4025464285.md) | `4025464285` | 2026-07-21 04:03:55 | 证书密钥概览 |
+| 735 | [产品介绍](pages/4057926576.md) | `4057926576` | 2026-11-09 10:05:28 | 商户API证书 |
+| 736 | [常见问题](pages/4058384718.md) | `4058384718` | 2026-11-10 03:03:30 | 商户API证书 |
+| 737 | [产品介绍](pages/4012925323.md) | `4012925323` | 2026-05-20 03:21:30 | 微信支付公钥 |
+| 738 | [接入易错点](pages/4054257740.md) | `4054257740` | 2026-10-30 13:18:21 | 微信支付公钥 |
+| 739 | [常见问题](pages/4013038589.md) | `4013038589` | 2025-03-04 07:15:22 | 微信支付公钥 |
+| 740 | [商户签名验签／加解密测试](pages/4015139289.md) | `4015139289` | 2026-04-08 03:50:21 | 微信支付公钥 > API列表 |
+| 741 | [回调接口](pages/4019605946.md) | `4019605946` | 2026-04-10 08:15:23 | 微信支付公钥 > API列表 |
+| 742 | [如何从平台证书切换成微信支付公钥](pages/4012925289.md) | `4012925289` | 2024-12-12 02:59:29 | 微信支付公钥 > 附录 |
+| 743 | [如何从微信支付公钥切换成平台证书](pages/4015419376.md) | `4015419376` | 2026-03-17 09:45:27 | 微信支付公钥 > 附录 |
+| 744 | [产品介绍](pages/4012073044.md) | `4012073044` | 2026-05-21 07:25:38 | 平台证书 |
+| 745 | [接入易错点](pages/4054257739.md) | `4054257739` | 2026-11-05 08:10:05 | 平台证书 |
+| 746 | [常见问题](pages/4012073263.md) | `4012073263` | 2024-11-29 09:45:35 | 平台证书 |
+| 747 | [下载平台证书](pages/4012715700.md) | `4012715700` | 2024-10-15 08:45:31 | 平台证书 > API列表 |
+| 748 | [平台证书更换操作指引](pages/4012073146.md) | `4012073146` | 2024-12-04 06:35:09 | 平台证书 > 附录 |
+| 749 | [产品介绍](pages/4057926638.md) | `4057926638` | 2026-11-09 10:05:53 | APIv3密钥 |
+| 750 | [产品介绍](pages/4012086891.md) | `4012086891` | 2026-10-20 10:21:01 | 平台收付通-电商交易解决方案 |
+| 751 | [开发接入准备](pages/4012086921.md) | `4012086921` | 2026-10-20 10:20:57 | 平台收付通-电商交易解决方案 |
+| 752 | [消费者投诉2.0](pages/4016312079.md) | `4016312079` | 2026-07-16 03:40:54 | 平台收付通-电商交易解决方案 |
+| 753 | [开发指引](pages/4012087137.md) | `4012087137` | 2026-06-16 07:46:00 | 平台收付通-电商交易解决方案 > 商户进件 |
+| 754 | [常见问题](pages/4012525423.md) | `4012525423` | 2026-05-26 08:53:06 | 平台收付通-电商交易解决方案 > 商户进件 |
+| 755 | [提交申请单](pages/4012713017.md) | `4012713017` | 2025-02-28 12:07:34 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
+| 756 | [通过业务申请编号查询申请状态](pages/4012691376.md) | `4012691376` | 2026-12-25 06:31:10 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
+| 757 | [通过申请单ID查询申请状态](pages/4012691469.md) | `4012691469` | 2026-12-25 06:31:10 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
+| 758 | [撤销申请单-使用业务申请编号](pages/4015616721.md) | `4015616721` | 2026-11-30 08:12:33 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
+| 759 | [撤销申请单-使用申请单号](pages/4015616720.md) | `4015616720` | 2026-11-30 08:12:33 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
+| 760 | [修改结算账户](pages/4012761138.md) | `4012761138` | 2026-01-14 06:27:19 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
+| 761 | [查询结算账户](pages/4012761142.md) | `4012761142` | 2026-01-14 06:27:41 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
+| 762 | [查询结算账户修改申请状态](pages/4012761169.md) | `4012761169` | 2025-01-21 03:41:31 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
+| 763 | [文件上传](pages/4012760432.md) | `4012760432` | 2026-05-09 07:02:14 | 平台收付通-电商交易解决方案 > 商户进件 > API列表 |
+| 764 | [产品介绍](pages/4018153750.md) | `4018153750` | 2026-06-11 07:25:17 | 平台收付通-电商交易解决方案 > 商户注销 |
+| 765 | [商户注销资格校验](pages/4016420099.md) | `4016420099` | 2025-11-05 09:41:04 | 平台收付通-电商交易解决方案 > 商户注销 > 注销预校验 > API列表 |
+| 766 | [提交注销提现申请](pages/4013892756.md) | `4013892756` | 2026-12-14 02:10:11 | 平台收付通-电商交易解决方案 > 商户注销 > 注销提现（新流程） > API列表 |
+| 767 | [商户申请单号查询申请单状态](pages/4013892759.md) | `4013892759` | 2025-09-26 02:25:46 | 平台收付通-电商交易解决方案 > 商户注销 > 注销提现（新流程） > API列表 |
+| 768 | [微信支付申请单号查询申请单状态](pages/4013892765.md) | `4013892765` | 2025-09-26 02:25:56 | 平台收付通-电商交易解决方案 > 商户注销 > 注销提现（新流程） > API列表 |
+| 769 | [常见问题](pages/4015943239.md) | `4015943239` | 2025-11-07 06:48:10 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） |
+| 770 | [提交注销申请单](pages/4012476217.md) | `4012476217` | 2025-02-17 10:16:34 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销申请 > 注销申请单 |
+| 771 | [查询注销单状态](pages/4012476223.md) | `4012476223` | 2024-11-05 02:04:20 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销申请 > 注销申请单 |
+| 772 | [图片上传](pages/4012691710.md) | `4012691710` | 2024-11-05 02:05:52 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销申请 > 图片上传 |
+| 773 | [提交已注销商户号可用余额提现申请单](pages/4012488950.md) | `4012488950` | 2026-12-23 03:39:16 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销后提现 > API列表 |
+| 774 | [商户提现申请单号查询提现申请单状态](pages/4012476164.md) | `4012476164` | 2024-11-05 02:15:27 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销后提现 > API列表 |
+| 775 | [微信支付提现申请单号查询提现申请单状态](pages/4012778400.md) | `4012778400` | 2024-11-05 02:16:19 | 平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销后提现 > API列表 |
+| 776 | [查询指定主体子商户列表](pages/4033742105.md) | `4033742105` | 2026-08-19 02:04:07 | 平台收付通-电商交易解决方案 > 商户注销 > 商户查询 > API列表 |
+| 777 | [开发指引](pages/4012088031.md) | `4012088031` | 2026-06-10 07:28:44 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 |
+| 778 | [常见问题](pages/4012525474.md) | `4012525474` | 2026-05-09 08:54:23 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 |
+| 779 | [APP下单](pages/4012714669.md) | `4012714669` | 2024-10-24 03:39:28 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > APP支付 |
+| 780 | [APP调起支付](pages/4012090168.md) | `4012090168` | 2025-02-20 03:00:52 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > APP支付 |
+| 781 | [JSAPI下单](pages/4012714678.md) | `4012714678` | 2024-10-24 03:49:34 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > JSAPI支付 |
+| 782 | [JSAPI调起支付](pages/4012090156.md) | `4012090156` | 2025-02-26 07:08:25 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > JSAPI支付 |
+| 783 | [Native下单](pages/4012714902.md) | `4012714902` | 2024-10-24 06:18:18 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > Native支付 |
+| 784 | [Native调起支付](pages/4012090180.md) | `4012090180` | 2025-03-21 07:41:33 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > Native支付 |
+| 785 | [小程序下单](pages/4012714911.md) | `4012714911` | 2024-10-24 03:49:34 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 小程序支付 |
+| 786 | [小程序调起支付](pages/4012090181.md) | `4012090181` | 2025-02-26 07:10:30 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 小程序支付 |
+| 787 | [H5下单](pages/4012714759.md) | `4012714759` | 2024-10-24 06:27:02 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > H5支付 |
+| 788 | [H5调起支付](pages/4012090177.md) | `4012090177` | 2024-12-23 02:14:31 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > H5支付 |
+| 789 | [微信支付订单号查询订单](pages/4012760565.md) | `4012760565` | 2025-04-07 01:51:41 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 公共API |
+| 790 | [微信支付商户订单号查询订单](pages/4012760568.md) | `4012760568` | 2025-04-07 01:51:51 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 公共API |
+| 791 | [关闭订单](pages/4012760574.md) | `4012760574` | 2025-04-07 01:51:49 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 公共API |
+| 792 | [支付结果通知](pages/4012090195.md) | `4012090195` | 2025-04-07 01:52:18 | 平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 公共API |
+| 793 | [开发指引](pages/4012089542.md) | `4012089542` | 2026-06-10 07:28:43 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 |
+| 794 | [常见问题](pages/4012525491.md) | `4012525491` | 2026-05-09 08:54:07 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 |
+| 795 | [合单下单-JSAPI](pages/4012760615.md) | `4012760615` | 2024-11-14 08:12:09 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > JSAPI合单支付 |
+| 796 | [JSAPI调起支付](pages/4012090843.md) | `4012090843` | 2025-02-19 03:55:15 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > JSAPI合单支付 |
+| 797 | [合单下单-APP](pages/4012760622.md) | `4012760622` | 2024-11-14 08:12:11 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > APP合单支付 |
+| 798 | [APP调起支付](pages/4012090949.md) | `4012090949` | 2025-03-28 10:57:37 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > APP合单支付 |
+| 799 | [合单下单-H5](pages/4012760626.md) | `4012760626` | 2024-11-14 08:12:10 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > H5合单支付 |
+| 800 | [H5调起支付](pages/4012091014.md) | `4012091014` | 2024-10-28 02:58:30 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > H5合单支付 |
+| 801 | [合单下单-NATIVE](pages/4012760629.md) | `4012760629` | 2024-11-14 08:12:12 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > Native合单支付 |
+| 802 | [Native调起支付](pages/4012091224.md) | `4012091224` | 2024-10-28 02:54:47 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > Native合单支付 |
+| 803 | [合单下单-小程序](pages/4012760633.md) | `4012760633` | 2024-11-14 08:12:09 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 小程序合单支付 |
+| 804 | [小程序调起支付](pages/4012091236.md) | `4012091236` | 2025-02-18 11:41:37 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 小程序合单支付 |
+| 805 | [合单查询订单](pages/4012761049.md) | `4012761049` | 2024-10-24 07:08:30 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 公共API |
+| 806 | [合单关闭订单](pages/4012761093.md) | `4012761093` | 2024-10-24 07:09:52 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 公共API |
+| 807 | [支付通知](pages/4012237246.md) | `4012237246` | 2024-11-18 09:25:58 | 平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 公共API |
+| 808 | [开发指引](pages/4012087888.md) | `4012087888` | 2026-06-10 07:27:51 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 |
+| 809 | [业务示例代码](pages/4015870957.md) | `4015870957` | 2026-06-09 09:46:47 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 |
+| 810 | [常见问题](pages/4012525463.md) | `4012525463` | 2026-05-21 07:43:02 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 |
+| 811 | [请求分账](pages/4012691594.md) | `4012691594` | 2025-09-29 06:45:52 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
+| 812 | [查询分账结果](pages/4012477734.md) | `4012477734` | 2025-09-29 02:09:30 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
+| 813 | [请求分账回退](pages/4012477737.md) | `4012477737` | 2025-09-29 02:06:15 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
+| 814 | [查询分账回退结果](pages/4012477740.md) | `4012477740` | 2025-09-29 02:04:34 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
+| 815 | [解冻剩余资金](pages/4012477745.md) | `4012477745` | 2025-09-29 02:03:23 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
+| 816 | [查询订单剩余待分金额](pages/4012477751.md) | `4012477751` | 2025-09-29 02:02:25 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
+| 817 | [添加分账接收方](pages/4012477758.md) | `4012477758` | 2025-09-29 02:01:53 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
+| 818 | [删除分账接收方](pages/4012477759.md) | `4012477759` | 2025-09-29 02:00:58 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
+| 819 | [分账动账通知](pages/4012116672.md) | `4012116672` | 2025-02-19 03:56:03 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > API列表 |
+| 820 | [分账失败处理指引](pages/4015504955.md) | `4015504955` | 2025-07-04 03:08:08 | 平台收付通-电商交易解决方案 > 补差与分账 > 分账 > 附录 |
+| 821 | [业务示例代码](pages/4015593692.md) | `4015593692` | 2026-06-10 07:27:50 | 平台收付通-电商交易解决方案 > 补差与分账 > 补差 |
+| 822 | [常见问题](pages/4015942503.md) | `4015942503` | 2026-01-22 06:48:53 | 平台收付通-电商交易解决方案 > 补差与分账 > 补差 |
+| 823 | [请求补差](pages/4012477631.md) | `4012477631` | 2024-11-04 11:30:10 | 平台收付通-电商交易解决方案 > 补差与分账 > 补差 > API列表 |
+| 824 | [请求补差回退](pages/4012477636.md) | `4012477636` | 2024-11-04 11:30:36 | 平台收付通-电商交易解决方案 > 补差与分账 > 补差 > API列表 |
+| 825 | [取消补差](pages/4012477639.md) | `4012477639` | 2024-10-24 08:47:04 | 平台收付通-电商交易解决方案 > 补差与分账 > 补差 > API列表 |
+| 826 | [业务示例代码](pages/4015217874.md) | `4015217874` | 2026-06-10 07:27:49 | 平台收付通-电商交易解决方案 > 交易退款 |
+| 827 | [申请退款](pages/4012476892.md) | `4012476892` | 2024-11-04 11:33:40 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
+| 828 | [查询单笔退款（按微信支付退款单号）](pages/4012476908.md) | `4012476908` | 2024-11-04 11:36:44 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
+| 829 | [查询单笔退款（按商户退款单号）](pages/4012476911.md) | `4012476911` | 2024-11-04 11:36:11 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
+| 830 | [退款结果通知](pages/4012124635.md) | `4012124635` | 2024-11-18 09:25:58 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
+| 831 | [查询垫付回补结果](pages/4012476916.md) | `4012476916` | 2024-11-04 11:40:17 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
+| 832 | [垫付退款回补](pages/4012476927.md) | `4012476927` | 2024-11-04 11:41:31 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
+| 833 | [发起异常退款](pages/4015181616.md) | `4015181616` | 2025-06-06 08:23:46 | 平台收付通-电商交易解决方案 > 交易退款 > API列表 |
+| 834 | [开发集成接入用例](pages/4061594120.md) | `4061594120` | 2026-12-01 08:47:17 | 平台收付通-电商交易解决方案 > 交易退款 > 附录 |
+| 835 | [常见问题](pages/4016644075.md) | `4016644075` | 2025-11-21 03:07:14 | 平台收付通-电商交易解决方案 > 账户资金管理 > 余额查询 |
+| 836 | [查询二级商户账户实时余额](pages/4012476690.md) | `4012476690` | 2024-11-04 11:47:34 | 平台收付通-电商交易解决方案 > 账户资金管理 > 余额查询 > API列表 |
+| 837 | [查询二级商户账户日终余额](pages/4012476693.md) | `4012476693` | 2024-11-04 11:47:25 | 平台收付通-电商交易解决方案 > 账户资金管理 > 余额查询 > API列表 |
+| 838 | [查询平台账户实时余额](pages/4012476700.md) | `4012476700` | 2024-11-04 11:46:09 | 平台收付通-电商交易解决方案 > 账户资金管理 > 余额查询 > API列表 |
+| 839 | [查询平台账户日终余额](pages/4012476702.md) | `4012476702` | 2024-11-04 11:46:15 | 平台收付通-电商交易解决方案 > 账户资金管理 > 余额查询 > API列表 |
+| 840 | [业务示例代码](pages/4019899593.md) | `4019899593` | 2026-06-10 07:27:45 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 |
+| 841 | [常见问题](pages/4014075940.md) | `4014075940` | 2026-06-29 01:57:55 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 |
+| 842 | [二级商户预约提现](pages/4012476652.md) | `4012476652` | 2024-12-19 07:33:30 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 843 | [二级商户查询预约提现状态（根据商户预约提现单号查询）](pages/4012476656.md) | `4012476656` | 2024-12-19 07:33:26 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 844 | [二级商户查询预约提现状态（根据微信支付预约提现单号查询）](pages/4012476665.md) | `4012476665` | 2024-12-19 07:33:24 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 845 | [平台预约提现](pages/4012476670.md) | `4012476670` | 2024-12-19 07:33:21 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 846 | [平台查询预约提现状态（根据商户预约提现单号查询）](pages/4012476672.md) | `4012476672` | 2024-12-19 07:33:18 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 847 | [平台查询预约提现状态（根据微信支付预约提现单号查询）](pages/4012476674.md) | `4012476674` | 2024-12-19 07:33:16 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 848 | [二级商户按日终余额预约提现](pages/4013328143.md) | `4013328143` | 2024-12-19 08:08:05 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 849 | [查询二级商户按日终余额预约提现状态](pages/4013328163.md) | `4013328163` | 2024-12-19 08:08:05 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 850 | [按日下载提现异常文件](pages/4012476678.md) | `4012476678` | 2024-12-19 07:11:13 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 851 | [商户提现状态变更通知](pages/4013049135.md) | `4013049135` | 2026-12-15 07:23:32 | 平台收付通-电商交易解决方案 > 账户资金管理 > 商户提现 > API列表 |
+| 852 | [业务示例代码](pages/4016062108.md) | `4016062108` | 2025-12-04 01:55:05 | 平台收付通-电商交易解决方案 > 账单下载 |
+| 853 | [申请交易账单](pages/4012760667.md) | `4012760667` | 2025-04-07 01:51:03 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
+| 854 | [申请资金账单](pages/4012760672.md) | `4012760672` | 2025-04-07 01:50:55 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
+| 855 | [申请分账账单](pages/4012761131.md) | `4012761131` | 2025-01-20 08:06:16 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
+| 856 | [下载账单](pages/4012124894.md) | `4012124894` | 2025-04-16 09:44:14 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
+| 857 | [申请二级商户资金账单](pages/4012760697.md) | `4012760697` | 2024-10-23 08:14:36 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
+| 858 | [下载单个子商户/二级商户资金账单](pages/4014314390.md) | `4014314390` | 2025-04-16 03:21:56 | 平台收付通-电商交易解决方案 > 账单下载 > API列表 |
+| 859 | [开发集成接入用例](pages/4061594121.md) | `4061594121` | 2026-12-01 08:47:17 | 平台收付通-电商交易解决方案 > 账单下载 > 附录 |
+| 860 | [业务示例代码](pages/4015593257.md) | `4015593257` | 2026-06-10 07:27:44 | 平台收付通-电商交易解决方案 > 跨境付款 |
+| 861 | [查询订单剩余可出境余额](pages/4012476109.md) | `4012476109` | 2024-11-05 02:17:34 | 平台收付通-电商交易解决方案 > 跨境付款 > API列表 |
+| 862 | [申请资金出境](pages/4012476113.md) | `4012476113` | 2024-11-05 02:22:26 | 平台收付通-电商交易解决方案 > 跨境付款 > API列表 |
+| 863 | [查询出境结果](pages/4012476127.md) | `4012476127` | 2024-11-05 02:23:59 | 平台收付通-电商交易解决方案 > 跨境付款 > API列表 |
+| 864 | [获取购付汇账单文件下载链接](pages/4012476132.md) | `4012476132` | 2024-11-05 02:32:27 | 平台收付通-电商交易解决方案 > 跨境付款 > API列表 |
+| 865 | [提交申请单](pages/4014090649.md) | `4014090649` | 2026-12-11 07:57:11 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
+| 866 | [撤销申请单](pages/4014090672.md) | `4014090672` | 2025-03-31 06:45:49 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
+| 867 | [查询申请单状态-使用业务单号](pages/4014090667.md) | `4014090667` | 2025-03-31 06:45:50 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
+| 868 | [查询申请单状态-使用申请单号](pages/4014090655.md) | `4014090655` | 2025-03-31 06:45:51 | 平台收付通-电商交易解决方案 > 修改主体信息 > API列表 |
+| 869 | [APIv3概述](pages/4012081673.md) | `4012081673` | 2024-11-21 08:19:57 | Optional > 开发须知 |
+| 870 | [总述-APIv3如何签名和验签](pages/4012365870.md) | `4012365870` | 2024-11-21 10:50:08 | Optional > 开发须知 |
+| 871 | [基本规则](pages/4012081726.md) | `4012081726` | 2024-07-25 02:06:07 | Optional > 开发须知 > 接口规则说明 |
+| 872 | [HTTP状态码](pages/4012081727.md) | `4012081727` | 2024-07-25 02:07:36 | Optional > 开发须知 > 接口规则说明 |
+| 873 | [开发必要参数说明](pages/4013080340.md) | `4013080340` | 2026-10-13 03:52:59 | Optional > 开发须知 > 开发参数申请和配置 |
+| 874 | [mchid与appid申请](pages/4012081990.md) | `4012081990` | 2025-10-28 03:00:48 | Optional > 开发须知 > 开发参数申请和配置 |
+| 875 | [管理商户号绑定的APPID账号](pages/4016329059.md) | `4016329059` | 2026-11-20 02:33:32 | Optional > 开发须知 > 开发参数申请和配置 |
+| 876 | [管理经营场景](pages/4058535594.md) | `4058535594` | 2026-12-25 02:32:04 | Optional > 开发须知 > 开发参数申请和配置 |
+| 877 | [配置APIv3密钥](pages/4012081991.md) | `4012081991` | 2025-10-28 03:00:48 | Optional > 开发须知 > 开发参数申请和配置 |
+| 878 | [品牌经营API开发必要参数说明](pages/4015981654.md) | `4015981654` | 2025-12-15 01:50:19 | Optional > 开发须知 > 开发参数申请和配置 |
+| 879 | [平台员工权限管理](pages/4013080349.md) | `4013080349` | 2025-09-19 01:36:32 | Optional > 开发须知 > 开发参数申请和配置 |
+| 880 | [申请商户API证书](pages/4012081992.md) | `4012081992` | 2025-10-28 03:01:36 | Optional > 开发须知 > 开发参数申请和配置 > 商户API证书管理 |
+| 881 | [如何更换商户API证书？](pages/4013058943.md) | `4013058943` | 2024-11-20 03:18:41 | Optional > 开发须知 > 开发参数申请和配置 > 商户API证书管理 |
+| 882 | [请求参数里带Path参数（路径参数），如何计算签名](pages/4012365862.md) | `4012365862` | 2025-02-18 08:09:32 | Optional > 开发须知 > 如何签名 > 如何构造接口请求签名 |
+| 883 | [请求参数里带Body参数(包体参数），如何计算签名](pages/4012365864.md) | `4012365864` | 2025-02-18 09:53:43 | Optional > 开发须知 > 如何签名 > 如何构造接口请求签名 |
+| 884 | [请求参数里有Query（查询参数），如何计算签名](pages/4012365865.md) | `4012365865` | 2025-02-18 09:53:41 | Optional > 开发须知 > 如何签名 > 如何构造接口请求签名 |
+| 885 | [图片上传接口，如何计算签名](pages/4012365863.md) | `4012365863` | 2025-03-25 03:03:49 | Optional > 开发须知 > 如何签名 > 如何构造接口请求签名 |
+| 886 | [APP调起支付签名](pages/4012365868.md) | `4012365868` | 2025-03-26 09:28:08 | Optional > 开发须知 > 如何签名 > 如何构造调起支付签名 |
+| 887 | [JSAPI调起支付签名](pages/4012365867.md) | `4012365867` | 2025-03-26 09:28:07 | Optional > 开发须知 > 如何签名 > 如何构造调起支付签名 |
+| 888 | [小程序调起支付签名](pages/4012365869.md) | `4012365869` | 2025-03-26 09:28:05 | Optional > 开发须知 > 如何签名 > 如何构造调起支付签名 |
+| 889 | [如何使用微信支付公钥验签](pages/4013059017.md) | `4013059017` | 2024-11-20 06:55:05 | Optional > 开发须知 > 如何验签 |
+| 890 | [如何使用平台证书验签名](pages/4013059030.md) | `4013059030` | 2024-11-29 09:43:48 | Optional > 开发须知 > 如何验签 > 如何使用平台证书验签 |
+| 891 | [如何使用签名/验签工具](pages/4012365880.md) | `4012365880` | 2024-12-27 04:05:13 | Optional > 开发须知 > 如何验签 > 如何使用平台证书验签 |
+| 892 | [如何使用微信支付公钥加密敏感字段](pages/4013059044.md) | `4013059044` | 2025-03-19 08:49:11 | Optional > 开发须知 > 如何加解密敏感字段 |
+| 893 | [如何使用平台证书加密敏感字段](pages/4013059053.md) | `4013059053` | 2025-03-19 08:49:03 | Optional > 开发须知 > 如何加解密敏感字段 |
+| 894 | [如何使用API证书解密敏感字段](pages/4013059060.md) | `4013059060` | 2024-11-20 03:29:55 | Optional > 开发须知 > 如何加解密敏感字段 |
+| 895 | [如何解密回调报文和平台证书](pages/4012082320.md) | `4012082320` | 2024-11-29 08:22:52 | Optional > 开发须知 > 如何解密微信支付回调报文 |
+| 896 | [报错：HTTP header缺少微信支付平台证书序列号(Wechatpay-Serial)](pages/4012365874.md) | `4012365874` | 2024-11-19 09:07:14 | Optional > 开发须知 > 常见问题 |
+| 897 | [报错：Http头Authorization值格式错误，请参考《微信支付商户REST API签名规则》或者“Authorization不合法”](pages/4012365872.md) | `4012365872` | 2026-01-23 03:31:55 | Optional > 开发须知 > 常见问题 |
+| 898 | [报错：商户证书序列号有误。请使用签名私钥匹配的证书序列号](pages/4012365873.md) | `4012365873` | 2024-12-12 03:12:16 | Optional > 开发须知 > 常见问题 |
+| 899 | [报错：状态码401或者“错误的签名，验签失败”或者“签名错误，请检查后再试”](pages/4012365875.md) | `4012365875` | 2024-12-12 03:12:14 | Optional > 开发须知 > 常见问题 |
+| 900 | [调起支付报错：支付验证签名失败](pages/4012365876.md) | `4012365876` | 2025-03-26 09:28:04 | Optional > 开发须知 > 常见问题 |
+| 901 | [使用Java加载密钥时，抛出异常InvalidKeyException: Illegal key size](pages/4013059103.md) | `4013059103` | 2024-11-20 03:37:11 | Optional > 开发须知 > 常见问题 |
+| 902 | [使用Java解密时，抛出异常AEADBadTagException: Tag mismatch](pages/4013059153.md) | `4013059153` | 2024-11-20 03:38:02 | Optional > 开发须知 > 常见问题 |
+| 903 | [请求返回{"code":"PARAM_ERROR","message":"平台证书序列号Wechatpay-Serial错误"}](pages/4013059161.md) | `4013059161` | 2024-11-20 03:38:49 | Optional > 开发须知 > 常见问题 |
+| 904 | [为什么微信支付的回调缺少签名的几个HTTP头？](pages/4013059166.md) | `4013059166` | 2024-11-20 03:39:20 | Optional > 开发须知 > 常见问题 |
+| 905 | [如何在程序中加载商户API证书私钥](pages/4013059175.md) | `4013059175` | 2025-12-25 06:37:41 | Optional > 开发须知 > 常见问题 |
+| 906 | [为什么请求返回401 Unauthorized？](pages/4012082324.md) | `4012082324` | 2024-11-25 08:53:06 | Optional > 开发须知 > 常见问题 |
+| 907 | [验证微信支付响应的签名报错：签名验证失败](pages/4016241895.md) | `4016241895` | 2025-10-14 06:39:36 | Optional > 开发须知 > 常见问题 |
+| 908 | [调用接口报错：“平台私钥解密失败”](pages/4016913182.md) | `4016913182` | 2025-12-19 02:59:24 | Optional > 开发须知 > 常见问题 |
+| 909 | [跨城冗灾升级指引](pages/4012082567.md) | `4012082567` | 2025-03-21 07:37:49 | Optional > 最佳实践 |
+| 910 | [支付回调和查单实现指引](pages/4012082568.md) | `4012082568` | 2026-10-13 09:08:37 | Optional > 最佳实践 |
+| 911 | [专线商户Notify升级指引](pages/4012082569.md) | `4012082569` | 2024-07-25 03:04:49 | Optional > 最佳实践 |
+| 912 | [回调通知注意事项](pages/4012082570.md) | `4012082570` | 2024-07-25 03:04:49 | Optional > 最佳实践 |
+| 913 | [最佳安全实践](pages/4012082456.md) | `4012082456` | 2024-11-27 09:15:00 | Optional > 最佳实践 > API安全最佳实践 |
+| 914 | [安全漏洞checklist](pages/4013059657.md) | `4013059657` | 2024-11-27 09:14:52 | Optional > 最佳实践 > API安全最佳实践 |
+| 915 | [系统漏洞检测及修复](pages/4013059668.md) | `4013059668` | 2025-03-21 07:40:38 | Optional > 最佳实践 > API安全最佳实践 |
+| 916 | [Web漏洞检测及修复](pages/4013059740.md) | `4013059740` | 2025-03-21 08:53:52 | Optional > 最佳实践 > API安全最佳实践 |
+| 917 | [最新安全漏洞及修复](pages/4013059970.md) | `4013059970` | 2024-11-27 09:14:33 | Optional > 最佳实践 > API安全最佳实践 |
+| 918 | [密钥泄漏修复指引](pages/4012082455.md) | `4012082455` | 2024-12-24 01:54:38 | Optional > 最佳实践 > API安全最佳实践 |
+| 919 | [国家商用密码简介](pages/4012082627.md) | `4012082627` | 2024-07-25 03:09:50 | Optional > 国家商用密码接入指南 |
+| 920 | [获取国家商用密码证书和密钥](pages/4012082628.md) | `4012082628` | 2024-07-25 03:09:50 | Optional > 国家商用密码接入指南 |
+| 921 | [APIv3接口使用国家商用密码指引](pages/4012082629.md) | `4012082629` | 2024-07-25 03:09:50 | Optional > 国家商用密码接入指南 |
+| 922 | [开户银行全称对照表](pages/4012082812.md) | `4012082812` | 2024-07-25 03:24:06 | Optional > 对照表 |
+| 923 | [开户银行对照表](pages/4012082813.md) | `4012082813` | 2025-02-19 07:30:19 | Optional > 对照表 |
+| 924 | [银行类型对照表](pages/4012082814.md) | `4012082814` | 2024-07-25 03:24:06 | Optional > 对照表 |
+| 925 | [省市区编号对照表](pages/4012082815.md) | `4012082815` | 2024-07-25 03:24:06 | Optional > 对照表 |
+| 926 | [优惠费率活动对照表](pages/4012082816.md) | `4012082816` | 2024-12-26 08:48:22 | Optional > 对照表 |
+| 927 | [跨境电商二级商户费率对照表](pages/4012082817.md) | `4012082817` | 2024-07-25 03:24:06 | Optional > 对照表 |
+| 928 | [商户行业编码](pages/4012082818.md) | `4012082818` | 2024-07-25 03:24:06 | Optional > 对照表 |
+| 929 | [特殊行业ID对照表](pages/4012082819.md) | `4012082819` | 2024-07-25 03:24:06 | Optional > 对照表 |
+| 930 | [接入模式](pages/4012081931.md) | `4012081931` | 2026-06-01 06:16:40 | Optional > 名词表 |
+| 931 | [支付产品](pages/4012081932.md) | `4012081932` | 2024-07-25 02:23:51 | Optional > 名词表 |
+| 932 | [业务平台](pages/4012081933.md) | `4012081933` | 2024-07-25 02:23:51 | Optional > 名词表 |
+| 933 | [业务系统](pages/4012081934.md) | `4012081934` | 2024-07-25 02:23:51 | Optional > 名词表 |
+| 934 | [参数说明](pages/4012081935.md) | `4012081935` | 2026-10-13 09:47:01 | Optional > 名词表 |
+| 935 | [常见问题](pages/4016183684.md) | `4016183684` | 2026-08-05 06:15:10 | Optional > 名词表 |
+| 936 | [微信支付链路界面与交互规范](pages/4020527499.md) | `4020527499` | 2026-05-19 02:15:32 | Optional > 服务运营规范 |
+| 937 | [Postman调试工具](pages/4012083114.md) | `4012083114` | 2024-11-29 09:45:15 | Optional > 开发工具 |
+| 938 | [平台证书下载工具](pages/4012083115.md) | `4012083115` | 2024-11-27 09:13:57 | Optional > 开发工具 |
+| 939 | [验签工具](pages/4012083116.md) | `4012083116` | 2025-01-03 07:02:48 | Optional > 开发工具 |
+| 940 | [产品介绍](pages/4012083118.md) | `4012083118` | 2025-03-21 07:39:41 | Optional > 网络云排查 |
+| 941 | [网络问题排查指南](pages/4012083119.md) | `4012083119` | 2025-03-21 07:39:03 | Optional > 网络云排查 |
+| 942 | [常见问题](pages/4012083120.md) | `4012083120` | 2024-07-25 03:43:58 | Optional > 网络云排查 |
+| 943 | [产品介绍](pages/4012083122.md) | `4012083122` | 2024-07-25 03:43:58 | Optional > 安全医生 |
+| 944 | [诊断链接绑定指引](pages/4012083123.md) | `4012083123` | 2024-07-25 03:43:58 | Optional > 安全医生 |
+| 945 | [安全联系人设置指引](pages/4012083124.md) | `4012083124` | 2024-07-25 03:43:58 | Optional > 安全医生 |
+| 946 | [SDK概述](pages/4012083109.md) | `4012083109` | 2026-04-24 09:22:07 | Optional > SDK |
+| 947 | [使用 Java SDK](pages/4012083111.md) | `4012083111` | 2025-05-29 03:32:06 | Optional > SDK |
+| 948 | [使用 PHP SDK](pages/4012083112.md) | `4012083112` | 2025-05-29 03:32:04 | Optional > SDK |
+| 949 | [使用 Go SDK](pages/4012083113.md) | `4012083113` | 2025-05-29 03:36:58 | Optional > SDK |
 
 </details>
