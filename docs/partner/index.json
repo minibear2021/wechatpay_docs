@@ -119,21 +119,21 @@
       "docId": "4012739034",
       "title": "申请退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012739034.md",
-      "updateTime": "1798013297",
+      "updateTime": "1798165555",
       "fullPath": "JSAPI支付 > API列表"
     },
     {
       "docId": "4012739043",
       "title": "查询单笔退款（按商户退款单号）",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012739043.md",
-      "updateTime": "1798080401",
+      "updateTime": "1798182674",
       "fullPath": "JSAPI支付 > API列表"
     },
     {
       "docId": "4013335389",
       "title": "发起异常退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013335389.md",
-      "updateTime": "1737011332",
+      "updateTime": "1798182491",
       "fullPath": "JSAPI支付 > API列表"
     },
     {
@@ -266,21 +266,21 @@
       "docId": "4013080238",
       "title": "申请退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013080238.md",
-      "updateTime": "1798013297",
+      "updateTime": "1798165555",
       "fullPath": "APP支付 > API列表"
     },
     {
       "docId": "4013080239",
       "title": "查询单笔退款（按商户退款单号）",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013080239.md",
-      "updateTime": "1798080401",
+      "updateTime": "1798182674",
       "fullPath": "APP支付 > API列表"
     },
     {
       "docId": "4013080240",
       "title": "发起异常退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013080240.md",
-      "updateTime": "1737011332",
+      "updateTime": "1798182491",
       "fullPath": "APP支付 > API列表"
     },
     {
@@ -413,21 +413,21 @@
       "docId": "4012759673",
       "title": "申请退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012759673.md",
-      "updateTime": "1798013297",
+      "updateTime": "1798165555",
       "fullPath": "H5支付 > API列表"
     },
     {
       "docId": "4012759680",
       "title": "查询单笔退款（通过商户退款单号）",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012759680.md",
-      "updateTime": "1798080401",
+      "updateTime": "1798182674",
       "fullPath": "H5支付 > API列表"
     },
     {
       "docId": "4013351901",
       "title": "发起异常退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013351901.md",
-      "updateTime": "1737011332",
+      "updateTime": "1798182491",
       "fullPath": "H5支付 > API列表"
     },
     {
@@ -574,21 +574,21 @@
       "docId": "4012759727",
       "title": "申请退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012759727.md",
-      "updateTime": "1798013297",
+      "updateTime": "1798165555",
       "fullPath": "Native支付 > API列表"
     },
     {
       "docId": "4012759733",
       "title": "查询单笔退款（通过商户退款单号）",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012759733.md",
-      "updateTime": "1798080401",
+      "updateTime": "1798182674",
       "fullPath": "Native支付 > API列表"
     },
     {
       "docId": "4013352066",
       "title": "发起异常退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013352066.md",
-      "updateTime": "1737011332",
+      "updateTime": "1798182491",
       "fullPath": "Native支付 > API列表"
     },
     {
@@ -714,21 +714,21 @@
       "docId": "4012760121",
       "title": "申请退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012760121.md",
-      "updateTime": "1798013297",
+      "updateTime": "1798165555",
       "fullPath": "小程序支付 > API列表"
     },
     {
       "docId": "4012760128",
       "title": "查询单笔退款（通过商户退款单号）",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012760128.md",
-      "updateTime": "1798080401",
+      "updateTime": "1798182674",
       "fullPath": "小程序支付 > API列表"
     },
     {
       "docId": "4013352278",
       "title": "发起异常退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013352278.md",
-      "updateTime": "1737011332",
+      "updateTime": "1798182491",
       "fullPath": "小程序支付 > API列表"
     },
     {
@@ -812,7 +812,7 @@
       "docId": "4012757938",
       "title": "JSAPI合单下单",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012757938.md",
-      "updateTime": "1737015798",
+      "updateTime": "1798167105",
       "fullPath": "JSAPI合单支付 > API列表"
     },
     {
@@ -847,21 +847,21 @@
       "docId": "4013462183",
       "title": "申请退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013462183.md",
-      "updateTime": "1798013297",
+      "updateTime": "1798165555",
       "fullPath": "JSAPI合单支付 > API列表"
     },
     {
       "docId": "4013462188",
       "title": "查询单笔退款（按商户退款单号）",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013462188.md",
-      "updateTime": "1798080401",
+      "updateTime": "1798182674",
       "fullPath": "JSAPI合单支付 > API列表"
     },
     {
       "docId": "4013462191",
       "title": "发起异常退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013462191.md",
-      "updateTime": "1737011332",
+      "updateTime": "1798182491",
       "fullPath": "JSAPI合单支付 > API列表"
     },
     {
@@ -938,7 +938,7 @@
       "docId": "4012758021",
       "title": "APP合单下单",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012758021.md",
-      "updateTime": "1737015800",
+      "updateTime": "1798183157",
       "fullPath": "APP合单支付 > API列表"
     },
     {
@@ -973,21 +973,21 @@
       "docId": "4012760207",
       "title": "申请退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012760207.md",
-      "updateTime": "1798013297",
+      "updateTime": "1798165555",
       "fullPath": "APP合单支付 > API列表"
     },
     {
       "docId": "4012760226",
       "title": "查询单笔退款（通过商户退款单号）",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012760226.md",
-      "updateTime": "1798080401",
+      "updateTime": "1798182674",
       "fullPath": "APP合单支付 > API列表"
     },
     {
       "docId": "4013461907",
       "title": "发起异常退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013461907.md",
-      "updateTime": "1737011332",
+      "updateTime": "1798182491",
       "fullPath": "APP合单支付 > API列表"
     },
     {
@@ -1085,21 +1085,21 @@
       "docId": "4013462113",
       "title": "申请退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013462113.md",
-      "updateTime": "1798013297",
+      "updateTime": "1798165555",
       "fullPath": "H5合单支付 > API列表"
     },
     {
       "docId": "4013462116",
       "title": "查询单笔退款（按商户退款单号）",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013462116.md",
-      "updateTime": "1798080401",
+      "updateTime": "1798182674",
       "fullPath": "H5合单支付 > API列表"
     },
     {
       "docId": "4013462123",
       "title": "发起异常退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013462123.md",
-      "updateTime": "1737011332",
+      "updateTime": "1798182491",
       "fullPath": "H5合单支付 > API列表"
     },
     {
@@ -1197,21 +1197,21 @@
       "docId": "4013462256",
       "title": "申请退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013462256.md",
-      "updateTime": "1798013297",
+      "updateTime": "1798165555",
       "fullPath": "Native合单支付 > API列表"
     },
     {
       "docId": "4013462260",
       "title": "查询单笔退款（按商户退款单号）",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013462260.md",
-      "updateTime": "1798080401",
+      "updateTime": "1798182674",
       "fullPath": "Native合单支付 > API列表"
     },
     {
       "docId": "4013462286",
       "title": "发起异常退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013462286.md",
-      "updateTime": "1737011332",
+      "updateTime": "1798182491",
       "fullPath": "Native合单支付 > API列表"
     },
     {
@@ -1281,7 +1281,7 @@
       "docId": "4012758246",
       "title": "小程序合单下单",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012758246.md",
-      "updateTime": "1737015795",
+      "updateTime": "1798165391",
       "fullPath": "小程序合单支付 > API列表"
     },
     {
@@ -1316,21 +1316,21 @@
       "docId": "4013462579",
       "title": "申请退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013462579.md",
-      "updateTime": "1798013297",
+      "updateTime": "1798165555",
       "fullPath": "小程序合单支付 > API列表"
     },
     {
       "docId": "4013462581",
       "title": "查询单笔退款（按商户退款单号）",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013462581.md",
-      "updateTime": "1798080401",
+      "updateTime": "1798182674",
       "fullPath": "小程序合单支付 > API列表"
     },
     {
       "docId": "4013462582",
       "title": "发起异常退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013462582.md",
-      "updateTime": "1737011332",
+      "updateTime": "1798182491",
       "fullPath": "小程序合单支付 > API列表"
     },
     {
@@ -1715,21 +1715,21 @@
       "docId": "4013080625",
       "title": "申请退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013080625.md",
-      "updateTime": "1798013297",
+      "updateTime": "1798165555",
       "fullPath": "订单退款 > API列表"
     },
     {
       "docId": "4013080626",
       "title": "查询单笔退款（通过商户退款单号）",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013080626.md",
-      "updateTime": "1798080401",
+      "updateTime": "1798182674",
       "fullPath": "订单退款 > API列表"
     },
     {
       "docId": "4013080627",
       "title": "发起异常退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013080627.md",
-      "updateTime": "1737011332",
+      "updateTime": "1798182491",
       "fullPath": "订单退款 > API列表"
     },
     {
@@ -2184,14 +2184,14 @@
       "docId": "4071039590",
       "title": "申请退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4071039590.md",
-      "updateTime": "1798013297",
+      "updateTime": "1798165555",
       "fullPath": "高速手机+免密支付 > API列表"
     },
     {
       "docId": "4071039633",
       "title": "查询退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4071039633.md",
-      "updateTime": "1798080401",
+      "updateTime": "1798182674",
       "fullPath": "高速手机+免密支付 > API列表"
     },
     {
@@ -2240,14 +2240,14 @@
       "docId": "4013138534",
       "title": "创建支付分订单",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013138534.md",
-      "updateTime": "1733473766",
+      "updateTime": "1798108007",
       "fullPath": "微信支付分 > API列表"
     },
     {
       "docId": "4013138559",
       "title": "查询支付分订单",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013138559.md",
-      "updateTime": "1798009939",
+      "updateTime": "1798183143",
       "fullPath": "微信支付分 > API列表"
     },
     {
@@ -2268,14 +2268,14 @@
       "docId": "4013138598",
       "title": "完结支付分订单",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013138598.md",
-      "updateTime": "1733473766",
+      "updateTime": "1798108527",
       "fullPath": "微信支付分 > API列表"
     },
     {
       "docId": "4013138819",
       "title": "修改支付分订单金额",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013138819.md",
-      "updateTime": "1733473766",
+      "updateTime": "1798108516",
       "fullPath": "微信支付分 > API列表"
     },
     {
@@ -2296,14 +2296,14 @@
       "docId": "4013138987",
       "title": "申请退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013138987.md",
-      "updateTime": "1798013879",
+      "updateTime": "1798182746",
       "fullPath": "微信支付分 > API列表"
     },
     {
       "docId": "4013139077",
       "title": "查询退款",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013139077.md",
-      "updateTime": "1798014148",
+      "updateTime": "1798182709",
       "fullPath": "微信支付分 > API列表"
     },
     {
@@ -2604,7 +2604,7 @@
       "docId": "4012760545",
       "title": "退款申请",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012760545.md",
-      "updateTime": "1798013297",
+      "updateTime": "1798165555",
       "fullPath": "微信支付分停车服务 > API列表 > 退款"
     },
     {
@@ -2618,7 +2618,7 @@
       "docId": "4012760554",
       "title": "查询单笔退款（通过商户退款单号）",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012760554.md",
-      "updateTime": "1798080401",
+      "updateTime": "1798182674",
       "fullPath": "微信支付分停车服务 > API列表 > 退款"
     },
     {
@@ -3178,14 +3178,14 @@
       "docId": "4012473784",
       "title": "同业过滤标签管理",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012473784.md",
-      "updateTime": "1731921953",
+      "updateTime": "1798108779",
       "fullPath": "点金计划 > API列表"
     },
     {
       "docId": "4012473794",
       "title": "开通广告展示",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012473794.md",
-      "updateTime": "1731921955",
+      "updateTime": "1798108751",
       "fullPath": "点金计划 > API列表"
     },
     {
@@ -4004,7 +4004,7 @@
       "docId": "4016434630",
       "title": "创建商品券",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4016434630.md",
-      "updateTime": "1798018179",
+      "updateTime": "1798182945",
       "fullPath": "商品券（多次优惠） > API列表 > 商品券管理"
     },
     {
@@ -4774,7 +4774,7 @@
       "docId": "4015792567",
       "title": "查询电子发票",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015792567.md",
-      "updateTime": "1798105156",
+      "updateTime": "1798184998",
       "fullPath": "微信电子发票 > API列表"
     },
     {
@@ -4956,7 +4956,7 @@
       "docId": "4012722388",
       "title": "提交申请单",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012722388.md",
-      "updateTime": "1798082860",
+      "updateTime": "1798183157",
       "fullPath": "商户开户意愿确认 > API列表"
     },
     {
@@ -5362,21 +5362,21 @@
       "docId": "4013892756",
       "title": "提交注销提现申请",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013892756.md",
-      "updateTime": "1797214211",
+      "updateTime": "1798100295",
       "fullPath": "平台收付通-电商交易解决方案 > 商户注销 > 注销提现（新流程） > API列表"
     },
     {
       "docId": "4013892759",
       "title": "商户申请单号查询申请单状态",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013892759.md",
-      "updateTime": "1758853546",
+      "updateTime": "1798171404",
       "fullPath": "平台收付通-电商交易解决方案 > 商户注销 > 注销提现（新流程） > API列表"
     },
     {
       "docId": "4013892765",
       "title": "微信支付申请单号查询申请单状态",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4013892765.md",
-      "updateTime": "1758853556",
+      "updateTime": "1798171503",
       "fullPath": "平台收付通-电商交易解决方案 > 商户注销 > 注销提现（新流程） > API列表"
     },
     {
@@ -5390,7 +5390,7 @@
       "docId": "4012476217",
       "title": "提交注销申请单",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012476217.md",
-      "updateTime": "1739787394",
+      "updateTime": "1798108418",
       "fullPath": "平台收付通-电商交易解决方案 > 商户注销 > 注销申请与提现（旧流程） > 注销申请 > 注销申请单"
     },
     {
@@ -5453,7 +5453,7 @@
       "docId": "4012714669",
       "title": "APP下单",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012714669.md",
-      "updateTime": "1729741168",
+      "updateTime": "1798166406",
       "fullPath": "平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > APP支付"
     },
     {
@@ -5467,7 +5467,7 @@
       "docId": "4012714678",
       "title": "JSAPI下单",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012714678.md",
-      "updateTime": "1729741774",
+      "updateTime": "1798166739",
       "fullPath": "平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > JSAPI支付"
     },
     {
@@ -5481,7 +5481,7 @@
       "docId": "4012714902",
       "title": "Native下单",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012714902.md",
-      "updateTime": "1729750698",
+      "updateTime": "1798166690",
       "fullPath": "平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > Native支付"
     },
     {
@@ -5495,7 +5495,7 @@
       "docId": "4012714911",
       "title": "小程序下单",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012714911.md",
-      "updateTime": "1729741774",
+      "updateTime": "1798166739",
       "fullPath": "平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > 小程序支付"
     },
     {
@@ -5509,7 +5509,7 @@
       "docId": "4012714759",
       "title": "H5下单",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012714759.md",
-      "updateTime": "1729751222",
+      "updateTime": "1798166779",
       "fullPath": "平台收付通-电商交易解决方案 > 支付下单 > 普通支付 > API列表 > H5支付"
     },
     {
@@ -5565,7 +5565,7 @@
       "docId": "4012760615",
       "title": "合单下单-JSAPI",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012760615.md",
-      "updateTime": "1731571929",
+      "updateTime": "1798166281",
       "fullPath": "平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > JSAPI合单支付"
     },
     {
@@ -5579,7 +5579,7 @@
       "docId": "4012760622",
       "title": "合单下单-APP",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012760622.md",
-      "updateTime": "1731571931",
+      "updateTime": "1798182632",
       "fullPath": "平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > APP合单支付"
     },
     {
@@ -5593,7 +5593,7 @@
       "docId": "4012760626",
       "title": "合单下单-H5",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012760626.md",
-      "updateTime": "1731571930",
+      "updateTime": "1798166197",
       "fullPath": "平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > H5合单支付"
     },
     {
@@ -5607,7 +5607,7 @@
       "docId": "4012760629",
       "title": "合单下单-NATIVE",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012760629.md",
-      "updateTime": "1731571932",
+      "updateTime": "1798164997",
       "fullPath": "平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > Native合单支付"
     },
     {
@@ -5621,7 +5621,7 @@
       "docId": "4012760633",
       "title": "合单下单-小程序",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012760633.md",
-      "updateTime": "1731571929",
+      "updateTime": "1798166281",
       "fullPath": "平台收付通-电商交易解决方案 > 支付下单 > 合单支付 > API列表 > 小程序合单支付"
     },
     {
@@ -5768,7 +5768,7 @@
       "docId": "4012477636",
       "title": "请求补差回退",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012477636.md",
-      "updateTime": "1730719836",
+      "updateTime": "1798108324",
       "fullPath": "平台收付通-电商交易解决方案 > 补差与分账 > 补差 > API列表"
     },
     {
@@ -6034,7 +6034,7 @@
       "docId": "4012476113",
       "title": "申请资金出境",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012476113.md",
-      "updateTime": "1730773346",
+      "updateTime": "1798108552",
       "fullPath": "平台收付通-电商交易解决方案 > 跨境付款 > API列表"
     },
     {
@@ -6055,7 +6055,7 @@
       "docId": "4014090649",
       "title": "提交申请单",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4014090649.md",
-      "updateTime": "1796975831",
+      "updateTime": "1798100660",
       "fullPath": "平台收付通-电商交易解决方案 > 修改主体信息 > API列表"
     },
     {
