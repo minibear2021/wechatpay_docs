@@ -2968,14 +2968,14 @@
       "docId": "4012464070",
       "title": "查询代金券消息通知地址",
       "url": "https://pay.weixin.qq.com/doc/v3/merchant/4012464070.md",
-      "updateTime": "1791974243",
+      "updateTime": "1798440256",
       "fullPath": "代金券 > API列表 > 消息通知地址"
     },
     {
       "docId": "4012464198",
       "title": "设置代金券消息通知地址",
       "url": "https://pay.weixin.qq.com/doc/v3/merchant/4012464198.md",
-      "updateTime": "1791974229",
+      "updateTime": "1798439107",
       "fullPath": "代金券 > API列表 > 消息通知地址"
     },
     {
@@ -3003,7 +3003,7 @@
       "docId": "4012380498",
       "title": "建立合作关系",
       "url": "https://pay.weixin.qq.com/doc/v3/merchant/4012380498.md",
-      "updateTime": "1792115639",
+      "updateTime": "1798443622",
       "fullPath": "委托营销 > API列表"
     },
     {

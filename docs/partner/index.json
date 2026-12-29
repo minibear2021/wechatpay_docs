@@ -2779,14 +2779,14 @@
       "docId": "4012464155",
       "title": "查询代金券消息通知地址",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012464155.md",
-      "updateTime": "1791974241",
+      "updateTime": "1798440248",
       "fullPath": "代金券 > API列表 > 消息通知地址"
     },
     {
       "docId": "4012464176",
       "title": "设置代金券消息通知地址",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012464176.md",
-      "updateTime": "1791974240",
+      "updateTime": "1798440256",
       "fullPath": "代金券 > API列表 > 消息通知地址"
     },
     {
@@ -2814,7 +2814,7 @@
       "docId": "4012381469",
       "title": "建立合作关系",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4012381469.md",
-      "updateTime": "1792115684",
+      "updateTime": "1798443622",
       "fullPath": "委托营销 > API列表"
     },
     {
@@ -3409,70 +3409,70 @@
       "docId": "4015336970",
       "title": "创建会员卡模板",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015336970.md",
-      "updateTime": "1794378735",
+      "updateTime": "1796365232",
       "fullPath": "商家名片会员 > API列表 > 会员卡模板管理"
     },
     {
       "docId": "4015336976",
       "title": "查询会员卡模板列表",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015336976.md",
-      "updateTime": "1794378644",
+      "updateTime": "1796365233",
       "fullPath": "商家名片会员 > API列表 > 会员卡模板管理"
     },
     {
       "docId": "4015336974",
       "title": "查询会员卡模板信息",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015336974.md",
-      "updateTime": "1794378875",
+      "updateTime": "1796365229",
       "fullPath": "商家名片会员 > API列表 > 会员卡模板管理"
     },
     {
       "docId": "4015336977",
       "title": "修改会员卡模板信息",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015336977.md",
-      "updateTime": "1794378906",
+      "updateTime": "1796365229",
       "fullPath": "商家名片会员 > API列表 > 会员卡模板管理"
     },
     {
       "docId": "4015336972",
       "title": "作废会员卡模板",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015336972.md",
-      "updateTime": "1794905378",
+      "updateTime": "1796365233",
       "fullPath": "商家名片会员 > API列表 > 会员卡模板管理"
     },
     {
       "docId": "4015336980",
       "title": "查询用户会员卡信息",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015336980.md",
-      "updateTime": "1753412422",
+      "updateTime": "1796365229",
       "fullPath": "商家名片会员 > API列表 > 用户会员卡管理"
     },
     {
       "docId": "4015336984",
       "title": "查询用户在品牌下所有会员卡",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015336984.md",
-      "updateTime": "1753412422",
+      "updateTime": "1796365231",
       "fullPath": "商家名片会员 > API列表 > 用户会员卡管理"
     },
     {
       "docId": "4015336985",
       "title": "修改用户会员卡信息",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015336985.md",
-      "updateTime": "1753412422",
+      "updateTime": "1796365230",
       "fullPath": "商家名片会员 > API列表 > 用户会员卡管理"
     },
     {
       "docId": "4015336983",
       "title": "作废用户会员卡",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015336983.md",
-      "updateTime": "1753412422",
+      "updateTime": "1796365232",
       "fullPath": "商家名片会员 > API列表 > 用户会员卡管理"
     },
     {
       "docId": "4015336986",
       "title": "品牌会员入会组件预授权",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015336986.md",
-      "updateTime": "1763525423",
+      "updateTime": "1796365234",
       "fullPath": "商家名片会员 > API列表 > 用户开通会员卡"
     },
     {
@@ -3493,7 +3493,7 @@
       "docId": "4015336981",
       "title": "根据OPENID导入用户会员卡",
       "url": "https://pay.weixin.qq.com/doc/v3/partner/4015336981.md",
-      "updateTime": "1750580487",
+      "updateTime": "1796365233",
       "fullPath": "商家名片会员 > API列表 > 商家同步会员身份"
     },
     {
