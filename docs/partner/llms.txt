@@ -1,4 +1,4 @@
->更新时间：2026.12.29
+>更新时间：2026.12.31
 
 # 微信支付合作伙伴平台文档中心
 
@@ -1017,6 +1017,10 @@
 - [商户平台处置记录回调通知](https://pay.weixin.qq.com/doc/v3/partner/4012079216.md)
 ## 证书密钥概览
 - [证书密钥概览](https://pay.weixin.qq.com/doc/v3/partner/4025464285.md)
+## 业务IP白名单配置指引
+- [业务IP白名单配置指引](https://pay.weixin.qq.com/doc/v3/partner/4071998709.md)
+## 商户安全加固指引
+- [商户安全加固指引](https://pay.weixin.qq.com/doc/v3/partner/4072060035.md)
 ## 商户API证书
 - [产品介绍](https://pay.weixin.qq.com/doc/v3/partner/4057926576.md)
 - [常见问题](https://pay.weixin.qq.com/doc/v3/partner/4058384718.md)

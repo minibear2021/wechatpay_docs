@@ -1,4 +1,4 @@
->更新时间：2026.12.28
+>更新时间：2026.12.31
 
 # 微信支付商户平台文档中心
 
@@ -672,6 +672,10 @@
 - [图片请求接口](https://pay.weixin.qq.com/doc/v3/merchant/4012467251.md)
 ## 证书密钥概览
 - [证书密钥概览](https://pay.weixin.qq.com/doc/v3/merchant/4024350132.md)
+## 业务IP白名单配置指引
+- [业务IP白名单配置指引](https://pay.weixin.qq.com/doc/v3/merchant/4071998680.md)
+## 商户安全加固指引
+- [商户安全加固指引](https://pay.weixin.qq.com/doc/v3/merchant/4072060005.md)
 ## 商户API证书
 - [产品介绍](https://pay.weixin.qq.com/doc/v3/merchant/4057921652.md)
 - [常见问题](https://pay.weixin.qq.com/doc/v3/merchant/4058384702.md)
